@@ -38,4 +38,3 @@
 ## 関連して読む
 
 - [災害時、家族と連絡が取れなかったら？安否確認の方法と事前の備え](https://www.qring.jp/column/disaster-family-contact/)
-- [スマホの緊急SOS機能、使ったことある？もしものときの備え方](https://www.qring.jp/column/smartphone-emergency-sos/)

@@ -1586,13 +1586,15 @@
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 1,
     "approvalRevision": null,
-    "relatedArticleIds": [],
+    "relatedArticleIds": [
+      "qr-code-inventor"
+    ],
     "relatedService": null,
     "sources": [
       {
-        "id": "qr-math",
-        "label": "QRコードとリード・ソロモン符号の数学的検討（プレプリント）",
-        "href": "https://arxiv.org/html/2407.17364v1",
+        "id": "qr-primary",
+        "label": "デンソーウェーブ｜QRコードの誤り訂正機能について",
+        "href": "https://www.qrcode.com/about/error_correction.html",
         "checkedAt": "2026-11-28"
       }
     ],
@@ -1660,14 +1662,14 @@
       {
         "text": "QRコードのデータにはリード・ソロモン符号による誤り訂正用の情報が加えられる。",
         "sourceIds": [
-          "qr-math"
+          "qr-primary"
         ],
         "verified": true
       },
       {
         "text": "L・M・Q・Hの復元能力はコードワードに関する値であり、任意の同割合の面積欠損を保証するものではない。",
         "sourceIds": [
-          "qr-math"
+          "qr-primary"
         ],
         "verified": true
       }
@@ -3004,8 +3006,7 @@
     "contentRevision": 1,
     "approvalRevision": null,
     "relatedArticleIds": [
-      "disaster-family-contact",
-      "smartphone-emergency-sos"
+      "disaster-family-contact"
     ],
     "relatedService": null,
     "sources": [
@@ -3151,7 +3152,9 @@
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 1,
     "approvalRevision": null,
-    "relatedArticleIds": [],
+    "relatedArticleIds": [
+      "qr-code-scan-mechanism"
+    ],
     "relatedService": null,
     "sources": [
       {

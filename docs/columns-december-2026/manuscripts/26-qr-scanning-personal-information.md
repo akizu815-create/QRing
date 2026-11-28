@@ -30,3 +30,7 @@ Webへのアクセスでは、通信のためのIPアドレスや、ブラウザ
 
 - [個人情報保護委員会：Cookie等の端末識別子 Q8-1](https://www.ppc.go.jp/all_faq_index/faq1-q8-1/)
 - [米国連邦取引委員会：QRコードに隠されたリンクへの注意](https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information)
+
+## 関連して読む
+
+- [QRコードをスキャンすると、何が起きているの？仕組みをやさしく解説](https://www.qring.jp/column/qr-code-scan-mechanism/)

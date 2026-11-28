@@ -388,5 +388,15 @@
     "locator": "第2章第3節第1項（4）・図表2-82",
     "limits": "2025年中の届出拾得物約3,200万点は特例施設占有者保管分を含む。物品返還約1,130万点は警察提出分。対象が異なるため割り算しない。",
     "verification": "original-read"
+  },
+  "qr-primary": {
+    "id": "qr-primary",
+    "label": "デンソーウェーブ｜QRコードの誤り訂正機能について",
+    "href": "https://www.qrcode.com/about/error_correction.html",
+    "publishedOn": "未記載",
+    "checkedAt": "2026-11-28",
+    "locator": "誤り訂正機能の仕組み・全コードワードに対する比率・リードソロモン符号",
+    "limits": "代表者の恒久例外：QR技術仕様を裏付ける開発元一次資料。広告・製品紹介へ拡張しない。全コードワードの復元率を任意の欠損面積の保証にしない。",
+    "verification": "original-read"
   }
 }

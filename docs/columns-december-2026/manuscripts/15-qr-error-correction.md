@@ -30,4 +30,8 @@ QRコードにはL・M・Q・Hという誤り訂正レベルがあります。�
 
 ## 参考資料
 
-- [QRコードとリード・ソロモン符号の数学的検討（プレプリント）](https://arxiv.org/html/2407.17364v1)
+- [デンソーウェーブ｜QRコードの誤り訂正機能について](https://www.qrcode.com/about/error_correction.html)
+
+## 関連して読む
+
+- [QRコードって、そもそも誰が発明したの？日本生まれの技術の歴史](https://www.qring.jp/column/qr-code-inventor/)
