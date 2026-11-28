@@ -1,19 +1,15 @@
 {
   "result": "review-contract-pass",
   "plannedSlots": 31,
-  "actualDrafts": 28,
-  "missingApprovedOriginals": [
-    1,
-    2,
-    3
-  ],
+  "actualDrafts": 31,
+  "missingApprovedOriginals": [],
   "providedImages": 0,
   "approvedRevisions": 0,
   "confirmedReservations": 0,
-  "sourceLedgerRows": 66,
+  "sourceLedgerRows": 71,
   "bodyCharacterRange": [
     836,
-    1003
+    1600
   ],
   "releaseSelectionAfterDecember": 0,
   "publicationReady": false,

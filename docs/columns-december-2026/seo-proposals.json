@@ -1,5 +1,107 @@
 [
   {
+    "slug": "php-vulnerability-service-suspension",
+    "state": "review-only-not-served",
+    "canonicalCandidate": "https://www.qring.jp/column/php-vulnerability-service-suspension/",
+    "openGraph": {
+      "title": "PHPの脆弱性とは？Webサイトが突然停止する理由と安全対策",
+      "description": "2026年秋に公表されたPHPの脆弱性をきっかけに、Webサイトが一時停止する理由や、予防的な停止と個人情報漏えいの違いを解説します。",
+      "url": "https://www.qring.jp/column/php-vulnerability-service-suspension/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": []
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/php-vulnerability-service-suspension/#article",
+      "headline": "なぜ突然、インターネット上のサービスが使えなくなるの？",
+      "description": "2026年秋に公表されたPHPの脆弱性をきっかけに、Webサイトが一時停止する理由や、予防的な停止と個人情報漏えいの違いを解説します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/php-vulnerability-service-suspension/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP"
+    },
+    "plannedDatePublished": "2026-12-01T08:00:00+09:00",
+    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+  },
+  {
+    "slug": "hotel-inbound-communication",
+    "state": "review-only-not-served",
+    "canonicalCandidate": "https://www.qring.jp/column/hotel-inbound-communication/",
+    "openGraph": {
+      "title": "外国人旅行者とホテルのコミュニケーション｜安心できる宿泊環境とは",
+      "description": "観光庁の調査をもとに、外国人旅行者が直面するコミュニケーションの課題と、宿泊施設に求められる連絡環境について考えます。",
+      "url": "https://www.qring.jp/column/hotel-inbound-communication/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": []
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/hotel-inbound-communication/#article",
+      "headline": "言葉が通じなくても安心できるホテルとは？",
+      "description": "観光庁の調査をもとに、外国人旅行者が直面するコミュニケーションの課題と、宿泊施設に求められる連絡環境について考えます。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/hotel-inbound-communication/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP"
+    },
+    "plannedDatePublished": "2026-12-02T08:00:00+09:00",
+    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+  },
+  {
+    "slug": "personal-data-leak-recovery",
+    "state": "review-only-not-served",
+    "canonicalCandidate": "https://www.qring.jp/column/personal-data-leak-recovery/",
+    "openGraph": {
+      "title": "流出した個人情報は取り戻せる？情報漏えい後のリスクと対処法",
+      "description": "一度流出した個人情報は回収できるのでしょうか。パスワード、電話番号、住所などの違いと、流出通知を受け取った際の対応を解説します。",
+      "url": "https://www.qring.jp/column/personal-data-leak-recovery/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": []
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/personal-data-leak-recovery/#article",
+      "headline": "一度流出した個人情報は取り戻せるの？",
+      "description": "一度流出した個人情報は回収できるのでしょうか。パスワード、電話番号、住所などの違いと、流出通知を受け取った際の対応を解説します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/personal-data-leak-recovery/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP"
+    },
+    "plannedDatePublished": "2026-12-03T08:00:00+09:00",
+    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+  },
+  {
     "slug": "dog-homing-senses",
     "state": "review-only-not-served",
     "canonicalCandidate": "https://www.qring.jp/column/dog-homing-senses/",

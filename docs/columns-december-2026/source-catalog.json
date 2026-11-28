@@ -351,22 +351,22 @@
   },
   "php-oct": {
     "id": "php-oct",
-    "label": "IPA：PHPの脆弱性対策（10月、11月2日更新）",
+    "label": "IPA：PHPの脆弱性対策について（CVE-2026-109618、CVE-2026-109619）",
     "href": "https://www.ipa.go.jp/security/security-alert/2026/alert20261022.html",
-    "publishedOn": "2026-10-22",
+    "publishedOn": "2026-10-22（更新11/2）",
     "checkedAt": "2026-11-28",
-    "locator": "概要・10月27日追記・11月2日追記",
-    "limits": "CISA KEV掲載と国内被害把握を区別。特定企業の漏えい原因を証明しない。",
+    "locator": "概要・対策・修正対応が難しい場合／10/27・11/2追記",
+    "limits": "悪用情報への追記あり。東京都で被害が出たという意味ではない。",
     "verification": "original-read"
   },
   "php-nov": {
     "id": "php-nov",
-    "label": "IPA：PHPの脆弱性対策（2026年11月）",
+    "label": "IPA：PHPの脆弱性対策について（2026年11月）",
     "href": "https://www.ipa.go.jp/security/security-alert/2026/alert20261120.html",
     "publishedOn": "2026-11-20",
     "checkedAt": "2026-11-28",
-    "locator": "概要・影響を受けるシステム・対策",
-    "limits": "予告のCriticalの条件を、全修正項目が既定設定なら無影響という意味へ拡張しない。",
+    "locator": "概要・対策・修正対応が難しい場合",
+    "limits": "影響条件は設定・機能・構成による。",
     "verification": "original-read"
   },
   "php-original": {
@@ -397,6 +397,46 @@
     "checkedAt": "2026-11-28",
     "locator": "誤り訂正機能の仕組み・全コードワードに対する比率・リードソロモン符号",
     "limits": "代表者の恒久例外：QR技術仕様を裏付ける開発元一次資料。広告・製品紹介へ拡張しない。全コードワードの復元率を任意の欠損面積の保証にしない。",
+    "verification": "original-read"
+  },
+  "tokyo-php": {
+    "id": "tokyo-php",
+    "label": "東京都：PHPの重大な脆弱性に対する対応",
+    "href": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/10/2026102215",
+    "publishedOn": "2026-10-22",
+    "checkedAt": "2026-11-28",
+    "locator": "冒頭および対応",
+    "limits": "当日段階の被害未確認と予防停止。現在も停止とは書かない。",
+    "verification": "original-read"
+  },
+  "travel-full": {
+    "id": "travel-full",
+    "label": "観光庁：令和7年度 訪日外国人旅行者受入環境調査",
+    "href": "https://www.mlit.go.jp/kankocho/content/001998584.pdf",
+    "publishedOn": "2026-04-28",
+    "checkedAt": "2026-11-28",
+    "locator": "調査概要・旅行中困ったこと（複数回答）",
+    "limits": "5空港出国前回答者。ホテル限定・全旅行者悉皆ではない。",
+    "verification": "original-read"
+  },
+  "leak-notice": {
+    "id": "leak-notice",
+    "label": "個人情報保護委員会：漏えい等報告・本人への通知の義務化",
+    "href": "https://www.ppc.go.jp/news/kaiseihou_feature/roueitouhoukoku_gimuka/",
+    "publishedOn": "2022年施行案内",
+    "checkedAt": "2026-11-28",
+    "locator": "報告対象4類型・本人通知の代替措置",
+    "limits": "対象は一定の個人データ。全漏えい一律ではない。",
+    "verification": "original-read"
+  },
+  "ppc-general": {
+    "id": "ppc-general",
+    "label": "個人情報保護委員会：通則編ガイドライン",
+    "href": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/",
+    "publishedOn": "現行掲載版（個別施行日は条文参照）",
+    "checkedAt": "2026-11-28",
+    "locator": "3-5-3、3-5-4（法26条）／3-5-4-5",
+    "limits": "高度暗号化等の条件・委託元通知による報告免除・通知困難時代替措置を区別。",
     "verification": "original-read"
   }
 }

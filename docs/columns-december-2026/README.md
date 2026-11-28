@@ -2,24 +2,24 @@
 
 基点：main `662337682c8680280d192faa2c72a0e97bba10d0`（PR #186マージ後）。作成日：2026-11-28。PR #184の改訂済み30記事・#185の公開判定・#186の29/30日第2版を維持する。
 
-**本文完成：12/4〜31の28記事。12/1〜3は代表者承認済み原稿・SEO・イラスト指示の添付待ち。全31記事の制作完了・公開準備完了ではない。**
+**本文統合：12/1〜31の全31記事。承認済み1〜3日の受領稿を基本として最小限の校閲を実施。実画像0件、公開準備完了0件、予約確定0件。**
 
-12/1〜3の承認済み原稿は、リポジトリと接続済みDriveの検索では確認できなかった。未受領原稿を新しく書き直して承認済みとして扱うことはしていない。3記事分を受領後、本文と出典を照合し、必要最小限の修正とその理由を別記する。
+全文再読・SEO整合・重複の一次校閲は31件実施した。ただし、全命題の原文照合完了とは区別する。362段落の抽出表には未完了の追加照合を明記し、科学論文の全文未確認と画像確認も残す。最終結果は [今回の変更と未確認事項](final-copyedit.md) を参照。
 
 ## レビューする資料
 
 | 成果物 | 保存先 | 状態 |
 |---|---|---|
-| A 本文 | [28記事の目次](manuscripts/README.md)／[既存Article形式の下書き](draft-packet.json) | 28記事、第1版、最終承認前 |
-| B SEO・公開予定 | [一覧CSV](seo-and-publication.csv)／[詳細JSON](manifest.json)／[OGP・Article候補](seo-proposals.json) | 31枠、3件は原稿情報待ち。日時は予定のみ |
+| A 本文 | [31記事の目次](manuscripts/README.md)／[既存Article形式の下書き](draft-packet.json) | 31記事、第1版、最終承認前 |
+| B SEO・公開予定 | [一覧CSV](seo-and-publication.csv)／[詳細JSON](manifest.json)／[OGP・Article候補](seo-proposals.json) | 31件。日時は予定のみ |
 | C 出典確認 | [主張別CSV](claims-ledger.csv)／[JSON](claims-ledger.json)／[資料の確認範囲](source-catalog.json)／[確認上の注意](source-verification-notes.md) | 原文・原著抄録の範囲を区別 |
-| D イラスト | [制作一覧CSV](illustrations.csv)／[JSON](illustrations.json) | 31枠。12/4〜31は制作指示・alt案、12/1〜3は承認済み指示待ち。実画像0件 |
+| D イラスト | [制作一覧CSV](illustrations.csv)／[JSON](illustrations.json) | 31件の制作指示・alt案。実画像0件 |
 | E 品質検査 | [品質報告](quality-report.md)／[機械検査結果](review-validation.json)／[重複レビュー](editorial-differences.md) | 画像・最終出力・代表者承認等は未確認 |
 | 登録手順 | [受領から月次登録まで](registration.md) | 承認前に登録・適用しない |
 
 ## 公開・秘匿の境界
 
-このフォルダは編集レビュー資料で、`public/` や実行時コンテンツの外にある。サイトはここをimportせず、本文は公開用JavaScript、一覧、詳細、サイトマップに追加されない。`draft-packet.json` は既存Article型へ適合する28件だが、**公開用の月次packetではない**。
+このフォルダは編集レビュー資料で、`public/` や実行時コンテンツの外にある。サイトはここをimportせず、本文は公開用JavaScript、一覧、詳細、サイトマップに追加されない。`draft-packet.json` は既存Article型へ適合する31件だが、**公開用の月次packetではない**。
 
 全件 `draft`／`publicationPending: true`／`approvalRevision: null`。画像を省略し、画像検査・公開承認の結果をfalseにしている。架空の承認記録、ダミー画像、未来記事の検査回避はない。12/1〜31の08:00 JSTはmanifest内の希望枠であり、予約確定ではない。
 

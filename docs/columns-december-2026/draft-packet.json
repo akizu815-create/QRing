@@ -1,5 +1,679 @@
 [
   {
+    "id": "php-vulnerability-service-suspension",
+    "slug": "php-vulnerability-service-suspension",
+    "title": "なぜ突然、インターネット上のサービスが使えなくなるの？",
+    "summary": "2026年秋に公表されたPHPの脆弱性をきっかけに、Webサイトが一時停止する理由や、予防的な停止と個人情報漏えいの違いを解説します。",
+    "seoTitle": "PHPの脆弱性とは？Webサイトが突然停止する理由と安全対策",
+    "metaDescription": "2026年秋に公表されたPHPの脆弱性をきっかけに、Webサイトが一時停止する理由や、予防的な停止と個人情報漏えいの違いを解説します。",
+    "introduction": [
+      "いつも利用しているWebサイトを開こうとしたら、突然メンテナンス中になっていた。オンラインで手続きを済ませようとしたのに、サービスが一時的に利用できなくなっていた。",
+      "こうした経験をしたことがある方も多いのではないでしょうか。",
+      "2026年10月から11月にかけて、Webサイトや業務システムの開発に広く使われているプログラミング言語「PHP」の脆弱性に関する情報が相次いで公表されました。",
+      "10月には、東京都も一部のサービスを安全確保のため予防的に停止しています。",
+      "なぜ、システムの安全性を守るために、サービスそのものを停止する必要があるのでしょうか。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "Webサービスの停止理由を知りたい方",
+    "tags": [
+      "PHP 脆弱性",
+      "予防的停止"
+    ],
+    "status": "draft",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-01",
+    "editionDate": "2026-12-01",
+    "publishedTimestamp": "2026-12-01T08:00:00+09:00",
+    "publicationPending": true,
+    "updatedAt": null,
+    "reviewedAt": null,
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 1,
+    "approvalRevision": null,
+    "relatedArticleIds": [
+      "phone-number-personal-information",
+      "qr-code-scan-mechanism"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "php-oct",
+        "label": "IPA：PHPの脆弱性対策について（CVE-2026-109618、CVE-2026-109619）",
+        "href": "https://www.ipa.go.jp/security/security-alert/2026/alert20261022.html",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "php-nov",
+        "label": "IPA：PHPの脆弱性対策について（2026年11月）",
+        "href": "https://www.ipa.go.jp/security/security-alert/2026/alert20261120.html",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "tokyo-php",
+        "label": "東京都：PHPの重大な脆弱性に対する対応",
+        "href": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/10/2026102215",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "普段は目にすることのない「PHP」とは？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "私たちがインターネット上で利用しているサービスの裏側では、さまざまなプログラムが動いています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "会員情報を登録したり、入力した内容を保存したり、ログインした利用者に応じて異なる画面を表示したりする処理も、その一例です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "PHPは、こうしたWebサイトやWebサービスの開発に使われるプログラミング言語の一つです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "利用者がPHPそのものを操作することはほとんどありませんが、日常生活を支えるシステムの一部として利用されています。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "システムの「脆弱性」とは何か",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "脆弱性とは、ソフトウェアなどに存在する、セキュリティ上の弱点を指します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "例えば、建物に頑丈な扉があっても、別の場所に見落とされていた侵入口があれば、安全性は損なわれます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "コンピューターの世界でも、設計上の問題やプログラムの不具合などによって、本来想定していない操作が可能になる場合があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "脆弱性の内容やシステムの構成によっては、不正アクセス、情報の窃取、データの改ざんなどにつながるおそれがあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、脆弱性が見つかったからといって、必ず被害が発生しているわけではありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "被害を防ぐために、あえてサービスを止める",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "2026年10月に公表されたPHPの脆弱性について、情報処理推進機構（IPA）は、修正版の適用や暫定的な対策を案内しました。"
+          },
+          {
+            "type": "paragraph",
+            "text": "有効な対策を直ちに実施することが難しい場合には、外部からのアクセスを遮断したり、サービスを一時停止したりする必要性についても検討するよう呼びかけています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "11月にも、新たな脆弱性に関する対策情報が公表されました。"
+          },
+          {
+            "type": "paragraph",
+            "text": "東京都の2026年10月22日の発表では、修正プログラムの適用などを進める一方、一部サービスを安全性確保のため予防的に停止していると説明しています。同発表の時点では、東京都などへの被害は確認されていないとも記されています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "これは10月22日時点の発表です。現在の利用可否や、その後の調査結果を示すものではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "サービスを一時停止すれば、利用者は不便を感じることになります。しかし、安全性が確認できない状態でサービスを提供し続けることによって、さらに大きな問題が発生する可能性もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一時停止は、被害を防ぐために選択される対策の一つなのです。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "サービス停止と情報漏えいは同じではない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Webサイトが利用できなくなったとき、何らかのサイバー攻撃が発生したのではないかと心配になるかもしれません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "しかし、サービスが停止する理由はさまざまです。"
+          },
+          {
+            "type": "list",
+            "items": [
+              "定期的なメンテナンス",
+              "ソフトウェアの更新",
+              "脆弱性への予防的な対応",
+              "システムの不具合",
+              "不正アクセスを受けた後の調査"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "サービスが停止したという事実だけで、個人情報が流出したと判断することはできません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "利用しているサービスについて心配なことがある場合は、運営主体の公式発表を確認し、個人情報への影響や利用者に必要な対応が案内されているかを確認するとよいでしょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "便利さを支えているのは、目に見えない安全対策",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "インターネット上のサービスは、画面に表示される機能だけで成り立っているわけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ソフトウェアの更新、アクセス権限の管理、データの保護、障害への備えなど、利用者からは見えにくい多くの取り組みによって支えられています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "サービスが一時的に停止することは不便ですが、その停止が利用者の情報を守るために必要な判断である場合もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "当たり前のように利用しているデジタルサービス。その便利さの裏側には、安全に利用できる状態を維持するための継続的な取り組みがあるのです。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "予防停止と漏えいの違いを理解する",
+    "primaryKeyword": "PHP 脆弱性 サイト停止",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "PHPはWeb開発に利用され、2026年10・11月に脆弱性対策情報が公表された。",
+        "sourceIds": [
+          "php-oct",
+          "php-nov"
+        ],
+        "verified": true
+      },
+      {
+        "text": "修正版・暫定対策を行い、有効な暫定策が難しければアクセス遮断・一時停止の必要性を判断する。",
+        "sourceIds": [
+          "php-oct",
+          "php-nov"
+        ],
+        "verified": true
+      },
+      {
+        "text": "東京都は10/22に予防停止と当日時点の被害未確認を発表した。",
+        "sourceIds": [
+          "tokyo-php"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": false
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": false
+      },
+      {
+        "check": "publication-approval",
+        "passed": false
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null
+  },
+  {
+    "id": "hotel-inbound-communication",
+    "slug": "hotel-inbound-communication",
+    "title": "言葉が通じなくても安心できるホテルとは？",
+    "summary": "観光庁の調査をもとに、外国人旅行者が直面するコミュニケーションの課題と、宿泊施設に求められる連絡環境について考えます。",
+    "seoTitle": "外国人旅行者とホテルのコミュニケーション｜安心できる宿泊環境とは",
+    "metaDescription": "観光庁の調査をもとに、外国人旅行者が直面するコミュニケーションの課題と、宿泊施設に求められる連絡環境について考えます。",
+    "introduction": [
+      "海外を旅行するとき、楽しみなことがたくさんある一方で、少し不安を感じることもあります。",
+      "道に迷ったとき、体調を崩したとき、宿泊先に忘れ物をしたとき。普段なら簡単に解決できることでも、慣れない土地では思うようにいかないことがあります。",
+      "日本を訪れる外国人旅行者にとっても、同じことがいえるでしょう。"
+    ],
+    "category": "business-safety",
+    "primaryAudience": "business",
+    "audienceDescription": "宿泊施設の受入担当者と旅行者",
+    "tags": [
+      "ホテル",
+      "外国人旅行者"
+    ],
+    "status": "draft",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-02",
+    "editionDate": "2026-12-02",
+    "publishedTimestamp": "2026-12-02T08:00:00+09:00",
+    "publicationPending": true,
+    "updatedAt": null,
+    "reviewedAt": null,
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 1,
+    "approvalRevision": null,
+    "relatedArticleIds": [
+      "phone-number-personal-information",
+      "unknown-calls"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "travel-full",
+        "label": "観光庁：令和7年度 訪日外国人旅行者受入環境調査",
+        "href": "https://www.mlit.go.jp/kankocho/content/001998584.pdf",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "外国人旅行者が日本で困っていること",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "観光庁が2025年度に実施した訪日外国人旅行者の受入環境に関する調査では、4,110件の回答が集まりました。調査は2025年11月18日から2026年1月13日まで、国内5空港で出国前の訪日外国人旅行者を対象に行われました。"
+          },
+          {
+            "type": "paragraph",
+            "text": "複数回答の「旅行中に困ったこと」では、15.4％が施設などのスタッフとのコミュニケーションを挙げています。また、多言語表示の少なさ・分かりにくさを挙げた回答は10.9％でした。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一方、旅行中に困ったことはなかったと回答した割合は43.7％です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "この調査は宿泊施設に限定したものではありませんが、言葉や情報伝達に関する課題が、外国人旅行者の体験に関わっていることが分かります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "ホテルを離れてからも、連絡できるという安心",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "ホテルでのコミュニケーションというと、チェックインや館内設備の説明などを思い浮かべるかもしれません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "しかし、宿泊客がホテルとの連絡を必要とするのは、館内にいるときだけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "例えば、外出先で道に迷ってしまったとき。客室の鍵をなくしてしまったとき。チェックアウトしてから忘れ物に気づいたとき。"
+          },
+          {
+            "type": "paragraph",
+            "text": "このような場面では、宿泊客自身が連絡先を調べ、適切な窓口を見つける必要があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "海外旅行中は、日本国内で利用できる電話番号を持っていない場合や、電話のかけ方に不慣れな場合もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "連絡手段が複数用意されていれば、旅行者は自分の状況に合った方法を選びやすくなります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "言葉以外にも存在するコミュニケーションの壁",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "多言語対応は、外国人旅行者を受け入れるうえで欠かせない取り組みの一つです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、言語を翻訳するだけで、すべての問題が解決するわけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "どこに連絡すればよいのか分からない。連絡先をすぐに見つけられない。慣れない操作が必要になる。"
+          },
+          {
+            "type": "paragraph",
+            "text": "こうした問題は、言葉そのものとは異なるコミュニケーション上の障壁です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "案内表示を分かりやすくすること、連絡窓口を明確にすること、利用する端末や通信環境に応じた選択肢を用意することも、安心して旅行を楽しむための環境整備につながります。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "安心できる宿泊環境をつくるには",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "宿泊施設の立場から考えると、次のような点を確認しておくことが役立ちます。"
+          },
+          {
+            "type": "list",
+            "items": [
+              "宿泊客が必要な連絡先をすぐに確認できるか",
+              "外出先からでも施設へ連絡できるか",
+              "外国人旅行者にも操作方法が伝わるか",
+              "電話、メッセージ、対面などの選択肢があるか",
+              "必要以上に個人の連絡先を共有する仕組みになっていないか"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "高価な設備や複雑なシステムだけが、宿泊客の安心につながるわけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "困ったときに、迷わず必要な相手へ連絡できること。それも、宿泊施設が提供できる大切な価値の一つです。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "言葉を超えたおもてなし",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "旅行先で不安を感じたとき、誰かに相談できるという安心感は、心強いものです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "言葉が異なっていても、必要な情報にたどり着けること。困ったときに助けを求められること。"
+          },
+          {
+            "type": "paragraph",
+            "text": "そのような環境を整えることも、日本を訪れる人々へのおもてなしではないでしょうか。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "連絡窓口・操作負担を含め宿泊環境を考える",
+    "primaryKeyword": "ホテル 外国人 コミュニケーション",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "2025年度の調査は2025/11/18〜2026/1/13、5空港の出国前旅行者4,110件。",
+        "sourceIds": [
+          "travel-full"
+        ],
+        "verified": true
+      },
+      {
+        "text": "旅行中困ったことは複数回答。スタッフとのコミュニケーション15.4％、多言語表示10.9％、困らなかった43.7％。ホテル固有統計ではない。",
+        "sourceIds": [
+          "travel-full"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": false
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": false
+      },
+      {
+        "check": "publication-approval",
+        "passed": false
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null
+  },
+  {
+    "id": "personal-data-leak-recovery",
+    "slug": "personal-data-leak-recovery",
+    "title": "一度流出した個人情報は取り戻せるの？",
+    "summary": "一度流出した個人情報は回収できるのでしょうか。パスワード、電話番号、住所などの違いと、流出通知を受け取った際の対応を解説します。",
+    "seoTitle": "流出した個人情報は取り戻せる？情報漏えい後のリスクと対処法",
+    "metaDescription": "一度流出した個人情報は回収できるのでしょうか。パスワード、電話番号、住所などの違いと、流出通知を受け取った際の対応を解説します。",
+    "introduction": [
+      "インターネット上のサービスを利用するために、氏名や住所、電話番号、メールアドレスなどを登録する機会は少なくありません。",
+      "もし、その情報が外部に流出してしまったら、元の状態に戻すことはできるのでしょうか。",
+      "個人情報の流出が持つ問題は、情報の種類によっても異なります。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "個人情報の流出通知を受けた方",
+    "tags": [
+      "個人情報漏えい",
+      "流出後の対処"
+    ],
+    "status": "draft",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-03",
+    "editionDate": "2026-12-03",
+    "publishedTimestamp": "2026-12-03T08:00:00+09:00",
+    "publicationPending": true,
+    "updatedAt": null,
+    "reviewedAt": null,
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 1,
+    "approvalRevision": null,
+    "relatedArticleIds": [
+      "phone-number-personal-information",
+      "unknown-calls"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "leak-notice",
+        "label": "個人情報保護委員会：漏えい等報告・本人への通知の義務化",
+        "href": "https://www.ppc.go.jp/news/kaiseihou_feature/roueitouhoukoku_gimuka/",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "ppc-general",
+        "label": "個人情報保護委員会：通則編ガイドライン",
+        "href": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "デジタルデータは、なくなっても気づかないことがある",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "財布や鍵をなくした場合、手元からなくなったことに気づくことができます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "しかし、デジタルデータは元の情報を残したまま複製できるため、情報を持っている本人が流出に気づかない場合があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "さらに、第三者によって複製された情報が別の場所に保存されれば、最初に流出したデータを削除しても、すべての複製がなくなるとは限りません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "流出した情報の所在や複製の範囲が分からない場合、完全に回収することは難しくなります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "変更できる情報と、簡単には変更できない情報",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "個人情報には、比較的変更しやすいものと、簡単には変更できないものがあります。"
+          },
+          {
+            "type": "table",
+            "caption": "情報の種類と流出後の対応例",
+            "headers": [
+              "情報",
+              "流出後の対応例"
+            ],
+            "rows": [
+              [
+                "パスワード",
+                "新しいものに変更する"
+              ],
+              [
+                "クレジットカード番号",
+                "発行会社へ相談し、必要に応じて再発行する"
+              ],
+              [
+                "メールアドレス",
+                "変更できるが、登録先の更新が必要になる"
+              ],
+              [
+                "電話番号",
+                "変更できるが、生活上の影響が大きい"
+              ],
+              [
+                "氏名・生年月日",
+                "セキュリティ対策を目的とした変更は容易ではない"
+              ],
+              [
+                "住所",
+                "生活の拠点に関わるため、簡単には変更できない"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "パスワードは、新しいものに変更することが対処の一つになります。ただし、流出した情報の複製そのものを回収できるわけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一方、電話番号や住所などは、仕事や家族との連絡、さまざまな手続きに使われているため、変更すること自体が大きな負担になる場合があります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "情報流出の通知を受け取ったら",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "個人情報保護法では、個人の権利利益を害するおそれがある一定の個人データの漏えい等について、事業者に報告や本人への通知が求められています。本人への通知が困難で、権利利益を保護するために必要な代替措置を取る場合など、条件や例外もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "情報流出の通知を受け取った場合は、まず何の情報が対象になっているのかを確認します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "パスワードが含まれる場合は変更し、同じパスワードを他のサービスで使っている場合は、そちらも見直します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "決済情報が含まれる場合には、カード発行会社などの正規の窓口へ相談します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "また、情報流出に便乗した不審な電話やメールにも注意が必要です。通知を装った連絡に含まれるリンクを安易に開かず、公式サイトなどから直接情報を確認する方法が有効です。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "必要な情報だけを共有するという考え方",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "私たちの暮らしには、個人情報を提供しなければ利用できないサービスがあります。本人確認や商品の配送など、情報を必要とする合理的な理由があるためです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一方で、すべての場面で同じ情報を提供する必要があるわけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一時的に連絡を取りたいだけの相手に、自分の電話番号を知らせる必要はあるのか。特定の目的を達成した後も、情報を保管し続ける必要があるのか。"
+          },
+          {
+            "type": "paragraph",
+            "text": "利用目的に応じて必要な情報を考えることは、個人情報を守るうえでの一つの視点です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "情報流出のリスクを完全になくすことは容易ではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "だからこそ、情報を安全に管理することと同時に、必要以上の情報を共有しないという選択肢にも目を向けていきたいものです。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "流出情報の回収の限界と対処を知る",
+    "primaryKeyword": "個人情報 流出 回収",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "一定の漏えい等は法26条の報告・本人通知対象であり、通知困難時に必要な代替措置が認められる。",
+        "sourceIds": [
+          "leak-notice",
+          "ppc-general"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": false
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": false
+      },
+      {
+        "check": "publication-approval",
+        "passed": false
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null
+  },
+  {
     "id": "dog-homing-senses",
     "slug": "dog-homing-senses",
     "title": "犬はどうやって自分の家を見つけるの？帰巣行動の研究を読む",
@@ -732,7 +1406,7 @@
     "reviewedAt": null,
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 1,
+    "contentRevision": 2,
     "approvalRevision": null,
     "relatedArticleIds": [
       "unknown-calls"
@@ -779,7 +1453,7 @@
           },
           {
             "type": "paragraph",
-            "text": "IPAの一覧にも、脆弱性を突く攻撃だけでなく、人為的な情報漏えいや設定上の問題が含まれています。対策を一つの製品の導入だけで説明できないのは、そのためです。"
+            "text": "IPAの一覧には、脆弱性を悪用した攻撃に加え、内部不正による情報漏えい等やビジネスメール詐欺も挙げられています。対策を一つの製品の導入だけで説明できないのは、そのためです。"
           }
         ]
       },
@@ -1160,6 +1834,12 @@
         "label": "個人情報保護委員会：個人情報の保存期間 Q5-2",
         "href": "https://www.ppc.go.jp/all_faq_index/faq1-q5-2/",
         "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "ppc-general",
+        "label": "個人情報保護委員会：通則編ガイドライン",
+        "href": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/",
+        "checkedAt": "2026-11-28"
       }
     ],
     "sections": [
@@ -1234,6 +1914,13 @@
         "text": "他法令で一定期間の保存が必要な場合があり、個人情報保護委員会は消去できない理由を事業者へ確認するよう案内している。",
         "sourceIds": [
           "retention"
+        ],
+        "verified": true
+      },
+      {
+        "text": "消去請求には法35条の条件があり、退会だけで全データが即時消える義務ではない。",
+        "sourceIds": [
+          "ppc-general"
         ],
         "verified": true
       }
@@ -1739,6 +2426,12 @@
         "label": "個人情報保護委員会：個人情報の保存期間 Q5-2",
         "href": "https://www.ppc.go.jp/all_faq_index/faq1-q5-2/",
         "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "ppc-general",
+        "label": "個人情報保護委員会：通則編ガイドライン",
+        "href": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/",
+        "checkedAt": "2026-11-28"
       }
     ],
     "sections": [
@@ -1813,6 +2506,13 @@
         "text": "個人情報保護法による保存の考え方から、全サービスへ免許証画像の一律・永久保存義務があるとはいえない。",
         "sourceIds": [
           "retention-law"
+        ],
+        "verified": true
+      },
+      {
+        "text": "個人データの取得目的・保存・消去は別に確認する。保存期間に全データ共通の期限はない。",
+        "sourceIds": [
+          "ppc-general"
         ],
         "verified": true
       }

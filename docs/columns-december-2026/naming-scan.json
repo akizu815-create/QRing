@@ -1,5 +1,140 @@
 [
   {
+    "slug": "php-vulnerability-service-suspension",
+    "policyVersion": "column-naming-policy-20261128-v2",
+    "humanReviewRequired": true,
+    "findings": [
+      {
+        "kind": "incident-facts-review",
+        "field": "seoTitle",
+        "value": "PHPの脆弱性とは？Webサイトが突然停止する理由と安全対策"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "metaDescription",
+        "value": "2026年秋に公表されたPHPの脆弱性をきっかけに、Webサイトが一時停止する理由や、予防的な停止と個人情報漏えいの違いを解説します。"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "summary",
+        "value": "2026年秋に公表されたPHPの脆弱性をきっかけに、Webサイトが一時停止する理由や、予防的な停止と個人情報漏えいの違いを解説します。"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "introduction[2]",
+        "value": "2026年10月から11月にかけて、Webサイトや業務システムの開発に広く使われているプログラミング言語「PHP」の脆弱性に関する情報が相次いで公表されました。"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "sections[1].title",
+        "value": "システムの「脆弱性」とは何か"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "sections[1].blocks[0].text",
+        "value": "脆弱性とは、ソフトウェアなどに存在する、セキュリティ上の弱点を指します。"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "sections[1].blocks[3].text",
+        "value": "脆弱性の内容やシステムの構成によっては、不正アクセス、情報の窃取、データの改ざんなどにつながるおそれがあります。"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "sections[1].blocks[4].text",
+        "value": "ただし、脆弱性が見つかったからといって、必ず被害が発生しているわけではありません。"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "sections[2].blocks[0].text",
+        "value": "2026年10月に公表されたPHPの脆弱性について、情報処理推進機構（IPA）は、修正版の適用や暫定的な対策を案内しました。"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "sections[2].blocks[2].text",
+        "value": "11月にも、新たな脆弱性に関する対策情報が公表されました。"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "sections[3].title",
+        "value": "サービス停止と情報漏えいは同じではない"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "sections[3].blocks[0].text",
+        "value": "Webサイトが利用できなくなったとき、何らかのサイバー攻撃が発生したのではないかと心配になるかもしれません。"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "sections[3].blocks[2].items[2]",
+        "value": "脆弱性への予防的な対応"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "sections[3].blocks[2].items[4]",
+        "value": "不正アクセスを受けた後の調査"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "sources[0].label",
+        "value": "IPA：PHPの脆弱性対策について（CVE-2026-109618、CVE-2026-109619）"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "sources[1].label",
+        "value": "IPA：PHPの脆弱性対策について（2026年11月）"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "sources[2].label",
+        "value": "東京都：PHPの重大な脆弱性に対する対応"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "tags[0]",
+        "value": "PHP 脆弱性"
+      }
+    ],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "hotel-inbound-communication",
+    "policyVersion": "column-naming-policy-20261128-v2",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "personal-data-leak-recovery",
+    "policyVersion": "column-naming-policy-20261128-v2",
+    "humanReviewRequired": true,
+    "findings": [
+      {
+        "kind": "incident-facts-review",
+        "field": "seoTitle",
+        "value": "流出した個人情報は取り戻せる？情報漏えい後のリスクと対処法"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "tags[0]",
+        "value": "個人情報漏えい"
+      }
+    ],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
     "slug": "dog-homing-senses",
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
@@ -90,7 +225,7 @@
       {
         "kind": "incident-facts-review",
         "field": "sections[1].blocks[2].text",
-        "value": "IPAの一覧にも、脆弱性を突く攻撃だけでなく、人為的な情報漏えいや設定上の問題が含まれています。対策を一つの製品の導入だけで説明できないのは、そのためです。"
+        "value": "IPAの一覧には、脆弱性を悪用した攻撃に加え、内部不正による情報漏えい等やビジネスメール詐欺も挙げられています。対策を一つの製品の導入だけで説明できないのは、そのためです。"
       },
       {
         "kind": "incident-facts-review",
