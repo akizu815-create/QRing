@@ -1,0 +1,107 @@
+{
+  "method": "character 4-gram set Jaccard; body only; supplemental, not semantic verification",
+  "existingRecords": 30,
+  "newDrafts": 28,
+  "topComparisons": [
+    {
+      "article": "convenience-and-privacy-choices",
+      "comparedWith": "personal-data-after-account-closure",
+      "character4gramJaccard": 0.0497
+    },
+    {
+      "article": "identity-document-images",
+      "comparedWith": "personal-data-after-account-closure",
+      "character4gramJaccard": 0.0493
+    },
+    {
+      "article": "qr-error-correction",
+      "comparedWith": "qr-code-scan-mechanism",
+      "character4gramJaccard": 0.0487
+    },
+    {
+      "article": "loneliness-and-social-isolation",
+      "comparedWith": "older-adults-living-alone-statistics",
+      "character4gramJaccard": 0.048
+    },
+    {
+      "article": "ai-personal-information-handling",
+      "comparedWith": "convenience-and-privacy-choices",
+      "character4gramJaccard": 0.0477
+    },
+    {
+      "article": "qr-error-correction",
+      "comparedWith": "qr-code-inventor",
+      "character4gramJaccard": 0.0471
+    },
+    {
+      "article": "aging-and-social-relationships",
+      "comparedWith": "community-connections-daily-life",
+      "character4gramJaccard": 0.0453
+    },
+    {
+      "article": "qr-scanning-personal-information",
+      "comparedWith": "qr-code-scan-mechanism",
+      "character4gramJaccard": 0.0446
+    },
+    {
+      "article": "children-belongings-name-privacy",
+      "comparedWith": "convenience-and-privacy-choices",
+      "character4gramJaccard": 0.043
+    },
+    {
+      "article": "ai-personal-information-handling",
+      "comparedWith": "personal-data-after-account-closure",
+      "character4gramJaccard": 0.043
+    },
+    {
+      "article": "phone-number-authentication-risks",
+      "comparedWith": "phone-number-personal-information",
+      "character4gramJaccard": 0.0413
+    },
+    {
+      "article": "community-support-center-consultation",
+      "comparedWith": "dementia-early-signs",
+      "character4gramJaccard": 0.0405
+    },
+    {
+      "article": "aging-and-social-relationships",
+      "comparedWith": "loneliness-and-social-isolation",
+      "character4gramJaccard": 0.04
+    },
+    {
+      "article": "dog-homing-senses",
+      "comparedWith": "dogs-recognize-their-name",
+      "character4gramJaccard": 0.0396
+    },
+    {
+      "article": "children-belongings-name-privacy",
+      "comparedWith": "loneliness-and-social-isolation",
+      "character4gramJaccard": 0.0396
+    },
+    {
+      "article": "dogs-recognize-their-name",
+      "comparedWith": "why-we-misplace-things",
+      "character4gramJaccard": 0.0394
+    },
+    {
+      "article": "dogs-recognize-their-name",
+      "comparedWith": "pets-earthquake-prediction",
+      "character4gramJaccard": 0.038
+    },
+    {
+      "article": "children-belongings-name-privacy",
+      "comparedWith": "identity-document-images",
+      "character4gramJaccard": 0.0375
+    },
+    {
+      "article": "age-friendly-community",
+      "comparedWith": "aging-and-social-relationships",
+      "character4gramJaccard": 0.0375
+    },
+    {
+      "article": "ai-personal-information-handling",
+      "comparedWith": "identity-document-images",
+      "character4gramJaccard": 0.0367
+    }
+  ]
+}

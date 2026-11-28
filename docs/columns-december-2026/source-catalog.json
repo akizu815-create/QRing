@@ -1,0 +1,392 @@
+{
+  "homing": {
+    "id": "homing",
+    "label": "犬の帰巣行動研究（2020年、研究機関掲載の原著抄録）",
+    "href": "https://vuzv.cz/publikace/magnetic-alignment-enhances-homing-efficiency-of-hunting-dogs/",
+    "publishedOn": "2020-06-16",
+    "checkedAt": "2026-11-28",
+    "locator": "Abstrakt：27頭、600回超、tracking／scouting、南北方向の走行",
+    "limits": "狩猟犬が森林内から飼い主へ戻る条件。一般家庭犬の帰宅率ではない。全文PDFは401で未取得。",
+    "verification": "original-abstract-read"
+  },
+  "school": {
+    "id": "school",
+    "label": "松山市教育委員会：持ち物の記名・名札についての回答",
+    "href": "https://www.city.matsuyama.ehime.jp/wagamachi/detail/3325.html",
+    "publishedOn": "2024-04-22",
+    "checkedAt": "2026-11-28",
+    "locator": "「意見に対する答え」教育委員会回答",
+    "limits": "市民投稿部分を公的見解と混同しない。全国共通の学校ルールではない。",
+    "verification": "original-read"
+  },
+  "ties": {
+    "id": "ties",
+    "label": "内閣府：人々のつながりに関する基礎調査（令和7年）",
+    "href": "https://www.cao.go.jp/kodoku_koritsu/torikumi/zenkokuchousa/r7/pdf/tyosakekka_gaiyo.pdf",
+    "publishedOn": "2026-04",
+    "checkedAt": "2026-11-28",
+    "locator": "第1 調査概要／第2 2 孤立の状況／図1-63・64",
+    "limits": "2025年調査。自己申告、横断調査。孤独への出来事の影響は回答者の認識であり因果効果ではない。",
+    "verification": "original-read"
+  },
+  "ties-method": {
+    "id": "ties-method",
+    "label": "内閣府：令和7年調査の概要",
+    "href": "https://www.cao.go.jp/kodoku_koritsu/torikumi/zenkokuchousa/r7/pdf/tyosa_gaiyo.pdf",
+    "publishedOn": "未記載",
+    "checkedAt": "2026-11-28",
+    "locator": "調査対象・調査事項・2025年12月1日調査期日",
+    "limits": "満16歳以上20,000人は抽出対象数であり有効回答数ではない。",
+    "verification": "original-read"
+  },
+  "help": {
+    "id": "help",
+    "label": "Darley・Latané：緊急場面の援助行動研究（大学公開原著）",
+    "href": "https://www.ucdenver.edu/docs/librariesprovider102/default-document-library/bystander-intervention-john-darley-and-bibb-latane.pdf",
+    "publishedOn": "1968-04",
+    "checkedAt": "2026-11-28",
+    "locator": "pp.377–383 Abstract、Method、Discussion",
+    "limits": "実験上の録音された緊急場面。人数が増すと誰も助けないという法則ではない。導入の歴史事件の記述は使用しない。",
+    "verification": "original-read"
+  },
+  "census": {
+    "id": "census",
+    "label": "総務省統計局：令和7年国勢調査 人口等基本集計（厚生労働省掲載）",
+    "href": "https://www.mhlw.go.jp/content/12602000/001770215.pdf",
+    "publishedOn": "2026-09-29",
+    "checkedAt": "2026-11-28",
+    "locator": "表V-1-4 単独世帯の年齢・男女別世帯人員（冊子p.39付近）",
+    "limits": "2025年10月1日、不詳補完値。原数値と混在させない。世帯数と人数の単位を区別する。",
+    "verification": "original-read"
+  },
+  "whitepaper": {
+    "id": "whitepaper",
+    "label": "内閣府：令和8年版高齢社会白書「家族と世帯」",
+    "href": "https://www8.cao.go.jp/kourei/whitepaper/w-2026/html/zenbun/s1_1_3.html",
+    "publishedOn": "2026",
+    "checkedAt": "2026-11-28",
+    "locator": "図1-1-8・9",
+    "limits": "白書発行は2026年だが、世帯構成は2024年、一人暮らし割合は2020年実績と将来推計。最新国勢調査の代替にしない。",
+    "verification": "original-read"
+  },
+  "security": {
+    "id": "security",
+    "label": "IPA：情報セキュリティ10大脅威2026",
+    "href": "https://www.ipa.go.jp/security/10threats/10threats2026.html",
+    "publishedOn": "2026-01-29",
+    "checkedAt": "2026-11-28",
+    "locator": "組織編一覧・選定方法。最終更新2026-05-21",
+    "limits": "2025年の社会的影響を専門家が審議・投票。攻撃の発生確率ランキングではない。",
+    "verification": "original-read"
+  },
+  "travel": {
+    "id": "travel",
+    "label": "観光庁：令和7年度 訪日外国人旅行者の受入環境調査",
+    "href": "https://www.mlit.go.jp/kankocho/content/001998583.pdf",
+    "publishedOn": "2026-04-28",
+    "checkedAt": "2026-11-28",
+    "locator": "p.1 実施概要・全般、p.2 コミュニケーション",
+    "limits": "2025-11-18〜2026-01-13、5空港の出国前訪日客4,110件。ホテル宿泊客限定・全国民代表の調査ではない。",
+    "verification": "original-read"
+  },
+  "cats": {
+    "id": "cats",
+    "label": "隠れ箱と保護猫のストレス：無作為化比較研究",
+    "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6791553/",
+    "publishedOn": "2019-10-14",
+    "checkedAt": "2026-11-28",
+    "locator": "Abstract／Materials and methods／Results",
+    "limits": "オランダの保護施設、23頭、12日間。行動スコアの改善と体重の改善は異なる。家庭の全猫や狭さの最適値に一般化しない。",
+    "verification": "original-read"
+  },
+  "retention": {
+    "id": "retention",
+    "label": "個人情報保護委員会：退会後の個人データの削除",
+    "href": "https://www.ppc.go.jp/all_fad_index/fad1-2-1-q1/",
+    "publishedOn": "未記載",
+    "checkedAt": "2026-11-28",
+    "locator": "事例 ad1-2-1-a1",
+    "limits": "利用不要時の消去努力義務と他法令による保存。全事業者に同一保存年数を設定しない。",
+    "verification": "original-read"
+  },
+  "retention-law": {
+    "id": "retention-law",
+    "label": "個人情報保護委員会：個人情報の保存期間 Q5-2",
+    "href": "https://www.ppc.go.jp/all_faq_index/faq1-q5-2/",
+    "publishedOn": "未記載",
+    "checkedAt": "2026-11-28",
+    "locator": "A5-2、個人情報保護法第22条",
+    "limits": "全データが退会時即時削除となる規定ではない。",
+    "verification": "original-read"
+  },
+  "support": {
+    "id": "support",
+    "label": "厚生労働省：地域包括支援センターの役割",
+    "href": "https://www.mhlw.go.jp/content/12200000/000651547.pdf",
+    "publishedOn": "未記載",
+    "checkedAt": "2026-11-28",
+    "locator": "4-13 地域包括支援センター",
+    "limits": "制度の役割を確認する資料。窓口名・開所時間・個別の運用は各自治体へ確認。",
+    "verification": "original-read"
+  },
+  "aichi": {
+    "id": "aichi",
+    "label": "愛知県：地域包括支援センター",
+    "href": "https://www.pref.aichi.jp/soshiki/fukushi-kikaku/chiikihoukatu-center.html",
+    "publishedOn": "2026-07-24",
+    "checkedAt": "2026-11-28",
+    "locator": "地域包括支援センターとは",
+    "limits": "専門職配置・無料相談の自治体一次資料。他地域の窓口数へ一般化しない。",
+    "verification": "original-read"
+  },
+  "lost": {
+    "id": "lost",
+    "label": "警察庁：遺失届のポイント",
+    "href": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/loss.html",
+    "publishedOn": "未記載",
+    "checkedAt": "2026-11-28",
+    "locator": "遺失届・拾得物との照合・届出情報",
+    "limits": "返還保証ではない。届けられない物を含めた返還率を推定しない。",
+    "verification": "original-read"
+  },
+  "qr-math": {
+    "id": "qr-math",
+    "label": "QRコードとリード・ソロモン符号の数学的検討（プレプリント）",
+    "href": "https://arxiv.org/html/2407.17364v1",
+    "publishedOn": "2024-07-24",
+    "checkedAt": "2026-11-28",
+    "locator": "§2.3・§3・§4.1（コードワードと面積の違い）",
+    "limits": "査読状況未確認。基本的な符号構成の補助資料。独自の安全性評価や改ざん実験の結論は採用しない。",
+    "verification": "original-read"
+  },
+  "identity": {
+    "id": "identity",
+    "label": "警察庁：犯罪収益移転防止に関する年次報告書（令和7年）",
+    "href": "https://www.npa.go.jp/sosikihanzai/jafic/nenzihokoku/data/jafic_2025.pdf",
+    "publishedOn": "2026",
+    "checkedAt": "2026-11-28",
+    "locator": "本人確認・取引時確認、特集2 本人確認方法見直し",
+    "limits": "特定事業者と特定取引についての制度。全サービスに免許証画像を義務付けるものではない。将来施行の変更を現行制度と混同しない。",
+    "verification": "original-read"
+  },
+  "child-vision": {
+    "id": "child-vision",
+    "label": "発達期の視覚とクラウディングに関する原著研究",
+    "href": "https://discovery.ucl.ac.uk/id/eprint/10148072/",
+    "publishedOn": "2022-05-04",
+    "checkedAt": "2026-11-28",
+    "locator": "大学公開原著抄録：3〜8歳の視覚と成人周辺視の対象同定課題",
+    "limits": "3〜8歳の通常視力／斜視弱視の子どもと成人周辺視の対象同定課題。実際の迷子の発生率や原因割合は測っていない。PMC本文は再アクセス時に認証画面となったため、公開大学抄録に確認範囲を限定。",
+    "verification": "original-abstract-read"
+  },
+  "emergency": {
+    "id": "emergency",
+    "label": "消防庁：応急手当WEB講習・119番通報とAEDの依頼",
+    "href": "https://www.fdma.go.jp/relocation/kyukyukikaku/oukyu/01futsu/05shinpai/01_05_02.html",
+    "publishedOn": "未記載",
+    "checkedAt": "2026-11-28",
+    "locator": "反応がない場合の応援・119番通報・指令員の指示",
+    "limits": "講習画面は選択肢を含む。反応なしだけで呼吸確認を省略する案内にしない。",
+    "verification": "original-read"
+  },
+  "emergency-card": {
+    "id": "emergency-card",
+    "label": "気象庁下関地方気象台：防災ワークショップ資料",
+    "href": "https://www.data.jma.go.jp/shimonoseki/shosai/ws/shiryo/WSmanual_Ver202309.pdf",
+    "publishedOn": "2023-09",
+    "checkedAt": "2026-11-28",
+    "locator": "緊急時のIDカードを携帯しよう",
+    "limits": "携帯する情報の備えの提案。医療機関の家族探索手続きや成功率の根拠ではない。",
+    "verification": "original-read"
+  },
+  "dog-name": {
+    "id": "dog-name",
+    "label": "犬の母音・子音の識別研究（メリーランド大学公開原著）",
+    "href": "https://dogs.umd.edu/publications/Mallikarjun2021.pdf",
+    "publishedOn": "2020-10",
+    "checkedAt": "2026-11-28",
+    "locator": "Abstract／Experiment 1・2／General discussion",
+    "limits": "自分の名前と発音を変えた語への反応を比較。人間と同じ自己認識を証明していない。PDF表示の2021はファイル名で、論文は2020年オンライン公開。",
+    "verification": "original-read"
+  },
+  "age-city": {
+    "id": "age-city",
+    "label": "WHO：高齢者にやさしい都市・地域の8領域",
+    "href": "https://www.who.int/news/item/19-04-2023-who-releases-new-guide-on-developing-national-programmes-for-age-friendly-cities-and-communities",
+    "publishedOn": "2023-04-19",
+    "checkedAt": "2026-11-28",
+    "locator": "eight domains／national programmes",
+    "limits": "包括的な環境整備の枠組み。個別施策の効果保証ではない。",
+    "verification": "original-read"
+  },
+  "tag": {
+    "id": "tag",
+    "label": "IETF：Finding Tracking Tags（技術草案01）",
+    "href": "https://datatracker.ietf.org/doc/html/draft-ietf-dult-finding-01",
+    "publishedOn": "2025-06-05",
+    "checkedAt": "2026-11-28",
+    "locator": "Abstract／Architecture",
+    "limits": "期限切れの技術草案。周辺端末による位置報告の方式説明に限定し、標準化完了・全製品採用とは書かない。",
+    "verification": "original-read"
+  },
+  "ai": {
+    "id": "ai",
+    "label": "個人情報保護委員会：生成AIサービスの利用に関する注意喚起",
+    "href": "https://www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf",
+    "publishedOn": "2023-06-02",
+    "checkedAt": "2026-11-28",
+    "locator": "pp.2–3 個人情報取扱事業者・一般の利用者への注意",
+    "limits": "入力情報の学習利用等はサービス・契約・設定次第。全サービスで学習・第三者公開されるとはしない。",
+    "verification": "original-read"
+  },
+  "participation": {
+    "id": "participation",
+    "label": "内閣府：令和8年版高齢社会白書「学習・社会参加」",
+    "href": "https://www8.cao.go.jp/kourei/whitepaper/w-2026/html/zenbun/s1_2_3.html",
+    "publishedOn": "2026",
+    "checkedAt": "2026-11-28",
+    "locator": "図1-2-3-2 社会活動への参加状況と生きがい",
+    "limits": "活動参加との関連であり、参加による因果効果を示した実験ではない。",
+    "verification": "original-read"
+  },
+  "noise": {
+    "id": "noise",
+    "label": "バージニア工科大学獣医教育病院：犬猫の雷・花火への不安",
+    "href": "https://vth.vetmed.vt.edu/animal-care-tips/noise-phobia.html",
+    "publishedOn": "2026-06-22",
+    "checkedAt": "2026-11-28",
+    "locator": "Constructing a storm-safe space／獣医師による助言",
+    "limits": "一般助言であり個体の診断ではない。猫を隠れ場所から無理に出さない。薬の具体的処方はしない。",
+    "verification": "original-read"
+  },
+  "hotel-jp": {
+    "id": "hotel-jp",
+    "label": "消防庁：宿泊施設の防火安全情報表示制度",
+    "href": "https://www.fdma.go.jp/relocation/kasai_yobo/hyoujiseido/outline/use.html",
+    "publishedOn": "未記載",
+    "checkedAt": "2026-11-28",
+    "locator": "マークの交付・対象建物",
+    "limits": "日本の一定規模の施設が対象、地域による対象差あり。表示がないだけで危険とは評価できない。",
+    "verification": "original-read"
+  },
+  "hotel-us": {
+    "id": "hotel-us",
+    "label": "米国消防局：ホテル・短期滞在施設の火災安全",
+    "href": "https://www.usfa.fema.gov/prevention/hotel-fires/index.html",
+    "publishedOn": "未記載",
+    "checkedAt": "2026-11-28",
+    "locator": "Messages to share：Hotels and motels／Vacation rentals",
+    "limits": "米国の案内。古い火災件数は掲載しない。世界共通の法的義務ではない。",
+    "verification": "original-read"
+  },
+  "cookie": {
+    "id": "cookie",
+    "label": "個人情報保護委員会：Cookie等の端末識別子 Q8-1",
+    "href": "https://www.ppc.go.jp/all_faq_index/faq1-q8-1/",
+    "publishedOn": "未記載",
+    "checkedAt": "2026-11-28",
+    "locator": "A8-1",
+    "limits": "個人情報／個人関連情報は個別判断。識別子だけで氏名が自動取得されるとの説明は不可。",
+    "verification": "original-read"
+  },
+  "qr-link": {
+    "id": "qr-link",
+    "label": "米国連邦取引委員会：QRコードに隠されたリンクへの注意",
+    "href": "https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information",
+    "publishedOn": "2023-12",
+    "checkedAt": "2026-11-28",
+    "locator": "本文：偽サイトへの誘導・URL確認",
+    "limits": "QR読取処理自体と、移動・入力・ダウンロード等を分ける。",
+    "verification": "original-read"
+  },
+  "connection": {
+    "id": "connection",
+    "label": "WHO：Social connection Q&A",
+    "href": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+    "publishedOn": "2025-06-30",
+    "checkedAt": "2026-11-28",
+    "locator": "What is social isolation?／What is loneliness?",
+    "limits": "主観的孤独と客観的孤立の概念区別。全ての一人の時間を病理化しない。",
+    "verification": "original-read"
+  },
+  "winter": {
+    "id": "winter",
+    "label": "消費者庁：年末年始の高齢者の事故",
+    "href": "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_084",
+    "publishedOn": "2025-12",
+    "checkedAt": "2026-11-28",
+    "locator": "浴室での溺水事故／掃除中の事故／事故防止のポイント",
+    "limits": "原因は単一ではない。健康状態に応じた個別判断が必要。",
+    "verification": "original-read"
+  },
+  "heater": {
+    "id": "heater",
+    "label": "NITE：暖房器具と可燃物の離隔距離",
+    "href": "https://www.nite.go.jp/data/000162851.pdf",
+    "publishedOn": "2026-10-29",
+    "checkedAt": "2026-11-28",
+    "locator": "pp.1–2 点検・可燃物との距離・就寝時の消火",
+    "limits": "全体の製品事故資料。高齢者に限定した発生率ではない。",
+    "verification": "original-read"
+  },
+  "phone-auth": {
+    "id": "phone-auth",
+    "label": "NIST：デジタルIDガイドライン SP800-63B-4",
+    "href": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/",
+    "publishedOn": "2025",
+    "checkedAt": "2026-11-28",
+    "locator": "§3.1.3 Out-of-band devices／PSTN／restricted authenticators",
+    "limits": "米国の認証設計指針であり日本の法的義務ではない。SMSで番号の利用可能性を確認しても身元全てを証明しない。",
+    "verification": "original-read"
+  },
+  "attention": {
+    "id": "attention",
+    "label": "Simons・Chabris：動的場面の不注意による見落とし（原著）",
+    "href": "https://chabris.com/Simons1999.pdf",
+    "publishedOn": "1999-09",
+    "checkedAt": "2026-11-28",
+    "locator": "pp.1059–1074 Method／Results／Discussion",
+    "limits": "映像内のボールのパスを数える課題。人混みでの迷子発生率を測定した研究ではない。",
+    "verification": "original-read"
+  },
+  "php-oct": {
+    "id": "php-oct",
+    "label": "IPA：PHPの脆弱性対策（10月、11月2日更新）",
+    "href": "https://www.ipa.go.jp/security/security-alert/2026/alert20261022.html",
+    "publishedOn": "2026-10-22",
+    "checkedAt": "2026-11-28",
+    "locator": "概要・10月27日追記・11月2日追記",
+    "limits": "CISA KEV掲載と国内被害把握を区別。特定企業の漏えい原因を証明しない。",
+    "verification": "original-read"
+  },
+  "php-nov": {
+    "id": "php-nov",
+    "label": "IPA：PHPの脆弱性対策（2026年11月）",
+    "href": "https://www.ipa.go.jp/security/security-alert/2026/alert20261120.html",
+    "publishedOn": "2026-11-20",
+    "checkedAt": "2026-11-28",
+    "locator": "概要・影響を受けるシステム・対策",
+    "limits": "予告のCriticalの条件を、全修正項目が既定設定なら無影響という意味へ拡張しない。",
+    "verification": "original-read"
+  },
+  "php-original": {
+    "id": "php-original",
+    "label": "PHP公式：2026年のリリースとアドバイザリ",
+    "href": "https://www.php.net/archive/2026.php",
+    "publishedOn": "2026",
+    "checkedAt": "2026-11-28",
+    "locator": "10月21・23・26日、11月18・19日各項目",
+    "limits": "原稿受領後、記載バージョン・時点・個別アドバイザリを再照合する。技術名称の必要な出典として使用。",
+    "verification": "original-read"
+  },
+  "lost-stats": {
+    "id": "lost-stats",
+    "label": "警察庁：令和8年警察白書「遺失物の取扱い」",
+    "href": "https://www.npa.go.jp/hakusyo/r08/honbun/html/cc2231000.html",
+    "publishedOn": "2026",
+    "checkedAt": "2026-11-28",
+    "locator": "第2章第3節第1項（4）・図表2-82",
+    "limits": "2025年中の届出拾得物約3,200万点は特例施設占有者保管分を含む。物品返還約1,130万点は警察提出分。対象が異なるため割り算しない。",
+    "verification": "original-read"
+  }
+}

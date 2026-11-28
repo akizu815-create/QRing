@@ -1,0 +1,391 @@
+[
+  {
+    "slug": "dog-homing-senses",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [
+      {
+        "kind": "source-owner-review",
+        "field": "sources[0].href",
+        "value": "https://vuzv.cz/publikace/magnetic-alignment-enhances-homing-efficiency-of-hunting-dogs/"
+      }
+    ],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "children-belongings-name-privacy",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [
+      {
+        "kind": "source-owner-review",
+        "field": "sources[0].href",
+        "value": "https://www.city.matsuyama.ehime.jp/wagamachi/detail/3325.html"
+      }
+    ],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "community-connections-daily-life",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "why-we-help-strangers",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "older-adults-living-alone-statistics",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [
+      {
+        "kind": "source-owner-review",
+        "field": "sources[2].href",
+        "value": "https://www.who.int/news-room/questions-and-answers/item/social-connection"
+      }
+    ],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "why-cybersecurity-is-difficult",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [
+      {
+        "kind": "incident-facts-review",
+        "field": "title",
+        "value": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "seoTitle",
+        "value": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "sections[1].blocks[2].text",
+        "value": "IPAの一覧にも、脆弱性を突く攻撃だけでなく、人為的な情報漏えいや設定上の問題が含まれています。対策を一つの製品の導入だけで説明できないのは、そのためです。"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "tags[0]",
+        "value": "サイバー攻撃 防ぎきれない 理由"
+      }
+    ],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "hospitality-travel-experience",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "cats-small-hiding-spaces",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "personal-data-after-account-closure",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "community-support-center-consultation",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [
+      {
+        "kind": "source-owner-review",
+        "field": "sources[1].href",
+        "value": "https://www.pref.aichi.jp/soshiki/fukushi-kikaku/chiikihoukatu-center.html"
+      }
+    ],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "lost-property-return-in-japan",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "qr-error-correction",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [
+      {
+        "kind": "source-owner-review",
+        "field": "sources[0].href",
+        "value": "https://arxiv.org/html/2407.17364v1"
+      }
+    ],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "identity-document-images",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "children-lost-in-crowds",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [
+      {
+        "kind": "source-owner-review",
+        "field": "sources[0].href",
+        "value": "https://discovery.ucl.ac.uk/id/eprint/10148072/"
+      }
+    ],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "emergency-family-contact-away",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "dogs-recognize-their-name",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "age-friendly-community",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [
+      {
+        "kind": "source-owner-review",
+        "field": "sources[0].href",
+        "value": "https://www.who.int/news/item/19-04-2023-who-releases-new-guide-on-developing-national-programmes-for-age-friendly-cities-and-communities"
+      }
+    ],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "smart-tags-location-mechanism",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [
+      {
+        "kind": "source-owner-review",
+        "field": "sources[0].href",
+        "value": "https://datatracker.ietf.org/doc/html/draft-ietf-dult-finding-01"
+      }
+    ],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "ai-personal-information-handling",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "aging-and-social-relationships",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "pets-fear-loud-noises",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "hotel-guest-safety",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "qr-scanning-personal-information",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "loneliness-and-social-isolation",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [
+      {
+        "kind": "source-owner-review",
+        "field": "sources[0].href",
+        "value": "https://www.who.int/news-room/questions-and-answers/item/social-connection"
+      }
+    ],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "winter-accidents-older-adults",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "phone-number-authentication-risks",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "losing-sight-in-crowds",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [
+      {
+        "kind": "source-owner-review",
+        "field": "sources[0].href",
+        "value": "https://chabris.com/Simons1999.pdf"
+      }
+    ],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  },
+  {
+    "slug": "convenience-and-privacy-choices",
+    "policyVersion": "column-naming-policy-20261128-v1",
+    "humanReviewRequired": true,
+    "findings": [],
+    "limits": [
+      "Known-name/domain matches only; not exhaustive entity recognition",
+      "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
+      "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
+    ]
+  }
+]

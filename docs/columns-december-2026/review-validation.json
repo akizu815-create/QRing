@@ -1,0 +1,21 @@
+{
+  "result": "review-contract-pass",
+  "plannedSlots": 31,
+  "actualDrafts": 28,
+  "missingApprovedOriginals": [
+    1,
+    2,
+    3
+  ],
+  "providedImages": 0,
+  "approvedRevisions": 0,
+  "confirmedReservations": 0,
+  "sourceLedgerRows": 66,
+  "bodyCharacterRange": [
+    836,
+    1003
+  ],
+  "releaseSelectionAfterDecember": 0,
+  "publicationReady": false,
+  "checks": "schema, identities, dates, references, manuscript parity, receipt hashes, no-images/no-approval, release exclusion"
+}
