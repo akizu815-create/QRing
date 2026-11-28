@@ -39,7 +39,7 @@
       "image": "https://www.qring.jp/images/columns/php-vulnerability-service-suspension.webp"
     },
     "plannedDatePublished": "2026-12-01T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "hotel-inbound-communication",
@@ -81,7 +81,7 @@
       "image": "https://www.qring.jp/images/columns/hotel-inbound-communication.webp"
     },
     "plannedDatePublished": "2026-12-02T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "personal-data-leak-recovery",
@@ -123,7 +123,7 @@
       "image": "https://www.qring.jp/images/columns/personal-data-leak-recovery.webp"
     },
     "plannedDatePublished": "2026-12-03T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "dog-homing-senses",
@@ -165,7 +165,7 @@
       "image": "https://www.qring.jp/images/columns/dog-homing-senses.webp"
     },
     "plannedDatePublished": "2026-12-04T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "children-belongings-name-privacy",
@@ -207,7 +207,7 @@
       "image": "https://www.qring.jp/images/columns/children-belongings-name-privacy.webp"
     },
     "plannedDatePublished": "2026-12-05T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "community-connections-daily-life",
@@ -249,7 +249,7 @@
       "image": "https://www.qring.jp/images/columns/community-connections-daily-life.webp"
     },
     "plannedDatePublished": "2026-12-06T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "why-we-help-strangers",
@@ -291,7 +291,7 @@
       "image": "https://www.qring.jp/images/columns/why-we-help-strangers.webp"
     },
     "plannedDatePublished": "2026-12-07T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "older-adults-living-alone-statistics",
@@ -333,7 +333,7 @@
       "image": "https://www.qring.jp/images/columns/older-adults-living-alone-statistics.webp"
     },
     "plannedDatePublished": "2026-12-08T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "why-cybersecurity-is-difficult",
@@ -375,7 +375,7 @@
       "image": "https://www.qring.jp/images/columns/why-cybersecurity-is-difficult.webp"
     },
     "plannedDatePublished": "2026-12-09T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "hospitality-travel-experience",
@@ -417,7 +417,7 @@
       "image": "https://www.qring.jp/images/columns/hospitality-travel-experience.webp"
     },
     "plannedDatePublished": "2026-12-10T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "cats-small-hiding-spaces",
@@ -459,7 +459,7 @@
       "image": "https://www.qring.jp/images/columns/cats-small-hiding-spaces.webp"
     },
     "plannedDatePublished": "2026-12-11T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "personal-data-after-account-closure",
@@ -501,7 +501,7 @@
       "image": "https://www.qring.jp/images/columns/personal-data-after-account-closure.webp"
     },
     "plannedDatePublished": "2026-12-12T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "community-support-center-consultation",
@@ -543,7 +543,7 @@
       "image": "https://www.qring.jp/images/columns/community-support-center-consultation.webp"
     },
     "plannedDatePublished": "2026-12-13T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "lost-property-return-in-japan",
@@ -585,7 +585,7 @@
       "image": "https://www.qring.jp/images/columns/lost-property-return-in-japan.webp"
     },
     "plannedDatePublished": "2026-12-14T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "qr-error-correction",
@@ -627,7 +627,7 @@
       "image": "https://www.qring.jp/images/columns/qr-error-correction.webp"
     },
     "plannedDatePublished": "2026-12-15T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "identity-document-images",
@@ -669,7 +669,7 @@
       "image": "https://www.qring.jp/images/columns/identity-document-images.webp"
     },
     "plannedDatePublished": "2026-12-16T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "children-lost-in-crowds",
@@ -711,7 +711,7 @@
       "image": "https://www.qring.jp/images/columns/children-lost-in-crowds.webp"
     },
     "plannedDatePublished": "2026-12-17T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "emergency-family-contact-away",
@@ -753,7 +753,7 @@
       "image": "https://www.qring.jp/images/columns/emergency-family-contact-away.webp"
     },
     "plannedDatePublished": "2026-12-18T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "dogs-recognize-their-name",
@@ -795,7 +795,7 @@
       "image": "https://www.qring.jp/images/columns/dogs-recognize-their-name.webp"
     },
     "plannedDatePublished": "2026-12-19T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "age-friendly-community",
@@ -837,7 +837,7 @@
       "image": "https://www.qring.jp/images/columns/age-friendly-community.webp"
     },
     "plannedDatePublished": "2026-12-20T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "smart-tags-location-mechanism",
@@ -879,7 +879,7 @@
       "image": "https://www.qring.jp/images/columns/smart-tags-location-mechanism.webp"
     },
     "plannedDatePublished": "2026-12-21T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "ai-personal-information-handling",
@@ -921,7 +921,7 @@
       "image": "https://www.qring.jp/images/columns/ai-personal-information-handling.webp"
     },
     "plannedDatePublished": "2026-12-22T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "aging-and-social-relationships",
@@ -963,7 +963,7 @@
       "image": "https://www.qring.jp/images/columns/aging-and-social-relationships.webp"
     },
     "plannedDatePublished": "2026-12-23T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "pets-fear-loud-noises",
@@ -1005,7 +1005,7 @@
       "image": "https://www.qring.jp/images/columns/pets-fear-loud-noises.webp"
     },
     "plannedDatePublished": "2026-12-24T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "hotel-guest-safety",
@@ -1047,7 +1047,7 @@
       "image": "https://www.qring.jp/images/columns/hotel-guest-safety.webp"
     },
     "plannedDatePublished": "2026-12-25T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "qr-scanning-personal-information",
@@ -1089,7 +1089,7 @@
       "image": "https://www.qring.jp/images/columns/qr-scanning-personal-information.webp"
     },
     "plannedDatePublished": "2026-12-26T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "loneliness-and-social-isolation",
@@ -1131,7 +1131,7 @@
       "image": "https://www.qring.jp/images/columns/loneliness-and-social-isolation.webp"
     },
     "plannedDatePublished": "2026-12-27T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "winter-accidents-older-adults",
@@ -1173,7 +1173,7 @@
       "image": "https://www.qring.jp/images/columns/winter-accidents-older-adults.webp"
     },
     "plannedDatePublished": "2026-12-28T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "phone-number-authentication-risks",
@@ -1215,7 +1215,7 @@
       "image": "https://www.qring.jp/images/columns/phone-number-authentication-risks.webp"
     },
     "plannedDatePublished": "2026-12-29T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "losing-sight-in-crowds",
@@ -1257,7 +1257,7 @@
       "image": "https://www.qring.jp/images/columns/losing-sight-in-crowds.webp"
     },
     "plannedDatePublished": "2026-12-30T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   },
   {
     "slug": "convenience-and-privacy-choices",
@@ -1299,6 +1299,6 @@
       "image": "https://www.qring.jp/images/columns/convenience-and-privacy-choices.webp"
     },
     "plannedDatePublished": "2026-12-31T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
   }
 ]
