@@ -7,23 +7,26 @@ import re
 import unicodedata
 from urllib.parse import urlsplit
 
-VERSION = 'column-naming-policy-20261128-v1'
-CHECK = 'human-third-party-names-images-and-incident-facts-v1'
+VERSION = 'column-naming-policy-20261128-v2'
+CHECK = 'human-third-party-names-images-and-incident-facts-v2'
 PUBLIC_FIELDS = ('title','seoTitle','metaDescription','summary','introduction','sections',
                  'sources','relatedLinks','relatedService','image','tags','openGraph','structuredData')
 RESTRICTED = ('Google','Apple','Android','iPhone','iOS','LINE','AirTag','Tile','MAMORIO',
               'ChatGPT','OpenAI','Gemini','Claude','Anthropic','Microsoft','Amazon',
-              'Facebook','Instagram','TikTok','デンソーウェーブ','デンソー','ソフトバンク',
+              'Facebook','Instagram','TikTok','ソフトバンク',
               'NTTドコモ','KDDI','楽天','PHP研究所')
+QR_CONTEXT_NAMES = ('デンソーウェーブ','デンソー')
+QR_CONTEXT_HOSTS = ('qrcode.com','denso-wave.com')
+EXPERT_CONTEXT_HOSTS = ('jpn-geriat-soc.or.jp','jpc.or.jp')
 CONDITIONAL = ('NHK','日本郵便','郵便局','NTT','JR','Suica')
-PRIVATE_HOSTS = ('google.com','apple.com','line.me','qrcode.com','denso-wave.com',
+PRIVATE_HOSTS = ('google.com','apple.com','line.me',
                  'openai.com','anthropic.com','microsoft.com','amazon.co.jp','amazon.com',
                  'mamorio.jp','tile.com','softbank.jp','docomo.ne.jp','docomo.jp','kddi.com')
 CONDITIONAL_HOSTS = ('nhk.or.jp','japanpost.jp','ntt-east.co.jp','ntt-west.co.jp',
                      'jreast.co.jp','jr-central.co.jp','westjr.co.jp','jrkyushu.co.jp')
 INCIDENT_WORDS = ('脆弱性','サイバー攻撃','不正アクセス','情報漏えい','個人情報漏洩',
                   '個人情報漏えい','サービス停止','システム障害')
-GENERATION_RULES = '''特定の民間企業・商品・サービス・ホテル・スマートタグ・GPS機器・AI/通信/ITサービスを名指しで紹介・評価・宣伝・批判する記事は原則制作しない。主題は社会課題、生活上の疑問、科学、技術、制度、文化、心理、プライバシー等にする。国・行政・自治体・公的機関・大学・研究機関・法令・行政制度・公共サービス・公共性の高い社会インフラ、PHPやQRコード等の技術/規格名称、株式会社QRing・つながるQRは掲載可能。NHK・日本郵便・郵便局・NTT・JR・Suica等は公共性の高い事業の説明に必要な範囲だけ。一般の民間サービスを公共インフラと自己判断しない。協業先・実証先も代表者の個別承認なしに公開しない。民間企業の公式発表は内部の事実確認に利用できるが、その社名・サービス名・URLを公開出典へ自動転載しない。公的機関・大学・研究機関・公式技術文書・原著論文を優先するが、企業の公式技術文書であることだけで名称/URLの公開を許可しない。公開できる出典がない主張は意味を歪めず修正するか掲載しない。時事では脆弱性の存在/実悪用/不正アクセス/漏えい確認/漏えい可能性/調査中/予防停止/被害による停止/通常障害を厳格に区別し、公式資料にない因果関係を推測しない。企業の被害を批判や自社優位性の材料にしない。この方針は本文だけでなくタイトル・見出し・SEO・概要・参考資料・内外リンク・画像内文字/ロゴ・alt・OGP・構造化データにも適用する。個別判断は承認せずレビューへ回す。'''
+GENERATION_RULES = '''特定の民間企業・商品・サービス・ホテル・スマートタグ・GPS機器・AI/通信/ITサービスを名指しで紹介・評価・宣伝・批判する記事は原則制作しない。主題は社会課題、生活上の疑問、科学、技術、制度、文化、心理、プライバシー等にする。国・行政・自治体・公的機関・大学・研究機関・法令・行政制度・公共サービス・公共性の高い社会インフラ、PHPやQRコード等の技術/規格名称、株式会社QRing・つながるQRは掲載可能。NHK・日本郵便・郵便局・NTT・JR・Suica等は公共性の高い事業の説明に必要な範囲だけ。一般の民間サービスを公共インフラと自己判断しない。協業先・実証先も代表者の個別承認なしに公開しない。民間企業の公式発表は内部の事実確認に利用できるが、その社名・サービス名・URLを公開出典へ自動転載しない。公的機関・大学・研究機関・公式技術文書・原著論文を優先するが、企業の公式技術文書であることだけで名称/URLの公開を許可しない。公開できる出典がない主張は意味を歪めず修正するか掲載しない。時事では脆弱性の存在/実悪用/不正アクセス/漏えい確認/漏えい可能性/調査中/予防停止/被害による停止/通常障害を厳格に区別し、公式資料にない因果関係を推測しない。企業の被害を批判や自社優位性の材料にしない。広告目的でない学会・信頼できる公益法人等の専門資料、公共インフラ（NTTの171/web171）、QRコード開発史・技術仕様に必要なデンソー/デンソーウェーブの名称・開発元一次資料、正当な商標・権利帰属表示は代表者承認済みの恒久例外。必要性・原文・非広告目的を確認し、他の商品紹介・企業評価へ拡張しない。画像の文字・マークは判読できた場合だけ他社名/ロゴと判定し、推測しない。この方針は本文だけでなくタイトル・見出し・SEO・概要・参考資料・内外リンク・画像内文字/ロゴ・alt・OGP・構造化データにも適用する。個別判断は承認せずレビューへ回す。'''
 
 def under(host, domain):
     return host == domain or host.endswith('.'+domain)
@@ -56,7 +59,9 @@ def scan(article, related=()):
         urls=re.findall(r'https?://[^\s<>\"\)]+',raw)
         for url in urls:
             host=(urlsplit(url).hostname or '').lower()
-            if any(under(host,d) for d in PRIVATE_HOSTS): kind='private-source'
+            if any(under(host,d) for d in QR_CONTEXT_HOSTS): kind='qr-development-context'
+            elif any(under(host,d) for d in EXPERT_CONTEXT_HOSTS): kind='expert-material-context'
+            elif any(under(host,d) for d in PRIVATE_HOSTS): kind='private-source'
             elif any(under(host,d) for d in CONDITIONAL_HOSTS): kind='public-infrastructure-context'
             elif public_host(host): continue
             else: kind='source-owner-review'
@@ -64,9 +69,12 @@ def scan(article, related=()):
         if raw.startswith(('https://','http://')): continue
         for name in RESTRICTED:
             if term_in(name,text): findings.append({'kind':'restricted-name','field':field,'value':name})
+        for name in QR_CONTEXT_NAMES:
+            if term_in(name,text): findings.append({'kind':'qr-development-context','field':field,'value':name})
         for name in CONDITIONAL:
             if term_in(name,text): findings.append({'kind':'public-infrastructure-context','field':field,'value':name})
         own_removed=text.replace('株式会社qring','').replace('株式会社 qring','')
+        own_removed=re.sub(r'株式会社\s*(?:デンソーウェーブ|デンソー)', '', own_removed)
         if re.search(r'株式会社|有限会社|合同会社',own_removed):
             findings.append({'kind':'company-owner-review','field':field,'value':raw[:180]})
         if any(w in raw for w in INCIDENT_WORDS):
@@ -90,4 +98,4 @@ def review_record(article, attested, note='', representative_reference='', relat
 
 
 def restricted_topic(text):
-    return any(f['kind'] in ('restricted-name','company-owner-review','private-source') for f in scan({'title':text})['findings'])
+    return any(f['kind'] in ('restricted-name','company-owner-review','private-source','qr-development-context') for f in scan({'title':text})['findings'])

@@ -108,3 +108,29 @@ class PolicyIntegrationTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'general theme'):
                 generator.generate(self.db,packet,'synthetic-worker',send=lambda _:self.fail('Unapproved topic must not call paid API'))
         self.assertEqual(self.db.execute('SELECT count(*) FROM usage_ledger').fetchone()[0],0)
+
+class ApprovedContextTests(unittest.TestCase):
+    def test_qr_developer_and_primary_source_need_context_not_fresh_exception(self):
+        a={'contentRevision':1,'title':'QRコードの開発史と株式会社デンソーウェーブ',
+           'sources':[{'label':'デンソーウェーブの技術仕様','href':'https://www.qrcode.com/about/error_correction.html'}]}
+        r=policy.scan(a)
+        self.assertTrue(r['findings'])
+        self.assertTrue(all(f['kind']=='qr-development-context' for f in r['findings']))
+        with self.assertRaisesRegex(ValueError,'source/context'): policy.review_record(a,True)
+        record=policy.review_record(a,True,'代表者の恒久例外：QR開発史と仕様の必要な一次資料。非広告。')
+        self.assertEqual(record['representativeApprovalReference'],'')
+        self.assertTrue(policy.restricted_topic('デンソーのサービス比較'))
+    def test_named_expert_material_still_needs_reliability_and_purpose_note(self):
+        a={'contentRevision':1,'sources':[{'href':'https://www.jpn-geriat-soc.or.jp/tool/tool_02'},{'href':'https://www.jpc.or.jp/pdf/r7_02_report.pdf'}]}
+        self.assertTrue(all(f['kind']=='expert-material-context' for f in policy.scan(a)['findings']))
+        with self.assertRaises(ValueError):policy.review_record(a,True)
+        policy.review_record(a,True,'学会・公益法人の専門性・原文・非広告目的を確認')
+
+    def test_exception_does_not_allow_unrelated_private_sources(self):
+        a={'contentRevision':1,'title':'QRコードの技術史','sources':[{'href':'https://www.qrcode.com/whatever'},{'href':'https://support.apple.com/help'}]}
+        with self.assertRaisesRegex(ValueError,'representative'):policy.review_record(a,True,'QR開発資料を確認')
+        spoof=policy.scan({'sources':[{'href':'https://qrcode.com.evil.example/'}]})
+        self.assertEqual(spoof['findings'][0]['kind'],'source-owner-review')
+    def test_generation_rules_include_limited_exceptions_and_image_uncertainty(self):
+        for term in ('学会','公益法人','171/web171','開発史','商標','判読','企業評価'):
+            self.assertIn(term,policy.GENERATION_RULES)
