@@ -1,0 +1,27 @@
+{
+  "actualApprovalCount": 0,
+  "actualReservationCount": 0,
+  "actualDraftRejection": "Monthly articles require scheduled / publicationPending=false / editorial",
+  "fixtureOnlyMonthlyInventory": {
+    "month": "2026-12",
+    "articles": 31,
+    "dates": 31,
+    "images": 31,
+    "uniqueImages": 31,
+    "approvedArticles": 31,
+    "scheduledArticles": 31,
+    "missingDates": [],
+    "duplicateDates": [],
+    "missingTimestamps": [],
+    "duplicateTimestamps": [],
+    "nonDefaultTimes": [],
+    "reviewFieldsConsistent": true
+  },
+  "fixtureBoundaryAssertions": 93,
+  "existingRecordsUnchanged": 30,
+  "existingCtaRegressionPassed": 30,
+  "decemberCtaExcluded": 31,
+  "layoutChecks": 62,
+  "seoFixturePages": 84,
+  "fixtureSeoErrors": 0
+}

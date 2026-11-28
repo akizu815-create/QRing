@@ -9,7 +9,14 @@
       "url": "https://www.qring.jp/column/php-vulnerability-service-suspension/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/php-vulnerability-service-suspension.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "メンテナンス中の案内が表示された端末を見ながらノートを持つ女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -28,7 +35,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/php-vulnerability-service-suspension.webp"
     },
     "plannedDatePublished": "2026-12-01T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -43,7 +51,14 @@
       "url": "https://www.qring.jp/column/hotel-inbound-communication/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/hotel-inbound-communication.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "多言語の案内端末を示しながら旅行者に説明するホテルの受付スタッフ"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -62,7 +77,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/hotel-inbound-communication.webp"
     },
     "plannedDatePublished": "2026-12-02T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -77,7 +93,14 @@
       "url": "https://www.qring.jp/column/personal-data-leak-recovery/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/personal-data-leak-recovery.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "個人情報に関するお知らせを窓辺で読む女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -96,7 +119,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/personal-data-leak-recovery.webp"
     },
     "plannedDatePublished": "2026-12-03T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -111,7 +135,14 @@
       "url": "https://www.qring.jp/column/dog-homing-senses/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/dog-homing-senses.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "住宅街の塀沿いで地面のにおいを嗅ぐ犬"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -130,7 +161,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/dog-homing-senses.webp"
     },
     "plannedDatePublished": "2026-12-04T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -145,7 +177,14 @@
       "url": "https://www.qring.jp/column/children-belongings-name-privacy/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/children-belongings-name-privacy.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "ランドセルの内側にある記名欄を子どもと確かめる女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -164,7 +203,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/children-belongings-name-privacy.webp"
     },
     "plannedDatePublished": "2026-12-05T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -179,7 +219,14 @@
       "url": "https://www.qring.jp/column/community-connections-daily-life/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/community-connections-daily-life.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "屋外でスマートフォンを見ながら話す高齢男性と女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -198,7 +245,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/community-connections-daily-life.webp"
     },
     "plannedDatePublished": "2026-12-06T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -213,7 +261,14 @@
       "url": "https://www.qring.jp/column/why-we-help-strangers/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/why-we-help-strangers.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "商店街で落ちた果物を拾い高齢女性へ手渡す女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -232,7 +287,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/why-we-help-strangers.webp"
     },
     "plannedDatePublished": "2026-12-07T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -247,7 +303,14 @@
       "url": "https://www.qring.jp/column/older-adults-living-alone-statistics/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/older-adults-living-alone-statistics.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "自宅で一人分の朝食をテーブルに運ぶ高齢男性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -266,7 +329,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/older-adults-living-alone-statistics.webp"
     },
     "plannedDatePublished": "2026-12-08T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -281,7 +345,14 @@
       "url": "https://www.qring.jp/column/why-cybersecurity-is-difficult/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/why-cybersecurity-is-difficult.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "複数の監視画面を見ながら状況を確認する二人の担当者"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -300,7 +371,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/why-cybersecurity-is-difficult.webp"
     },
     "plannedDatePublished": "2026-12-09T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -315,7 +387,14 @@
       "url": "https://www.qring.jp/column/hospitality-travel-experience/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/hospitality-travel-experience.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "宿泊施設の入口で旅行者の家族を迎える和服姿のスタッフ"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -334,7 +413,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/hospitality-travel-experience.webp"
     },
     "plannedDatePublished": "2026-12-10T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -349,7 +429,14 @@
       "url": "https://www.qring.jp/column/cats-small-hiding-spaces/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/cats-small-hiding-spaces.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "段ボール箱の中で目を閉じて休む猫"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -368,7 +455,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/cats-small-hiding-spaces.webp"
     },
     "plannedDatePublished": "2026-12-11T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -383,7 +471,14 @@
       "url": "https://www.qring.jp/column/personal-data-after-account-closure/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/personal-data-after-account-closure.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "退会済みの表示とデータの保管を示すイメージを見て考える男性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -402,7 +497,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/personal-data-after-account-closure.webp"
     },
     "plannedDatePublished": "2026-12-12T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -417,7 +513,14 @@
       "url": "https://www.qring.jp/column/community-support-center-consultation/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/community-support-center-consultation.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "地域包括支援センターで相談員と話す高齢女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -436,7 +539,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/community-support-center-consultation.webp"
     },
     "plannedDatePublished": "2026-12-13T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -451,7 +555,14 @@
       "url": "https://www.qring.jp/column/lost-property-return-in-japan/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/lost-property-return-in-japan.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "交番の前で財布を受け渡す警察官と二人の利用者"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -470,7 +581,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/lost-property-return-in-japan.webp"
     },
     "plannedDatePublished": "2026-12-14T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -485,7 +597,14 @@
       "url": "https://www.qring.jp/column/qr-error-correction/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/qr-error-correction.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "一部が欠けたQRコードの読み取りと誤り訂正を示すイメージ"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -504,7 +623,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/qr-error-correction.webp"
     },
     "plannedDatePublished": "2026-12-15T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -519,7 +639,14 @@
       "url": "https://www.qring.jp/column/identity-document-images/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/identity-document-images.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "本人確認書類を手にスマートフォンの確認画面を見る女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -538,7 +665,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/identity-document-images.webp"
     },
     "plannedDatePublished": "2026-12-16T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -553,7 +681,14 @@
       "url": "https://www.qring.jp/column/children-lost-in-crowds/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/children-lost-in-crowds.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "人の多い商業施設で周囲を見渡す子ども"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -572,7 +707,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/children-lost-in-crowds.webp"
     },
     "plannedDatePublished": "2026-12-17T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -587,7 +723,14 @@
       "url": "https://www.qring.jp/column/emergency-family-contact-away/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/emergency-family-contact-away.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "屋外で座り込んだ高齢男性を支えながら電話をかける女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -606,7 +749,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/emergency-family-contact-away.webp"
     },
     "plannedDatePublished": "2026-12-18T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -621,7 +765,14 @@
       "url": "https://www.qring.jp/column/dogs-recognize-their-name/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/dogs-recognize-their-name.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "公園で犬に向かって声をかける女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -640,7 +791,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/dogs-recognize-their-name.webp"
     },
     "plannedDatePublished": "2026-12-19T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -655,7 +807,14 @@
       "url": "https://www.qring.jp/column/age-friendly-community/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/age-friendly-community.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "バス停のベンチに座る高齢女性と話す女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -674,7 +833,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/age-friendly-community.webp"
     },
     "plannedDatePublished": "2026-12-20T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -689,7 +849,14 @@
       "url": "https://www.qring.jp/column/smart-tags-location-mechanism/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/smart-tags-location-mechanism.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "持ち物の場所を示す地図画面を確認する女性とタグのイメージ"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -708,7 +875,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/smart-tags-location-mechanism.webp"
     },
     "plannedDatePublished": "2026-12-21T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -723,7 +891,14 @@
       "url": "https://www.qring.jp/column/ai-personal-information-handling/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/ai-personal-information-handling.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "AIと個人情報の関係を示すイメージを思い浮かべながらパソコンの前で考える女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -742,7 +917,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/ai-personal-information-handling.webp"
     },
     "plannedDatePublished": "2026-12-22T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -757,7 +933,14 @@
       "url": "https://www.qring.jp/column/aging-and-social-relationships/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/aging-and-social-relationships.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "カフェのテーブルを囲んで話す四人の高齢女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -776,7 +959,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/aging-and-social-relationships.webp"
     },
     "plannedDatePublished": "2026-12-23T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -791,7 +975,14 @@
       "url": "https://www.qring.jp/column/pets-fear-loud-noises/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/pets-fear-loud-noises.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "窓の外の花火に驚き毛布の下に身を寄せる犬と猫に付き添う女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -810,7 +1001,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/pets-fear-loud-noises.webp"
     },
     "plannedDatePublished": "2026-12-24T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -825,7 +1017,14 @@
       "url": "https://www.qring.jp/column/hotel-guest-safety/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/hotel-guest-safety.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "ホテルの廊下で避難経路図を確かめる二人の旅行者"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -844,7 +1043,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/hotel-guest-safety.webp"
     },
     "plannedDatePublished": "2026-12-25T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -859,7 +1059,14 @@
       "url": "https://www.qring.jp/column/qr-scanning-personal-information/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/qr-scanning-personal-information.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "QRコードの読み取りと個人情報の扱いを示すイメージ"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -878,7 +1085,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/qr-scanning-personal-information.webp"
     },
     "plannedDatePublished": "2026-12-26T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -893,7 +1101,14 @@
       "url": "https://www.qring.jp/column/loneliness-and-social-isolation/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/loneliness-and-social-isolation.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "一人で読書を楽しむ姿と人の輪の中で寂しそうにする姿の対比"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -912,7 +1127,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/loneliness-and-social-isolation.webp"
     },
     "plannedDatePublished": "2026-12-27T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -927,7 +1143,14 @@
       "url": "https://www.qring.jp/column/winter-accidents-older-adults/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/winter-accidents-older-adults.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "雪のある道で足を滑らせた高齢女性を支える女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -946,7 +1169,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/winter-accidents-older-adults.webp"
     },
     "plannedDatePublished": "2026-12-28T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -961,7 +1185,14 @@
       "url": "https://www.qring.jp/column/phone-number-authentication-risks/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/phone-number-authentication-risks.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "電話と個人情報を狙う人物のイメージを背景にスマートフォンを見て心配する高齢女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -980,7 +1211,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/phone-number-authentication-risks.webp"
     },
     "plannedDatePublished": "2026-12-29T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -995,7 +1227,14 @@
       "url": "https://www.qring.jp/column/losing-sight-in-crowds/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/losing-sight-in-crowds.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "人混みの中で同行者を探して振り返る女性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -1014,7 +1253,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/losing-sight-in-crowds.webp"
     },
     "plannedDatePublished": "2026-12-30T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"
@@ -1029,7 +1269,14 @@
       "url": "https://www.qring.jp/column/convenience-and-privacy-choices/",
       "type": "article",
       "locale": "ja_JP",
-      "images": []
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/convenience-and-privacy-choices.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "スマートフォンを操作する女性と背中合わせに考える男性"
+        }
+      ]
     },
     "articleJsonLdCandidate": {
       "@context": "https://schema.org",
@@ -1048,7 +1295,8 @@
       "publisher": {
         "@id": "https://www.qring.jp/#organization"
       },
-      "inLanguage": "ja-JP"
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/convenience-and-privacy-choices.webp"
     },
     "plannedDatePublished": "2026-12-31T08:00:00+09:00",
     "note": "既存テンプレートと同じフィールド対応。pending中はdatePublishedなし、画像未提供につきimageなし。画像受領・承認・予約確定後に既存テンプレートで正式生成する。構造化データを別実装しない。"

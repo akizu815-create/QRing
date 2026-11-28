@@ -438,5 +438,35 @@
     "locator": "3-5-3、3-5-4（法26条）／3-5-4-5",
     "limits": "高度暗号化等の条件・委託元通知による報告免除・通知困難時代替措置を区別。",
     "verification": "original-read"
+  },
+  "http": {
+    "id": "http",
+    "label": "IETF RFC 9110：HTTP Semantics",
+    "href": "https://www.rfc-editor.org/rfc/rfc9110.html",
+    "publishedOn": "2022-06",
+    "checkedAt": "2026-11-29",
+    "locator": "§10.1.5 User-Agent、§12.1 client network address",
+    "limits": "通信時の情報であり氏名・電話番号の自動取得を意味しない。",
+    "verification": "original-read"
+  },
+  "http-cookie": {
+    "id": "http-cookie",
+    "label": "IETF RFC 6265：HTTP State Management Mechanism",
+    "href": "https://www.rfc-editor.org/rfc/rfc6265.html",
+    "publishedOn": "2011-04",
+    "checkedAt": "2026-11-29",
+    "locator": "Abstract、§7 Privacy Considerations",
+    "limits": "Cookieは状態管理。全アプリ・端末が同じ識別をするとは言わない。",
+    "verification": "original-read"
+  },
+  "gps": {
+    "id": "gps",
+    "label": "GPS.gov：GPSの構成と受信機",
+    "href": "https://www.gps.gov/gps",
+    "publishedOn": "未記載",
+    "checkedAt": "2026-11-29",
+    "locator": "space segment one-way signals／user segment",
+    "limits": "測位の説明であり、遠方所有者へのデータ送信は別の経路。",
+    "verification": "original-read"
   }
 }

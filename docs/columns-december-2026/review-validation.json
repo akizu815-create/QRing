@@ -3,15 +3,15 @@
   "plannedSlots": 31,
   "actualDrafts": 31,
   "missingApprovedOriginals": [],
-  "providedImages": 0,
+  "providedImages": 31,
   "approvedRevisions": 0,
   "confirmedReservations": 0,
-  "sourceLedgerRows": 71,
+  "sourceLedgerRows": 81,
   "bodyCharacterRange": [
     836,
     1600
   ],
   "releaseSelectionAfterDecember": 0,
   "publicationReady": false,
-  "checks": "schema, identities, dates, references, manuscript parity, receipt hashes, no-images/no-approval, release exclusion"
+  "checks": "schema, identities, dates, references, manuscript parity, receipt hashes, image-receipts/no-approval, release exclusion"
 }

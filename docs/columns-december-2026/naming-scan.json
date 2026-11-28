@@ -93,6 +93,11 @@
         "kind": "incident-facts-review",
         "field": "tags[0]",
         "value": "PHP 脆弱性"
+      },
+      {
+        "kind": "incident-facts-review",
+        "field": "relatedArticleIds[38].title",
+        "value": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由"
       }
     ],
     "limits": [
@@ -415,7 +420,13 @@
     "slug": "ai-personal-information-handling",
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
-    "findings": [],
+    "findings": [
+      {
+        "kind": "incident-facts-review",
+        "field": "relatedArticleIds[38].title",
+        "value": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由"
+      }
+    ],
     "limits": [
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
@@ -459,7 +470,18 @@
     "slug": "qr-scanning-personal-information",
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
-    "findings": [],
+    "findings": [
+      {
+        "kind": "source-owner-review",
+        "field": "sources[2].href",
+        "value": "https://www.rfc-editor.org/rfc/rfc9110.html"
+      },
+      {
+        "kind": "source-owner-review",
+        "field": "sources[3].href",
+        "value": "https://www.rfc-editor.org/rfc/rfc6265.html"
+      }
+    ],
     "limits": [
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",

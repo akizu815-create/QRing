@@ -1,6 +1,6 @@
 # 一度流出した個人情報は取り戻せるの？
 
-> レビュー用校閲稿／最終承認前／画像未提供。予定日時：2026-12-03T08:00:00+09:00（予約未確定）
+> レビュー用校閲稿／最終承認前／実画像受領・最終承認待ち。予定日時：2026-12-03T08:00:00+09:00（予約未確定）
 
 インターネット上のサービスを利用するために、氏名や住所、電話番号、メールアドレスなどを登録する機会は少なくありません。
 
@@ -72,4 +72,5 @@
 ## 関連して読む
 
 - [電話番号から個人情報はどこまでわかる？知られたときのリスクと対策](https://www.qring.jp/column/phone-number-personal-information/)
-- [知らない番号から電話が来たら、出るべき？](https://www.qring.jp/column/unknown-calls/)
+- [退会したサービスに、私たちの個人情報は残っている？](https://www.qring.jp/column/personal-data-after-account-closure/)
+- [なぜ電話番号は個人情報として狙われるの？認証と連絡先の役割](https://www.qring.jp/column/phone-number-authentication-risks/)

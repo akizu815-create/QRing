@@ -9,8 +9,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -22,8 +22,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -35,8 +35,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -48,8 +48,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -61,8 +61,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -74,8 +74,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -87,8 +87,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -100,8 +100,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -113,8 +113,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -126,8 +126,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -139,8 +139,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -152,8 +152,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -165,8 +165,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -178,8 +178,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -191,8 +191,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -204,8 +204,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -217,8 +217,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -230,8 +230,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -243,8 +243,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -256,8 +256,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -269,8 +269,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -282,8 +282,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -295,8 +295,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -308,8 +308,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -321,8 +321,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -334,8 +334,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -347,8 +347,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -360,8 +360,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -373,8 +373,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "php-vulnerability-service-suspension",
@@ -386,8 +386,8 @@
       "php-nov",
       "tokyo-php"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -397,8 +397,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -408,8 +408,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -419,8 +419,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -430,8 +430,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -441,8 +441,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -452,8 +452,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -463,8 +463,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -474,8 +474,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -485,8 +485,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -496,8 +496,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -507,8 +507,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -518,8 +518,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -529,8 +529,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -540,8 +540,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -551,8 +551,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -562,8 +562,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -573,8 +573,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -584,8 +584,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -595,8 +595,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -606,8 +606,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -617,8 +617,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -628,8 +628,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -639,8 +639,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -650,8 +650,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-inbound-communication",
@@ -661,8 +661,8 @@
     "candidateSourceIds": [
       "travel-full"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -673,8 +673,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -685,8 +685,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -697,8 +697,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -709,8 +709,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -721,8 +721,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -733,8 +733,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -745,8 +745,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -757,8 +757,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -769,8 +769,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -781,8 +781,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -793,8 +793,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -805,8 +805,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -817,8 +817,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -829,8 +829,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -841,8 +841,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -853,8 +853,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -865,8 +865,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -877,8 +877,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -889,8 +889,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -901,8 +901,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -913,8 +913,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-leak-recovery",
@@ -925,8 +925,8 @@
       "leak-notice",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dog-homing-senses",
@@ -936,8 +936,8 @@
     "candidateSourceIds": [
       "homing"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dog-homing-senses",
@@ -947,8 +947,8 @@
     "candidateSourceIds": [
       "homing"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dog-homing-senses",
@@ -958,8 +958,8 @@
     "candidateSourceIds": [
       "homing"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dog-homing-senses",
@@ -969,8 +969,8 @@
     "candidateSourceIds": [
       "homing"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dog-homing-senses",
@@ -980,8 +980,8 @@
     "candidateSourceIds": [
       "homing"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dog-homing-senses",
@@ -991,8 +991,8 @@
     "candidateSourceIds": [
       "homing"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dog-homing-senses",
@@ -1002,8 +1002,8 @@
     "candidateSourceIds": [
       "homing"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dog-homing-senses",
@@ -1013,8 +1013,8 @@
     "candidateSourceIds": [
       "homing"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dog-homing-senses",
@@ -1024,8 +1024,8 @@
     "candidateSourceIds": [
       "homing"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dog-homing-senses",
@@ -1035,8 +1035,8 @@
     "candidateSourceIds": [
       "homing"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-belongings-name-privacy",
@@ -1046,8 +1046,8 @@
     "candidateSourceIds": [
       "school"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-belongings-name-privacy",
@@ -1057,8 +1057,8 @@
     "candidateSourceIds": [
       "school"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-belongings-name-privacy",
@@ -1068,8 +1068,8 @@
     "candidateSourceIds": [
       "school"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-belongings-name-privacy",
@@ -1079,8 +1079,8 @@
     "candidateSourceIds": [
       "school"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-belongings-name-privacy",
@@ -1090,8 +1090,8 @@
     "candidateSourceIds": [
       "school"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-belongings-name-privacy",
@@ -1101,8 +1101,8 @@
     "candidateSourceIds": [
       "school"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-belongings-name-privacy",
@@ -1112,8 +1112,8 @@
     "candidateSourceIds": [
       "school"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-belongings-name-privacy",
@@ -1123,8 +1123,8 @@
     "candidateSourceIds": [
       "school"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-belongings-name-privacy",
@@ -1134,8 +1134,8 @@
     "candidateSourceIds": [
       "school"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-belongings-name-privacy",
@@ -1145,8 +1145,8 @@
     "candidateSourceIds": [
       "school"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-connections-daily-life",
@@ -1157,8 +1157,8 @@
       "ties",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-connections-daily-life",
@@ -1169,8 +1169,8 @@
       "ties",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-connections-daily-life",
@@ -1181,8 +1181,8 @@
       "ties",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-connections-daily-life",
@@ -1193,8 +1193,8 @@
       "ties",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-connections-daily-life",
@@ -1205,8 +1205,8 @@
       "ties",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-connections-daily-life",
@@ -1217,8 +1217,8 @@
       "ties",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-connections-daily-life",
@@ -1229,8 +1229,8 @@
       "ties",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-connections-daily-life",
@@ -1241,8 +1241,8 @@
       "ties",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-connections-daily-life",
@@ -1253,8 +1253,8 @@
       "ties",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-connections-daily-life",
@@ -1265,8 +1265,8 @@
       "ties",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-we-help-strangers",
@@ -1276,8 +1276,8 @@
     "candidateSourceIds": [
       "help"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-we-help-strangers",
@@ -1287,8 +1287,8 @@
     "candidateSourceIds": [
       "help"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-we-help-strangers",
@@ -1298,8 +1298,8 @@
     "candidateSourceIds": [
       "help"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-we-help-strangers",
@@ -1309,8 +1309,8 @@
     "candidateSourceIds": [
       "help"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-we-help-strangers",
@@ -1320,8 +1320,8 @@
     "candidateSourceIds": [
       "help"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-we-help-strangers",
@@ -1331,8 +1331,8 @@
     "candidateSourceIds": [
       "help"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-we-help-strangers",
@@ -1342,8 +1342,8 @@
     "candidateSourceIds": [
       "help"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-we-help-strangers",
@@ -1353,8 +1353,8 @@
     "candidateSourceIds": [
       "help"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-we-help-strangers",
@@ -1364,8 +1364,8 @@
     "candidateSourceIds": [
       "help"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "older-adults-living-alone-statistics",
@@ -1377,8 +1377,8 @@
       "whitepaper",
       "connection"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "older-adults-living-alone-statistics",
@@ -1390,8 +1390,8 @@
       "whitepaper",
       "connection"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "older-adults-living-alone-statistics",
@@ -1403,8 +1403,8 @@
       "whitepaper",
       "connection"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "older-adults-living-alone-statistics",
@@ -1416,8 +1416,8 @@
       "whitepaper",
       "connection"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "older-adults-living-alone-statistics",
@@ -1429,8 +1429,8 @@
       "whitepaper",
       "connection"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "older-adults-living-alone-statistics",
@@ -1442,8 +1442,8 @@
       "whitepaper",
       "connection"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "older-adults-living-alone-statistics",
@@ -1455,8 +1455,8 @@
       "whitepaper",
       "connection"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "older-adults-living-alone-statistics",
@@ -1468,8 +1468,8 @@
       "whitepaper",
       "connection"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "older-adults-living-alone-statistics",
@@ -1481,8 +1481,8 @@
       "whitepaper",
       "connection"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-cybersecurity-is-difficult",
@@ -1492,8 +1492,8 @@
     "candidateSourceIds": [
       "security"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-cybersecurity-is-difficult",
@@ -1503,8 +1503,8 @@
     "candidateSourceIds": [
       "security"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-cybersecurity-is-difficult",
@@ -1514,8 +1514,8 @@
     "candidateSourceIds": [
       "security"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-cybersecurity-is-difficult",
@@ -1525,8 +1525,8 @@
     "candidateSourceIds": [
       "security"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-cybersecurity-is-difficult",
@@ -1536,8 +1536,8 @@
     "candidateSourceIds": [
       "security"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-cybersecurity-is-difficult",
@@ -1547,8 +1547,8 @@
     "candidateSourceIds": [
       "security"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-cybersecurity-is-difficult",
@@ -1558,8 +1558,8 @@
     "candidateSourceIds": [
       "security"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-cybersecurity-is-difficult",
@@ -1569,8 +1569,8 @@
     "candidateSourceIds": [
       "security"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-cybersecurity-is-difficult",
@@ -1580,8 +1580,8 @@
     "candidateSourceIds": [
       "security"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "why-cybersecurity-is-difficult",
@@ -1591,8 +1591,8 @@
     "candidateSourceIds": [
       "security"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hospitality-travel-experience",
@@ -1602,8 +1602,8 @@
     "candidateSourceIds": [
       "travel"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hospitality-travel-experience",
@@ -1613,8 +1613,8 @@
     "candidateSourceIds": [
       "travel"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hospitality-travel-experience",
@@ -1624,8 +1624,8 @@
     "candidateSourceIds": [
       "travel"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hospitality-travel-experience",
@@ -1635,8 +1635,8 @@
     "candidateSourceIds": [
       "travel"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hospitality-travel-experience",
@@ -1646,8 +1646,8 @@
     "candidateSourceIds": [
       "travel"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hospitality-travel-experience",
@@ -1657,8 +1657,8 @@
     "candidateSourceIds": [
       "travel"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hospitality-travel-experience",
@@ -1668,8 +1668,8 @@
     "candidateSourceIds": [
       "travel"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hospitality-travel-experience",
@@ -1679,8 +1679,8 @@
     "candidateSourceIds": [
       "travel"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hospitality-travel-experience",
@@ -1690,8 +1690,8 @@
     "candidateSourceIds": [
       "travel"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hospitality-travel-experience",
@@ -1701,8 +1701,8 @@
     "candidateSourceIds": [
       "travel"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "cats-small-hiding-spaces",
@@ -1712,8 +1712,8 @@
     "candidateSourceIds": [
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "cats-small-hiding-spaces",
@@ -1723,8 +1723,8 @@
     "candidateSourceIds": [
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "cats-small-hiding-spaces",
@@ -1734,8 +1734,8 @@
     "candidateSourceIds": [
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "cats-small-hiding-spaces",
@@ -1745,8 +1745,8 @@
     "candidateSourceIds": [
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "cats-small-hiding-spaces",
@@ -1756,8 +1756,8 @@
     "candidateSourceIds": [
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "cats-small-hiding-spaces",
@@ -1767,8 +1767,8 @@
     "candidateSourceIds": [
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "cats-small-hiding-spaces",
@@ -1778,8 +1778,8 @@
     "candidateSourceIds": [
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "cats-small-hiding-spaces",
@@ -1789,8 +1789,8 @@
     "candidateSourceIds": [
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "cats-small-hiding-spaces",
@@ -1800,8 +1800,8 @@
     "candidateSourceIds": [
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "cats-small-hiding-spaces",
@@ -1811,8 +1811,8 @@
     "candidateSourceIds": [
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-after-account-closure",
@@ -1824,8 +1824,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-after-account-closure",
@@ -1837,8 +1837,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-after-account-closure",
@@ -1850,8 +1850,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-after-account-closure",
@@ -1863,8 +1863,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-after-account-closure",
@@ -1876,8 +1876,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-after-account-closure",
@@ -1889,8 +1889,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-after-account-closure",
@@ -1902,8 +1902,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-after-account-closure",
@@ -1915,8 +1915,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-after-account-closure",
@@ -1928,8 +1928,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "personal-data-after-account-closure",
@@ -1941,8 +1941,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-support-center-consultation",
@@ -1953,8 +1953,8 @@
       "support",
       "aichi"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-support-center-consultation",
@@ -1965,8 +1965,8 @@
       "support",
       "aichi"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-support-center-consultation",
@@ -1977,8 +1977,8 @@
       "support",
       "aichi"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-support-center-consultation",
@@ -1989,8 +1989,8 @@
       "support",
       "aichi"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-support-center-consultation",
@@ -2001,8 +2001,8 @@
       "support",
       "aichi"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-support-center-consultation",
@@ -2013,8 +2013,8 @@
       "support",
       "aichi"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-support-center-consultation",
@@ -2025,8 +2025,8 @@
       "support",
       "aichi"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-support-center-consultation",
@@ -2037,8 +2037,8 @@
       "support",
       "aichi"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-support-center-consultation",
@@ -2049,8 +2049,8 @@
       "support",
       "aichi"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "community-support-center-consultation",
@@ -2061,8 +2061,8 @@
       "support",
       "aichi"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "lost-property-return-in-japan",
@@ -2073,8 +2073,8 @@
       "lost",
       "lost-stats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "lost-property-return-in-japan",
@@ -2085,8 +2085,8 @@
       "lost",
       "lost-stats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "lost-property-return-in-japan",
@@ -2097,8 +2097,8 @@
       "lost",
       "lost-stats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "lost-property-return-in-japan",
@@ -2109,8 +2109,8 @@
       "lost",
       "lost-stats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "lost-property-return-in-japan",
@@ -2121,8 +2121,8 @@
       "lost",
       "lost-stats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "lost-property-return-in-japan",
@@ -2133,8 +2133,8 @@
       "lost",
       "lost-stats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "lost-property-return-in-japan",
@@ -2145,8 +2145,8 @@
       "lost",
       "lost-stats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "lost-property-return-in-japan",
@@ -2157,8 +2157,8 @@
       "lost",
       "lost-stats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "lost-property-return-in-japan",
@@ -2169,8 +2169,8 @@
       "lost",
       "lost-stats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "lost-property-return-in-japan",
@@ -2181,8 +2181,8 @@
       "lost",
       "lost-stats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "lost-property-return-in-japan",
@@ -2193,8 +2193,8 @@
       "lost",
       "lost-stats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-error-correction",
@@ -2204,8 +2204,8 @@
     "candidateSourceIds": [
       "qr-primary"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-error-correction",
@@ -2215,8 +2215,8 @@
     "candidateSourceIds": [
       "qr-primary"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-error-correction",
@@ -2226,8 +2226,8 @@
     "candidateSourceIds": [
       "qr-primary"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-error-correction",
@@ -2237,8 +2237,8 @@
     "candidateSourceIds": [
       "qr-primary"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-error-correction",
@@ -2248,8 +2248,8 @@
     "candidateSourceIds": [
       "qr-primary"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-error-correction",
@@ -2259,8 +2259,8 @@
     "candidateSourceIds": [
       "qr-primary"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-error-correction",
@@ -2270,8 +2270,8 @@
     "candidateSourceIds": [
       "qr-primary"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-error-correction",
@@ -2281,8 +2281,8 @@
     "candidateSourceIds": [
       "qr-primary"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-error-correction",
@@ -2292,8 +2292,8 @@
     "candidateSourceIds": [
       "qr-primary"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-error-correction",
@@ -2303,8 +2303,8 @@
     "candidateSourceIds": [
       "qr-primary"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "identity-document-images",
@@ -2316,8 +2316,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "identity-document-images",
@@ -2329,8 +2329,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "identity-document-images",
@@ -2342,8 +2342,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "identity-document-images",
@@ -2355,8 +2355,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "identity-document-images",
@@ -2368,8 +2368,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "identity-document-images",
@@ -2381,8 +2381,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "identity-document-images",
@@ -2394,8 +2394,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "identity-document-images",
@@ -2407,8 +2407,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "identity-document-images",
@@ -2420,8 +2420,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "identity-document-images",
@@ -2433,8 +2433,8 @@
       "retention-law",
       "ppc-general"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-lost-in-crowds",
@@ -2444,8 +2444,8 @@
     "candidateSourceIds": [
       "child-vision"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-lost-in-crowds",
@@ -2455,8 +2455,8 @@
     "candidateSourceIds": [
       "child-vision"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-lost-in-crowds",
@@ -2466,8 +2466,8 @@
     "candidateSourceIds": [
       "child-vision"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-lost-in-crowds",
@@ -2477,8 +2477,8 @@
     "candidateSourceIds": [
       "child-vision"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-lost-in-crowds",
@@ -2488,8 +2488,8 @@
     "candidateSourceIds": [
       "child-vision"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-lost-in-crowds",
@@ -2499,8 +2499,8 @@
     "candidateSourceIds": [
       "child-vision"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-lost-in-crowds",
@@ -2510,8 +2510,8 @@
     "candidateSourceIds": [
       "child-vision"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-lost-in-crowds",
@@ -2521,8 +2521,8 @@
     "candidateSourceIds": [
       "child-vision"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-lost-in-crowds",
@@ -2532,8 +2532,8 @@
     "candidateSourceIds": [
       "child-vision"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "children-lost-in-crowds",
@@ -2543,8 +2543,8 @@
     "candidateSourceIds": [
       "child-vision"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "emergency-family-contact-away",
@@ -2555,8 +2555,8 @@
       "emergency",
       "emergency-card"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "emergency-family-contact-away",
@@ -2567,8 +2567,8 @@
       "emergency",
       "emergency-card"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "emergency-family-contact-away",
@@ -2579,8 +2579,8 @@
       "emergency",
       "emergency-card"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "emergency-family-contact-away",
@@ -2591,8 +2591,8 @@
       "emergency",
       "emergency-card"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "emergency-family-contact-away",
@@ -2603,8 +2603,8 @@
       "emergency",
       "emergency-card"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "emergency-family-contact-away",
@@ -2615,8 +2615,8 @@
       "emergency",
       "emergency-card"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "emergency-family-contact-away",
@@ -2627,8 +2627,8 @@
       "emergency",
       "emergency-card"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "emergency-family-contact-away",
@@ -2639,8 +2639,8 @@
       "emergency",
       "emergency-card"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "emergency-family-contact-away",
@@ -2651,8 +2651,8 @@
       "emergency",
       "emergency-card"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "emergency-family-contact-away",
@@ -2663,8 +2663,8 @@
       "emergency",
       "emergency-card"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "emergency-family-contact-away",
@@ -2675,8 +2675,8 @@
       "emergency",
       "emergency-card"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dogs-recognize-their-name",
@@ -2686,8 +2686,8 @@
     "candidateSourceIds": [
       "dog-name"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dogs-recognize-their-name",
@@ -2697,8 +2697,8 @@
     "candidateSourceIds": [
       "dog-name"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dogs-recognize-their-name",
@@ -2708,8 +2708,8 @@
     "candidateSourceIds": [
       "dog-name"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dogs-recognize-their-name",
@@ -2719,8 +2719,8 @@
     "candidateSourceIds": [
       "dog-name"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dogs-recognize-their-name",
@@ -2730,8 +2730,8 @@
     "candidateSourceIds": [
       "dog-name"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dogs-recognize-their-name",
@@ -2741,8 +2741,8 @@
     "candidateSourceIds": [
       "dog-name"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dogs-recognize-their-name",
@@ -2752,8 +2752,8 @@
     "candidateSourceIds": [
       "dog-name"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dogs-recognize-their-name",
@@ -2763,8 +2763,8 @@
     "candidateSourceIds": [
       "dog-name"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dogs-recognize-their-name",
@@ -2774,8 +2774,8 @@
     "candidateSourceIds": [
       "dog-name"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "dogs-recognize-their-name",
@@ -2785,8 +2785,8 @@
     "candidateSourceIds": [
       "dog-name"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "age-friendly-community",
@@ -2797,8 +2797,8 @@
       "age-city",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "age-friendly-community",
@@ -2809,8 +2809,8 @@
       "age-city",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "age-friendly-community",
@@ -2821,8 +2821,8 @@
       "age-city",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "age-friendly-community",
@@ -2833,8 +2833,8 @@
       "age-city",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "age-friendly-community",
@@ -2845,8 +2845,8 @@
       "age-city",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "age-friendly-community",
@@ -2857,8 +2857,8 @@
       "age-city",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "age-friendly-community",
@@ -2869,8 +2869,8 @@
       "age-city",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "age-friendly-community",
@@ -2881,8 +2881,8 @@
       "age-city",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "age-friendly-community",
@@ -2893,8 +2893,8 @@
       "age-city",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "age-friendly-community",
@@ -2905,8 +2905,8 @@
       "age-city",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "smart-tags-location-mechanism",
@@ -2914,10 +2914,11 @@
     "text": "鍵につけた小さなタグが、離れた場所で見つかったと表示される。タグから自分のスマートフォンまで、電波が直接届いているのでしょうか。実は「スマートタグ」と呼ばれる物でも、場所を知る方法は一種類ではありません。",
     "classification": "考察・例示・実用上の助言（事実との混在を再確認）",
     "candidateSourceIds": [
-      "tag"
+      "tag",
+      "gps"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "smart-tags-location-mechanism",
@@ -2925,10 +2926,11 @@
     "text": "近距離の無線を使うタグの中には、近くを通った対応端末に存在を検出してもらい、その端末の場所を手掛かりに、所有者へ情報を届ける方式があります。",
     "classification": "検証可能な説明・主張候補",
     "candidateSourceIds": [
-      "tag"
+      "tag",
+      "gps"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "smart-tags-location-mechanism",
@@ -2936,10 +2938,11 @@
     "text": "IETFの技術草案「Finding Tracking Tags」も、周辺の端末が見つけたタグと場所を報告し、所有者が確認するネットワークを説明しています。これは方式を理解する資料であり、現在は期限切れの草案です。全ての製品が同じ仕様に従うという意味ではありません。",
     "classification": "検証可能な説明・主張候補",
     "candidateSourceIds": [
-      "tag"
+      "tag",
+      "gps"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "smart-tags-location-mechanism",
@@ -2947,10 +2950,11 @@
     "text": "このような方式では、タグが遠方の持ち主へ直接長距離通信をする必要はありません。近くの端末と、その先のネットワークが、別々の役割を担っています。",
     "classification": "検証可能な説明・主張候補",
     "candidateSourceIds": [
-      "tag"
+      "tag",
+      "gps"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "smart-tags-location-mechanism",
@@ -2958,10 +2962,11 @@
     "text": "GPSなどの衛星測位は、受信した信号を使って位置を求める技術です。一方、その位置を離れた人へ届けるには、別に通信の経路が必要になります。",
     "classification": "検証可能な説明・主張候補",
     "candidateSourceIds": [
-      "tag"
+      "tag",
+      "gps"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "smart-tags-location-mechanism",
@@ -2969,10 +2974,11 @@
     "text": "タグ自体が測位し、携帯電話の回線などで知らせる機器もあれば、近距離無線で近くを探すことを中心とする物もあります。「スマートタグだからGPSが入っている」「どこでも遠隔で分かる」とは言えません。",
     "classification": "検証可能な説明・主張候補",
     "candidateSourceIds": [
-      "tag"
+      "tag",
+      "gps"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "smart-tags-location-mechanism",
@@ -2980,10 +2986,11 @@
     "text": "購入や利用を考えるときは、何で位置を求め、何を介して知らせるのかを分けて確認すると、説明を読みやすくなります。",
     "classification": "考察・例示・実用上の助言（事実との混在を再確認）",
     "candidateSourceIds": [
-      "tag"
+      "tag",
+      "gps"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "smart-tags-location-mechanism",
@@ -2991,10 +2998,11 @@
     "text": "周辺端末が検出した情報なら、表示は検出時点の手掛かりです。その後に物が移動した場合や、近くに対応端末がない場合には、新しい情報が届かないことがあります。",
     "classification": "検証可能な説明・主張候補",
     "candidateSourceIds": [
-      "tag"
+      "tag",
+      "gps"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "smart-tags-location-mechanism",
@@ -3002,10 +3010,11 @@
     "text": "したがって、地図に点が出たことだけで、今もその場所にあると保証されるわけではありません。更新時刻や利用条件まで見ることが大切です。精度や使える環境も方式によって異なります。",
     "classification": "考察・例示・実用上の助言（事実との混在を再確認）",
     "candidateSourceIds": [
-      "tag"
+      "tag",
+      "gps"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "smart-tags-location-mechanism",
@@ -3013,10 +3022,11 @@
     "text": "物の位置を探す機能と、見つけた人から連絡を受ける方法も、役割が異なります。何に備えたいかを先に考えると、必要な仕組みを選びやすくなります。",
     "classification": "考察・例示・実用上の助言（事実との混在を再確認）",
     "candidateSourceIds": [
-      "tag"
+      "tag",
+      "gps"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "smart-tags-location-mechanism",
@@ -3024,10 +3034,11 @@
     "text": "小さなタグの便利さは、それだけで完結しているとは限りません。周りの端末や通信網まで含めて見ると、遠くの物が見つかる理由と、分からない場面の両方が見えてきます。",
     "classification": "検証可能な説明・主張候補",
     "candidateSourceIds": [
-      "tag"
+      "tag",
+      "gps"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "ai-personal-information-handling",
@@ -3038,8 +3049,8 @@
       "ai",
       "retention-law"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "ai-personal-information-handling",
@@ -3050,8 +3061,8 @@
       "ai",
       "retention-law"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "ai-personal-information-handling",
@@ -3062,8 +3073,8 @@
       "ai",
       "retention-law"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "ai-personal-information-handling",
@@ -3074,8 +3085,8 @@
       "ai",
       "retention-law"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "ai-personal-information-handling",
@@ -3086,8 +3097,8 @@
       "ai",
       "retention-law"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "ai-personal-information-handling",
@@ -3098,8 +3109,8 @@
       "ai",
       "retention-law"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "ai-personal-information-handling",
@@ -3110,8 +3121,8 @@
       "ai",
       "retention-law"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "ai-personal-information-handling",
@@ -3122,8 +3133,8 @@
       "ai",
       "retention-law"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "ai-personal-information-handling",
@@ -3134,8 +3145,8 @@
       "ai",
       "retention-law"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "ai-personal-information-handling",
@@ -3146,8 +3157,8 @@
       "ai",
       "retention-law"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "aging-and-social-relationships",
@@ -3158,8 +3169,8 @@
       "ties",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "aging-and-social-relationships",
@@ -3170,8 +3181,8 @@
       "ties",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "aging-and-social-relationships",
@@ -3182,8 +3193,8 @@
       "ties",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "aging-and-social-relationships",
@@ -3194,8 +3205,8 @@
       "ties",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "aging-and-social-relationships",
@@ -3206,8 +3217,8 @@
       "ties",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "aging-and-social-relationships",
@@ -3218,8 +3229,8 @@
       "ties",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "aging-and-social-relationships",
@@ -3230,8 +3241,8 @@
       "ties",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "aging-and-social-relationships",
@@ -3242,8 +3253,8 @@
       "ties",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "aging-and-social-relationships",
@@ -3254,8 +3265,8 @@
       "ties",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "aging-and-social-relationships",
@@ -3266,8 +3277,8 @@
       "ties",
       "participation"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "pets-fear-loud-noises",
@@ -3278,8 +3289,8 @@
       "noise",
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "pets-fear-loud-noises",
@@ -3290,8 +3301,8 @@
       "noise",
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "pets-fear-loud-noises",
@@ -3302,8 +3313,8 @@
       "noise",
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "pets-fear-loud-noises",
@@ -3314,8 +3325,8 @@
       "noise",
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "pets-fear-loud-noises",
@@ -3326,8 +3337,8 @@
       "noise",
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "pets-fear-loud-noises",
@@ -3338,8 +3349,8 @@
       "noise",
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "pets-fear-loud-noises",
@@ -3350,8 +3361,8 @@
       "noise",
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "pets-fear-loud-noises",
@@ -3362,8 +3373,8 @@
       "noise",
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "pets-fear-loud-noises",
@@ -3374,8 +3385,8 @@
       "noise",
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "pets-fear-loud-noises",
@@ -3386,8 +3397,8 @@
       "noise",
       "cats"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-guest-safety",
@@ -3398,8 +3409,8 @@
       "hotel-jp",
       "hotel-us"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-guest-safety",
@@ -3410,8 +3421,8 @@
       "hotel-jp",
       "hotel-us"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-guest-safety",
@@ -3422,8 +3433,8 @@
       "hotel-jp",
       "hotel-us"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-guest-safety",
@@ -3434,8 +3445,8 @@
       "hotel-jp",
       "hotel-us"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-guest-safety",
@@ -3446,8 +3457,8 @@
       "hotel-jp",
       "hotel-us"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-guest-safety",
@@ -3458,8 +3469,8 @@
       "hotel-jp",
       "hotel-us"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-guest-safety",
@@ -3470,8 +3481,8 @@
       "hotel-jp",
       "hotel-us"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-guest-safety",
@@ -3482,8 +3493,8 @@
       "hotel-jp",
       "hotel-us"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-guest-safety",
@@ -3494,8 +3505,8 @@
       "hotel-jp",
       "hotel-us"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-guest-safety",
@@ -3506,8 +3517,8 @@
       "hotel-jp",
       "hotel-us"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "hotel-guest-safety",
@@ -3518,8 +3529,8 @@
       "hotel-jp",
       "hotel-us"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-scanning-personal-information",
@@ -3528,10 +3539,12 @@
     "classification": "考察・例示・実用上の助言（事実との混在を再確認）",
     "candidateSourceIds": [
       "cookie",
-      "qr-link"
+      "qr-link",
+      "http",
+      "http-cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-scanning-personal-information",
@@ -3540,10 +3553,12 @@
     "classification": "検証可能な説明・主張候補",
     "candidateSourceIds": [
       "cookie",
-      "qr-link"
+      "qr-link",
+      "http",
+      "http-cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-scanning-personal-information",
@@ -3552,10 +3567,12 @@
     "classification": "検証可能な説明・主張候補",
     "candidateSourceIds": [
       "cookie",
-      "qr-link"
+      "qr-link",
+      "http",
+      "http-cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-scanning-personal-information",
@@ -3564,10 +3581,12 @@
     "classification": "検証可能な説明・主張候補",
     "candidateSourceIds": [
       "cookie",
-      "qr-link"
+      "qr-link",
+      "http",
+      "http-cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-scanning-personal-information",
@@ -3576,10 +3595,12 @@
     "classification": "検証可能な説明・主張候補",
     "candidateSourceIds": [
       "cookie",
-      "qr-link"
+      "qr-link",
+      "http",
+      "http-cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-scanning-personal-information",
@@ -3588,10 +3609,12 @@
     "classification": "検証可能な説明・主張候補",
     "candidateSourceIds": [
       "cookie",
-      "qr-link"
+      "qr-link",
+      "http",
+      "http-cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-scanning-personal-information",
@@ -3600,10 +3623,12 @@
     "classification": "考察・例示・実用上の助言（事実との混在を再確認）",
     "candidateSourceIds": [
       "cookie",
-      "qr-link"
+      "qr-link",
+      "http",
+      "http-cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-scanning-personal-information",
@@ -3612,10 +3637,12 @@
     "classification": "考察・例示・実用上の助言（事実との混在を再確認）",
     "candidateSourceIds": [
       "cookie",
-      "qr-link"
+      "qr-link",
+      "http",
+      "http-cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "qr-scanning-personal-information",
@@ -3624,10 +3651,12 @@
     "classification": "検証可能な説明・主張候補",
     "candidateSourceIds": [
       "cookie",
-      "qr-link"
+      "qr-link",
+      "http",
+      "http-cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "loneliness-and-social-isolation",
@@ -3638,8 +3667,8 @@
       "connection",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "loneliness-and-social-isolation",
@@ -3650,8 +3679,8 @@
       "connection",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "loneliness-and-social-isolation",
@@ -3662,8 +3691,8 @@
       "connection",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "loneliness-and-social-isolation",
@@ -3674,8 +3703,8 @@
       "connection",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "loneliness-and-social-isolation",
@@ -3686,8 +3715,8 @@
       "connection",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "loneliness-and-social-isolation",
@@ -3698,8 +3727,8 @@
       "connection",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "loneliness-and-social-isolation",
@@ -3710,8 +3739,8 @@
       "connection",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "loneliness-and-social-isolation",
@@ -3722,8 +3751,8 @@
       "connection",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "loneliness-and-social-isolation",
@@ -3734,8 +3763,8 @@
       "connection",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "loneliness-and-social-isolation",
@@ -3746,8 +3775,8 @@
       "connection",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "loneliness-and-social-isolation",
@@ -3758,8 +3787,8 @@
       "connection",
       "ties-method"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "winter-accidents-older-adults",
@@ -3771,8 +3800,8 @@
       "heater",
       "emergency"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "winter-accidents-older-adults",
@@ -3784,8 +3813,8 @@
       "heater",
       "emergency"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "winter-accidents-older-adults",
@@ -3797,8 +3826,8 @@
       "heater",
       "emergency"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "winter-accidents-older-adults",
@@ -3810,8 +3839,8 @@
       "heater",
       "emergency"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "winter-accidents-older-adults",
@@ -3823,8 +3852,8 @@
       "heater",
       "emergency"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "winter-accidents-older-adults",
@@ -3836,8 +3865,8 @@
       "heater",
       "emergency"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "winter-accidents-older-adults",
@@ -3849,8 +3878,8 @@
       "heater",
       "emergency"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "winter-accidents-older-adults",
@@ -3862,8 +3891,8 @@
       "heater",
       "emergency"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "winter-accidents-older-adults",
@@ -3875,8 +3904,8 @@
       "heater",
       "emergency"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "winter-accidents-older-adults",
@@ -3888,8 +3917,8 @@
       "heater",
       "emergency"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "phone-number-authentication-risks",
@@ -3899,8 +3928,8 @@
     "candidateSourceIds": [
       "phone-auth"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "phone-number-authentication-risks",
@@ -3910,8 +3939,8 @@
     "candidateSourceIds": [
       "phone-auth"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "phone-number-authentication-risks",
@@ -3921,8 +3950,8 @@
     "candidateSourceIds": [
       "phone-auth"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "phone-number-authentication-risks",
@@ -3932,8 +3961,8 @@
     "candidateSourceIds": [
       "phone-auth"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "phone-number-authentication-risks",
@@ -3943,8 +3972,8 @@
     "candidateSourceIds": [
       "phone-auth"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "phone-number-authentication-risks",
@@ -3954,8 +3983,8 @@
     "candidateSourceIds": [
       "phone-auth"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "phone-number-authentication-risks",
@@ -3965,8 +3994,8 @@
     "candidateSourceIds": [
       "phone-auth"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "phone-number-authentication-risks",
@@ -3976,8 +4005,8 @@
     "candidateSourceIds": [
       "phone-auth"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "phone-number-authentication-risks",
@@ -3987,8 +4016,8 @@
     "candidateSourceIds": [
       "phone-auth"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "phone-number-authentication-risks",
@@ -3998,8 +4027,8 @@
     "candidateSourceIds": [
       "phone-auth"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "一般的な技術説明・助言の全命題単位の追加一次資料照合は未完了"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "losing-sight-in-crowds",
@@ -4009,8 +4038,8 @@
     "candidateSourceIds": [
       "attention"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "losing-sight-in-crowds",
@@ -4020,8 +4049,8 @@
     "candidateSourceIds": [
       "attention"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "losing-sight-in-crowds",
@@ -4031,8 +4060,8 @@
     "candidateSourceIds": [
       "attention"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "losing-sight-in-crowds",
@@ -4042,8 +4071,8 @@
     "candidateSourceIds": [
       "attention"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "losing-sight-in-crowds",
@@ -4053,8 +4082,8 @@
     "candidateSourceIds": [
       "attention"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "losing-sight-in-crowds",
@@ -4064,8 +4093,8 @@
     "candidateSourceIds": [
       "attention"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "losing-sight-in-crowds",
@@ -4075,8 +4104,8 @@
     "candidateSourceIds": [
       "attention"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "losing-sight-in-crowds",
@@ -4086,8 +4115,8 @@
     "candidateSourceIds": [
       "attention"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "losing-sight-in-crowds",
@@ -4097,8 +4126,8 @@
     "candidateSourceIds": [
       "attention"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "losing-sight-in-crowds",
@@ -4108,8 +4137,8 @@
     "candidateSourceIds": [
       "attention"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "losing-sight-in-crowds",
@@ -4119,8 +4148,8 @@
     "candidateSourceIds": [
       "attention"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "convenience-and-privacy-choices",
@@ -4132,8 +4161,8 @@
       "ai",
       "cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "convenience-and-privacy-choices",
@@ -4145,8 +4174,8 @@
       "ai",
       "cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "convenience-and-privacy-choices",
@@ -4158,8 +4187,8 @@
       "ai",
       "cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "convenience-and-privacy-choices",
@@ -4171,8 +4200,8 @@
       "ai",
       "cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "convenience-and-privacy-choices",
@@ -4184,8 +4213,8 @@
       "ai",
       "cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "convenience-and-privacy-choices",
@@ -4197,8 +4226,8 @@
       "ai",
       "cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "convenience-and-privacy-choices",
@@ -4210,8 +4239,8 @@
       "ai",
       "cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "convenience-and-privacy-choices",
@@ -4223,8 +4252,8 @@
       "ai",
       "cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "convenience-and-privacy-choices",
@@ -4236,8 +4265,8 @@
       "ai",
       "cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "convenience-and-privacy-choices",
@@ -4249,8 +4278,8 @@
       "ai",
       "cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "convenience-and-privacy-choices",
@@ -4262,8 +4291,8 @@
       "ai",
       "cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   },
   {
     "articleId": "convenience-and-privacy-choices",
@@ -4275,7 +4304,7 @@
       "ai",
       "cookie"
     ],
-    "verification": "段落再読済み。個別主張の根拠はclaims-ledger参照。候補資料との対応だけで原文照合済みにしない",
-    "openQuestion": "公開前更新・実画像・最終承認"
+    "verification": "全稿再読・記事単位で一次資料の範囲と照合。主張別の箇所と条件はclaims-ledger/source-catalog参照。自動抽出自体は真偽判定ではない。",
+    "openQuestion": "公開直前の時事続報と代表者の最終承認。原著全文未取得の2資料は確認できた抄録の範囲へ限定。"
   }
 ]

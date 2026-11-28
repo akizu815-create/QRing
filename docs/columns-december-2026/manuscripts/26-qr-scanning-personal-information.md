@@ -1,6 +1,6 @@
 # QRコードを読み取るだけで個人情報が知られることはある？
 
-> レビュー用校閲稿／最終承認前／画像未提供。予定日時：2026-12-26T08:00:00+09:00（予約未確定）
+> レビュー用校閲稿／最終承認前／実画像受領・最終承認待ち。予定日時：2026-12-26T08:00:00+09:00（予約未確定）
 
 お店の案内や施設の受付で、QRコードを読み取る機会が増えました。その瞬間に名前や電話番号まで相手へ伝わるのでしょうか。考える際は、「画像を読み取る」「Webサイトを開く」「情報を入力する」を分けると、仕組みを整理できます。
 
@@ -32,7 +32,11 @@ Webへのアクセスでは、通信のためのIPアドレスや、ブラウザ
 
 - [個人情報保護委員会：Cookie等の端末識別子 Q8-1](https://www.ppc.go.jp/all_faq_index/faq1-q8-1/)
 - [米国連邦取引委員会：QRコードに隠されたリンクへの注意](https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information)
+- [IETF RFC 9110：HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110.html)
+- [IETF RFC 6265：HTTP State Management Mechanism](https://www.rfc-editor.org/rfc/rfc6265.html)
 
 ## 関連して読む
 
-- [QRコードをスキャンすると、何が起きているの？仕組みをやさしく解説](https://www.qring.jp/column/qr-code-scan-mechanism/)
+- [子どもの持ち物に名前を書くのは危険？見つけやすさと見せ方を考える](https://www.qring.jp/column/children-belongings-name-privacy/)
+- [QRコードは、なぜ一部が欠けても読み取れるの？誤り訂正の仕組み](https://www.qring.jp/column/qr-error-correction/)
+- [スマートタグはなぜ遠くにある物の場所が分かるの？通信の仕組みを整理](https://www.qring.jp/column/smart-tags-location-mechanism/)

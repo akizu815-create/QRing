@@ -1,6 +1,6 @@
 # スマートタグはなぜ遠くにある物の場所が分かるの？通信の仕組みを整理
 
-> レビュー用校閲稿／最終承認前／画像未提供。予定日時：2026-12-21T08:00:00+09:00（予約未確定）
+> レビュー用校閲稿／最終承認前／実画像受領・最終承認待ち。予定日時：2026-12-21T08:00:00+09:00（予約未確定）
 
 鍵につけた小さなタグが、離れた場所で見つかったと表示される。タグから自分のスマートフォンまで、電波が直接届いているのでしょうか。実は「スマートタグ」と呼ばれる物でも、場所を知る方法は一種類ではありません。
 
@@ -35,7 +35,9 @@ GPSなどの衛星測位は、受信した信号を使って位置を求める�
 ## 参考資料
 
 - [IETF：Finding Tracking Tags（技術草案01）](https://datatracker.ietf.org/doc/html/draft-ietf-dult-finding-01)
+- [GPS.gov：GPSの構成と受信機](https://www.gps.gov/gps)
 
 ## 関連して読む
 
-- [鍵や財布をなくさないために。今日からできる紛失対策](https://www.qring.jp/column/lost-item-preparation/)
+- [QRコードは、なぜ一部が欠けても読み取れるの？誤り訂正の仕組み](https://www.qring.jp/column/qr-error-correction/)
+- [QRコードを読み取るだけで個人情報が知られることはある？](https://www.qring.jp/column/qr-scanning-personal-information/)
