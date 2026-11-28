@@ -2483,18 +2483,23 @@
     "reviewedAt": "2026-11-28",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 2,
-    "approvalRevision": 2,
+    "contentRevision": 3,
+    "approvalRevision": 3,
     "contentFormat": "approved-manuscript",
     "approvalRecord": {
-      "sourceFile": "src/content/columns/approved/photo-location-privacy-reviewed.md",
-      "sha256": "2eb2387aafd3c3e224e8d554388f4cf46c3e207b9c7059bee5c4cc2ef1c4f934",
+      "sourceFile": "src/content/columns/approved/photo-location-privacy-policy-reviewed.md",
+      "sha256": "480e9bb110fc0478fe68d8c116016b48b742a642069ca71fdd214865b156bc34",
       "receivedOn": "2026-11-07",
       "revisionHistory": [
         {
           "revision": 2,
           "change": "将来の記録停止と既存写真の削除を分離。OS・アプリ差、Google フォトのカメラ記録情報の制約を具体化。",
           "approvalEvidence": "ユーザー提供「2026年11月公式コラム 全記事品質改善・SEO／AEO最適化指示書」による改訂作業の承認。Draft PRでの確認まで。本番公開・マージの承認を含まない。"
+        },
+        {
+          "revision": 3,
+          "change": "端末別・企業別の操作一覧を、撮影時の記録／既存写真／共有時の確認に置換。Exifを説明し、共通手順を作らず機種・OS・アプリ差を明記。",
+          "approvalEvidence": "代表者の2026年11月28日「PR #187監査結果の確定判断」による必要最小限の改訂・別Draft PR作成の指示。mainへのマージ・本番公開・画像や予約変更の承認は含まない。"
         }
       ]
     },
@@ -2520,18 +2525,6 @@
         "id": "source-1",
         "label": "IPA｜情報セキュリティ10大脅威 用語と仕組み（写真の位置情報）",
         "href": "https://www.ipa.go.jp/security/10threats/ps6vr7000000auzz-att/yougoyashikumi_2022.pdf",
-        "checkedAt": "2026-11-07"
-      },
-      {
-        "id": "review-3",
-        "label": "Google フォト ヘルプ｜写真の撮影場所の情報を確認、編集する",
-        "href": "https://support.google.com/photos/answer/6153599?hl=ja",
-        "checkedAt": "2026-11-28"
-      },
-      {
-        "id": "review-4",
-        "label": "Apple｜写真とプライバシー（位置情報の削除・共有）",
-        "href": "https://www.apple.com/jp/legal/privacy/data/ja/photos/",
         "checkedAt": "2026-11-28"
       }
     ],
@@ -2542,7 +2535,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "スマートフォンで撮影した写真には、撮影日時やカメラの情報に加え、GPSによる撮影場所が記録される場合があります。こうした情報は、写真のメタデータと呼ばれます。旅行写真の整理には便利ですが、写真を共有する際には注意が必要です。位置情報を削除せずに写真ファイルを送ると、受け取った人が撮影場所を確認できる場合があります。"
+            "text": "スマートフォンで撮影した写真には、撮影日時やカメラの情報に加え、GPSによる撮影場所が記録される場合があります。撮影日時や場所などを付け加える仕組みの一つがExif（イグジフ）で、こうした付加情報はメタデータと呼ばれます。旅行写真の整理には便利ですが、写真を共有する際には注意が必要です。位置情報を削除せずに写真ファイルを送ると、受け取った人が撮影場所を確認できる場合があります。"
           }
         ]
       },
@@ -2571,9 +2564,9 @@
           {
             "type": "list",
             "items": [
-              "iPhone：カメラの位置情報へのアクセス設定を確認します。既存の写真は「写真」アプリで情報を開き、位置情報の調整・削除や共有時の位置情報の設定を確認します。表示名はOSにより異なります。",
-              "Android：カメラアプリの位置情報・撮影場所の記録設定を確認します。メーカーごとに場所や名称が異なるため、端末の公式案内を参照してください。",
-              "Google フォト：推定された撮影場所の編集と、カメラが記録した位置情報の削除は同じではありません。Google フォトではカメラが自動追加した撮影場所を編集・削除できない場合があります。共有先での表示も確認します。"
+              "これから撮影する写真：カメラが位置情報を記録するかを確認します。設定画面や名称は機種・OS・カメラアプリによって異なります。",
+              "すでにある写真：位置情報が含まれているか、取り除く方法があるかを端末の案内で確認します。撮影設定の変更だけで過去の情報が消えるとは考えないようにします。",
+              "写真の共有：共有先や送信方法によってExifの扱いは異なります。機能の有無や操作は利用環境の案内で確認し、共通の操作手順があると決めつけないようにします。"
             ]
           }
         ]
@@ -2613,14 +2606,26 @@
     "searchIntent": "SNSに投稿した何気ない写真から、自宅や撮影場所が推測されることがあります。位置情報を公開していなくても、電柱や道路標識、マンホール、建物の形などが手がかりになる場合があるのです。写真に潜む位置情報のリスクと、投稿前に確認したいことを紹介します。",
     "primaryKeyword": "写真の位置情報、大丈夫？",
     "topicClusterId": "privacy-life",
-    "claims": [],
+    "claims": [
+      {
+        "text": "写真にはExif等のメタデータとして撮影日時・機器・設定・位置情報が付く場合がある。共有時の扱いはサービス側の仕組みで異なる。",
+        "sourceIds": [
+          "source-1"
+        ],
+        "verified": true
+      }
+    ],
     "validationResults": [
       {
-        "check": "supplied-pr130-manuscript-exact-text",
+        "check": "source-review-complete",
         "passed": true
       },
       {
-        "check": "source-review-complete",
+        "check": "image-preserved-no-edit",
+        "passed": true
+      },
+      {
+        "check": "naming-revision-instruction-recorded-merge-approval-still-required",
         "passed": true
       }
     ],
@@ -4681,13 +4686,13 @@
     "introduction": [
       "事故や急病のときに使う機能だからこそ、普段のうちに知っておきたいもの。ただし、確認のために実際の緊急通報を発信することは避けてください。"
     ],
-    "seoTitle": "スマホの緊急SOS機能とは？iPhone・Androidの設定と注意点",
-    "metaDescription": "スマートフォンの緊急SOS機能をご存じですか？iPhone・Androidでの基本的な仕組みや事前設定、緊急連絡先の登録、誤操作への注意点を解説します。",
+    "seoTitle": "スマホの緊急SOS機能とは？緊急連絡の基本と事前に確認したいこと",
+    "metaDescription": "スマートフォンの緊急SOS機能の基本と事前準備を解説。機種やOSで異なる操作・通知条件の確認、110・119への緊急通報、誤発信時の対応を紹介します。",
     "category": "privacy-life",
     "primaryAudience": "personal",
     "tags": [
-      "iPhone 緊急SOS",
-      "Android 緊急情報"
+      "スマホ 緊急SOS",
+      "緊急通報 事前準備"
     ],
     "status": "published",
     "publicationOrigin": "editorial",
@@ -4699,12 +4704,12 @@
     "reviewedAt": "2026-11-28",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 2,
-    "approvalRevision": 2,
+    "contentRevision": 3,
+    "approvalRevision": 3,
     "contentFormat": "approved-manuscript",
     "approvalRecord": {
-      "sourceFile": "src/content/columns/approved/smartphone-emergency-sos-reviewed.md",
-      "sha256": "d2b58e0a7700f93853d819da6e483e1270d3f260c940414f471ad9e53128216b",
+      "sourceFile": "src/content/columns/approved/smartphone-emergency-sos-policy-reviewed.md",
+      "sha256": "3db7f87ada5644b0ae130985b759b64c7666e2cc97e9fd054a60ff614035ff0d",
       "receivedOn": "2026-11-16",
       "approvedOn": "2026-11-23",
       "revisionHistory": [
@@ -4712,6 +4717,11 @@
           "revision": 2,
           "change": "Apple/Googleの設定と機種差、家族通知と公的通報の違いを具体化。試験通報禁止と衛星機能の条件を明確化。",
           "approvalEvidence": "ユーザー提供「2026年11月公式コラム 全記事品質改善・SEO／AEO最適化指示書」による改訂作業の承認。Draft PRでの確認まで。本番公開・マージの承認を含まない。"
+        },
+        {
+          "revision": 3,
+          "change": "端末固有の見出し・操作手順を、発信条件と公的通報／家族通知の違いに置換。機種差・練習通報禁止を維持し、誤発信時の公的案内を補足。SEO・タグも整合。",
+          "approvalEvidence": "代表者の2026年11月28日「PR #187監査結果の確定判断」による必要最小限の改訂・別Draft PR作成の指示。mainへのマージ・本番公開・画像や予約変更の承認は含まない。"
         }
       ]
     },
@@ -4723,27 +4733,15 @@
     "manuscriptReferences": true,
     "sources": [
       {
-        "id": "android",
-        "label": "Google｜Androidスマートフォンを使用して緊急時に助けを求める",
-        "href": "https://support.google.com/android/answer/9319337?hl=ja",
-        "checkedAt": "2026-11-23"
+        "id": "fdma",
+        "label": "消防庁｜スマートフォンから自動で発信する機能について",
+        "href": "https://www.fdma.go.jp/mission/enrichment/kyukyumusen_kinkyutuhou/post1.html",
+        "checkedAt": "2026-11-28"
       },
       {
-        "id": "sos-news",
-        "label": "Apple｜日本での衛星経由の緊急SOS提供開始と緊急通報の基本操作",
-        "href": "https://www.apple.com/jp/newsroom/2024/07/emergency-sos-via-satellite-available-today/",
-        "checkedAt": "2026-11-23"
-      },
-      {
-        "id": "apple-safety",
-        "label": "Apple｜Apple デバイスの安心機能",
-        "href": "https://support.apple.com/ja-jp/safety-features",
-        "checkedAt": "2026-11-23"
-      },
-      {
-        "id": "review-4",
-        "label": "Apple｜SOSを使ってiPhoneで緊急通報サービスに連絡する（機種・OSを確認）",
-        "href": "https://support.apple.com/ja-jp/guide/iphone/iph3c99374c/27/ios/27",
+        "id": "police",
+        "label": "長野県警察｜110番通報への誤発信と機種ごとの確認",
+        "href": "https://www.pref.nagano.lg.jp/police/oshirase/oshirase/sireika-gohassin.html",
         "checkedAt": "2026-11-28"
       }
     ],
@@ -4771,40 +4769,29 @@
       },
       {
         "id": "section-2",
-        "title": "iPhoneではどう使う？",
+        "title": "自分の端末で、発信の条件を確認する",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "iPhoneには、緊急SOSの設定があります。対応機種では、サイドボタンと音量ボタンの長押しなどによって、緊急通報の操作を行えます。具体的な手順は機種や設定によって異なるため、Appleの公式サポートで確認してください。"
+            "text": "電源ボタン等の操作で、緊急通報につなげられる機種があります。ただし、ボタンの種類、押し方、確認画面の有無、キャンセル方法は端末や設定で異なります。一つの操作を全機種で使える手順として覚えず、自分の機種・OSの説明書や設定の案内で確かめましょう。"
           },
           {
             "type": "paragraph",
-            "text": "また、ヘルスケアアプリなどで緊急連絡先を登録できる場合があります。"
-          },
-          {
-            "type": "list",
-            "items": [
-              "「設定」の「緊急SOS」で、サイドボタンと音量ボタンの操作、ボタンを5回押す操作など、端末で有効な発信方法を確認する。",
-              "「ヘルスケア」のメディカルIDで緊急連絡先を確認する。家族への通知と110・119等への緊急通報は別の機能です。"
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "ボタン操作後の発信条件やキャンセル方法は設定・機種で異なります。衛星経由の緊急SOSも、対応機種・地域・利用条件があり、すべてのiPhoneで常時使えるわけではありません。"
+            "text": "衛星経由などの追加機能にも、対応機種・地域・利用環境の条件があります。どの端末でも同じ方法で通報できると考えないことが大切です。"
           }
         ]
       },
       {
         "id": "section-3",
-        "title": "Androidにも緊急SOSはある？",
+        "title": "家族への連絡と、公的な緊急通報を分ける",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Androidにも、緊急SOSや緊急情報に関する機能があります。ただし、メーカーや機種によって、設定画面の名称や操作方法が異なります。「設定」から緊急SOSや安全に関する項目を探し、利用できる機能を確認しておきましょう。"
+            "text": "家族などの緊急連絡先への通知・情報共有と、110・119などへの公的な緊急通報は、同じ機能ではありません。自分の端末で、それぞれの機能があるか、誰に何が送られるか、利用条件や設定を確認してください。"
           },
           {
             "type": "paragraph",
-            "text": "Googleの案内では、対応端末で「設定」から「安全性と緊急情報」→「緊急SOS」を確認できます。電源ボタンを5回以上押す操作などがありますが、確認操作の要否や自動発信、連絡先への共有は設定・メーカーで異なります。自分の端末の説明で確認してください。"
+            "text": "事件・事故で警察の緊急対応が必要なときは110番、火災・救急・救助では119番が公的な通報先です。家族に通知したから公的な通報も済んだとは限りません。機種によって画面の名称や操作方法も違うため、一般の連絡サービスを代わりにしないでください。"
           }
         ]
       },
@@ -4823,6 +4810,10 @@
           {
             "type": "paragraph",
             "text": "確認は設定画面や公式ヘルプで行い、110・119へ試しに発信しないでください。命や身体に危険があるときは公的な緊急通報を優先し、一般の連絡サービスを代わりに使おうとしないことが大切です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "誤って110・119につながった場合は、そのまま切らずに誤発信であることを伝えます。警察や消防から折り返しがあった場合も、状況を説明してください。"
           }
         ]
       },
@@ -4848,16 +4839,15 @@
       }
     ],
     "cta": "none",
-    "searchIntent": "スマホ 緊急SOS 設定",
-    "primaryKeyword": "スマホ 緊急SOS 設定",
+    "searchIntent": "緊急連絡機能の基本と、通報せずに確認できる準備を知る",
+    "primaryKeyword": "スマホ 緊急SOS 事前準備",
     "topicClusterId": "smartphone-emergency-sos",
     "claims": [
       {
-        "text": "緊急SOSは、スマートフォンから緊急通報につなげるための機能です。機種やOS、地域によって操作や通知の条件が違うため、自分の端末の設定を事前に確認しておく必要があります。",
+        "text": "緊急通報機能の操作・条件は端末ごとに異なり、自動発信した際に誤発信なら切らずに伝える。",
         "sourceIds": [
-          "android",
-          "sos-news",
-          "apple-safety"
+          "fdma",
+          "police"
         ],
         "verified": true
       }
@@ -4868,11 +4858,11 @@
         "passed": true
       },
       {
-        "check": "image-supplied",
+        "check": "image-preserved-no-edit",
         "passed": true
       },
       {
-        "check": "release-approved",
+        "check": "naming-revision-instruction-recorded-merge-approval-still-required",
         "passed": true
       }
     ],
@@ -4911,12 +4901,12 @@
     "reviewedAt": "2026-11-28",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 2,
-    "approvalRevision": 2,
+    "contentRevision": 3,
+    "approvalRevision": 3,
     "contentFormat": "approved-manuscript",
     "approvalRecord": {
-      "sourceFile": "src/content/columns/approved/phone-number-personal-information-reviewed.md",
-      "sha256": "8327ef2148974df48426656264cc62e808a025d4e3447fe5a3b747b32036c179",
+      "sourceFile": "src/content/columns/approved/phone-number-personal-information-policy-reviewed.md",
+      "sha256": "d6e7886e8b5dadb0ab33775b8983bb924201449e029dbaa199aae9929d5cd070",
       "receivedOn": "2026-11-16",
       "approvedOn": "2026-11-24",
       "revisionHistory": [
@@ -4924,6 +4914,11 @@
           "revision": 2,
           "change": "PPCの個人識別符号と個人情報の違いを明記。番号だけの追跡と情報照合・連絡先同期を分け、LINE現行ヘルプに限定して説明。",
           "approvalEvidence": "ユーザー提供「2026年11月公式コラム 全記事品質改善・SEO／AEO最適化指示書」による改訂作業の承認。Draft PRでの確認まで。本番公開・マージの承認を含まない。"
+        },
+        {
+          "revision": 3,
+          "change": "特定メッセージサービスの名称・個別仕様・企業出典を除き、連絡先アクセス権限と設定の確認へ限定。全サービスに共通する照合仕様と一般化しない。",
+          "approvalEvidence": "代表者の2026年11月28日「PR #187監査結果の確定判断」による必要最小限の改訂・別Draft PR作成の指示。mainへのマージ・本番公開・画像や予約変更の承認は含まない。"
         }
       ]
     },
@@ -4946,13 +4941,13 @@
         "id": "privacy",
         "label": "個人情報保護委員会｜携帯電話番号やクレジットカード番号は個人識別符号に該当しますか",
         "href": "https://www.ppc.go.jp/all_faq_index/faq1-q1-25/",
-        "checkedAt": "2026-11-16"
+        "checkedAt": "2026-11-28"
       },
       {
-        "id": "contacts",
-        "label": "LINEヘルプセンター｜アドレス帳の情報の利用について",
-        "href": "https://help.line.me/line/?contentId=10002423&lang=ja",
-        "checkedAt": "2026-11-16"
+        "id": "permissions",
+        "label": "IPA｜知っておきたい用語や仕組み「アプリ利用に必要な権限」",
+        "href": "https://www.ipa.go.jp/security/10threats/ps6vr7000000auzz-att/yougoyashikumi_2022.pdf",
+        "checkedAt": "2026-11-28"
       },
       {
         "id": "sms",
@@ -5006,7 +5001,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "電話番号を公開していなくても、サービスの設定や連絡先同期の仕組みによって、知り合いとのつながりが推測される場合があります。また、仕事用の電話番号を私生活でも使っていると、複数の場面の情報が結びつく可能性があります。"
+            "text": "メッセージアプリなどを利用する際は、連絡先へのアクセス許可や、電話番号を使った検索・照合に関する設定があるかを確認しましょう。機能の有無や操作方法はサービスごとに異なるため、すべてに共通する仕組みとして扱わず、利用するサービスの説明を確かめてください。"
           },
           {
             "type": "paragraph",
@@ -5018,10 +5013,6 @@
             "label": "写真の位置情報、大丈夫？",
             "prefix": "関連する内容として「",
             "suffix": "」も参考になります。"
-          },
-          {
-            "type": "paragraph",
-            "text": "LINEでは、利用者の設定に応じてアドレス帳の電話番号を友だちの追加に利用する仕組みがあります。電話番号が相手へそのまま表示されることとは別です。サービスごとの「友だち自動追加」などの設定、連絡先へのアクセス権限、公開プロフィールを確認しましょう。"
           }
         ]
       },
@@ -5075,12 +5066,16 @@
     "topicClusterId": "phone-number-personal-information",
     "claims": [
       {
-        "text": "電話番号だけで、誰でも契約者の住所や氏名を正確に調べられるわけではありません。ただし、ウェブサイトやSNSなどで公開した情報と番号が結びついていれば、名前や活動内容を知る手がかりになります。",
+        "text": "携帯電話番号は個人識別符号ではないが、氏名等と容易に照合でき特定個人を識別できる場合は個人情報となる。",
         "sourceIds": [
-          "privacy",
-          "contacts",
-          "sms",
-          "service"
+          "privacy"
+        ],
+        "verified": true
+      },
+      {
+        "text": "アプリが必要とする権限には連絡先などがあり、何に必要かを確認することが重要である。",
+        "sourceIds": [
+          "permissions"
         ],
         "verified": true
       }
@@ -5091,11 +5086,11 @@
         "passed": true
       },
       {
-        "check": "image-supplied",
+        "check": "image-preserved-no-edit",
         "passed": true
       },
       {
-        "check": "release-approved",
+        "check": "naming-revision-instruction-recorded-merge-approval-still-required",
         "passed": true
       }
     ],

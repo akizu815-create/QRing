@@ -4,6 +4,7 @@ Historical registration checks still compute their originals independently. The
 amendment must match that original before it can supply a revised expectation.
 No publish status or eligibility logic is changed here.
 """
+from column_naming_revision_support import AMENDMENTS, amended_expected, verify_amendment
 import copy
 import hashlib
 import json
@@ -24,7 +25,7 @@ def reviewed_expected(slug, expected, *, full=False):
         if key in expected or full:
             assert expected.get(key) == change['before'], f'{slug}: historical {key} changed before amendment'
             result[key] = copy.deepcopy(change['after'])
-    return result
+    return amended_expected(slug, result, full)
 
 
 def manuscript_text(a):
@@ -49,6 +50,9 @@ def manuscript_text(a):
 
 
 def verify_revision(a):
+    amendment = AMENDMENTS.get(a['slug'])
+    if amendment and a['contentRevision'] == amendment['baseRevision'] + 1:
+        return verify_amendment(a, verify_revision, manuscript_text)
     r = REVISIONS[a['slug']]
     assert hashlib.sha256((ROOT / r['baseSourceFile']).read_bytes()).hexdigest() == r['baseSha256'], a['slug'] + ': historical receipt changed'
     for key, value in r['protected'].items():
