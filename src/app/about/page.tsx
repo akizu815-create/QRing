@@ -22,9 +22,7 @@ export default function AboutPage() {
   return (
     <>
       <PageStructuredData page="about" />
-      <div className="[&>section]:pb-12 md:[&>section]:pb-16">
-        <PageHeader tone="ivory" eyebrow="ABOUT" en="ABOUT" jp="私たちについて" />
-      </div>
+      <PageHeader tone="ivory" eyebrow="ABOUT" en="ABOUT" jp="私たちについて" />
 
       <section id="vision" className="scroll-mt-24 bg-ivory pb-20 pt-12 md:pb-24 md:pt-16" aria-labelledby="philosophy-heading">
         <div className="container-wide grid items-center gap-12 md:grid-cols-12 md:gap-10 lg:gap-20">

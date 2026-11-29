@@ -1,0 +1,20 @@
+[
+  {
+    "root": "/workspace/qring-header-a",
+    "excludedPageBodiesIdentical": 49,
+    "allH1TextIdentical": true,
+    "targetBodyOutsideHeaderIdentical": true,
+    "allMetadataSchemaCanonicalIdentical": true,
+    "sitemapIdentical": true,
+    "protectedSourcesUnchanged": true
+  },
+  {
+    "root": "/workspace/qring-header-b",
+    "excludedPageBodiesIdentical": 49,
+    "allH1TextIdentical": true,
+    "targetBodyOutsideHeaderIdentical": true,
+    "allMetadataSchemaCanonicalIdentical": true,
+    "sitemapIdentical": true,
+    "protectedSourcesUnchanged": true
+  }
+]
