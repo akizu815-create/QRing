@@ -1,6 +1,7 @@
 import copy
 import json
 import sys
+import subprocess
 import unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
@@ -21,11 +22,17 @@ class NamingAmendmentTests(unittest.TestCase):
             a=copy.deepcopy(original);a[field]=value
             with self.subTest(field=field),self.assertRaises(AssertionError):verify_revision(a)
     def test_scheduled_november_29_30_are_not_part_of_naming_amendments(self):
-        for a in self.records:
-            if a['publishedAt'] in ('2026-11-29','2026-11-30'):
-                self.assertNotIn(a['slug'],AMENDMENTS)
-                self.assertEqual(a['publishedTimestamp'],a['publishedAt']+'T08:00:00+09:00')
-                self.assertEqual(a['contentRevision'],2)
+        # Later main commits changed Nov29 to 00:00; this naming-only PR
+        # must preserve the entire current records, rather than undo that change.
+        baseline=json.loads(subprocess.check_output([
+            'git','show','3dd2bc6c0039be91aa4c441963aa727ff961101e:src/content/columns/published.json'
+        ],cwd=ROOT,text=True))
+        for slug in ('why-we-misplace-things','number-private-calls'):
+            self.assertNotIn(slug,AMENDMENTS)
+            actual=next(a for a in self.records if a['slug']==slug)
+            expected=next(a for a in baseline if a['slug']==slug)
+            self.assertEqual(actual,expected)
+            self.assertEqual(actual['contentRevision'],2)
     def test_private_brand_removed_from_all_public_fields_of_three(self):
         for a in self.records:
             if a['slug'] not in AMENDMENTS:continue
