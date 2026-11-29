@@ -1,6 +1,9 @@
 [
   {
     "slug": "php-vulnerability-service-suspension",
+    "title": "なぜ突然、インターネット上のサービスが使えなくなるの？",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
@@ -96,7 +99,7 @@
       },
       {
         "kind": "incident-facts-review",
-        "field": "relatedArticleIds[38].title",
+        "field": "relatedArticleIds[8].title",
         "value": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由"
       }
     ],
@@ -104,10 +107,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "hotel-inbound-communication",
+    "title": "言葉が通じなくても安心できるホテルとは？",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -115,10 +123,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "personal-data-leak-recovery",
+    "title": "一度流出した個人情報は取り戻せるの？",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
@@ -137,10 +150,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "dog-homing-senses",
+    "title": "犬はどうやって自分の家を見つけるの？帰巣行動の研究を読む",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
@@ -154,10 +172,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "children-belongings-name-privacy",
+    "title": "子どもの持ち物に名前を書くのは危険？見つけやすさと見せ方を考える",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
@@ -171,10 +194,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "community-connections-daily-life",
+    "title": "地域のつながりが薄れると、暮らしはどう変わる？関わり方から考える",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -182,10 +210,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "why-we-help-strangers",
+    "title": "なぜ人は知らない人を助けるの？気持ちと状況の両方から考える",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -193,10 +226,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "older-adults-living-alone-statistics",
+    "title": "一人暮らしの高齢者は日本にどれくらいいるの？人数と世帯数を読み解く",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
@@ -210,10 +248,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "why-cybersecurity-is-difficult",
+    "title": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由",
+    "status": "scheduled",
+    "revision": 3,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
@@ -242,10 +285,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "hospitality-travel-experience",
+    "title": "日本のおもてなしは、外国人旅行者にどう伝わっている？受け手から考える",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -253,10 +301,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "cats-small-hiding-spaces",
+    "title": "猫はなぜ狭いところに隠れるの？隠れ場所と安心の関係",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -264,10 +317,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "personal-data-after-account-closure",
+    "title": "退会したサービスに、私たちの個人情報は残っている？",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -275,10 +333,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "community-support-center-consultation",
+    "title": "地域包括支援センターとは？介護の前から相談できること",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
@@ -292,10 +355,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "lost-property-return-in-japan",
+    "title": "日本で落とし物が戻る背景は？制度と届ける行動を考える",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -303,10 +371,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "qr-error-correction",
+    "title": "QRコードは、なぜ一部が欠けても読み取れるの？誤り訂正の仕組み",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
@@ -330,10 +403,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "identity-document-images",
+    "title": "なぜ本人確認で運転免許証の画像を求められるの？目的と確認したいこと",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -341,10 +419,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "children-lost-in-crowds",
+    "title": "子どもはなぜ人混みで迷子になるの？見える景色と注意の違い",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
@@ -358,10 +441,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "emergency-family-contact-away",
+    "title": "外出先で倒れたとき、家族にはどうやって連絡がいくの？",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -369,10 +457,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "dogs-recognize-their-name",
+    "title": "犬は自分の名前を理解しているの？音への反応と「意味」の違い",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -380,10 +473,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "age-friendly-community",
+    "title": "高齢者が安心して暮らせる街には、何が必要なの？",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
@@ -397,10 +495,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "smart-tags-location-mechanism",
+    "title": "スマートタグはなぜ遠くにある物の場所が分かるの？通信の仕組みを整理",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
@@ -414,16 +517,21 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "ai-personal-information-handling",
+    "title": "AIが普及すると、私たちの個人情報はどうなる？入力の前に知りたいこと",
+    "status": "scheduled",
+    "revision": 3,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
       {
         "kind": "incident-facts-review",
-        "field": "relatedArticleIds[38].title",
+        "field": "relatedArticleIds[8].title",
         "value": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由"
       }
     ],
@@ -431,10 +539,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "aging-and-social-relationships",
+    "title": "なぜ年齢を重ねると人とのつながりが変化するの？暮らしの節目から考える",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -442,10 +555,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "pets-fear-loud-noises",
+    "title": "犬や猫はなぜ大きな音を怖がるの？反応の違いと落ち着ける備え",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -453,10 +571,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "hotel-guest-safety",
+    "title": "世界のホテルでは、宿泊客の安全をどう守っているの？防災と案内の役割",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -464,10 +587,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "qr-scanning-personal-information",
+    "title": "QRコードを読み取るだけで個人情報が知られることはある？",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
@@ -486,10 +614,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "loneliness-and-social-isolation",
+    "title": "孤独と孤立はどう違うの？一人で過ごすこととの関係",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
@@ -503,10 +636,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "winter-accidents-older-adults",
+    "title": "冬に注意したい高齢者の事故とは？入浴・転倒・暖房の備え",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -514,10 +652,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "phone-number-authentication-risks",
+    "title": "なぜ電話番号は個人情報として狙われるの？認証と連絡先の役割",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -525,10 +668,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "losing-sight-in-crowds",
+    "title": "なぜ人混みで知り合いを見失うの？注意と「見えているつもり」の関係",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [
@@ -542,10 +690,15 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   },
   {
     "slug": "convenience-and-privacy-choices",
+    "title": "便利さとプライバシー、私たちは何を選んでいるのだろう？",
+    "status": "scheduled",
+    "revision": 2,
     "policyVersion": "column-naming-policy-20261128-v2",
     "humanReviewRequired": true,
     "findings": [],
@@ -553,6 +706,8 @@
       "Known-name/domain matches only; not exhaustive entity recognition",
       "Image pixels/logos, live redirects, factual causality and public-interest necessity require human review",
       "OGP/JSON-LD generated from article metadata and shared layout require rendered-output review"
-    ]
+    ],
+    "imageReview": "required: open original file and inspect text/logos",
+    "metadataReview": "OGP title/description/image and Article JSON-LD use these fields; shared layout needs separate review"
   }
 ]

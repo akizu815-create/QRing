@@ -18,3 +18,7 @@
 既存30記事は最新mainを取り込み、別コミットで変更された11/29の00:00 JSTも上書きしない。これは本PRで変更した公開日時ではない。187→188→189の順でマージし、確定mainとCIを再照合する。
 
 [検査結果](review-validation.json)／[月次登録検査](monthly-registration.json)／[画像受領ハッシュ](image-receipts.csv)。画像差替後のCI・本番配信の結果はPR189に追記する。
+
+## 差替後の実測検査
+
+通常の公開29件のbuild/export/navigationとSEO49ページが成功。隔離コピーで全61件のbuild/export/navigation、SEO84ページ（エラー・内部リンク切れ0）と、PC1280px／スマートフォン390pxで全31件・計62画面が成功。12/22は両幅で画像の実寸／縦横比／alt／OGP／ArticleとHTTP配信画像のSHA256一致を追加検証。検証用の未来時計は隔離コピーだけで使用し、本番の公開時計は変更しない。

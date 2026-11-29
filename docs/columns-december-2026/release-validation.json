@@ -1,27 +1,24 @@
 {
-  "actualApprovalCount": 0,
-  "actualReservationCount": 0,
-  "actualDraftRejection": "Monthly articles require scheduled / publicationPending=false / editorial",
-  "fixtureOnlyMonthlyInventory": {
-    "month": "2026-12",
-    "articles": 31,
-    "dates": 31,
-    "images": 31,
-    "uniqueImages": 31,
-    "approvedArticles": 31,
-    "scheduledArticles": 31,
-    "missingDates": [],
-    "duplicateDates": [],
-    "missingTimestamps": [],
-    "duplicateTimestamps": [],
-    "nonDefaultTimes": [],
-    "reviewFieldsConsistent": true
+  "approvalDate": "2026-11-29",
+  "representativeApproved": 31,
+  "registryReservations": 31,
+  "mainConfirmation": "after PR189 merge",
+  "monthlyCli": "monthly-registration.json",
+  "boundaryAssertions": 93,
+  "futureAndUnapprovedIsolation": "passed",
+  "imageReplacement": {
+    "day": 22,
+    "bytes": 117332,
+    "sha256": "3427fa3778903a4091cdaafd599532916da299a83a91d087238f32bf75f727f2",
+    "width": 1280,
+    "height": 720
   },
-  "fixtureBoundaryAssertions": 93,
-  "existingRecordsUnchanged": 30,
-  "existingCtaRegressionPassed": 30,
-  "decemberCtaExcluded": 31,
+  "otherImageFilesUnchanged": 30,
   "layoutChecks": 62,
-  "seoFixturePages": 84,
-  "fixtureSeoErrors": 0
+  "replacementImageMetadataViewportChecks": 2,
+  "futureSeoPublicPages": 84,
+  "futureSeoErrors": 0,
+  "futureBrokenInternalLinks": 0,
+  "currentSeoPublicPages": 49,
+  "currentSeoErrors": 0
 }
