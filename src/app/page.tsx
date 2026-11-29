@@ -64,13 +64,10 @@ export default function Home() {
               </h1>
             </div>
             <div className={`${heroStyles.heroDetails} col-start-1 row-start-2 px-6 pb-7 pt-5`}>
-              <p className={`${heroStyles.heroSubcopy} mt-0 text-sm leading-[1.9] text-ink/80 md:mt-5 md:text-[clamp(12px,1.12vw,17px)]`}>
-                <span className="md:hidden">QRを読み取って電話するだけ。</span>
+              <p className={`${heroStyles.heroSubcopy} hidden mt-0 text-sm leading-[1.9] text-ink/80 md:block md:mt-5 md:text-[clamp(12px,1.12vw,17px)]`}>
                 <span className="hidden md:inline">{SERVICE_DEFINITION}</span>
               </p>
-              <ul data-home-hero-purpose className={`${heroStyles.heroFeatures} mt-4 flex flex-wrap gap-x-4 gap-y-2 text-xs leading-relaxed text-deepmoss md:mt-5 md:text-sm`}>
-                <li className="md:hidden">アプリ不要</li>
-                <li className="md:hidden">電話番号は非公開</li>
+              <ul data-home-hero-purpose className={`${heroStyles.heroFeatures} mt-4 hidden flex-wrap md:flex gap-x-4 gap-y-2 text-xs leading-relaxed text-deepmoss md:mt-5 md:text-sm`}>
                 {HERO_FEATURES.map((feature) => <li className="hidden md:list-item" key={feature}>{feature}</li>)}
               </ul>
               <div className={`${heroStyles.heroActions} mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 md:mt-5`}>

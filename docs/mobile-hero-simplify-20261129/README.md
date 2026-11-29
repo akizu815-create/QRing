@@ -1,3 +1,5 @@
+> 最新の参考画像対応版は[こちら](../mobile-hero-reference-20261129/README.md)。本資料は過去案の記録です。
+
 > 再修正後の最新レビュー資料は[3段階比較](../mobile-hero-revision-20261129/README.md)を参照。本資料は前回案の記録です。
 
 # スマートフォンHOME HERO下部の整理
