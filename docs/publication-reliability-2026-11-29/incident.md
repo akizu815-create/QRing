@@ -34,3 +34,23 @@ Cloud環境にapi.github.comとwww.qring.jpの接続を追加する要求は「T
 6. 11/29詳細、一覧29件、sitemap、OGP/Article、画像、11/30詳細の404/非公開と一覧/XMLに不在を確認。HOME固定3記事の変更は行わない。
 
 実施結果は09:00以降の追記で確定する。それまで手動起動はしない。
+
+## 09:00以降の実施結果：復旧未完了
+
+- **09:00:13 JST**：mainの`queued/in_progress/waiting/pending/requested`をRESTで状態別・ページング条件付き照会し、各total_countは0。公開workflow以外を含めて未完了run0。最新履歴も公開runは05:52:58、watchdogは06:13:26のまま。
+- **09:00 JST台**：既存workflow_dispatchのPOSTを1回試行。秒単位の送信時刻は未記録。`ref:main, force_rebuild:false`を使用。応答は`Post .../actions/workflows/deploy.yml/dispatches: Forbidden`。接続で遮断され、復旧runは作成されなかった。成功・受理済みとは扱わない。
+- 同時の本番probeは`CONNECT tunnel failed, response 403`、HTTP000。これは環境proxyの失敗であり、記事自身のHTTP statusではない。
+- 検索ツールで取得できた公式一覧は28件。詳細、11/30詳細、XMLはツールから取得不可。したがって、一覧29件／本日の詳細200／OGP・構造化データ一致／11/30直接404の**本番確認は未完了**。ローカルの11/30非公開判定を本番検証完了の代用にしない。
+- ユーザーは代替plan再実行ではなく「workflow_dispatchの接続を追加してから実行する」を選択。planの再実行は行っていない。
+- 環境の観測revisionは1、custom allowed hostsはfonts.googleapis.com/fonts.gstatic.comのまま。追加要求はpublished configurationの制約で拒否。上位の環境設定でapi.github.com／www.qring.jpの通信許可を反映する必要がある。復旧の操作承認は取得済みであり、再承認不足ではない。
+
+[09:00照会・要求結果JSON](recovery-at-0900.json)。接続が反映されたら、未完了runと本番を再確認してから同じdispatchを実行し、run・ビルド・配信・初回本番確認の実時刻を追記する。通信制限を他の起動方法で回避しない。
+
+| 本日対象の時刻 | 結果 |
+|---|---|
+| 予定公開 | 11/29 08:00 JST |
+| 実処理開始 | 09:00:13 JSTの照会時点で本日runなし |
+| ビルド完了 | 該当実行なし |
+| 実公開 | 未確認・復旧未完了 |
+
+恒久対策の調査・比較・非接続判断モデル20件は完了したが、本日の復旧と本番チェックは接続制限で残っている。この区別を最終報告にも維持する。
