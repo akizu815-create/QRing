@@ -83,11 +83,6 @@ export default function ForBusiness() {
               新しい安心を、<span className="text-moss">ともに</span>。
             </h2>
           </Reveal>
-          <Reveal delay={180}>
-            <p className="body-jp mx-auto mt-7 max-w-2xl text-sm text-ink/70 md:text-base">
-              つながるQRを活用した地域の見守りや、企業との新しい取り組みをご紹介します。
-            </p>
-          </Reveal>
         </div>
 
         <div className="mx-auto mt-10 grid max-w-5xl grid-cols-1 gap-8 md:mt-12 md:grid-cols-2 md:gap-10">
@@ -98,7 +93,7 @@ export default function ForBusiness() {
           ))}
         </div>
         <div className="mx-auto mt-8 max-w-5xl border-t border-ink/15 pt-6 text-center">
-          <p className="body-jp text-sm text-ink/75">企業・施設での活用や、導入前の疑問もご相談いただけます。</p>
+
           <a href="https://axb.qring.jp/contact" className="link-underline mt-2 inline-flex min-h-12 items-center text-sm text-moss">企業・施設の活用を相談する →</a>
         </div>
       </div>

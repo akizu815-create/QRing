@@ -34,9 +34,8 @@ export default function AboutPage() {
               人の善意を、<br /><span className="text-moss">行動につなぐ。</span>
             </h2>
             <div className="body-jp mt-8 space-y-5 text-sm text-ink/75 md:mt-10 md:text-base">
-              <p>誰かを助けたいと思う気持ちは、私たちの身近なところにあります。</p>
-              <p>その気持ちを、安心して行動に移せるように。</p>
-              <p>QRingは、人と人をつなぐ仕組みを、技術の力でつくっていきます。</p>
+              <p>誰かを助けたい気持ちを、安心して行動に移せるように。QRingは、技術の力で人と人をつなぐ仕組みをつくります。</p>
+
             </div>
             <div id="approach" className="scroll-mt-24 mt-7">
               <Link href="/service/" className="link-underline inline-block text-sm leading-7 text-ink/75 transition-colors duration-300 hover:text-moss">つながるQRについて詳しく見る →</Link>
@@ -54,9 +53,8 @@ export default function AboutPage() {
         <div className="container-wide grid gap-9 md:grid-cols-12 md:gap-12">
           <div className="md:col-span-4"><h2 id="message-heading" className="text-sm font-medium leading-8 tracking-[0.08em]"><span className="text-ink/65">MESSAGE</span><span className="mx-3 text-ink/30">｜</span>代表挨拶</h2></div>
           <div className="body-jp space-y-6 text-sm text-ink/75 md:col-span-8 md:max-w-2xl md:text-base">
-            <p>技術だけで、人を助けることはできません。</p>
-            <p>人を動かすのは、一人ひとりの中にある優しさや思いやりだと考えています。</p>
-            <p>私たちは、その気持ちが自然に届く仕組みをつくり、人と人とのつながりを大切に育ててまいります。</p>
+            <p>優しさや思いやりが、人を動かすと考えています。その気持ちが自然に届く仕組みをつくってまいります。</p>
+
             <div className="pt-3 text-right text-sm leading-loose"><p>株式会社QRing</p><p>代表取締役 木津 愛子</p></div>
           </div>
         </div>

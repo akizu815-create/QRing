@@ -8,15 +8,15 @@ const label = "eyebrow";
 const sectionHeading = "mt-4 font-serif text-[clamp(25px,2.7vw,36px)] font-light leading-[1.6]";
 
 const PRODUCTS = [
-  { no: "01", title: "バッグ・革小物", description: "紛失時に、発見した方から持ち主へ連絡できる商品に。", image: "bag", alt: "QRタグを付けたバッグの協業商品イメージ" },
-  { no: "02", title: "キーホルダー・ネームタグ", description: "日常的に持ち歩くものに、もしもの連絡手段を。", image: "keys", alt: "鍵とQR付きキーホルダーの協業商品イメージ" },
+  { no: "01", title: "バッグ・革小物", description: "", image: "bag", alt: "QRタグを付けたバッグの協業商品イメージ" },
+  { no: "02", title: "キーホルダー・ネームタグ", description: "", image: "keys", alt: "鍵とQR付きキーホルダーの協業商品イメージ" },
   { no: "03", title: "ペット用品", description: "首輪や迷子札などに、飼い主へつながる仕組みを。", image: "pet", alt: "QRタグを取り付けた首輪の協業商品イメージ" },
   { no: "04", title: "衣類・生活用品", description: "アイロン接着式QRシールなどで、見守りや紛失対策に役立つ商品づくりに。", image: "clothing", alt: "白い衣類の襟裏にQRシールを直接貼り付けた協業商品イメージ" },
 ] as const;
 
 const PLANS = [
-  { en: "COLLABORATION PLAN", title: "コラボプラン", description: "既存の「つながるQR」の機能をそのまま活用し、商品形態やロゴ、カラー、デザインなどを変更できるプランです。", note: "サービスの基本仕様は変更しません。" },
-  { en: "CUSTOM PLAN", title: "カスタムプラン", description: "企業の用途やご要望に合わせ、サービスの仕組みや機能を個別に設計するプランです。", note: "具体的な対応内容は、ご相談のうえ検討します。" },
+  { en: "COLLABORATION PLAN", title: "コラボプラン", description: "サービスの基本仕様は変更せず、商品の形態・ロゴ・色・デザインを変更するプランです。" },
+  { en: "CUSTOM PLAN", title: "カスタムプラン", description: "用途に合わせて仕組みや機能を個別に設計するプランです。対応内容はご相談のうえ検討します。" },
 ] as const;
 
 function ContactButton({ children }: { children: React.ReactNode }) {
@@ -42,8 +42,8 @@ export default function CollaborationPage() {
               いつもの商品に、<br />新しい<span className="text-moss">安心</span>という価値を。
             </h1>
             <div className="body-jp mt-5 space-y-3 text-sm text-ink/75">
-              <p>バッグやキーホルダー、ペット用品などに、電話番号を公開せず声でつながる仕組みを。</p>
-              <p>貴社の商品やブランドと「つながるQR」を組み合わせた、新しい商品づくりをご提案します。</p>
+              <p>つながるQRを貴社の商品に組み合わせ、電話番号を公開せずに通話できる連絡手段を提案します。</p>
+
             </div>
             <div className="mt-7"><ContactButton>コラボについて相談する</ContactButton></div>
           </div>
@@ -65,7 +65,7 @@ export default function CollaborationPage() {
         <div className="container-wide">
           <p className={label}>PRODUCT IDEAS</p>
           <h2 id="product-ideas-heading" className={sectionHeading}>さまざまな商品に、<span className="inline-block">つながる仕組みを。</span></h2>
-          <p className="body-jp mt-4 text-sm text-ink/75">商品の用途やデザインに合わせて、つながるQRを取り入れることができます。</p>
+
           <div className="mt-8 grid grid-cols-1 gap-x-6 gap-y-9 sm:grid-cols-2 lg:grid-cols-4">
             {PRODUCTS.map((product) => (
               <article key={product.no} className="min-w-0">
@@ -74,7 +74,7 @@ export default function CollaborationPage() {
                 </div>
                 <p className="mt-5 text-[10px] tracking-[0.2em] text-ink/55">{product.no}</p>
                 <h3 className="mt-2 font-serif text-lg font-light leading-relaxed">{product.title}</h3>
-                <p className="body-jp mt-3 text-sm text-ink/75">{product.description}</p>
+                {product.description && <p className="body-jp mt-3 text-sm text-ink/75">{product.description}</p>}
               </article>
             ))}
           </div>
@@ -92,7 +92,6 @@ export default function CollaborationPage() {
                 <p className="eyebrow">{plan.en}</p>
                 <h3 className="mt-3 font-serif text-2xl font-light">{plan.title}</h3>
                 <p className="body-jp mb-5 mt-5 text-sm text-ink/75">{plan.description}</p>
-                <p className="mt-auto text-xs leading-relaxed text-ink/65">{plan.note}</p>
               </article>
             ))}
           </div>
@@ -105,10 +104,10 @@ export default function CollaborationPage() {
       <section className="bg-cream py-14 md:py-20" aria-labelledby="collaboration-contact-heading">
         <div className="container-narrow text-center">
           <p className={label}>CONTACT</p>
-          <h2 id="collaboration-contact-heading" className={sectionHeading}>新しい商品づくりを、<span className="inline-block">ご一緒に。</span></h2>
+          <h2 id="collaboration-contact-heading" className={sectionHeading}>協業についてのご相談</h2>
           <div className="body-jp mt-5 space-y-2 text-sm text-ink/75">
-            <p>商品アイデアの段階から、お気軽にご相談ください。</p>
-            <p>貴社のご要望に合わせた協業の形を検討します。</p>
+            <p>商品アイデアの段階から、協業についてご相談ください。</p>
+
           </div>
           <div className="mt-7"><ContactButton>コラボについて問い合わせる</ContactButton></div>
         </div>

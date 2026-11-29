@@ -4,46 +4,40 @@
       "number-private-calls",
       "phone-number-personal-information",
       "qr-code-scan-mechanism"
-    ],
-    "intro": "番号の扱いやQRコードの仕組みを、暮らしの疑問から読む。"
+    ]
   },
   "/price/": {
     "slugs": [
       "number-private-calls",
       "phone-number-personal-information",
       "qr-code-scan-mechanism"
-    ],
-    "intro": "料金と通話条件はこのページで、連絡の仕組みや番号の扱いはコラムでも確認できます。"
+    ]
   },
   "/faq/": {
     "slugs": [
       "qr-code-scan-mechanism",
       "unknown-calls",
       "phone-number-personal-information"
-    ],
-    "intro": "操作や番号について、背景も知りたいときに。"
+    ]
   },
   "/use-cases/elderly/": {
     "slugs": [
       "elderly-monitoring",
       "dementia-forgetfulness",
       "elderly-monitoring-contact-system"
-    ],
-    "intro": "ご家族の状況に合う備えや、連絡体制を考えるために。"
+    ]
   },
   "/use-cases/pets/": {
     "slugs": [
       "lost-dog-preparation",
       "dog-microchip"
-    ],
-    "intro": "迷子への備えと、個体識別・連絡手段の役割を知る。"
+    ]
   },
   "/use-cases/belongings/": {
     "slugs": [
       "lost-item-preparation",
       "lost-wallet",
       "lost-property-retention"
-    ],
-    "intro": "なくす前の備えと、なくした後にできることを読む。"
+    ]
   }
 }

@@ -58,11 +58,7 @@ export default function Footer() {
               <img src="/images/logo-black.svg" alt="QRing" className="h-7 w-auto md:h-8" />
             </Link>
             <p className="body-jp mt-5 max-w-sm text-sm">
-              電話番号を教えずに、つながる。
-              <br />
-              特許技術を活用した通話サービス『つながるQR』で、
-              <br />
-              安心と利便性を両立した新しいコミュニケーションを。
+              電話番号を公開せずに声でつながる連絡サービス「つながるQR」を開発・提供しています。
             </p>
           </div>
 

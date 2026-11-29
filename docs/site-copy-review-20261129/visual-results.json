@@ -1,0 +1,2178 @@
+[
+  {
+    "route": "/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "番号を知らせず、QRから声でつながる。"
+    ],
+    "mainHeight": 10282,
+    "documentHeight": 11612,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/hero-clean.png",
+        "alt": "女性、つながるQRを身につけた犬とバッグ"
+      },
+      {
+        "src": "/images/use-case-family.webp",
+        "alt": "緑道を歩きながら会話する高齢女性と家族"
+      },
+      {
+        "src": "/images/use-case-pet.webp",
+        "alt": "QRタグを身につけた犬と見つめ合う女性"
+      },
+      {
+        "src": "/images/use-case-belongings.webp",
+        "alt": "バッグに取り付けられたQRタグ"
+      },
+      {
+        "src": "/images/how-register-scan-479d85a78ee1.jpg",
+        "alt": "手に持った丸型QRタグをスマートフォンで読み取る登録操作のイメージ"
+      },
+      {
+        "src": "/images/how-register-account-9a67a5009767.jpg",
+        "alt": "新規登録の入力欄と登録ボタンを操作するスマートフォンのイメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-01.png",
+        "alt": "バッグに丸型QRキーホルダーが取り付けられているイラスト"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "持ち物に付いたQRタグをスマートフォンでスキャンする発見者の操作イメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "スマートフォンを持つ女性と通話先の人物を描いたイラスト"
+      },
+      {
+        "src": "/images/business-pilot-project.webp",
+        "alt": "温かみのある施設でサービスについて相談する様子"
+      },
+      {
+        "src": "/images/business-collaboration.webp",
+        "alt": "バッグや革小物のコラボレーション製品を相談する様子"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/service/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "つながるQRについて"
+    ],
+    "mainHeight": 8102.8125,
+    "documentHeight": 9433,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/service-hero-lost-bag.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/how-to-phone-register.png",
+        "alt": "電話番号を登録する画面"
+      },
+      {
+        "src": "/images/how-to-account-register.png",
+        "alt": "アカウント情報を設定する画面"
+      },
+      {
+        "src": "/images/how-to-registration-complete.png",
+        "alt": "登録完了画面"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "身につけたQRタグをスマートフォンでスキャンするイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "発見者の方が電話をかける操作画面"
+      },
+      {
+        "src": "/images/call-connection.png",
+        "alt": "登録者と発見者をプライバシー電話番号でつなぐ仕組み"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/price/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "料金について"
+    ],
+    "mainHeight": 7920.578125,
+    "documentHeight": 9250,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/session-same-caller.png",
+        "alt": "同じ相手との通話・再通話・折り返しを表す線画"
+      },
+      {
+        "src": "/images/session-two-finders.png",
+        "alt": "登録者と異なる2人の発見者がそれぞれ通話する線画"
+      },
+      {
+        "src": "/images/session-rescan.png",
+        "alt": "1時間経過後にQRコードを再スキャンする様子の線画"
+      },
+      {
+        "src": "/images/call-woman.png",
+        "alt": "スマートフォンを操作する発見者の線画"
+      },
+      {
+        "src": "/images/call-privacy-phone.png",
+        "alt": "プライバシー電話番号を表す受話器の線画"
+      },
+      {
+        "src": "/images/call-man-smartphone.png",
+        "alt": "電話で話す登録者の線画"
+      },
+      {
+        "src": "/images/call-man-callback.png",
+        "alt": "電話で話す登録者の線画"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/use-cases/elderly/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "高齢者の外出に、QRコードで家族へつながる備えを。"
+    ],
+    "mainHeight": 7195.9375,
+    "documentHeight": 8526,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/municipalities-hero.png",
+        "alt": "公園で寄り添って歩き、笑顔を交わす高齢女性とご家族"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "身につけたQRタグをスマートフォンでスキャンするイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "「電話をかける」ボタンがあるつながるQRの案内画面"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "プライバシー電話番号を通じて登録先と通話するイメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/use-cases/pets/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "大切な家族の迷子に、声でつながる備えを。"
+    ],
+    "mainHeight": 4795.84375,
+    "documentHeight": 6126,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/pets/hero.webp",
+        "alt": "木漏れ日の中で、QRタグを付けた犬に寄り添う女性のイメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "QRタグをスマートフォンでスキャンする操作のイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "「電話をかける」ボタンがあるつながるQRの案内画面"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "電話番号を相手に公開せず通話するイメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/use-cases/belongings/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "大切な持ち物に、もしもの備えを。"
+    ],
+    "mainHeight": 5642.375,
+    "documentHeight": 6972,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/belongings/keys.webp",
+        "alt": "自然光の中に置かれた、鍵とQRタグ付きキーケースの利用イメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "QRタグをスマートフォンでスキャンする操作のイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "「電話をかける」ボタンがあるつながるQRの案内画面"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "電話番号を相手に公開せず通話するイメージ"
+      },
+      {
+        "src": "/images/belongings/keys.webp",
+        "alt": "鍵とQRタグを付けたキーケースの利用イメージ"
+      },
+      {
+        "src": "/images/belongings/wallet.webp",
+        "alt": "QRタグを付けた財布の利用イメージ"
+      },
+      {
+        "src": "/images/belongings/suitcase.webp",
+        "alt": "QRタグを付けたスーツケースの利用イメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/municipalities/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "地域の安心を、自治体の新たな力に。"
+    ],
+    "mainHeight": 6168.46875,
+    "documentHeight": 7498,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/municipalities-hero.png",
+        "alt": "屋外を一緒に歩く高齢女性と若い女性。高齢女性のバッグにQRコードのタグが付いている"
+      },
+      {
+        "src": "/images/municipalities-challenges.png",
+        "alt": "ご本人が連絡先を伝えられない、家族の連絡先確認、関係機関の連絡調整、GPS等の機器未携行、特殊詐欺が疑われる場面の5つを示す既存イラスト"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/collaboration/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "いつもの商品に、新しい安心という価値を。"
+    ],
+    "mainHeight": 3723.359375,
+    "documentHeight": 5053,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/collaboration/hero.webp",
+        "alt": "QRタグを付けたバッグとキーホルダーの協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/bag.webp",
+        "alt": "QRタグを付けたバッグの協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/keys.webp",
+        "alt": "鍵とQR付きキーホルダーの協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/pet.webp",
+        "alt": "QRタグを取り付けた首輪の協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/clothing.webp",
+        "alt": "白い衣類の襟裏にQRシールを直接貼り付けた協業商品イメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/faq/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "よくあるご質問"
+    ],
+    "mainHeight": 1939.5,
+    "documentHeight": 3269,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/about/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "ABOUT"
+    ],
+    "mainHeight": 2798.84375,
+    "documentHeight": 4129,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/about-vision-city-walk.png",
+        "alt": "木漏れ日の都会の歩道を行き交う人々"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif"
+    }
+  },
+  {
+    "route": "/news/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "mainHeight": 2261,
+    "documentHeight": 3591,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/S__349110274.jpg",
+        "alt": "【開催報告】Women Leaders TIB Lounge 1"
+      },
+      {
+        "src": "/images/S__347521038.jpg",
+        "alt": "【イベント出展のお知らせ】フィガロジャポン Business with Attitude ピッチコンテスト2026にブース出展いたしました 1"
+      },
+      {
+        "src": "/images/S__349126659.jpg",
+        "alt": "【イベント出展のお知らせ】フィガロジャポン Business with Attitude ピッチコンテスト2026にブース出展いたしました 2"
+      },
+      {
+        "src": "/images/S__349126658.jpg",
+        "alt": "TIB SHOP期間限定出店のお知らせ 1"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif"
+    }
+  },
+  {
+    "route": "/news/newmarket-support/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "東京都中小企業振興公社「中小企業ニューマーケット開拓支援事業」に採択されました"
+    ],
+    "mainHeight": 802.0625,
+    "documentHeight": 2132,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/column/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "見守りと、暮らしの安心を考えるコラム。"
+    ],
+    "mainHeight": 6685.375,
+    "documentHeight": 8015,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/columns/why-we-misplace-things.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/disaster-family-contact.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/qr-code-scan-mechanism.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/monitoring-and-surveillance.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/pets-earthquake-prediction.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/phone-number-personal-information.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/smartphone-emergency-sos.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/elderly-fall-prevention.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/cat-owner-memory.webp",
+        "alt": ""
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/column/audience/municipal/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "自治体・公共機関の皆さまへ。"
+    ],
+    "mainHeight": 2257.28125,
+    "documentHeight": 3587,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/columns/unidentified-elderly.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/elderly-monitoring-contact-system.jpg",
+        "alt": ""
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "番号を知らせず、QRから声でつながる。"
+    ],
+    "mainHeight": 8890.28125,
+    "documentHeight": 10200,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/hero-clean.png",
+        "alt": "女性、つながるQRを身につけた犬とバッグ"
+      },
+      {
+        "src": "/images/use-case-family.webp",
+        "alt": "緑道を歩きながら会話する高齢女性と家族"
+      },
+      {
+        "src": "/images/use-case-pet.webp",
+        "alt": "QRタグを身につけた犬と見つめ合う女性"
+      },
+      {
+        "src": "/images/use-case-belongings.webp",
+        "alt": "バッグに取り付けられたQRタグ"
+      },
+      {
+        "src": "/images/how-register-scan-479d85a78ee1.jpg",
+        "alt": "手に持った丸型QRタグをスマートフォンで読み取る登録操作のイメージ"
+      },
+      {
+        "src": "/images/how-register-account-9a67a5009767.jpg",
+        "alt": "新規登録の入力欄と登録ボタンを操作するスマートフォンのイメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-01.png",
+        "alt": "バッグに丸型QRキーホルダーが取り付けられているイラスト"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "持ち物に付いたQRタグをスマートフォンでスキャンする発見者の操作イメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "スマートフォンを持つ女性と通話先の人物を描いたイラスト"
+      },
+      {
+        "src": "/images/business-pilot-project.webp",
+        "alt": "温かみのある施設でサービスについて相談する様子"
+      },
+      {
+        "src": "/images/business-collaboration.webp",
+        "alt": "バッグや革小物のコラボレーション製品を相談する様子"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/service/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "つながるQRについて"
+    ],
+    "mainHeight": 7102.8125,
+    "documentHeight": 8413,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/service-hero-lost-bag.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/how-to-phone-register.png",
+        "alt": "電話番号を登録する画面"
+      },
+      {
+        "src": "/images/how-to-account-register.png",
+        "alt": "アカウント情報を設定する画面"
+      },
+      {
+        "src": "/images/how-to-registration-complete.png",
+        "alt": "登録完了画面"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "身につけたQRタグをスマートフォンでスキャンするイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "発見者の方が電話をかける操作画面"
+      },
+      {
+        "src": "/images/call-connection.png",
+        "alt": "登録者と発見者をプライバシー電話番号でつなぐ仕組み"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/price/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "料金について"
+    ],
+    "mainHeight": 7743.828125,
+    "documentHeight": 9054,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/session-same-caller.png",
+        "alt": "同じ相手との通話・再通話・折り返しを表す線画"
+      },
+      {
+        "src": "/images/session-two-finders.png",
+        "alt": "登録者と異なる2人の発見者がそれぞれ通話する線画"
+      },
+      {
+        "src": "/images/session-rescan.png",
+        "alt": "1時間経過後にQRコードを再スキャンする様子の線画"
+      },
+      {
+        "src": "/images/call-woman.png",
+        "alt": "スマートフォンを操作する発見者の線画"
+      },
+      {
+        "src": "/images/call-privacy-phone.png",
+        "alt": "プライバシー電話番号を表す受話器の線画"
+      },
+      {
+        "src": "/images/call-man-smartphone.png",
+        "alt": "電話で話す登録者の線画"
+      },
+      {
+        "src": "/images/call-man-callback.png",
+        "alt": "電話で話す登録者の線画"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/use-cases/elderly/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "高齢者の外出に、QRコードで家族へつながる備えを。"
+    ],
+    "mainHeight": 6654.34375,
+    "documentHeight": 7964,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/municipalities-hero.png",
+        "alt": "公園で寄り添って歩き、笑顔を交わす高齢女性とご家族"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "身につけたQRタグをスマートフォンでスキャンするイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "「電話をかける」ボタンがあるつながるQRの案内画面"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "プライバシー電話番号を通じて登録先と通話するイメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/use-cases/pets/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "大切な家族の迷子に、声でつながる備えを。"
+    ],
+    "mainHeight": 4294.25,
+    "documentHeight": 5604,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/pets/hero.webp",
+        "alt": "木漏れ日の中で、QRタグを付けた犬に寄り添う女性のイメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "QRタグをスマートフォンでスキャンする操作のイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "「電話をかける」ボタンがあるつながるQRの案内画面"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "電話番号を相手に公開せず通話するイメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/use-cases/belongings/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "大切な持ち物に、もしもの備えを。"
+    ],
+    "mainHeight": 5068.78125,
+    "documentHeight": 6379,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/belongings/keys.webp",
+        "alt": "自然光の中に置かれた、鍵とQRタグ付きキーケースの利用イメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "QRタグをスマートフォンでスキャンする操作のイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "「電話をかける」ボタンがあるつながるQRの案内画面"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "電話番号を相手に公開せず通話するイメージ"
+      },
+      {
+        "src": "/images/belongings/keys.webp",
+        "alt": "鍵とQRタグを付けたキーケースの利用イメージ"
+      },
+      {
+        "src": "/images/belongings/wallet.webp",
+        "alt": "QRタグを付けた財布の利用イメージ"
+      },
+      {
+        "src": "/images/belongings/suitcase.webp",
+        "alt": "QRタグを付けたスーツケースの利用イメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/municipalities/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "地域の安心を、自治体の新たな力に。"
+    ],
+    "mainHeight": 5870.46875,
+    "documentHeight": 7180,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/municipalities-hero.png",
+        "alt": "屋外を一緒に歩く高齢女性と若い女性。高齢女性のバッグにQRコードのタグが付いている"
+      },
+      {
+        "src": "/images/municipalities-challenges.png",
+        "alt": "ご本人が連絡先を伝えられない、家族の連絡先確認、関係機関の連絡調整、GPS等の機器未携行、特殊詐欺が疑われる場面の5つを示す既存イラスト"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/collaboration/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "いつもの商品に、新しい安心という価値を。"
+    ],
+    "mainHeight": 3484.359375,
+    "documentHeight": 4794,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/collaboration/hero.webp",
+        "alt": "QRタグを付けたバッグとキーホルダーの協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/bag.webp",
+        "alt": "QRタグを付けたバッグの協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/keys.webp",
+        "alt": "鍵とQR付きキーホルダーの協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/pet.webp",
+        "alt": "QRタグを取り付けた首輪の協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/clothing.webp",
+        "alt": "白い衣類の襟裏にQRシールを直接貼り付けた協業商品イメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/faq/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "よくあるご質問"
+    ],
+    "mainHeight": 1795.5,
+    "documentHeight": 3105,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/about/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "ABOUT"
+    ],
+    "mainHeight": 2590.84375,
+    "documentHeight": 3901,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/about-vision-city-walk.png",
+        "alt": "木漏れ日の都会の歩道を行き交う人々"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif"
+    }
+  },
+  {
+    "route": "/news/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "mainHeight": 2261,
+    "documentHeight": 3571,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/S__349110274.jpg",
+        "alt": "【開催報告】Women Leaders TIB Lounge 1"
+      },
+      {
+        "src": "/images/S__347521038.jpg",
+        "alt": "【イベント出展のお知らせ】フィガロジャポン Business with Attitude ピッチコンテスト2026にブース出展いたしました 1"
+      },
+      {
+        "src": "/images/S__349126659.jpg",
+        "alt": "【イベント出展のお知らせ】フィガロジャポン Business with Attitude ピッチコンテスト2026にブース出展いたしました 2"
+      },
+      {
+        "src": "/images/S__349126658.jpg",
+        "alt": "TIB SHOP期間限定出店のお知らせ 1"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif"
+    }
+  },
+  {
+    "route": "/news/newmarket-support/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "東京都中小企業振興公社「中小企業ニューマーケット開拓支援事業」に採択されました"
+    ],
+    "mainHeight": 802.0625,
+    "documentHeight": 2112,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/column/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "見守りと、暮らしの安心を考えるコラム。"
+    ],
+    "mainHeight": 6685.375,
+    "documentHeight": 7995,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/columns/why-we-misplace-things.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/disaster-family-contact.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/qr-code-scan-mechanism.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/monitoring-and-surveillance.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/pets-earthquake-prediction.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/phone-number-personal-information.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/smartphone-emergency-sos.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/elderly-fall-prevention.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/cat-owner-memory.webp",
+        "alt": ""
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/column/audience/municipal/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "自治体・公共機関の皆さまへ。"
+    ],
+    "mainHeight": 2257.28125,
+    "documentHeight": 3567,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/columns/unidentified-elderly.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/elderly-monitoring-contact-system.jpg",
+        "alt": ""
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "番号を知らせず、QRから声でつながる。"
+    ],
+    "mainHeight": 8112.109375,
+    "documentHeight": 9081,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/hero-clean.png",
+        "alt": "女性、つながるQRを身につけた犬とバッグ"
+      },
+      {
+        "src": "/images/use-case-family.webp",
+        "alt": "緑道を歩きながら会話する高齢女性と家族"
+      },
+      {
+        "src": "/images/use-case-pet.webp",
+        "alt": "QRタグを身につけた犬と見つめ合う女性"
+      },
+      {
+        "src": "/images/use-case-belongings.webp",
+        "alt": "バッグに取り付けられたQRタグ"
+      },
+      {
+        "src": "/images/how-register-scan-479d85a78ee1.jpg",
+        "alt": "手に持った丸型QRタグをスマートフォンで読み取る登録操作のイメージ"
+      },
+      {
+        "src": "/images/how-register-account-9a67a5009767.jpg",
+        "alt": "新規登録の入力欄と登録ボタンを操作するスマートフォンのイメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-01.png",
+        "alt": "バッグに丸型QRキーホルダーが取り付けられているイラスト"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "持ち物に付いたQRタグをスマートフォンでスキャンする発見者の操作イメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "スマートフォンを持つ女性と通話先の人物を描いたイラスト"
+      },
+      {
+        "src": "/images/business-pilot-project.webp",
+        "alt": "温かみのある施設でサービスについて相談する様子"
+      },
+      {
+        "src": "/images/business-collaboration.webp",
+        "alt": "バッグや革小物のコラボレーション製品を相談する様子"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/service/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "つながるQRについて"
+    ],
+    "mainHeight": 6866.609375,
+    "documentHeight": 7835,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/service-hero-lost-bag.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/how-to-phone-register.png",
+        "alt": "電話番号を登録する画面"
+      },
+      {
+        "src": "/images/how-to-account-register.png",
+        "alt": "アカウント情報を設定する画面"
+      },
+      {
+        "src": "/images/how-to-registration-complete.png",
+        "alt": "登録完了画面"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "身につけたQRタグをスマートフォンでスキャンするイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "発見者の方が電話をかける操作画面"
+      },
+      {
+        "src": "/images/call-connection.png",
+        "alt": "登録者と発見者をプライバシー電話番号でつなぐ仕組み"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/price/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "料金について"
+    ],
+    "mainHeight": 6276.25,
+    "documentHeight": 7245,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/session-same-caller.png",
+        "alt": "同じ相手との通話・再通話・折り返しを表す線画"
+      },
+      {
+        "src": "/images/session-two-finders.png",
+        "alt": "登録者と異なる2人の発見者がそれぞれ通話する線画"
+      },
+      {
+        "src": "/images/session-rescan.png",
+        "alt": "1時間経過後にQRコードを再スキャンする様子の線画"
+      },
+      {
+        "src": "/images/call-woman.png",
+        "alt": "スマートフォンを操作する発見者の線画"
+      },
+      {
+        "src": "/images/call-privacy-phone.png",
+        "alt": "プライバシー電話番号を表す受話器の線画"
+      },
+      {
+        "src": "/images/call-man-smartphone.png",
+        "alt": "電話で話す登録者の線画"
+      },
+      {
+        "src": "/images/call-man-callback.png",
+        "alt": "電話で話す登録者の線画"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/use-cases/elderly/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "高齢者の外出に、QRコードで家族へつながる備えを。"
+    ],
+    "mainHeight": 6575.046875,
+    "documentHeight": 7544,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/municipalities-hero.png",
+        "alt": "公園で寄り添って歩き、笑顔を交わす高齢女性とご家族"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "身につけたQRタグをスマートフォンでスキャンするイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "「電話をかける」ボタンがあるつながるQRの案内画面"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "プライバシー電話番号を通じて登録先と通話するイメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/use-cases/pets/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "大切な家族の迷子に、声でつながる備えを。"
+    ],
+    "mainHeight": 4346.359375,
+    "documentHeight": 5315,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/pets/hero.webp",
+        "alt": "木漏れ日の中で、QRタグを付けた犬に寄り添う女性のイメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "QRタグをスマートフォンでスキャンする操作のイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "「電話をかける」ボタンがあるつながるQRの案内画面"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "電話番号を相手に公開せず通話するイメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/use-cases/belongings/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "大切な持ち物に、もしもの備えを。"
+    ],
+    "mainHeight": 4442.109375,
+    "documentHeight": 5411,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/belongings/keys.webp",
+        "alt": "自然光の中に置かれた、鍵とQRタグ付きキーケースの利用イメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "QRタグをスマートフォンでスキャンする操作のイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "「電話をかける」ボタンがあるつながるQRの案内画面"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "電話番号を相手に公開せず通話するイメージ"
+      },
+      {
+        "src": "/images/belongings/keys.webp",
+        "alt": "鍵とQRタグを付けたキーケースの利用イメージ"
+      },
+      {
+        "src": "/images/belongings/wallet.webp",
+        "alt": "QRタグを付けた財布の利用イメージ"
+      },
+      {
+        "src": "/images/belongings/suitcase.webp",
+        "alt": "QRタグを付けたスーツケースの利用イメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/municipalities/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "地域の安心を、自治体の新たな力に。"
+    ],
+    "mainHeight": 5474.53125,
+    "documentHeight": 6443,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/municipalities-hero.png",
+        "alt": "屋外を一緒に歩く高齢女性と若い女性。高齢女性のバッグにQRコードのタグが付いている"
+      },
+      {
+        "src": "/images/municipalities-challenges.png",
+        "alt": "ご本人が連絡先を伝えられない、家族の連絡先確認、関係機関の連絡調整、GPS等の機器未携行、特殊詐欺が疑われる場面の5つを示す既存イラスト"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/collaboration/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "いつもの商品に、新しい安心という価値を。"
+    ],
+    "mainHeight": 2548.859375,
+    "documentHeight": 3518,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/collaboration/hero.webp",
+        "alt": "QRタグを付けたバッグとキーホルダーの協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/bag.webp",
+        "alt": "QRタグを付けたバッグの協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/keys.webp",
+        "alt": "鍵とQR付きキーホルダーの協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/pet.webp",
+        "alt": "QRタグを取り付けた首輪の協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/clothing.webp",
+        "alt": "白い衣類の襟裏にQRシールを直接貼り付けた協業商品イメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/faq/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "よくあるご質問"
+    ],
+    "mainHeight": 2215.5,
+    "documentHeight": 3184,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/about/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "ABOUT"
+    ],
+    "mainHeight": 2272.34375,
+    "documentHeight": 3241,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/about-vision-city-walk.png",
+        "alt": "木漏れ日の都会の歩道を行き交う人々"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif"
+    }
+  },
+  {
+    "route": "/news/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "mainHeight": 1933,
+    "documentHeight": 2902,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/S__349110274.jpg",
+        "alt": "【開催報告】Women Leaders TIB Lounge 1"
+      },
+      {
+        "src": "/images/S__347521038.jpg",
+        "alt": "【イベント出展のお知らせ】フィガロジャポン Business with Attitude ピッチコンテスト2026にブース出展いたしました 1"
+      },
+      {
+        "src": "/images/S__349126659.jpg",
+        "alt": "【イベント出展のお知らせ】フィガロジャポン Business with Attitude ピッチコンテスト2026にブース出展いたしました 2"
+      },
+      {
+        "src": "/images/S__349126658.jpg",
+        "alt": "TIB SHOP期間限定出店のお知らせ 1"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif"
+    }
+  },
+  {
+    "route": "/news/newmarket-support/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "東京都中小企業振興公社「中小企業ニューマーケット開拓支援事業」に採択されました"
+    ],
+    "mainHeight": 875.59375,
+    "documentHeight": 1844,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/column/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "見守りと、暮らしの安心を考えるコラム。"
+    ],
+    "mainHeight": 4400.625,
+    "documentHeight": 5370,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/columns/why-we-misplace-things.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/disaster-family-contact.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/qr-code-scan-mechanism.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/monitoring-and-surveillance.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/pets-earthquake-prediction.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/phone-number-personal-information.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/smartphone-emergency-sos.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/elderly-fall-prevention.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/cat-owner-memory.webp",
+        "alt": ""
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/column/audience/municipal/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "自治体・公共機関の皆さまへ。"
+    ],
+    "mainHeight": 1753.078125,
+    "documentHeight": 2722,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/columns/unidentified-elderly.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/elderly-monitoring-contact-system.jpg",
+        "alt": ""
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "番号を知らせず、QRから声でつながる。"
+    ],
+    "mainHeight": 6898,
+    "documentHeight": 7867,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/hero-clean.png",
+        "alt": "女性、つながるQRを身につけた犬とバッグ"
+      },
+      {
+        "src": "/images/use-case-family.webp",
+        "alt": "緑道を歩きながら会話する高齢女性と家族"
+      },
+      {
+        "src": "/images/use-case-pet.webp",
+        "alt": "QRタグを身につけた犬と見つめ合う女性"
+      },
+      {
+        "src": "/images/use-case-belongings.webp",
+        "alt": "バッグに取り付けられたQRタグ"
+      },
+      {
+        "src": "/images/how-register-scan-479d85a78ee1.jpg",
+        "alt": "手に持った丸型QRタグをスマートフォンで読み取る登録操作のイメージ"
+      },
+      {
+        "src": "/images/how-register-account-9a67a5009767.jpg",
+        "alt": "新規登録の入力欄と登録ボタンを操作するスマートフォンのイメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-01.png",
+        "alt": "バッグに丸型QRキーホルダーが取り付けられているイラスト"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "持ち物に付いたQRタグをスマートフォンでスキャンする発見者の操作イメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "スマートフォンを持つ女性と通話先の人物を描いたイラスト"
+      },
+      {
+        "src": "/images/business-pilot-project.webp",
+        "alt": "温かみのある施設でサービスについて相談する様子"
+      },
+      {
+        "src": "/images/business-collaboration.webp",
+        "alt": "バッグや革小物のコラボレーション製品を相談する様子"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/service/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "つながるQRについて"
+    ],
+    "mainHeight": 6148.109375,
+    "documentHeight": 7117,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/service-hero-lost-bag.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/how-to-phone-register.png",
+        "alt": "電話番号を登録する画面"
+      },
+      {
+        "src": "/images/how-to-account-register.png",
+        "alt": "アカウント情報を設定する画面"
+      },
+      {
+        "src": "/images/how-to-registration-complete.png",
+        "alt": "登録完了画面"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "身につけたQRタグをスマートフォンでスキャンするイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "発見者の方が電話をかける操作画面"
+      },
+      {
+        "src": "/images/call-connection.png",
+        "alt": "登録者と発見者をプライバシー電話番号でつなぐ仕組み"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/price/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "料金について"
+    ],
+    "mainHeight": 6136.25,
+    "documentHeight": 7105,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/session-same-caller.png",
+        "alt": "同じ相手との通話・再通話・折り返しを表す線画"
+      },
+      {
+        "src": "/images/session-two-finders.png",
+        "alt": "登録者と異なる2人の発見者がそれぞれ通話する線画"
+      },
+      {
+        "src": "/images/session-rescan.png",
+        "alt": "1時間経過後にQRコードを再スキャンする様子の線画"
+      },
+      {
+        "src": "/images/call-woman.png",
+        "alt": "スマートフォンを操作する発見者の線画"
+      },
+      {
+        "src": "/images/call-privacy-phone.png",
+        "alt": "プライバシー電話番号を表す受話器の線画"
+      },
+      {
+        "src": "/images/call-man-smartphone.png",
+        "alt": "電話で話す登録者の線画"
+      },
+      {
+        "src": "/images/call-man-callback.png",
+        "alt": "電話で話す登録者の線画"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/use-cases/elderly/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "高齢者の外出に、QRコードで家族へつながる備えを。"
+    ],
+    "mainHeight": 6291.046875,
+    "documentHeight": 7260,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/municipalities-hero.png",
+        "alt": "公園で寄り添って歩き、笑顔を交わす高齢女性とご家族"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "身につけたQRタグをスマートフォンでスキャンするイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "「電話をかける」ボタンがあるつながるQRの案内画面"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "プライバシー電話番号を通じて登録先と通話するイメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/use-cases/pets/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "大切な家族の迷子に、声でつながる備えを。"
+    ],
+    "mainHeight": 4062.359375,
+    "documentHeight": 5031,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/pets/hero.webp",
+        "alt": "木漏れ日の中で、QRタグを付けた犬に寄り添う女性のイメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "QRタグをスマートフォンでスキャンする操作のイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "「電話をかける」ボタンがあるつながるQRの案内画面"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "電話番号を相手に公開せず通話するイメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/use-cases/belongings/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "大切な持ち物に、もしもの備えを。"
+    ],
+    "mainHeight": 4202.09375,
+    "documentHeight": 5171,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/belongings/keys.webp",
+        "alt": "自然光の中に置かれた、鍵とQRタグ付きキーケースの利用イメージ"
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "alt": "QRタグをスマートフォンでスキャンする操作のイメージ"
+      },
+      {
+        "src": "/images/how-to-app-screen.png",
+        "alt": "「電話をかける」ボタンがあるつながるQRの案内画面"
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "alt": "電話番号を相手に公開せず通話するイメージ"
+      },
+      {
+        "src": "/images/belongings/keys.webp",
+        "alt": "鍵とQRタグを付けたキーケースの利用イメージ"
+      },
+      {
+        "src": "/images/belongings/wallet.webp",
+        "alt": "QRタグを付けた財布の利用イメージ"
+      },
+      {
+        "src": "/images/belongings/suitcase.webp",
+        "alt": "QRタグを付けたスーツケースの利用イメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/municipalities/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "地域の安心を、自治体の新たな力に。"
+    ],
+    "mainHeight": 5274.78125,
+    "documentHeight": 6244,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/municipalities-hero.png",
+        "alt": "屋外を一緒に歩く高齢女性と若い女性。高齢女性のバッグにQRコードのタグが付いている"
+      },
+      {
+        "src": "/images/municipalities-challenges.png",
+        "alt": "ご本人が連絡先を伝えられない、家族の連絡先確認、関係機関の連絡調整、GPS等の機器未携行、特殊詐欺が疑われる場面の5つを示す既存イラスト"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/collaboration/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "いつもの商品に、新しい安心という価値を。"
+    ],
+    "mainHeight": 2433.359375,
+    "documentHeight": 3402,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/collaboration/hero.webp",
+        "alt": "QRタグを付けたバッグとキーホルダーの協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/bag.webp",
+        "alt": "QRタグを付けたバッグの協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/keys.webp",
+        "alt": "鍵とQR付きキーホルダーの協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/pet.webp",
+        "alt": "QRタグを取り付けた首輪の協業商品イメージ"
+      },
+      {
+        "src": "/images/collaboration/clothing.webp",
+        "alt": "白い衣類の襟裏にQRシールを直接貼り付けた協業商品イメージ"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/faq/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "よくあるご質問"
+    ],
+    "mainHeight": 2087.5,
+    "documentHeight": 3056,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/about/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "ABOUT"
+    ],
+    "mainHeight": 2176.65625,
+    "documentHeight": 3146,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/about-vision-city-walk.png",
+        "alt": "木漏れ日の都会の歩道を行き交う人々"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif"
+    }
+  },
+  {
+    "route": "/news/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "mainHeight": 1933,
+    "documentHeight": 2902,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/S__349110274.jpg",
+        "alt": "【開催報告】Women Leaders TIB Lounge 1"
+      },
+      {
+        "src": "/images/S__347521038.jpg",
+        "alt": "【イベント出展のお知らせ】フィガロジャポン Business with Attitude ピッチコンテスト2026にブース出展いたしました 1"
+      },
+      {
+        "src": "/images/S__349126659.jpg",
+        "alt": "【イベント出展のお知らせ】フィガロジャポン Business with Attitude ピッチコンテスト2026にブース出展いたしました 2"
+      },
+      {
+        "src": "/images/S__349126658.jpg",
+        "alt": "TIB SHOP期間限定出店のお知らせ 1"
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif"
+    }
+  },
+  {
+    "route": "/news/newmarket-support/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "東京都中小企業振興公社「中小企業ニューマーケット開拓支援事業」に採択されました"
+    ],
+    "mainHeight": 875.59375,
+    "documentHeight": 1844,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/column/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "見守りと、暮らしの安心を考えるコラム。"
+    ],
+    "mainHeight": 4400.625,
+    "documentHeight": 5370,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/columns/why-we-misplace-things.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/disaster-family-contact.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/qr-code-scan-mechanism.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/monitoring-and-surveillance.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/pets-earthquake-prediction.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/phone-number-personal-information.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/smartphone-emergency-sos.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/elderly-fall-prevention.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/cat-owner-memory.webp",
+        "alt": ""
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/column/audience/municipal/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "h1": [
+      "自治体・公共機関の皆さまへ。"
+    ],
+    "mainHeight": 1753.078125,
+    "documentHeight": 2722,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/columns/unidentified-elderly.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/columns/elderly-monitoring-contact-system.jpg",
+        "alt": ""
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  }
+]

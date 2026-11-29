@@ -7,7 +7,6 @@ import Link from "next/link";
 import PageHeader from "@/components/PageHeader";
 import styles from "./CallFlow.module.css";
 
-
 const heading = "text-3xl font-light leading-relaxed md:text-4xl";
 const label = "eyebrow";
 
@@ -73,7 +72,7 @@ const SESSION_CASES = [
     imageAlt: "同じ相手との通話・再通話・折り返しを表す線画",
     imageWidth: 1774,
     imageHeight: 887,
-    description: "QRコードのスキャンから1時間以内は、同じ登録者と発見者の組み合わせで再通話・折り返しができます。追加のサービス利用料はかかりません。通常の通話料は、電話をかけた方に別途かかります。",
+    description: "同じ登録者と発見者なら、スキャンから1時間以内は同一セッションです。通常の通話料は発信者に別途かかります。",
     price: "1セッション 880円（税込）",
   },
   {
@@ -108,7 +107,7 @@ export default function PricePage() {
 
       <section className="py-24 md:py-32" aria-labelledby="pricing-title">
         <div className="container-narrow">
-          <SectionHeading id="pricing-title" en="PRICE">必要なときだけ、使った分だけ。</SectionHeading>
+          <SectionHeading id="pricing-title" en="PRICE">料金と課金条件</SectionHeading>
           <p className="mt-4 text-xs leading-relaxed text-ink/65">※{CONSUMER_SERVICE.notice}</p>
           <div className="mt-12 border-y border-ink/15 md:mt-16">
             <div className="grid gap-7 py-9 sm:grid-cols-2 md:gap-12">
@@ -121,7 +120,7 @@ export default function PricePage() {
               <p className="mt-4 text-sm font-medium text-ink">1回のご利用（1セッション）につき・通話成立時・後払い</p>
             </div>
           </div>
-          <p id="charge-conditions" className="body-jp mt-8 scroll-mt-28 text-sm md:text-base">QRコードをスキャンするだけでは、サービス利用料は発生しません。通話が成立した場合、登録者に1回のご利用（1セッション）につき880円（税込）が発生します。</p>
+          <p id="charge-conditions" className="body-jp mt-8 scroll-mt-28 text-sm md:text-base">登録者に課金されます。スキャンのみ・通話不成立の場合、サービス利用料は発生しません。</p>
           <p className="mt-3 text-xs leading-relaxed text-ink/65">※通話時間が5秒未満の場合、サービス利用料は発生しません。</p>
         </div>
       </section>
@@ -130,7 +129,7 @@ export default function PricePage() {
         <div className="container-narrow">
           <SectionHeading id="session-title" en="SESSION"><SessionCaseTitle title="1回のご利用（セッション）とは？" /></SectionHeading>
           <p className="body-jp max-w-3xl text-sm md:text-base">QRコードのスキャンから1時間以内の、同じ登録者と発見者の組み合わせでの通話を、1回のご利用（1セッション）として扱います。この時間内は再通話・折り返しができ、同一セッション内では追加のサービス利用料はかかりません。1回の通話は最大3分です。</p>
-          <p className="mt-4 text-xs leading-relaxed text-ink/65 md:text-sm">1時間はQRコードのスキャン時から数えます。1時間を過ぎると、そのセッションのプライバシー電話番号は利用できなくなります。</p>
+          <p className="mt-4 text-xs leading-relaxed text-ink/65 md:text-sm">1時間を過ぎると、そのセッションのプライバシー電話番号は利用できなくなります。</p>
           <div className="mt-12 md:mt-16">
             {SESSION_CASES.map((item) => (
               <article key={item.number} className={`grid gap-y-5 border-t border-ink/15 py-8 md:gap-y-3 md:py-10 ${item.number === "02" ? "md:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] md:gap-x-8" : "md:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] md:gap-x-12"}`}>
@@ -177,7 +176,7 @@ export default function PricePage() {
                   <CallFlowArrow />
                   <div className={`${styles.chargeCard} ${styles.callCharge}`}>
                     <h4 className={styles.chargeTitle}>通常の電話料金</h4>
-                    <p>発見者が発信した場合の通話料です。</p>
+
                     <p className={`${styles.payer} ${styles.callerPayer}`}>発信者負担</p>
                   </div>
                 </div>
@@ -195,7 +194,7 @@ export default function PricePage() {
                   <CallFlowArrow />
                   <div className={`${styles.chargeCard} ${styles.serviceCharge}`}>
                     <h4 className={styles.chargeTitle}>つながるQR<br />サービス利用料</h4>
-                    <p>課金対象のセッションについて発生します。</p>
+
                     <p className={`${styles.payer} ${styles.registrantPayer}`}>登録者負担</p>
                   </div>
                 </div>
@@ -227,7 +226,7 @@ export default function PricePage() {
           <div className="mt-6 space-y-3 text-sm leading-7 text-ink/80" aria-labelledby="payment-suspension-title">
             <h3 id="payment-suspension-title" className="font-medium">未払い時の利用停止・再開</h3>
             <p>支払期限までにお支払いが完了しない場合、期限経過後ただちにサービスを停止します。</p>
-            <p>停止前には支払期限と、期限までにお支払いがなければ利用停止となる旨をメールで通知します。停止後にも、サービスを停止した旨をメールで通知します。</p>
+            <p>停止前に支払期限と未払い時の停止を、停止後に停止した旨をメールで通知します。</p>
             <p>停止中にQRコードを読み取った方には、利用停止中である旨をご案内します。未払い分のお支払いが完了すると、自動的にサービスの利用を再開します。</p>
           </div>
           <ol className="mt-12 grid gap-7 border-y border-ink/15 py-8 md:grid-cols-3 md:gap-10">

@@ -1,3 +1,4 @@
+import { SERVICE_DEFINITION } from "@/content/serviceDefinition";
 import { SERVICE_MAINTENANCE_NOTICE } from "@/content/serviceMaintenance";
 import heroStyles from "@/components/HomeHero.module.css";
 import HomeColumns from "@/components/columns/HomeColumns";
@@ -5,7 +6,6 @@ import NewmarketSupportPlacement from "@/components/NewmarketSupportPlacement";
 import { NEWMARKET_SUPPORT, isNewmarketSupportActive } from "@/content/newmarketSupport";
 import { pageMetadata } from "@/lib/seo";
 import PageStructuredData from "@/components/PageStructuredData";
-import { CONSUMER_SERVICE } from "@/config/consumerService";
 import Link from "next/link";
 import HeroVisual from "@/components/HeroVisual";
 import HowItWorks from "@/components/HowItWorks";
@@ -64,21 +64,19 @@ export default function Home() {
             </div>
             <div className={`${heroStyles.heroDetails} col-start-1 row-start-2 px-6 pb-7 pt-5`}>
               <p className={`${heroStyles.heroSubcopy} mt-0 text-sm leading-[1.9] text-ink/80 md:mt-5 md:text-[clamp(12px,1.12vw,17px)]`}>
-                <span className="hidden md:inline">QRコードをスキャンして、発信するだけ。<br />お互いの電話番号を公開せずに、通話ができます。</span>
+                {SERVICE_DEFINITION}
               </p>
-              <ul className={`${heroStyles.heroFeatures} mt-4 flex flex-wrap gap-x-4 gap-y-2 text-xs leading-relaxed text-deepmoss md:mt-5 md:text-sm`}>
+              <ul data-home-hero-purpose className={`${heroStyles.heroFeatures} mt-4 flex flex-wrap gap-x-4 gap-y-2 text-xs leading-relaxed text-deepmoss md:mt-5 md:text-sm`}>
                 {HERO_FEATURES.map((feature) => <li key={feature}>{feature}</li>)}
               </ul>
               <div className={`${heroStyles.heroActions} mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 md:mt-5`}>
-                <Link href="/service/" className="btn-primary !hidden md:!inline-flex min-h-12 !px-5 !py-3 !text-sm normal-case tracking-[0.06em]">{HERO_CTA_LABEL}<span aria-hidden="true">→</span></Link>
+                <Link href="/service/" className="btn-primary inline-flex min-h-12 !px-5 !py-3 !text-sm normal-case tracking-[0.06em]">{HERO_CTA_LABEL}<span aria-hidden="true">→</span></Link>
                 <Link href="/#for-business" className="inline-flex min-h-12 items-center text-sm text-deepmoss underline decoration-moss/35 underline-offset-4">自治体・法人の方へ →</Link>
               </div>
-              <p className={`${heroStyles.heroNotice} mt-4 max-w-sm text-xs leading-relaxed text-ink/70`}>{CONSUMER_SERVICE.notice}</p>
             </div>
           </div>
 
         </div>
-        <p data-home-hero-purpose className="m-0 px-6 pb-3 pt-1 text-center text-sm leading-7 text-ink/80 md:hidden">高齢者・ペット・落とし物に。</p>
       </section>
 
       <p className="bg-ivory px-4 py-1 text-center text-sm leading-7 text-ink/80">

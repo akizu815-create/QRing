@@ -15,10 +15,10 @@ function SectionHeading({ en, title, id }: { en: string; title: string; id: stri
   return <div className="mb-9 md:mb-12"><p className="eyebrow">{en}</p><h2 id={id} className="mt-6 max-w-4xl font-serif text-[clamp(28px,3.5vw,46px)] font-light leading-[1.6]">{title}</h2></div>;
 }
 const benefits = [
-  { title: "連絡・調整の負担を軽減", body: "発見者とご家族などの登録先が直接声で話せる手段で、職員の連絡対応を支援します。" },
-  { title: "既存施策をそのまま活用", body: "GPSや見守りネットワークに、発見後の連絡という選択肢を追加できます。" },
-  { title: "無理のない導入を支援", body: "QRコードと案内資料を活用し、新たな業務負担を抑えた導入を目指します。" },
-  { title: "地域の見守りを、もっと身近に。", body: "お互いの電話番号を知らせずに話せる仕組みで、地域の助け合いを支えます。" },
+  { title: "連絡・調整の負担を軽減", body: "発見者と登録先の直接通話で、職員の連絡対応を支援します。GPSや見守りネットワークを、発見後の連絡で補完します。配布方法や案内資料を、既存の窓口・事業に合わせて検討します。" },
+  { title: "既存施策をそのまま活用", body: "" },
+  { title: "無理のない導入を支援", body: "" },
+  { title: "電話番号を公開せずに連絡発見者と登録先は、お互いの本来の電話番号を公開せずに通話できます。", body: "" },
 ];
 const useCases = [
   { title: "警察", body: "保護した高齢者のご家族への連絡支援" },
@@ -51,8 +51,8 @@ export default function MunicipalitiesPage() {
           <div className="lg:col-span-6">
             <p className="eyebrow">FOR MUNICIPALITIES</p>
             <h1 id="municipalities-title" className="mt-8 font-serif text-[clamp(32px,4vw,56px)] font-light leading-[1.6] tracking-tight">地域の安心を、<br /><span className="text-moss">自治体</span>の新たな力に。</h1>
-            <p className="body-jp mt-8 text-base text-ink/80">住民の善意を、実際の連絡につなぐ。</p>
-            <p className="body-jp mt-5 text-sm text-ink/70 md:text-base">「つながるQR」は、発見後の連絡を支え、自治体の見守り施策を補完する新しい選択肢です。高齢者見守りQRの導入では、配布対象や費用負担に加え、ご家族などの登録先が応答できる連絡体制も一緒に検討します。</p>
+
+            <p className="body-jp mt-5 text-sm text-ink/70 md:text-base">つながるQRは、発見後にご家族などの登録先へ連絡する手段として、自治体の見守り施策を補完します。配布対象・費用負担・登録先の応答体制をあわせて検討します。</p>
             <a href={contactUrl} target="_blank" rel="noopener noreferrer" className="btn-primary mt-9 normal-case">自治体での導入を相談する</a>
           </div>
           <div className="lg:col-span-6"><Image src="/images/municipalities-hero.png" alt="屋外を一緒に歩く高齢女性と若い女性。高齢女性のバッグにQRコードのタグが付いている" width={1672} height={941} priority sizes="(min-width: 1024px) 48vw, 100vw" className="h-auto w-full" /></div>
@@ -76,17 +76,17 @@ export default function MunicipalitiesPage() {
       <section className={`${sectionClass} bg-ivory`} aria-labelledby="implementation-title">
         <div className="container-wide"><SectionHeading en="EASY IMPLEMENTATION" title="新しい見守りを、無理のない導入から。" id="implementation-title" />
           <ol className="grid gap-6 md:grid-cols-4">{steps.map((item, i) => <li key={item.title} className="border-t border-moss/40 pt-5"><p className="text-xs tracking-[0.16em] text-ink/65">STEP {i + 1}</p><h3 className="mt-4 font-serif text-xl font-light leading-relaxed">{item.title}</h3><p className="body-jp mt-3 text-sm text-ink/70">{item.body}</p></li>)}</ol>
-          <p className="body-jp mt-8 text-sm text-ink/70">導入時には、配布方法や住民への案内、職員の運用負担などについて、自治体の状況に応じてご相談いただけます。</p>
-          <div className="mt-8 border-t border-ink/15 pt-6"><h3 id="price-title" className="scroll-mt-24 text-sm font-medium text-ink">料金・管理について</h3><ul className="body-jp mt-4 space-y-2 text-sm text-ink/70"><li>自治体負担・住民負担などの費用負担方式は個別にご相談ください。</li><li>登録・通話状況、料金・請求状況を確認する管理機能は実装済みです。自治体向けの提供範囲・権限を確認のうえご案内します。</li><li>具体的な料金・契約条件は個別相談です。一般向け料金がそのまま自治体の契約価格となるものではありません。</li></ul><Link href="/price/" className={`${linkClass} mt-4`}>一般向けの料金条件を見る →</Link><div className="mt-4 flex flex-wrap gap-x-6 gap-y-3"><Link href="/service/" className={linkClass}>サービスの仕組みを見る →</Link><Link href="/use-cases/elderly/" className={linkClass}>高齢者の見守りについて詳しく見る →</Link></div></div>
+
+          <div className="mt-8 border-t border-ink/15 pt-6"><h3 id="price-title" className="scroll-mt-24 text-sm font-medium text-ink">料金・管理について</h3><ul className="body-jp mt-4 space-y-2 text-sm text-ink/70"><li>費用負担方式・料金・契約条件は個別相談です。一般向け料金がそのまま自治体の契約価格となるものではありません。</li><li>登録・通話状況、料金・請求状況を確認する管理機能は実装済みです。自治体向けの提供範囲・権限を確認のうえご案内します。</li></ul><Link href="/price/" className={`${linkClass} mt-4`}>一般向けの料金条件を見る →</Link><div className="mt-4 flex flex-wrap gap-x-6 gap-y-3"><Link href="/service/" className={linkClass}>サービスの仕組みを見る →</Link><Link href="/use-cases/elderly/" className={linkClass}>高齢者の見守りについて詳しく見る →</Link></div></div>
         </div>
       </section>
 
       <section className={sectionClass} aria-labelledby="faq-title">
         <div className="container-narrow"><SectionHeading en="FAQ & CONTACT" title="導入前の疑問から、ご相談ください。" id="faq-title" />
           <div className="divide-y divide-ink/10 border-y border-ink/10">{faq.map((item) => <details key={item.question} className="group py-1"><summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-6 py-4 text-left text-sm font-medium leading-relaxed marker:hidden md:text-base [&::-webkit-details-marker]:hidden"><span>{item.question}</span><span aria-hidden="true" className="shrink-0 text-xl font-light text-moss group-open:rotate-45">＋</span></summary><p className="body-jp pb-5 pr-8 text-sm text-ink/70">{item.answer}</p></details>)}</div>
-          <div className="mt-10 border-t border-ink/15 pt-7"><h3 className="font-serif text-xl font-light">地域の見守りを考えるコラム</h3><p className="body-jp mt-4 text-sm text-ink/70">施策の役割や連絡体制、実証の検討に役立つ情報をお届けします。</p><Link href="/column/audience/municipal/" className={`${linkClass} mt-4`}>自治体・公共機関向けのコラムを見る →</Link><RecentColumnLinks articles={municipalArticles} /></div>
+          <div className="mt-10 border-t border-ink/15 pt-7"><h3 className="font-serif text-xl font-light">地域の見守りを考えるコラム</h3><Link href="/column/audience/municipal/" className={`${linkClass} mt-4`}>自治体・公共機関向けのコラムを見る →</Link><RecentColumnLinks articles={municipalArticles} /></div>
           <NewmarketSupportPlacement placement="municipalities-support" compact />
-          <div className="mt-12 text-center md:mt-16"><h3 className="font-serif text-[clamp(26px,3vw,38px)] font-light leading-relaxed">地域に合った見守りの形を、<br />一緒に考えませんか。</h3><p className="body-jp mt-6 text-sm text-ink/80">まずは小規模な実証からご相談いただけます。</p><p className="body-jp mx-auto mt-3 max-w-xl text-sm text-ink/65">対象人数・実施期間・費用負担・検証項目について、地域の状況に応じてご相談いただけます。</p><a href={contactUrl} target="_blank" rel="noopener noreferrer" className="btn-primary mt-8 normal-case">自治体での導入を相談する</a></div>
+          <div className="mt-12 text-center md:mt-16"><h3 className="font-serif text-[clamp(26px,3vw,38px)] font-light leading-relaxed">小規模な実証からご相談ください。</h3><p className="body-jp mx-auto mt-3 max-w-xl text-sm text-ink/65">対象人数・期間・費用負担・検証項目を一緒に整理します。</p><a href={contactUrl} target="_blank" rel="noopener noreferrer" className="btn-primary mt-8 normal-case">自治体での導入を相談する</a></div>
         </div>
       </section>
     </>

@@ -28,9 +28,9 @@ const comparison = [
 ];
 
 const steps = [
-  { title: "QRコードをスキャン", body: "見つけた方が、身につけたQRコードをスキャンします。", image: "/images/how-it-works-step-02.png", alt: "身につけたQRタグをスマートフォンでスキャンするイメージ" },
-  { title: "電話をかける", body: "画面の「電話をかける」をタップします。", image: "/images/how-to-app-screen.png", alt: "「電話をかける」ボタンがあるつながるQRの案内画面" },
-  { title: "ご家族へつながる", body: "プライバシー電話番号を通じて、登録先と通話できます。", image: "/images/how-it-works-step-03.png", alt: "プライバシー電話番号を通じて登録先と通話するイメージ" },
+  { title: "QRコードをスキャン", image: "/images/how-it-works-step-02.png", alt: "身につけたQRタグをスマートフォンでスキャンするイメージ" },
+  { title: "電話をかける", image: "/images/how-to-app-screen.png", alt: "「電話をかける」ボタンがあるつながるQRの案内画面" },
+  { title: "ご家族へつながる", image: "/images/how-it-works-step-03.png", alt: "プライバシー電話番号を通じて登録先と通話するイメージ" },
 ];
 
 export default function ElderlyPage() {
@@ -48,7 +48,7 @@ export default function ElderlyPage() {
               高齢者の外出に、<br /><span className="text-moss">QRコードで家族へ</span><br className="md:hidden" />つながる備えを。
             </h1>
             <div className="body-jp mt-6 max-w-xl space-y-3 text-sm text-ink/75 md:text-base">
-              <p>もしも、家族が帰ってこなかったら。認知症のあるご家族など、外出中に見守りが必要な方への備えを考えてみませんか。</p>
+
               <p>つながるQRは、見つけた方が身につけたQRコードをスキャンし、発信をタップすると、ご家族などの登録先と電話番号を公開せずに通話できる連絡手段です。</p>
             </div>
           </div>
@@ -64,8 +64,8 @@ export default function ElderlyPage() {
             <p className={eyebrowClass}>CONCERNS &amp; SOLUTION</p>
             <h2 id="concerns-heading" className={`${headingClass} mt-4`}>見つけてもらえても、<span className="inline-block">家族につながれないことがあります。</span></h2>
             <div className="body-jp mt-6 space-y-3 text-sm text-ink/75 md:text-base">
-              <p>認知症のある方が外出先で保護されても、誰に連絡すればよいかわからないことがあります。</p>
-              <p>だからこそ、見つけてくださった方がすぐに行動できる、わかりやすい案内があることも大切です。</p>
+              <p>見つけた方が連絡先を確認できるよう、身につけるQRコードで備えます。</p>
+
             </div>
             <div className="mt-7 border-l border-moss/30 pl-5">
               <p className="text-xs font-medium tracking-[0.08em] text-ink/65">シールの案内文イメージ（正式な商品文言ではありません）</p>
@@ -74,10 +74,7 @@ export default function ElderlyPage() {
           </div>
           <div className="mt-12 md:mt-14">
             <h3 id="solution-heading" className="font-serif text-[clamp(25px,2.6vw,36px)] font-light leading-[1.6]">見つけてもらえた、その先に。<br /><span className="text-moss">ご家族</span>へつながる手段を。</h3>
-            <div className="body-jp mt-6 max-w-3xl space-y-3 text-sm text-ink/75 md:text-base">
-              <p>身につけたQRコードを発見者がスキャンし、『電話をかける』をタップ。</p>
-              <p>お互いの電話番号を公開することなく、ご家族などの登録先と直接通話できます。</p>
-            </div>
+
             <ol id="family-contact-flow" className="mt-9 grid scroll-mt-28 gap-8 md:grid-cols-3 md:gap-10">
               {steps.map((step, index) => (
                 <li key={step.title} className="relative min-w-0">
@@ -86,7 +83,6 @@ export default function ElderlyPage() {
                   </div>
                   {index < 2 && <span className="absolute -right-7 top-16 hidden text-2xl font-light text-moss/60 md:block" aria-hidden="true">›</span>}
                   <h4 className="mt-4 font-serif text-xl font-light leading-relaxed"><span className="mr-3 text-sm text-moss">0{index + 1}</span>{step.title}</h4>
-                  <p className="body-jp mt-3 text-sm text-ink/75">{step.body}</p>
                 </li>
               ))}
             </ol>
@@ -101,7 +97,7 @@ export default function ElderlyPage() {
         <div className="container-narrow">
           <p className={eyebrowClass}>DATA</p>
           <h2 id="data-heading" className={`${headingClass} mt-4`}>認知症による行方不明は、<span className="inline-block">身近な課題です。</span></h2>
-          <p className="body-jp mt-6 text-sm text-ink/70 md:text-base">毎年、多くの認知症高齢者が行方不明として届け出されています。<br />見守りの必要性は、今後さらに高まることが見込まれます。</p>
+
           <figure className="mt-12 md:mt-16" aria-labelledby="chart-caption" aria-describedby="chart-notes">
             <figcaption id="chart-caption" className="text-sm leading-7 text-ink/70">認知症またはその疑いに係る行方不明者の届出状況</figcaption>
             <p className="mt-3 text-xs text-ink/65">単位：人（延べ人数）／棒の基点は0</p>
@@ -125,7 +121,7 @@ export default function ElderlyPage() {
             </div>
           </figure>
           <div className="mt-14 border-t border-ink/10 pt-10 md:mt-16 md:pt-12" aria-labelledby="projection-heading">
-            <h3 id="projection-heading" className="font-serif text-2xl font-light leading-relaxed md:text-3xl">これからの見守りに、さらなる備えを。</h3>
+            <h3 id="projection-heading" className="font-serif text-2xl font-light leading-relaxed md:text-3xl">認知症のある65歳以上の人数の推計</h3>
             <div className="body-jp mt-6 space-y-3 text-sm text-ink/70"><p>認知症のある65歳以上の人の数は、今後さらに増加すると見込まれています。</p></div>
             <dl className="mt-8 grid grid-cols-2 divide-x divide-ink/10 border-y border-ink/10 py-7 md:py-9">
               {projections.map((item) => <div key={item.year} className="min-w-0 px-3 text-center md:px-8"><dt className="text-xs leading-6 text-ink/65 md:text-sm">{item.year}<span className="ml-2 inline-block">{item.label}</span></dt><dd className="mt-4 whitespace-nowrap font-sans text-[clamp(28px,6vw,48px)] font-light tabular-nums"><span className="text-sm text-ink/65">約</span>{item.value}<span className="ml-1 text-sm text-ink/65 md:text-base">万人</span></dd></div>)}
@@ -149,7 +145,7 @@ export default function ElderlyPage() {
               <tbody>{comparison.map(([label, qring, gps, board]) => <tr key={label} className="border-b border-ink/10"><th scope="row" className="p-5 font-medium text-ink/80">{label}</th><td className="p-5 text-ink/75">{qring}</td><td className="p-5 text-ink/75">{gps}</td><td className="p-5 text-ink/75">{board}</td></tr>)}</tbody>
             </table>
           </div>
-          <div className="body-jp mt-6 space-y-1 text-xs text-ink/65"><p>※GPS見守り・QRコード伝言板は、公式資料で確認した仕組みの例です。各サービスの機能を一律に示すものではありません。</p><p>※サービスごとに機能や運用方法は異なります。</p><p>※それぞれ役割が異なるため、併用も考えられます。</p><p>参考：<a href="https://www.city.shibuya.tokyo.jp/kenko/ninchisho/ninchisho-shien/itizyohotansakusabisu.html" className="link-underline text-moss">渋谷区のGPS位置情報探索サービス</a>、<a href="https://www.city.kurashiki.okayama.jp/fukushi/elderly/1004100/1012661/1004131.html" className="link-underline text-moss">倉敷市のQRコード伝言板による連絡支援</a></p></div>
+          <div className="body-jp mt-6 space-y-1 text-xs text-ink/65"><p>※GPS見守り・QRコード伝言板は、公式資料で確認した仕組みの例です。各サービスの機能を一律に示すものではありません。</p><p>役割に応じて併用も検討できます。</p><p>参考：<a href="https://www.city.shibuya.tokyo.jp/kenko/ninchisho/ninchisho-shien/itizyohotansakusabisu.html" className="link-underline text-moss">渋谷区のGPS位置情報探索サービス</a>、<a href="https://www.city.kurashiki.okayama.jp/fukushi/elderly/1004100/1012661/1004131.html" className="link-underline text-moss">倉敷市のQRコード伝言板による連絡支援</a></p></div>
           <p className="body-jp mt-3 text-xs text-ink/65">つながるQRには、位置追跡や転倒の自動検知を行う機能はありません。</p>
         </div>
       </section>
@@ -157,7 +153,7 @@ export default function ElderlyPage() {
       <section className="py-16 text-center md:py-24" aria-labelledby="closing-heading">
         <div className="container-narrow">
           <p className={eyebrowClass}>CLOSING</p>
-          <h2 id="closing-heading" className={`${headingClass} mt-4`}>小さなQRコードに、<span className="inline-block">大きな安心を。</span></h2>
+          <h2 id="closing-heading" className={`${headingClass} mt-4`}>ご利用開始について</h2>
           <p className="body-jp mx-auto mt-6 max-w-xl text-sm text-ink/75 md:text-base">一般向けの『つながるQR』は、正式リリースに向けて準備中です。</p>
           <Link href="/news/" className="mt-7 inline-flex items-center gap-4 bg-moss px-7 py-4 text-sm text-ivory transition-colors duration-300 hover:bg-deepmoss">最新のお知らせを見る<span aria-hidden="true">→</span></Link>
           <div className="mt-5 flex flex-wrap justify-center gap-x-7 gap-y-2">
