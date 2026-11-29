@@ -15,7 +15,7 @@
 | FAQ部品 | 既存UseCaseFaqを利用。一般FAQやFAQPage JSON-LDは追加・複製しない |
 | GSC／GA4 | 既存取込・ブランド分類・column_service_clickを再利用。追加タグ・自動処理なし |
 | sitemap lastmod | 記録済みupdatedAt、なければpublishedTimestamp／publishedAt。reviewedAt・build日時は不使用 |
-| HOME画像5枚 | PNG→可逆WebP、全画素一致。レイアウト・サイズ・読み込み優先度は維持 |
+| HOME画像5枚 | PNG→非可逆WebP品質95（可逆・85・90との比較済み）。レイアウト・サイズ・読み込み優先度は維持 |
 
 ## Organizationとサービス仕様の根拠
 
@@ -55,11 +55,9 @@ sameAsは[経済産業省Gビズインフォの法人プロフィール](https:/
 
 ## 画像・速度の比較
 
-[5枚の容量・寸法・ハッシュ](image-optimization.json)参照。合計10,411,085→6,989,978 bytes（約32.9%削減）。元PNGは保管し、HOMEの5参照だけをWebPへ変更。他の画像は変更しない。可逆圧縮で元と復号後のRGB全画素が一致。5枚に透明画素・ICC等の付随プロファイルはなく、寸法・色調・構図は保持。
+[圧縮候補の容量・画質比較](image-comparison.md)／[5枚の寸法・ハッシュ](image-optimization.json)。最終候補は元解像度の非可逆WebP品質95、合計10,411,085→1,274,184 bytes（87.76%減）。元PNGは変更せず保管、HOMEの5参照だけをWebPへ変更。可逆・品質85・90・95をすべて比較し、目標1〜2MB内で細部保持を優先した。画素一致は主張しない。色調変更・再制作・トリミング・縮小はない。表示枠・lazy・sizes・HEROは維持。
 
-既存のNext静的exportは画像unoptimized。5枚は従来どおりlazy、fill・sizes・CSSの表示枠とobject-fitを維持し、HEROの画像や優先読み込みは変更しない。PC・スマートフォンで表示寸法を比較する。
-
-PSIは既存helperで1回取得を試みたがunavailable（ネットワーク/API）。Lighthouseはこの環境で未導入。LCP／INP／CLSやSEO/AEOスコアを推測しない。ローカルの画像fetch＋decodeの参考計測（各3回、中央値405.2→494.5ms）では時間短縮を確認できなかった。これは本番帯域やCWVではなく、可逆WebPのCPU処理を含むため速度改善の保証にはしない。確実に確認できた成果は転送対象のバイト削減と画素一致。
+PSI／Lighthouseの有効な速度値は未取得。前回の可逆版ローカルfetch/decode（405.2→494.5ms）は履歴として残すが、品質95や本番の速度測定値ではない。容量削減と速度改善を混同しない。
 
 ## lastmodと公開保護
 
@@ -74,3 +72,7 @@ SEO監査の「lastmodがあれば失敗」という旧ルールを、Articleの
 新しいマイクロチップの回答は、既存記事の出典と環境省[犬と猫のマイクロチップ情報登録](https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip_qa.html)のQ2・Q4原文で役割を照合。装着・登録義務をQRで代替するとは記載しない。
 
 質問内のコラムリンクにも同じ公開済み判定を適用。過去のcutoffを使った隔離ビルドでも未来のマイクロチップ記事URLが出ず、公開済み8記事・SEO25ページのexport/navigation検査が成功。12/1公開直前／同時刻の既存実ビルド・実HTTP matrixも成功。検査や公開制御の無効化なし。
+
+## 最終承認用の追加資料
+
+[追加文章全文](full-copy-review.md)／[画像5方式比較](image-comparison.md)／[既存シートの実績分析](search-analysis.md)。PR #191はDraft、本番未反映。
