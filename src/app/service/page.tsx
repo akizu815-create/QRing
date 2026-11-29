@@ -16,7 +16,7 @@ export default function ServicePage() {
   return (
     <>
       <PageStructuredData page="service" />
-      <PageHeader tone="ivory"
+      <PageHeader tone="charcoal"
         eyebrow="SERVICE"
         en="SERVICE"
         heading="つながるQRについて"
