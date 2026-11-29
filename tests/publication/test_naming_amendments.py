@@ -23,9 +23,10 @@ class NamingAmendmentTests(unittest.TestCase):
             with self.subTest(field=field),self.assertRaises(AssertionError):verify_revision(a)
     def test_scheduled_november_29_30_are_not_part_of_naming_amendments(self):
         # Fingerprints cover the entire records from main 3dd2bc6, including
-        # Nov29's later 00:00 change. Do not depend on Git history: production
+        # Nov29's later 00:00 change and number-private-calls after its
+        # Nov30 00:00 change. Do not depend on Git history: production
         # Actions uses a shallow checkout, unlike the PR check workflow.
-        expected = {'why-we-misplace-things': 'c7cc1deffbe0031a98b96973e6dd666ff3b4966920a824a78e3813101e61eb6c', 'number-private-calls': '14245abd6765a6efd35a4f4e2f6562f682eb4b1f6ad9f998f97a3e6b18d2deb5'}
+        expected = {'why-we-misplace-things': 'c7cc1deffbe0031a98b96973e6dd666ff3b4966920a824a78e3813101e61eb6c', 'number-private-calls': '87db2a27fcd332cbfe7046373ad8af3d1001882d796cd09b08b4a50894d01c64'}
         for slug, fingerprint in expected.items():
             self.assertNotIn(slug,AMENDMENTS)
             actual=next(a for a in self.records if a['slug']==slug)
