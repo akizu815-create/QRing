@@ -62,3 +62,25 @@ export const commonQuestions: readonly UseCaseQuestion[] = [
     link: CONSUMER_SERVICE.faq.link,
   },
 ];
+
+// Search-intent copy proposals; avoid repeating the general app/price FAQ.
+export const petsSearchQuestions: readonly UseCaseQuestion[] = [
+  {
+    question: "電話番号を書かないQR迷子札で、保護した方はどう連絡しますか？",
+    answer: "登録済みのQRコードをスマートフォンでスキャンし、画面の「電話をかける」をタップして飼い主へ連絡します。プライバシー電話番号を通じて通話するため、お互いの本来の電話番号を公開せずに話せます。発見した方の操作と、登録先が電話に出られることが必要です。",
+    link: { href: "/service/#privacy-call", label: "番号を公開しない通話の仕組み" },
+  },
+  {
+    question: "QR迷子札は、マイクロチップの代わりになりますか？",
+    answer: "役割が異なります。マイクロチップは専用のリーダーで識別番号を読み取り、登録情報と照合するためのものです。QR迷子札は、見つけた方から飼い主への連絡を助けます。どちらか一方で十分と考えず、首輪や登録情報の確認とあわせて備えましょう。",
+    link: { href: "/column/dog-microchip/", label: "マイクロチップと連絡手段の役割を読む" },
+  },
+];
+export const belongingsSearchQuestions: readonly UseCaseQuestion[] = [
+  {
+    question: "持ち物に名前や電話番号を書かずに、連絡手段を用意できますか？",
+    answer: "つながるQRでは、事前に登録したQRコードを持ち物に付けて備えます。見つけた方がスキャンして発信をタップすると、プライバシー電話番号を通じて登録先と通話できます。タグに本来の電話番号を記載する必要はありません。",
+    link: { href: "/service/", label: "登録から連絡までの使い方を確認する" },
+  },
+  belongingsQuestions[0],
+];

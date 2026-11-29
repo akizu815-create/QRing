@@ -1,3 +1,4 @@
+import { getPublishedArticles } from "@/lib/columns";
 import Link from "next/link";
 import type { UseCaseQuestion } from "@/content/useCaseFaqs";
 
@@ -10,6 +11,11 @@ export default function UseCaseFaq({
   title: string;
   questions: readonly UseCaseQuestion[];
 }) {
+  const publishedPaths = new Set(getPublishedArticles().filter((a) => !a.publicationPending).map((a) => `/column/${a.slug}/`));
+  const visibleLink = (href: string) => {
+    const path = href.replace(/^https:\/\/www\.qring\.jp/, "").split(/[?#]/)[0];
+    return !/^\/column\/[^/]+\/$/.test(path) || publishedPaths.has(path);
+  };
   return (
     <section className="bg-cream py-20 md:py-28" aria-labelledby={id}>
       <div className="container-narrow">
@@ -24,7 +30,7 @@ export default function UseCaseFaq({
               </summary>
               <div className="body-jp space-y-4 pb-7 text-sm text-ink/70">
                 <p>{answer}</p>
-                {link && <Link href={link.href} className="link-underline text-moss">{link.label} →</Link>}
+                {link && visibleLink(link.href) && <Link href={link.href} className="link-underline text-moss">{link.label} →</Link>}
               </div>
             </details>
           ))}

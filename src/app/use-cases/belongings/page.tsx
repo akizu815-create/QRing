@@ -1,3 +1,5 @@
+import UseCaseFaq from "@/components/UseCaseFaq";
+import { belongingsSearchQuestions } from "@/content/useCaseFaqs";
 import RelatedServiceColumns from "@/components/columns/RelatedServiceColumns";
 import Image from "next/image";
 import Link from "next/link";
@@ -113,10 +115,12 @@ export default function BelongingsPage() {
         </div>
       </section>
 
+      <UseCaseFaq id="belongings-search-questions" title="落とし物への連絡を備える前に" questions={belongingsSearchQuestions} />
+
       <section className="py-16 text-center md:py-24" aria-labelledby="closing-heading">
         <div className="container-narrow">
           <p className={eyebrowClass}>CLOSING</p>
-          <h2 id="closing-heading" className={`${headingClass} mt-4`}>小さなQRコードに、<span className="inline-block">大きな安心を。</span></h2>
+          <p id="closing-heading" className={`${headingClass} mt-4`}>小さなQRコードに、<span className="inline-block">大きな安心を。</span></p>
           <p className="body-jp mx-auto mt-6 max-w-xl text-sm text-ink/75 md:text-base">一般向けの「つながるQR」は、正式リリースに向けて準備中です。</p>
           <Link href="/news/" className="mt-7 inline-flex items-center gap-4 bg-moss px-7 py-4 text-sm text-ivory transition-colors duration-300 hover:bg-deepmoss">最新のお知らせを見る<span aria-hidden="true">→</span></Link>
           <p className="mt-5"><Link href="/price/" className={linkClass}>料金を見る →</Link></p>

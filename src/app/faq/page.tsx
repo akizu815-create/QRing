@@ -1,3 +1,4 @@
+import RelatedServiceColumns from "@/components/columns/RelatedServiceColumns";
 import { pageMetadata } from "@/lib/seo";
 import PageStructuredData from "@/components/PageStructuredData";
 import PageHeader from "@/components/PageHeader";
@@ -17,6 +18,7 @@ export default function FaqPage() {
           <FaqAccordion />
         </div>
       </section>
+      <RelatedServiceColumns serviceHref="/faq/" id="faq-columns" />
     </>
   );
 }

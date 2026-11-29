@@ -1,3 +1,4 @@
+import RelatedServiceColumns from "@/components/columns/RelatedServiceColumns";
 import { pageMetadata } from "@/lib/seo";
 import PageStructuredData from "@/components/PageStructuredData";
 import { CONSUMER_SERVICE } from "@/config/consumerService";
@@ -241,6 +242,7 @@ export default function PricePage() {
           </div>
         </div>
       </section>
+      <RelatedServiceColumns serviceHref="/price/" id="price-columns" />
     </>
   );
 }

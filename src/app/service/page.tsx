@@ -1,3 +1,5 @@
+import { SERVICE_DEFINITION } from "@/content/serviceDefinition";
+import RelatedServiceColumns from "@/components/columns/RelatedServiceColumns";
 import NewmarketSupportPlacement from "@/components/NewmarketSupportPlacement";
 import { pageMetadata } from "@/lib/seo";
 import PageStructuredData from "@/components/PageStructuredData";
@@ -21,20 +23,29 @@ export default function ServicePage() {
         heading="つながるQRについて"
       />
 
+      <section className="bg-cream/40 py-10 md:py-14" aria-labelledby="service-definition-title">
+        <div className="container-narrow">
+          <h2 id="service-definition-title" className="font-serif text-2xl font-light leading-relaxed md:text-3xl">つながるQRとは？</h2>
+          <p className="body-jp mt-5 text-sm text-ink/80 md:text-base">{SERVICE_DEFINITION}</p>
+          <p className="body-jp mt-3 text-sm text-ink/75">高齢者や子どもの外出時の連絡、ペットの迷子対策、落とし物への備えに活用できます。</p>
+          <p className="mt-4 text-xs leading-7 text-ink/65">事前の登録と、発見した方の操作・登録先の応答が必要です。位置追跡や自動検知の機能はなく、通話は日本国内のみ対応します。{CONSUMER_SERVICE.notice}</p>
+        </div>
+      </section>
+
       {/* INTRO */}
       <section className="py-24 md:py-40">
         <div className="container-wide grid md:grid-cols-12 gap-12 lg:gap-20 items-center">
           <div className="md:col-span-6">
             <Reveal>
-              <h2 className="display text-3xl leading-[1.55] md:text-5xl lg:text-6xl">
+              <p className="display text-3xl leading-[1.55] md:text-5xl lg:text-6xl">
                 小さな<span>QR</span>コードに、
                 <br />
                 大きな<span className="text-moss">安心</span>を。
-              </h2>
+              </p>
             </Reveal>
             <Reveal delay={120}>
               <div className="mt-10">
-                <h3 className="font-serif text-2xl font-light leading-relaxed text-ink md:text-[28px]">電話番号を教えずに、<span className="inline-block text-moss">直接話せる。</span></h3>
+                <h2 className="font-serif text-2xl font-light leading-relaxed text-ink md:text-[28px]">電話番号を教えずに、<span className="inline-block text-moss">直接話せる。</span></h2>
                 <div className="body-jp mt-5 space-y-3 text-base text-ink/75 md:text-lg">
                   <p>QRコードに連絡先の電話番号を表示する方法とは異なり、プライバシー電話番号で通話を接続します。</p>
                   <p>発見した方は、登録者の電話番号を知らなくても、画面からそのまま電話をかけられます。</p>
@@ -177,6 +188,7 @@ export default function ServicePage() {
           </div>
         </div>
       </section>
+      <RelatedServiceColumns serviceHref="/service/" id="service-columns" />
     </>
   );
 }

@@ -8,7 +8,7 @@ const USE_CASES = [
     title: "外出先で家族が道に迷ったとき。",
     body: "声をかけてくれた方から、家族に連絡してもらうには。",
     linkLabel: "高齢者の見守り・迷子対策を見る",
-    image: "/images/use-case-family.png",
+    image: "/images/use-case-family.webp",
     imageAlt: "緑道を歩きながら会話する高齢女性と家族",
   },
   {
@@ -16,7 +16,7 @@ const USE_CASES = [
     title: <><span className="inline-block">迷子のペットを</span><span className="inline-block">保護してもらえたとき。</span></>,
     body: "飼い主に連絡してほしい。でも、迷子札に電話番号は書きたくない。",
     linkLabel: "電話番号を公開しないQR迷子札を見る",
-    image: "/images/use-case-pet.png",
+    image: "/images/use-case-pet.webp",
     imageAlt: "QRタグを身につけた犬と見つめ合う女性",
   },
   {
@@ -24,7 +24,7 @@ const USE_CASES = [
     title: "大切な鍵や財布を落としたとき。",
     body: "拾ってくれた方が、持ち主に連絡できる手段があったら。",
     linkLabel: "落とし物・忘れ物対策を見る",
-    image: "/images/use-case-belongings.png",
+    image: "/images/use-case-belongings.webp",
     imageAlt: "バッグに取り付けられたQRタグ",
   },
 ] as const;
