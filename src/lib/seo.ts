@@ -104,8 +104,24 @@ export const SEO_PAGES = {
 
 export type SeoPage = keyof typeof SEO_PAGES;
 
+// Existing approved page artwork only. Declare native dimensions without transforming the artwork.
+export const PAGE_SOCIAL_IMAGES: Partial<Record<SeoPage, { url: string; width: number; height: number; alt: string }>> = {
+  home: { url: "/images/hero-clean.webp", width: 1586, height: 992, alt: "女性、犬とバッグ。つながるQRの活用イメージ" },
+  service: { url: "/images/service-hero-lost-bag.webp", width: 1672, height: 941, alt: "バッグのQRタグから持ち主へ連絡するイメージ" },
+  price: { url: "/images/session-same-caller.webp", width: 1774, height: 887, alt: "同じ登録者と発見者が通話するイメージ" },
+  elderly: { url: "/images/municipalities-hero.webp", width: 1672, height: 941, alt: "高齢の女性と家族が並んで歩くイメージ" },
+  pets: { url: "/images/pets/hero.webp", width: 1536, height: 864, alt: "QRタグを身につけた犬と飼い主のイメージ" },
+  belongings: { url: "/images/belongings/keys.webp", width: 1536, height: 921, alt: "QRタグ付きキーケースと鍵" },
+  municipalities: { url: "/images/municipalities-hero.webp", width: 1672, height: 941, alt: "高齢者の外出と地域の見守りのイメージ" },
+  collaboration: { url: "/images/collaboration/hero.webp", width: 776, height: 344, alt: "QRタグを組み合わせたバッグと小物のイメージ" },
+  about: { url: "/images/about-vision-city-walk.webp", width: 1672, height: 941, alt: "人々が行き交う緑のある街並み" },
+  faq: { url: "/images/hero-clean.webp", width: 1586, height: 992, alt: "つながるQRの活用イメージ" },
+  news: { url: "/images/hero-clean.webp", width: 1586, height: 992, alt: "つながるQRの活用イメージ" },
+};
+
 export function pageMetadata(key: SeoPage): Metadata {
   const page = SEO_PAGES[key];
+  const image = PAGE_SOCIAL_IMAGES[key];
   return {
     title: { absolute: page.title },
     description: page.description,
@@ -117,6 +133,13 @@ export function pageMetadata(key: SeoPage): Metadata {
       siteName: "株式会社QRing｜つながるQR",
       locale: "ja_JP",
       type: "website",
+      ...(image ? { images: [{ ...image, url: `${SITE_URL}${image.url}` }] } : {}),
     },
+    ...(image ? { twitter: {
+      card: "summary_large_image" as const,
+      title: page.title,
+      description: page.description,
+      images: [{ url: `${SITE_URL}${image.url}`, alt: image.alt }],
+    } } : {}),
   };
 }

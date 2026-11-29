@@ -1,0 +1,253 @@
+[
+  {
+    "src": "/images/about-vision-city-walk.png",
+    "bytes": 2722543,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "hasTransparentPixels": false,
+    "routes": [
+      "/about/"
+    ],
+    "candidate": true
+  },
+  {
+    "src": "/images/call-connection.png",
+    "bytes": 354180,
+    "width": 1916,
+    "height": 821,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/service/"
+    ],
+    "candidate": true
+  },
+  {
+    "src": "/images/call-man-callback.png",
+    "bytes": 63927,
+    "width": 215,
+    "height": 262,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/price/"
+    ],
+    "candidate": false
+  },
+  {
+    "src": "/images/call-man-smartphone.png",
+    "bytes": 125165,
+    "width": 365,
+    "height": 377,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/price/"
+    ],
+    "candidate": false
+  },
+  {
+    "src": "/images/call-privacy-phone.png",
+    "bytes": 40750,
+    "width": 215,
+    "height": 213,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/price/"
+    ],
+    "candidate": false
+  },
+  {
+    "src": "/images/call-woman.png",
+    "bytes": 131761,
+    "width": 362,
+    "height": 383,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/price/"
+    ],
+    "candidate": false
+  },
+  {
+    "src": "/images/hero-clean.png",
+    "bytes": 2263259,
+    "width": 1586,
+    "height": 992,
+    "mode": "RGB",
+    "hasTransparentPixels": false,
+    "routes": [
+      "/"
+    ],
+    "candidate": true
+  },
+  {
+    "src": "/images/how-it-works-step-01.png",
+    "bytes": 115298,
+    "width": 410,
+    "height": 325,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/"
+    ],
+    "candidate": false
+  },
+  {
+    "src": "/images/how-it-works-step-02.png",
+    "bytes": 128924,
+    "width": 420,
+    "height": 330,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/",
+      "/service/",
+      "/use-cases/belongings/",
+      "/use-cases/elderly/",
+      "/use-cases/pets/"
+    ],
+    "candidate": false
+  },
+  {
+    "src": "/images/how-it-works-step-03.png",
+    "bytes": 137931,
+    "width": 446,
+    "height": 315,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/",
+      "/use-cases/belongings/",
+      "/use-cases/elderly/",
+      "/use-cases/pets/"
+    ],
+    "candidate": false
+  },
+  {
+    "src": "/images/how-to-account-register.png",
+    "bytes": 1149773,
+    "width": 941,
+    "height": 1672,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/service/"
+    ],
+    "candidate": true
+  },
+  {
+    "src": "/images/how-to-app-screen.png",
+    "bytes": 1385005,
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/service/",
+      "/use-cases/belongings/",
+      "/use-cases/elderly/",
+      "/use-cases/pets/"
+    ],
+    "candidate": true
+  },
+  {
+    "src": "/images/how-to-phone-register.png",
+    "bytes": 1174638,
+    "width": 941,
+    "height": 1672,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/service/"
+    ],
+    "candidate": true
+  },
+  {
+    "src": "/images/how-to-registration-complete.png",
+    "bytes": 1369122,
+    "width": 941,
+    "height": 1672,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/service/"
+    ],
+    "candidate": true
+  },
+  {
+    "src": "/images/municipalities-challenges.png",
+    "bytes": 1844966,
+    "width": 1536,
+    "height": 1024,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/municipalities/"
+    ],
+    "candidate": true
+  },
+  {
+    "src": "/images/municipalities-hero.png",
+    "bytes": 1993581,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "hasTransparentPixels": false,
+    "routes": [
+      "/municipalities/",
+      "/use-cases/elderly/"
+    ],
+    "candidate": true
+  },
+  {
+    "src": "/images/service-hero-lost-bag.png",
+    "bytes": 2021676,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "hasTransparentPixels": false,
+    "routes": [
+      "/service/"
+    ],
+    "candidate": true
+  },
+  {
+    "src": "/images/session-rescan.png",
+    "bytes": 1095958,
+    "width": 1774,
+    "height": 887,
+    "mode": "RGB",
+    "hasTransparentPixels": false,
+    "routes": [
+      "/price/"
+    ],
+    "candidate": true
+  },
+  {
+    "src": "/images/session-same-caller.png",
+    "bytes": 1343205,
+    "width": 1774,
+    "height": 887,
+    "mode": "RGB",
+    "hasTransparentPixels": false,
+    "routes": [
+      "/price/"
+    ],
+    "candidate": true
+  },
+  {
+    "src": "/images/session-two-finders.png",
+    "bytes": 607933,
+    "width": 887,
+    "height": 887,
+    "mode": "RGB",
+    "hasTransparentPixels": false,
+    "routes": [
+      "/price/"
+    ],
+    "candidate": true
+  }
+]

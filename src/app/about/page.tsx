@@ -43,7 +43,7 @@ export default function AboutPage() {
           </div>
           <figure className="md:col-span-6">
             <div className="relative aspect-[4/3] overflow-hidden lg:aspect-[6/5]">
-              <Image src="/images/about-vision-city-walk.png" alt="木漏れ日の都会の歩道を行き交う人々" fill sizes="(min-width: 1280px) 560px, (min-width: 768px) 42vw, 100vw" className="object-cover object-center" priority />
+              <Image src="/images/about-vision-city-walk.webp" alt="木漏れ日の都会の歩道を行き交う人々" fill sizes="(min-width: 1280px) 560px, (min-width: 768px) 42vw, 100vw" className="object-cover object-center" priority />
             </div>
           </figure>
         </div>

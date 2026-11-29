@@ -6,21 +6,21 @@ const REGISTER_STEPS = [
     title: "電話番号を登録",
     body: "連絡先となる電話番号を入力します。",
     alt: "電話番号を登録する画面",
-    image: "/images/how-to-phone-register.png",
+    image: "/images/how-to-phone-register.webp",
   },
   {
     no: "②",
     title: "アカウント情報を設定",
     body: "パスワードやメールアドレスなど、必要事項を入力します。",
     alt: "アカウント情報を設定する画面",
-    image: "/images/how-to-account-register.png",
+    image: "/images/how-to-account-register.webp",
   },
   {
     no: "③",
     title: "登録完了",
     body: "",
     alt: "登録完了画面",
-    image: "/images/how-to-registration-complete.png",
+    image: "/images/how-to-registration-complete.webp",
   },
 ] as const;
 
@@ -104,7 +104,7 @@ export default function HowToUse() {
                 <p className="text-base font-semibold text-ink/60">②</p>
                 <h4 className="mt-3 font-serif text-xl font-light leading-relaxed">「電話をかける」をタップ</h4>
                 <Image
-                  src="/images/how-to-app-screen.png"
+                  src="/images/how-to-app-screen.webp"
                   alt="発見者の方が電話をかける操作画面"
                   width={1024}
                   height={1536}

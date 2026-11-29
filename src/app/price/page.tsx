@@ -68,7 +68,7 @@ const SESSION_CASES = [
   {
     number: "01",
     title: "1時間以内のかけ直しは、追加のサービス利用料なし。",
-    image: "/images/session-same-caller.png",
+    image: "/images/session-same-caller.webp",
     imageAlt: "同じ相手との通話・再通話・折り返しを表す線画",
     imageWidth: 1774,
     imageHeight: 887,
@@ -78,7 +78,7 @@ const SESSION_CASES = [
   {
     number: "02",
     title: "別の人から電話があったら？",
-    image: "/images/session-two-finders.png",
+    image: "/images/session-two-finders.webp",
     imageAlt: "登録者と異なる2人の発見者がそれぞれ通話する線画",
     imageWidth: 887,
     imageHeight: 887,
@@ -88,7 +88,7 @@ const SESSION_CASES = [
   {
     number: "03",
     title: "1時間を過ぎて、また電話したら？",
-    image: "/images/session-rescan.png",
+    image: "/images/session-rescan.webp",
     imageAlt: "1時間経過後にQRコードを再スキャンする様子の線画",
     imageWidth: 1774,
     imageHeight: 887,
