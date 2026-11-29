@@ -1,3 +1,4 @@
+import { CONSUMER_SERVICE } from "@/config/consumerService";
 import { SERVICE_DEFINITION } from "@/content/serviceDefinition";
 import { SERVICE_MAINTENANCE_NOTICE } from "@/content/serviceMaintenance";
 import heroStyles from "@/components/HomeHero.module.css";
@@ -63,23 +64,24 @@ export default function Home() {
               </h1>
             </div>
             <div className={`${heroStyles.heroDetails} col-start-1 row-start-2 px-6 pb-7 pt-5`}>
-              <p className={`${heroStyles.heroSubcopy} mt-0 text-sm leading-[1.9] text-ink/80 md:mt-5 md:text-[clamp(12px,1.12vw,17px)]`}>
-                {SERVICE_DEFINITION}
+              <p className={`${heroStyles.heroSubcopy} hidden mt-0 text-sm leading-[1.9] text-ink/80 md:block md:mt-5 md:text-[clamp(12px,1.12vw,17px)]`}>
+                <span className="hidden md:inline">{SERVICE_DEFINITION}</span>
               </p>
-              <ul data-home-hero-purpose className={`${heroStyles.heroFeatures} mt-4 flex flex-wrap gap-x-4 gap-y-2 text-xs leading-relaxed text-deepmoss md:mt-5 md:text-sm`}>
-                {HERO_FEATURES.map((feature) => <li key={feature}>{feature}</li>)}
+              <ul data-home-hero-purpose className={`${heroStyles.heroFeatures} mt-4 hidden flex-wrap md:flex gap-x-4 gap-y-2 text-xs leading-relaxed text-deepmoss md:mt-5 md:text-sm`}>
+                {HERO_FEATURES.map((feature) => <li className="hidden md:list-item" key={feature}>{feature}</li>)}
               </ul>
               <div className={`${heroStyles.heroActions} mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 md:mt-5`}>
                 <Link href="/service/" className="btn-primary inline-flex min-h-12 !px-5 !py-3 !text-sm normal-case tracking-[0.06em]">{HERO_CTA_LABEL}<span aria-hidden="true">→</span></Link>
-                <Link href="/#for-business" className="inline-flex min-h-12 items-center text-sm text-deepmoss underline decoration-moss/35 underline-offset-4">自治体・法人の方へ →</Link>
+                <Link href="/#for-business" className="hidden min-h-12 items-center text-sm text-deepmoss underline md:inline-flex decoration-moss/35 underline-offset-4">自治体・法人の方へ →</Link>
               </div>
+              <p data-mobile-consumer-notice className={`${heroStyles.heroNotice} mt-3 text-xs leading-6 text-ink/70 md:hidden`}>{CONSUMER_SERVICE.mobileHomeNotice}</p>
             </div>
           </div>
 
         </div>
       </section>
 
-      <p className="bg-ivory px-4 py-1 text-center text-sm leading-7 text-ink/80">
+      <p className="hidden bg-ivory px-4 py-1 text-center md:block text-sm leading-7 text-ink/80">
         <Link href="/service/#privacy-call" className="inline-flex min-h-11 flex-wrap items-center justify-center underline decoration-ink/30 underline-offset-4 transition-colors hover:text-moss focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-moss" aria-label="特許技術を活用した通話接続方式の仕組みを見る（特許第7460140号）">特許技術を活用<span className="hidden md:inline">した通話接続方式</span><span aria-hidden="true">｜</span><span className="whitespace-nowrap">特許第7460140号</span><span className="hidden md:inline">｜仕組みを見る</span></Link>
       </p>
 

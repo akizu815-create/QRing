@@ -1,3 +1,4 @@
+.heroFeatureOverlay { display: none; }
 /* 画面幅ごとにHOMEのHEROを調整する。 */
 @media (max-width: 767px) {
   .heroFrame { height: calc(100vw * 4 / 3 + 76px); aspect-ratio: auto; background: #f7f4ee; }
@@ -17,8 +18,18 @@
   .heroBrand { font-size: 12.5px; line-height: 1.6; letter-spacing: .04em; }
   .heroTitle { margin-top: 10px; font-size: clamp(26px, 7.2vw, 30px); line-height: 1.4; }
   .heroTitle > span { white-space: nowrap; }
-  /* 定義と入口は写真の下の通常フローで表示する。提供状況は料金・利用案内へ。 */
-  .heroCopy .heroDetails { display: block; padding-top: 20px; padding-bottom: 28px; }
+  /* モバイルの説明・特徴・入口・提供状況を写真下でひとまとまりにする。 */
+  .heroCopy .heroDetails { display: block; padding: 28px 9.5% 42px; }
+  .heroCopy .heroSubcopy { line-height: 1.9; }
+  .heroCopy .heroFeatures { margin-top: 6px; }
+  .heroCopy .heroActions { margin-top: 0; justify-content: center; }
+  .heroCopy .heroActions > :first-child { width: 100%; min-height: 51px; justify-content: center; gap: 20px; font-size: 16px !important; line-height: 1.5; border-radius: 2px; }
+  .heroCopy .heroNotice { margin-top: 12px; text-align: center; color: #6f7164; font-size: 12px; line-height: 1.7; }
+  .heroFeatureOverlay { position: absolute; z-index: 2; inset: auto 0 0; height: 140px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; margin: 0; padding: 0 0 12px; list-style: none; color: white; background: linear-gradient(180deg, transparent, rgba(42,35,24,.16) 25%, rgba(42,35,24,.55) 72%, rgba(247,244,238,.95)); pointer-events: none; }
+  .heroFeatureOverlay li { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; height: 66px; gap: 4px; font-size: 12.5px; line-height: 20px; letter-spacing: .03em; white-space: nowrap; }
+  .heroFeatureOverlay li + li { border-left: 1px solid rgba(255,255,255,.6); }
+  .heroFeatureOverlay small { margin-top: -3px; font-size: 9px; line-height: 12px; letter-spacing: 0; }
+  .heroFeatureOverlay svg { width: 26px; height: 26px; flex: none; }
 }
 
 /* PC: 写真は通常フローに置かず、同一ステージの背景レイヤーに固定する。 */

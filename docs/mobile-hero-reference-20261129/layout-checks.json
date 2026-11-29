@@ -1,0 +1,182 @@
+[
+  {
+    "width": 375,
+    "overlay": {
+      "x": 0,
+      "y": 536,
+      "width": 375,
+      "height": 120
+    },
+    "features": [
+      {
+        "text": "アプリ不要",
+        "color": "rgb(255, 255, 255)",
+        "box": {
+          "x": 41.5625,
+          "y": 604,
+          "width": 101.484375,
+          "height": 28
+        }
+      },
+      {
+        "text": "電話番号は非公開",
+        "color": "rgb(255, 255, 255)",
+        "box": {
+          "x": 163.046875,
+          "y": 604,
+          "width": 170.375,
+          "height": 28
+        }
+      }
+    ],
+    "cta": {
+      "text": "サービスの仕組みを見る\n→",
+      "width": 303.75,
+      "height": 51,
+      "font": "16px"
+    },
+    "notice": {
+      "text": "一般向けサービスは販売準備中です",
+      "color": "rgb(111, 113, 100)",
+      "font": "12px"
+    },
+    "background": "rgb(247, 244, 238)",
+    "heroDetailsText": "サービスの仕組みを見る\n→\n\n一般向けサービスは販売準備中です",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "overlay": {
+      "x": 0,
+      "y": 556,
+      "width": 390,
+      "height": 120
+    },
+    "features": [
+      {
+        "text": "アプリ不要",
+        "color": "rgb(255, 255, 255)",
+        "box": {
+          "x": 49.0625,
+          "y": 624,
+          "width": 101.484375,
+          "height": 28
+        }
+      },
+      {
+        "text": "電話番号は非公開",
+        "color": "rgb(255, 255, 255)",
+        "box": {
+          "x": 170.546875,
+          "y": 624,
+          "width": 170.375,
+          "height": 28
+        }
+      }
+    ],
+    "cta": {
+      "text": "サービスの仕組みを見る\n→",
+      "width": 315.90625,
+      "height": 51,
+      "font": "16px"
+    },
+    "notice": {
+      "text": "一般向けサービスは販売準備中です",
+      "color": "rgb(111, 113, 100)",
+      "font": "12px"
+    },
+    "background": "rgb(247, 244, 238)",
+    "heroDetailsText": "サービスの仕組みを見る\n→\n\n一般向けサービスは販売準備中です",
+    "overflow": false
+  },
+  {
+    "width": 430,
+    "overlay": {
+      "x": 0,
+      "y": 609.328125,
+      "width": 430,
+      "height": 120
+    },
+    "features": [
+      {
+        "text": "アプリ不要",
+        "color": "rgb(255, 255, 255)",
+        "box": {
+          "x": 69.0625,
+          "y": 677.328125,
+          "width": 101.484375,
+          "height": 28
+        }
+      },
+      {
+        "text": "電話番号は非公開",
+        "color": "rgb(255, 255, 255)",
+        "box": {
+          "x": 190.546875,
+          "y": 677.328125,
+          "width": 170.375,
+          "height": 28
+        }
+      }
+    ],
+    "cta": {
+      "text": "サービスの仕組みを見る\n→",
+      "width": 348.3125,
+      "height": 51,
+      "font": "16px"
+    },
+    "notice": {
+      "text": "一般向けサービスは販売準備中です",
+      "color": "rgb(111, 113, 100)",
+      "font": "12px"
+    },
+    "background": "rgb(247, 244, 238)",
+    "heroDetailsText": "サービスの仕組みを見る\n→\n\n一般向けサービスは販売準備中です",
+    "overflow": false
+  },
+  {
+    "width": 1280,
+    "overlay": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "features": [
+      {
+        "text": "アプリ不要",
+        "color": "rgb(31, 26, 20)",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      {
+        "text": "電話番号は非公開",
+        "color": "rgb(31, 26, 20)",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ],
+    "cta": {
+      "text": "サービスの仕組みを見る\n→",
+      "width": 223.15625,
+      "height": 48,
+      "font": "14px"
+    },
+    "notice": {
+      "text": "一般向けサービスは販売準備中です",
+      "color": "rgba(31, 26, 20, 0.7)",
+      "font": "10.88px"
+    },
+    "background": "rgb(247, 244, 238)",
+    "heroDetailsText": "つながるQRは、QRコードをスキャンして「電話をかける」をタップし、お互いの電話番号を知らせずに音声通話ができる連絡サービスです。\n\n専用アプリ不要\n高齢者・ペット・落とし物に\nサービスの仕組みを見る\n→\n自治体・法人の方へ →",
+    "overflow": false
+  }
+]
