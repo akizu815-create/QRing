@@ -18,10 +18,11 @@
   .heroTitle { margin-top: 10px; font-size: clamp(26px, 7.2vw, 30px); line-height: 1.4; }
   .heroTitle > span { white-space: nowrap; }
   /* モバイルの説明・特徴・入口・提供状況を写真下でひとまとまりにする。 */
-  .heroCopy .heroDetails { display: block; padding-top: 16px; padding-bottom: 20px; }
-  .heroCopy .heroSubcopy { line-height: 1.7; }
-  .heroCopy .heroFeatures { margin-top: 12px; }
-  .heroCopy .heroActions { margin-top: 16px; }
+  .heroCopy .heroDetails { display: block; padding-top: 20px; padding-bottom: 24px; }
+  .heroCopy .heroSubcopy { line-height: 1.9; }
+  .heroCopy .heroFeatures { margin-top: 6px; }
+  .heroCopy .heroActions { margin-top: 20px; }
+  .heroCopy .heroNotice { margin-top: 8px; }
 }
 
 /* PC: 写真は通常フローに置かず、同一ステージの背景レイヤーに固定する。 */

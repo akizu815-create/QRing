@@ -1,0 +1,798 @@
+[
+  {
+    "route": "/",
+    "width": 390,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "heroSectionHeight": 971.28125,
+    "heroDetailsText": "つながるQRは、QRコードをスキャンして「電話をかける」をタップし、お互いの電話番号を知らせずに音声通話ができる連絡サービスです。\n\n専用アプリ不要\n高齢者・ペット・落とし物に\nサービスの仕組みを見る\n→\n自治体・法人の方へ →",
+    "useCasesTop": 1023.28125,
+    "heroPhotoBox": {
+      "x": 0,
+      "y": 156,
+      "width": 390,
+      "height": 520
+    },
+    "noticeBox": null,
+    "h1": [
+      "番号を知らせず、QRから声でつながる。"
+    ],
+    "mainHeight": 8986.28125,
+    "documentHeight": 10296,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/hero-clean.png",
+        "currentSrc": "http://127.0.0.1:3044/images/hero-mobile-woman-dog.webp",
+        "alt": "女性、つながるQRを身につけた犬とバッグ",
+        "width": 390,
+        "height": 520,
+        "naturalWidth": 960,
+        "naturalHeight": 1280
+      },
+      {
+        "src": "/images/use-case-family.webp",
+        "currentSrc": "http://127.0.0.1:3044/images/use-case-family.webp",
+        "alt": "緑道を歩きながら会話する高齢女性と家族",
+        "width": 342,
+        "height": 171,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/use-case-pet.webp",
+        "currentSrc": "http://127.0.0.1:3044/images/use-case-pet.webp",
+        "alt": "QRタグを身につけた犬と見つめ合う女性",
+        "width": 342,
+        "height": 171,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/use-case-belongings.webp",
+        "currentSrc": "http://127.0.0.1:3044/images/use-case-belongings.webp",
+        "alt": "バッグに取り付けられたQRタグ",
+        "width": 342,
+        "height": 171,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/how-register-scan-479d85a78ee1.jpg",
+        "currentSrc": "http://127.0.0.1:3044/images/how-register-scan-479d85a78ee1.jpg",
+        "alt": "手に持った丸型QRタグをスマートフォンで読み取る登録操作のイメージ",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 1280,
+        "naturalHeight": 853
+      },
+      {
+        "src": "/images/how-register-account-9a67a5009767.jpg",
+        "currentSrc": "http://127.0.0.1:3044/images/how-register-account-9a67a5009767.jpg",
+        "alt": "新規登録の入力欄と登録ボタンを操作するスマートフォンのイメージ",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 1280,
+        "naturalHeight": 853
+      },
+      {
+        "src": "/images/how-it-works-step-01.png",
+        "currentSrc": "http://127.0.0.1:3044/images/how-it-works-step-01.png",
+        "alt": "バッグに丸型QRキーホルダーが取り付けられているイラスト",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 410,
+        "naturalHeight": 325
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "currentSrc": "http://127.0.0.1:3044/images/how-it-works-step-02.png",
+        "alt": "持ち物に付いたQRタグをスマートフォンでスキャンする発見者の操作イメージ",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 420,
+        "naturalHeight": 330
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "currentSrc": "http://127.0.0.1:3044/images/how-it-works-step-03.png",
+        "alt": "スマートフォンを持つ女性と通話先の人物を描いたイラスト",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 446,
+        "naturalHeight": 315
+      },
+      {
+        "src": "/images/business-pilot-project.webp",
+        "currentSrc": "http://127.0.0.1:3044/images/business-pilot-project.webp",
+        "alt": "地域課題についてテーブルを囲んで協議するイメージ",
+        "width": 340,
+        "height": 191.25,
+        "naturalWidth": 1672,
+        "naturalHeight": 941
+      },
+      {
+        "src": "/images/business-collaboration.webp",
+        "currentSrc": "http://127.0.0.1:3044/images/business-collaboration.webp",
+        "alt": "ベージュのバッグや革小物、設計図を囲んで商品開発を検討する手元のイメージ",
+        "width": 340,
+        "height": 191.25,
+        "naturalWidth": 1671,
+        "naturalHeight": 941
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "phase": "previous",
+    "capture": "loaded-instant-v2",
+    "heroSectionHeight": 867.296875,
+    "heroDetailsText": "QRを読み取って電話するだけ。\n\nアプリ不要\n電話番号は非公開\n仕組みを見る\n→\n\n一般向けサービスは販売準備中です",
+    "useCasesTop": 867.296875,
+    "heroPhotoBox": {
+      "x": 0,
+      "y": 156,
+      "width": 390,
+      "height": 520
+    },
+    "noticeBox": {
+      "text": "一般向けサービスは販売準備中です",
+      "top": 823.296875,
+      "height": 24
+    },
+    "h1": [
+      "番号を知らせず、QRから声でつながる。"
+    ],
+    "mainHeight": 8830.296875,
+    "documentHeight": 10140,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/hero-clean.png",
+        "currentSrc": "http://127.0.0.1:3047/images/hero-mobile-woman-dog.webp",
+        "alt": "女性、つながるQRを身につけた犬とバッグ",
+        "width": 390,
+        "height": 520,
+        "naturalWidth": 960,
+        "naturalHeight": 1280
+      },
+      {
+        "src": "/images/use-case-family.webp",
+        "currentSrc": "http://127.0.0.1:3047/images/use-case-family.webp",
+        "alt": "緑道を歩きながら会話する高齢女性と家族",
+        "width": 342,
+        "height": 171,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/use-case-pet.webp",
+        "currentSrc": "http://127.0.0.1:3047/images/use-case-pet.webp",
+        "alt": "QRタグを身につけた犬と見つめ合う女性",
+        "width": 342,
+        "height": 171,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/use-case-belongings.webp",
+        "currentSrc": "http://127.0.0.1:3047/images/use-case-belongings.webp",
+        "alt": "バッグに取り付けられたQRタグ",
+        "width": 342,
+        "height": 171,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/how-register-scan-479d85a78ee1.jpg",
+        "currentSrc": "http://127.0.0.1:3047/images/how-register-scan-479d85a78ee1.jpg",
+        "alt": "手に持った丸型QRタグをスマートフォンで読み取る登録操作のイメージ",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 1280,
+        "naturalHeight": 853
+      },
+      {
+        "src": "/images/how-register-account-9a67a5009767.jpg",
+        "currentSrc": "http://127.0.0.1:3047/images/how-register-account-9a67a5009767.jpg",
+        "alt": "新規登録の入力欄と登録ボタンを操作するスマートフォンのイメージ",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 1280,
+        "naturalHeight": 853
+      },
+      {
+        "src": "/images/how-it-works-step-01.png",
+        "currentSrc": "http://127.0.0.1:3047/images/how-it-works-step-01.png",
+        "alt": "バッグに丸型QRキーホルダーが取り付けられているイラスト",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 410,
+        "naturalHeight": 325
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "currentSrc": "http://127.0.0.1:3047/images/how-it-works-step-02.png",
+        "alt": "持ち物に付いたQRタグをスマートフォンでスキャンする発見者の操作イメージ",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 420,
+        "naturalHeight": 330
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "currentSrc": "http://127.0.0.1:3047/images/how-it-works-step-03.png",
+        "alt": "スマートフォンを持つ女性と通話先の人物を描いたイラスト",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 446,
+        "naturalHeight": 315
+      },
+      {
+        "src": "/images/business-pilot-project.webp",
+        "currentSrc": "http://127.0.0.1:3047/images/business-pilot-project.webp",
+        "alt": "地域課題についてテーブルを囲んで協議するイメージ",
+        "width": 340,
+        "height": 191.25,
+        "naturalWidth": 1672,
+        "naturalHeight": 941
+      },
+      {
+        "src": "/images/business-collaboration.webp",
+        "currentSrc": "http://127.0.0.1:3047/images/business-collaboration.webp",
+        "alt": "ベージュのバッグや革小物、設計図を囲んで商品開発を検討する手元のイメージ",
+        "width": 340,
+        "height": 191.25,
+        "naturalWidth": 1671,
+        "naturalHeight": 941
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "heroSectionHeight": 872.09375,
+    "heroDetailsText": "QRを読み取って電話するだけ。\n\nアプリ不要\n電話番号は非公開\nサービスの仕組みを見る\n→\n\n一般向けサービスは販売準備中です",
+    "useCasesTop": 872.09375,
+    "heroPhotoBox": {
+      "x": 0,
+      "y": 156,
+      "width": 390,
+      "height": 520
+    },
+    "noticeBox": {
+      "text": "一般向けサービスは販売準備中です",
+      "top": 824.09375,
+      "height": 24
+    },
+    "h1": [
+      "番号を知らせず、QRから声でつながる。"
+    ],
+    "mainHeight": 8835.09375,
+    "documentHeight": 10145,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/hero-clean.png",
+        "currentSrc": "http://127.0.0.1:3045/images/hero-mobile-woman-dog.webp",
+        "alt": "女性、つながるQRを身につけた犬とバッグ",
+        "width": 390,
+        "height": 520,
+        "naturalWidth": 960,
+        "naturalHeight": 1280
+      },
+      {
+        "src": "/images/use-case-family.webp",
+        "currentSrc": "http://127.0.0.1:3045/images/use-case-family.webp",
+        "alt": "緑道を歩きながら会話する高齢女性と家族",
+        "width": 342,
+        "height": 171,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/use-case-pet.webp",
+        "currentSrc": "http://127.0.0.1:3045/images/use-case-pet.webp",
+        "alt": "QRタグを身につけた犬と見つめ合う女性",
+        "width": 342,
+        "height": 171,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/use-case-belongings.webp",
+        "currentSrc": "http://127.0.0.1:3045/images/use-case-belongings.webp",
+        "alt": "バッグに取り付けられたQRタグ",
+        "width": 342,
+        "height": 171,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/how-register-scan-479d85a78ee1.jpg",
+        "currentSrc": "http://127.0.0.1:3045/images/how-register-scan-479d85a78ee1.jpg",
+        "alt": "手に持った丸型QRタグをスマートフォンで読み取る登録操作のイメージ",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 1280,
+        "naturalHeight": 853
+      },
+      {
+        "src": "/images/how-register-account-9a67a5009767.jpg",
+        "currentSrc": "http://127.0.0.1:3045/images/how-register-account-9a67a5009767.jpg",
+        "alt": "新規登録の入力欄と登録ボタンを操作するスマートフォンのイメージ",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 1280,
+        "naturalHeight": 853
+      },
+      {
+        "src": "/images/how-it-works-step-01.png",
+        "currentSrc": "http://127.0.0.1:3045/images/how-it-works-step-01.png",
+        "alt": "バッグに丸型QRキーホルダーが取り付けられているイラスト",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 410,
+        "naturalHeight": 325
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "currentSrc": "http://127.0.0.1:3045/images/how-it-works-step-02.png",
+        "alt": "持ち物に付いたQRタグをスマートフォンでスキャンする発見者の操作イメージ",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 420,
+        "naturalHeight": 330
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "currentSrc": "http://127.0.0.1:3045/images/how-it-works-step-03.png",
+        "alt": "スマートフォンを持つ女性と通話先の人物を描いたイラスト",
+        "width": 250,
+        "height": 160,
+        "naturalWidth": 446,
+        "naturalHeight": 315
+      },
+      {
+        "src": "/images/business-pilot-project.webp",
+        "currentSrc": "http://127.0.0.1:3045/images/business-pilot-project.webp",
+        "alt": "地域課題についてテーブルを囲んで協議するイメージ",
+        "width": 340,
+        "height": 191.25,
+        "naturalWidth": 1672,
+        "naturalHeight": 941
+      },
+      {
+        "src": "/images/business-collaboration.webp",
+        "currentSrc": "http://127.0.0.1:3045/images/business-collaboration.webp",
+        "alt": "ベージュのバッグや革小物、設計図を囲んで商品開発を検討する手元のイメージ",
+        "width": 340,
+        "height": 191.25,
+        "naturalWidth": 1671,
+        "naturalHeight": 941
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/",
+    "width": 1280,
+    "phase": "before",
+    "capture": "loaded-instant-v2",
+    "heroSectionHeight": 949.328125,
+    "heroDetailsText": "つながるQRは、QRコードをスキャンして「電話をかける」をタップし、お互いの電話番号を知らせずに音声通話ができる連絡サービスです。\n\n専用アプリ不要\n高齢者・ペット・落とし物に\nサービスの仕組みを見る\n→\n自治体・法人の方へ →",
+    "useCasesTop": 1001.328125,
+    "heroPhotoBox": {
+      "x": 0,
+      "y": 96,
+      "width": 1280,
+      "height": 853.328125
+    },
+    "noticeBox": null,
+    "h1": [
+      "番号を知らせず、QRから声でつながる。"
+    ],
+    "mainHeight": 6930,
+    "documentHeight": 7899,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/hero-clean.png",
+        "currentSrc": "http://127.0.0.1:3044/images/hero-clean.avif",
+        "alt": "女性、つながるQRを身につけた犬とバッグ",
+        "width": 1280,
+        "height": 853.328125,
+        "naturalWidth": 1586,
+        "naturalHeight": 992
+      },
+      {
+        "src": "/images/use-case-family.webp",
+        "currentSrc": "http://127.0.0.1:3044/images/use-case-family.webp",
+        "alt": "緑道を歩きながら会話する高齢女性と家族",
+        "width": 330,
+        "height": 165,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/use-case-pet.webp",
+        "currentSrc": "http://127.0.0.1:3044/images/use-case-pet.webp",
+        "alt": "QRタグを身につけた犬と見つめ合う女性",
+        "width": 330,
+        "height": 165,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/use-case-belongings.webp",
+        "currentSrc": "http://127.0.0.1:3044/images/use-case-belongings.webp",
+        "alt": "バッグに取り付けられたQRタグ",
+        "width": 330,
+        "height": 165,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/how-register-scan-479d85a78ee1.jpg",
+        "currentSrc": "http://127.0.0.1:3044/images/how-register-scan-479d85a78ee1.jpg",
+        "alt": "手に持った丸型QRタグをスマートフォンで読み取る登録操作のイメージ",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 1280,
+        "naturalHeight": 853
+      },
+      {
+        "src": "/images/how-register-account-9a67a5009767.jpg",
+        "currentSrc": "http://127.0.0.1:3044/images/how-register-account-9a67a5009767.jpg",
+        "alt": "新規登録の入力欄と登録ボタンを操作するスマートフォンのイメージ",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 1280,
+        "naturalHeight": 853
+      },
+      {
+        "src": "/images/how-it-works-step-01.png",
+        "currentSrc": "http://127.0.0.1:3044/images/how-it-works-step-01.png",
+        "alt": "バッグに丸型QRキーホルダーが取り付けられているイラスト",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 410,
+        "naturalHeight": 325
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "currentSrc": "http://127.0.0.1:3044/images/how-it-works-step-02.png",
+        "alt": "持ち物に付いたQRタグをスマートフォンでスキャンする発見者の操作イメージ",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 420,
+        "naturalHeight": 330
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "currentSrc": "http://127.0.0.1:3044/images/how-it-works-step-03.png",
+        "alt": "スマートフォンを持つ女性と通話先の人物を描いたイラスト",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 446,
+        "naturalHeight": 315
+      },
+      {
+        "src": "/images/business-pilot-project.webp",
+        "currentSrc": "http://127.0.0.1:3044/images/business-pilot-project.webp",
+        "alt": "地域課題についてテーブルを囲んで協議するイメージ",
+        "width": 490,
+        "height": 275.625,
+        "naturalWidth": 1672,
+        "naturalHeight": 941
+      },
+      {
+        "src": "/images/business-collaboration.webp",
+        "currentSrc": "http://127.0.0.1:3044/images/business-collaboration.webp",
+        "alt": "ベージュのバッグや革小物、設計図を囲んで商品開発を検討する手元のイメージ",
+        "width": 490,
+        "height": 275.625,
+        "naturalWidth": 1671,
+        "naturalHeight": 941
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/",
+    "width": 1280,
+    "phase": "previous",
+    "capture": "loaded-instant-v2",
+    "heroSectionHeight": 949.328125,
+    "heroDetailsText": "つながるQRは、QRコードをスキャンして「電話をかける」をタップし、お互いの電話番号を知らせずに音声通話ができる連絡サービスです。\n\n専用アプリ不要\n高齢者・ペット・落とし物に\nサービスの仕組みを見る\n→\n自治体・法人の方へ →",
+    "useCasesTop": 1001.328125,
+    "heroPhotoBox": {
+      "x": 0,
+      "y": 96,
+      "width": 1280,
+      "height": 853.328125
+    },
+    "noticeBox": {
+      "text": "一般向けサービスは販売準備中です",
+      "top": 0,
+      "height": 0
+    },
+    "h1": [
+      "番号を知らせず、QRから声でつながる。"
+    ],
+    "mainHeight": 6930,
+    "documentHeight": 7899,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/hero-clean.png",
+        "currentSrc": "http://127.0.0.1:3047/images/hero-clean.avif",
+        "alt": "女性、つながるQRを身につけた犬とバッグ",
+        "width": 1280,
+        "height": 853.328125,
+        "naturalWidth": 1586,
+        "naturalHeight": 992
+      },
+      {
+        "src": "/images/use-case-family.webp",
+        "currentSrc": "http://127.0.0.1:3047/images/use-case-family.webp",
+        "alt": "緑道を歩きながら会話する高齢女性と家族",
+        "width": 330,
+        "height": 165,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/use-case-pet.webp",
+        "currentSrc": "http://127.0.0.1:3047/images/use-case-pet.webp",
+        "alt": "QRタグを身につけた犬と見つめ合う女性",
+        "width": 330,
+        "height": 165,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/use-case-belongings.webp",
+        "currentSrc": "http://127.0.0.1:3047/images/use-case-belongings.webp",
+        "alt": "バッグに取り付けられたQRタグ",
+        "width": 330,
+        "height": 165,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/how-register-scan-479d85a78ee1.jpg",
+        "currentSrc": "http://127.0.0.1:3047/images/how-register-scan-479d85a78ee1.jpg",
+        "alt": "手に持った丸型QRタグをスマートフォンで読み取る登録操作のイメージ",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 1280,
+        "naturalHeight": 853
+      },
+      {
+        "src": "/images/how-register-account-9a67a5009767.jpg",
+        "currentSrc": "http://127.0.0.1:3047/images/how-register-account-9a67a5009767.jpg",
+        "alt": "新規登録の入力欄と登録ボタンを操作するスマートフォンのイメージ",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 1280,
+        "naturalHeight": 853
+      },
+      {
+        "src": "/images/how-it-works-step-01.png",
+        "currentSrc": "http://127.0.0.1:3047/images/how-it-works-step-01.png",
+        "alt": "バッグに丸型QRキーホルダーが取り付けられているイラスト",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 410,
+        "naturalHeight": 325
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "currentSrc": "http://127.0.0.1:3047/images/how-it-works-step-02.png",
+        "alt": "持ち物に付いたQRタグをスマートフォンでスキャンする発見者の操作イメージ",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 420,
+        "naturalHeight": 330
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "currentSrc": "http://127.0.0.1:3047/images/how-it-works-step-03.png",
+        "alt": "スマートフォンを持つ女性と通話先の人物を描いたイラスト",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 446,
+        "naturalHeight": 315
+      },
+      {
+        "src": "/images/business-pilot-project.webp",
+        "currentSrc": "http://127.0.0.1:3047/images/business-pilot-project.webp",
+        "alt": "地域課題についてテーブルを囲んで協議するイメージ",
+        "width": 490,
+        "height": 275.625,
+        "naturalWidth": 1672,
+        "naturalHeight": 941
+      },
+      {
+        "src": "/images/business-collaboration.webp",
+        "currentSrc": "http://127.0.0.1:3047/images/business-collaboration.webp",
+        "alt": "ベージュのバッグや革小物、設計図を囲んで商品開発を検討する手元のイメージ",
+        "width": 490,
+        "height": 275.625,
+        "naturalWidth": 1671,
+        "naturalHeight": 941
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  },
+  {
+    "route": "/",
+    "width": 1280,
+    "phase": "after",
+    "capture": "loaded-instant-v2",
+    "heroSectionHeight": 949.328125,
+    "heroDetailsText": "つながるQRは、QRコードをスキャンして「電話をかける」をタップし、お互いの電話番号を知らせずに音声通話ができる連絡サービスです。\n\n専用アプリ不要\n高齢者・ペット・落とし物に\nサービスの仕組みを見る\n→\n自治体・法人の方へ →",
+    "useCasesTop": 1001.328125,
+    "heroPhotoBox": {
+      "x": 0,
+      "y": 96,
+      "width": 1280,
+      "height": 853.328125
+    },
+    "noticeBox": {
+      "text": "一般向けサービスは販売準備中です",
+      "top": 0,
+      "height": 0
+    },
+    "h1": [
+      "番号を知らせず、QRから声でつながる。"
+    ],
+    "mainHeight": 6930,
+    "documentHeight": 7899,
+    "overflow": false,
+    "brokenImages": [],
+    "deferredHiddenImages": [],
+    "invalidAria": [],
+    "images": [
+      {
+        "src": "/images/hero-clean.png",
+        "currentSrc": "http://127.0.0.1:3045/images/hero-clean.avif",
+        "alt": "女性、つながるQRを身につけた犬とバッグ",
+        "width": 1280,
+        "height": 853.328125,
+        "naturalWidth": 1586,
+        "naturalHeight": 992
+      },
+      {
+        "src": "/images/use-case-family.webp",
+        "currentSrc": "http://127.0.0.1:3045/images/use-case-family.webp",
+        "alt": "緑道を歩きながら会話する高齢女性と家族",
+        "width": 330,
+        "height": 165,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/use-case-pet.webp",
+        "currentSrc": "http://127.0.0.1:3045/images/use-case-pet.webp",
+        "alt": "QRタグを身につけた犬と見つめ合う女性",
+        "width": 330,
+        "height": 165,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/use-case-belongings.webp",
+        "currentSrc": "http://127.0.0.1:3045/images/use-case-belongings.webp",
+        "alt": "バッグに取り付けられたQRタグ",
+        "width": 330,
+        "height": 165,
+        "naturalWidth": 1774,
+        "naturalHeight": 887
+      },
+      {
+        "src": "/images/how-register-scan-479d85a78ee1.jpg",
+        "currentSrc": "http://127.0.0.1:3045/images/how-register-scan-479d85a78ee1.jpg",
+        "alt": "手に持った丸型QRタグをスマートフォンで読み取る登録操作のイメージ",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 1280,
+        "naturalHeight": 853
+      },
+      {
+        "src": "/images/how-register-account-9a67a5009767.jpg",
+        "currentSrc": "http://127.0.0.1:3045/images/how-register-account-9a67a5009767.jpg",
+        "alt": "新規登録の入力欄と登録ボタンを操作するスマートフォンのイメージ",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 1280,
+        "naturalHeight": 853
+      },
+      {
+        "src": "/images/how-it-works-step-01.png",
+        "currentSrc": "http://127.0.0.1:3045/images/how-it-works-step-01.png",
+        "alt": "バッグに丸型QRキーホルダーが取り付けられているイラスト",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 410,
+        "naturalHeight": 325
+      },
+      {
+        "src": "/images/how-it-works-step-02.png",
+        "currentSrc": "http://127.0.0.1:3045/images/how-it-works-step-02.png",
+        "alt": "持ち物に付いたQRタグをスマートフォンでスキャンする発見者の操作イメージ",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 420,
+        "naturalHeight": 330
+      },
+      {
+        "src": "/images/how-it-works-step-03.png",
+        "currentSrc": "http://127.0.0.1:3045/images/how-it-works-step-03.png",
+        "alt": "スマートフォンを持つ女性と通話先の人物を描いたイラスト",
+        "width": 250,
+        "height": 176,
+        "naturalWidth": 446,
+        "naturalHeight": 315
+      },
+      {
+        "src": "/images/business-pilot-project.webp",
+        "currentSrc": "http://127.0.0.1:3045/images/business-pilot-project.webp",
+        "alt": "地域課題についてテーブルを囲んで協議するイメージ",
+        "width": 490,
+        "height": 275.625,
+        "naturalWidth": 1672,
+        "naturalHeight": 941
+      },
+      {
+        "src": "/images/business-collaboration.webp",
+        "currentSrc": "http://127.0.0.1:3045/images/business-collaboration.webp",
+        "alt": "ベージュのバッグや革小物、設計図を囲んで商品開発を検討する手元のイメージ",
+        "width": 490,
+        "height": 275.625,
+        "naturalWidth": 1671,
+        "naturalHeight": 941
+      }
+    ],
+    "fonts": {
+      "body": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "h1": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif"
+    }
+  }
+]
