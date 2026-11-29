@@ -32,7 +32,7 @@ export default function ServicePage() {
             <p id="use-cases" className="mt-6 scroll-mt-28"><Link href="/#use-cases" className="link-underline inline-flex min-h-11 items-center text-sm text-moss">活用シーンはHOMEで見る →</Link></p>
           </div>
           <div className="relative aspect-[4/3] overflow-hidden">
-            <Image src="/images/service-hero-lost-bag.png" alt="" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
+            <Image src="/images/service-hero-lost-bag.webp" alt="" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
           </div>
         </div>
       </section>
@@ -64,7 +64,7 @@ export default function ServicePage() {
           <Reveal delay={240}>
             <div className="relative mx-auto mt-14 aspect-[1916/823] w-full max-w-6xl md:mt-20">
               <Image
-                src="/images/call-connection.png"
+                src="/images/call-connection.webp"
                 alt="登録者と発見者をプライバシー電話番号でつなぐ仕組み"
                 fill
                 sizes="(min-width: 1280px) 1152px, 100vw"

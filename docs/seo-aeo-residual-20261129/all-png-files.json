@@ -1,0 +1,413 @@
+[
+  {
+    "src": "/images/about-vision-city-walk.png",
+    "bytes": 2722543,
+    "dimensions": [
+      1672,
+      941
+    ],
+    "renderedRoutes": [
+      "/about/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/about-vision.png",
+    "bytes": 2546799,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/business-collaboration.png",
+    "bytes": 2075508,
+    "dimensions": [
+      1672,
+      941
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/business-pilot-project.png",
+    "bytes": 1925514,
+    "dimensions": [
+      1672,
+      941
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/call-connection.png",
+    "bytes": 354180,
+    "dimensions": [
+      1916,
+      821
+    ],
+    "renderedRoutes": [
+      "/service/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/call-man-callback.png",
+    "bytes": 63927,
+    "dimensions": [
+      215,
+      262
+    ],
+    "renderedRoutes": [
+      "/price/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/call-man-smartphone.png",
+    "bytes": 125165,
+    "dimensions": [
+      365,
+      377
+    ],
+    "renderedRoutes": [
+      "/price/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/call-privacy-phone.png",
+    "bytes": 40750,
+    "dimensions": [
+      215,
+      213
+    ],
+    "renderedRoutes": [
+      "/price/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/call-woman.png",
+    "bytes": 131761,
+    "dimensions": [
+      362,
+      383
+    ],
+    "renderedRoutes": [
+      "/price/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/hero-clean.png",
+    "bytes": 2263259,
+    "dimensions": [
+      1586,
+      992
+    ],
+    "renderedRoutes": [
+      "/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/hero.png",
+    "bytes": 2290983,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/hero_mobile.png",
+    "bytes": 2010334,
+    "dimensions": [
+      941,
+      1672
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/how-it-works-step-01.png",
+    "bytes": 115298,
+    "dimensions": [
+      410,
+      325
+    ],
+    "renderedRoutes": [
+      "/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/how-it-works-step-02.png",
+    "bytes": 128924,
+    "dimensions": [
+      420,
+      330
+    ],
+    "renderedRoutes": [
+      "/",
+      "/service/",
+      "/use-cases/belongings/",
+      "/use-cases/elderly/",
+      "/use-cases/pets/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/how-it-works-step-03.png",
+    "bytes": 137931,
+    "dimensions": [
+      446,
+      315
+    ],
+    "renderedRoutes": [
+      "/",
+      "/use-cases/belongings/",
+      "/use-cases/elderly/",
+      "/use-cases/pets/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/how-to-account-register.png",
+    "bytes": 1149773,
+    "dimensions": [
+      941,
+      1672
+    ],
+    "renderedRoutes": [
+      "/service/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/how-to-app-screen.png",
+    "bytes": 1385005,
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "renderedRoutes": [
+      "/service/",
+      "/use-cases/belongings/",
+      "/use-cases/elderly/",
+      "/use-cases/pets/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/how-to-phone-register.png",
+    "bytes": 1174638,
+    "dimensions": [
+      941,
+      1672
+    ],
+    "renderedRoutes": [
+      "/service/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/how-to-registration-complete.png",
+    "bytes": 1369122,
+    "dimensions": [
+      941,
+      1672
+    ],
+    "renderedRoutes": [
+      "/service/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/municipalities-challenges.png",
+    "bytes": 1844966,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "renderedRoutes": [
+      "/municipalities/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/municipalities-hero.png",
+    "bytes": 1993581,
+    "dimensions": [
+      1672,
+      941
+    ],
+    "renderedRoutes": [
+      "/municipalities/",
+      "/use-cases/elderly/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/privacy-call.png",
+    "bytes": 1357911,
+    "dimensions": [
+      1916,
+      821
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/product-care.png",
+    "bytes": 1635640,
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/product-charm.png",
+    "bytes": 2038064,
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/product-pet.png",
+    "bytes": 1709872,
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/product-seal.png",
+    "bytes": 1833969,
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/senior.png",
+    "bytes": 2184490,
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/service-hero-lost-bag.png",
+    "bytes": 2021676,
+    "dimensions": [
+      1672,
+      941
+    ],
+    "renderedRoutes": [
+      "/service/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/service-hero.png",
+    "bytes": 2627047,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/session-rescan.png",
+    "bytes": 1095958,
+    "dimensions": [
+      1774,
+      887
+    ],
+    "renderedRoutes": [
+      "/price/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/session-same-caller.png",
+    "bytes": 1343205,
+    "dimensions": [
+      1774,
+      887
+    ],
+    "renderedRoutes": [
+      "/price/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/session-two-finders.png",
+    "bytes": 607933,
+    "dimensions": [
+      887,
+      887
+    ],
+    "renderedRoutes": [
+      "/price/"
+    ],
+    "note": "current HTML img source/fallback"
+  },
+  {
+    "src": "/images/texture-wave.png",
+    "bytes": 2927386,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/use-case-belongings.png",
+    "bytes": 2089464,
+    "dimensions": [
+      1774,
+      887
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/use-case-family.png",
+    "bytes": 2198836,
+    "dimensions": [
+      1774,
+      887
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  },
+  {
+    "src": "/images/use-case-pet.png",
+    "bytes": 2121763,
+    "dimensions": [
+      1774,
+      887
+    ],
+    "renderedRoutes": [],
+    "note": "current static page img references not found; retained original/archive"
+  }
+]

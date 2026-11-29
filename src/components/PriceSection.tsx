@@ -17,7 +17,7 @@ export default function PriceSection() {
             <div className="border-l border-ink/10 px-3 py-9 md:px-10 md:py-12">
               <p className="min-h-10 text-sm leading-relaxed text-ink/65">通話が成立したとき</p>
               <p className="mt-5 whitespace-nowrap font-serif text-[clamp(38px,5.8vw,76px)] font-light leading-none tracking-tight">880<span className="ml-1 text-[0.38em]">円（税込）</span></p>
-              <p className="mt-4 text-sm leading-6 text-ink/65">1セッションにつき・後払い</p>
+              <p className="mt-4 text-sm leading-6 text-ink/65">1回のご利用（1セッション）につき・後払い</p>
             </div>
           </div>
           <div className="mx-auto mt-6 max-w-2xl space-y-3 text-left text-sm leading-7 text-ink/80">

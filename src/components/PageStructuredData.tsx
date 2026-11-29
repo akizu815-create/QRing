@@ -12,7 +12,7 @@ export default function PageStructuredData({ page: key }: { page: SeoPage }) {
     graph.push(
       {
         "@type": "Organization", "@id": organizationId,
-        name: "株式会社QRing", legalName: "株式会社QRing", url: `${SITE_URL}/`,
+        name: "株式会社QRing", alternateName: "QRing", legalName: "株式会社QRing", url: `${SITE_URL}/`,
         logo: `${SITE_URL}/images/logo-black.svg`,
         address: { "@type": "PostalAddress", postalCode: "170-0005", addressRegion: "東京都", addressLocality: "豊島区", streetAddress: "南大塚2丁目37番5号 RENEX Otsuka 10階", addressCountry: "JP" },
         telephone: "+81-3-6555-8000", email: "info@qring.jp",

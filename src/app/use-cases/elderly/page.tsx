@@ -29,7 +29,7 @@ const comparison = [
 
 const steps = [
   { title: "QRコードをスキャン", image: "/images/how-it-works-step-02.png", alt: "身につけたQRタグをスマートフォンでスキャンするイメージ" },
-  { title: "電話をかける", image: "/images/how-to-app-screen.png", alt: "「電話をかける」ボタンがあるつながるQRの案内画面" },
+  { title: "電話をかける", image: "/images/how-to-app-screen.webp", alt: "「電話をかける」ボタンがあるつながるQRの案内画面" },
   { title: "ご家族へつながる", image: "/images/how-it-works-step-03.png", alt: "プライバシー電話番号を通じて登録先と通話するイメージ" },
 ];
 
@@ -53,7 +53,7 @@ export default function ElderlyPage() {
             </div>
           </div>
           <div className="relative -mx-6 aspect-[5/4] md:-mx-8 md:aspect-[6/5]" style={{ maskImage: "linear-gradient(to right, transparent, black 9%, black 91%, transparent), linear-gradient(to bottom, transparent, black 8%, black 90%, transparent)", WebkitMaskImage: "linear-gradient(to right, transparent, black 9%, black 91%, transparent), linear-gradient(to bottom, transparent, black 8%, black 90%, transparent)", maskComposite: "intersect", WebkitMaskComposite: "source-in" }}>
-            <Image src="/images/municipalities-hero.png" alt="公園で寄り添って歩き、笑顔を交わす高齢女性とご家族" fill priority sizes="(min-width: 1280px) 660px, (min-width: 768px) 55vw, 100vw" className="object-cover object-[83%_50%]" />
+            <Image src="/images/municipalities-hero.webp" alt="公園で寄り添って歩き、笑顔を交わす高齢女性とご家族" fill priority sizes="(min-width: 1280px) 660px, (min-width: 768px) 55vw, 100vw" className="object-cover object-[83%_50%]" />
           </div>
         </div>
       </section>

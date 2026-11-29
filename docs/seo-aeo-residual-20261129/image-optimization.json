@@ -1,0 +1,222 @@
+[
+  {
+    "src": "/images/about-vision-city-walk.png",
+    "bytes": 2722543,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "hasTransparentPixels": false,
+    "routes": [
+      "/about/"
+    ],
+    "candidate": true,
+    "output": "images/about-vision-city-walk.webp",
+    "outputBytes": 498602,
+    "quality": 95,
+    "alphaExact": true,
+    "sourceSha256": "a0b9bbe4546a3d0a8945139182c43a3756ef71dddeb0422ee978be5e0e11e1e4",
+    "outputSha256": "20bdc146842bf43b89bfe274acc2f209345379a1bd7065c796243ea58329af27"
+  },
+  {
+    "src": "/images/call-connection.png",
+    "bytes": 354180,
+    "width": 1916,
+    "height": 821,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/service/"
+    ],
+    "candidate": true,
+    "output": "images/call-connection.webp",
+    "outputBytes": 99532,
+    "quality": 95,
+    "alphaExact": true,
+    "sourceSha256": "b72b5d0b4ae121d193273578cd605e2183616ea7e1edcb7be404723ffa26a8c7",
+    "outputSha256": "e8edac5d2e552ef3bc854e4d120b9b6e2211c95a8d4efe67b487eccea44729e6"
+  },
+  {
+    "src": "/images/how-to-account-register.png",
+    "bytes": 1149773,
+    "width": 941,
+    "height": 1672,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/service/"
+    ],
+    "candidate": true,
+    "output": "images/how-to-account-register.webp",
+    "outputBytes": 151854,
+    "quality": 95,
+    "alphaExact": true,
+    "sourceSha256": "cae485f65b69035441c4d81f21afe506f2adea8bf07ef65bcb67f78ea40b1b2d",
+    "outputSha256": "450cc5e51e3b777e8ec03cf0b5bac52deabeccb14a03fd430b30cc88b601da8f"
+  },
+  {
+    "src": "/images/how-to-app-screen.png",
+    "bytes": 1385005,
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/service/",
+      "/use-cases/belongings/",
+      "/use-cases/elderly/",
+      "/use-cases/pets/"
+    ],
+    "candidate": true,
+    "output": "images/how-to-app-screen.webp",
+    "outputBytes": 163090,
+    "quality": 95,
+    "alphaExact": true,
+    "sourceSha256": "f45f5b8b8453238c097f4569eadd42192dedcaad81cd1f35b5cb6e428e4840f4",
+    "outputSha256": "3c6283d74891ed15be3923e754754d06c3303796b86812f490df1fe110080e79"
+  },
+  {
+    "src": "/images/how-to-phone-register.png",
+    "bytes": 1174638,
+    "width": 941,
+    "height": 1672,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/service/"
+    ],
+    "candidate": true,
+    "output": "images/how-to-phone-register.webp",
+    "outputBytes": 127294,
+    "quality": 95,
+    "alphaExact": true,
+    "sourceSha256": "98727c6f0d9320bd21fe32eae0db9d9d8d71a597b787fcc7d6819a2ab11808c3",
+    "outputSha256": "629d8076b6e7981e11cd5e79c7002759544128841d58aa1f6846b0520295dd84"
+  },
+  {
+    "src": "/images/how-to-registration-complete.png",
+    "bytes": 1369122,
+    "width": 941,
+    "height": 1672,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/service/"
+    ],
+    "candidate": true,
+    "output": "images/how-to-registration-complete.webp",
+    "outputBytes": 145942,
+    "quality": 95,
+    "alphaExact": true,
+    "sourceSha256": "fef19dfd05286d1e13bc25d8f4bf1a70e74251dde33e00f865d5011790355e8a",
+    "outputSha256": "3fe5f933b739ca925324b28eb546b098135fbcc637b39be13ffa3a8790c53c1b"
+  },
+  {
+    "src": "/images/municipalities-challenges.png",
+    "bytes": 1844966,
+    "width": 1536,
+    "height": 1024,
+    "mode": "RGBA",
+    "hasTransparentPixels": true,
+    "routes": [
+      "/municipalities/"
+    ],
+    "candidate": true,
+    "output": "images/municipalities-challenges.webp",
+    "outputBytes": 293988,
+    "quality": 95,
+    "alphaExact": true,
+    "sourceSha256": "d6c8d2fedbed6c4ae2c3c38a5b3752ddd04604472f81a58eed75530c96e8b32a",
+    "outputSha256": "d48ffe092ddf73a36242b98fa23cac3c4f78f4ddf898cfb097e52bcf33f07834"
+  },
+  {
+    "src": "/images/municipalities-hero.png",
+    "bytes": 1993581,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "hasTransparentPixels": false,
+    "routes": [
+      "/municipalities/",
+      "/use-cases/elderly/"
+    ],
+    "candidate": true,
+    "output": "images/municipalities-hero.webp",
+    "outputBytes": 240870,
+    "quality": 95,
+    "alphaExact": true,
+    "sourceSha256": "83ac95387cd93812e209a19942d7047da68ef347a2b2600b069f5a631cb7fca8",
+    "outputSha256": "510dba0bb167b22d1f505c22e8805f4450e27c13ca2dfb8f0965014b50155f36"
+  },
+  {
+    "src": "/images/service-hero-lost-bag.png",
+    "bytes": 2021676,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "hasTransparentPixels": false,
+    "routes": [
+      "/service/"
+    ],
+    "candidate": true,
+    "output": "images/service-hero-lost-bag.webp",
+    "outputBytes": 239942,
+    "quality": 95,
+    "alphaExact": true,
+    "sourceSha256": "390bfce82f13171b651240545365f5676d9b744b092a41af3c0287ec585da8dd",
+    "outputSha256": "239719eeae515bcaabbf36b3dcaef815415f172d7a4699976ff05d29bf6ef452"
+  },
+  {
+    "src": "/images/session-rescan.png",
+    "bytes": 1095958,
+    "width": 1774,
+    "height": 887,
+    "mode": "RGB",
+    "hasTransparentPixels": false,
+    "routes": [
+      "/price/"
+    ],
+    "candidate": true,
+    "output": "images/session-rescan.webp",
+    "outputBytes": 72422,
+    "quality": 95,
+    "alphaExact": true,
+    "sourceSha256": "157272cbdebd39ac0220afa5aadfd1a9bc915c895d6281e1d87a1b51590533ba",
+    "outputSha256": "952246dd8739199af834f34f8fd4c54b0c9e2b9af7cf97a02d2170f55f0ac456"
+  },
+  {
+    "src": "/images/session-same-caller.png",
+    "bytes": 1343205,
+    "width": 1774,
+    "height": 887,
+    "mode": "RGB",
+    "hasTransparentPixels": false,
+    "routes": [
+      "/price/"
+    ],
+    "candidate": true,
+    "output": "images/session-same-caller.webp",
+    "outputBytes": 89648,
+    "quality": 95,
+    "alphaExact": true,
+    "sourceSha256": "b92036508486c28a33f8a1b5ed35eb727377576c4bb345d83013f5f63c9c5384",
+    "outputSha256": "c66acec5d208db1e5667d39d05c43b6f3a019bb49da1f241ddc46e3f741609b8"
+  },
+  {
+    "src": "/images/session-two-finders.png",
+    "bytes": 607933,
+    "width": 887,
+    "height": 887,
+    "mode": "RGB",
+    "hasTransparentPixels": false,
+    "routes": [
+      "/price/"
+    ],
+    "candidate": true,
+    "output": "images/session-two-finders.webp",
+    "outputBytes": 59214,
+    "quality": 95,
+    "alphaExact": true,
+    "sourceSha256": "f9b8571a67916c2a8f5b7f3694e7a22b322035d0ae986aa2f8e2c96091d30b44",
+    "outputSha256": "49cb28b6bdae73b44d53937f70f20ed9d7ec137f8e6203bfd130239a9da0518a"
+  }
+]

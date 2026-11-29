@@ -19,7 +19,7 @@ const photoMask = {
 };
 const steps = [
   { title: "QRコードをスキャン", image: "/images/how-it-works-step-02.png", alt: "QRタグをスマートフォンでスキャンする操作のイメージ" },
-  { title: "電話をかける", image: "/images/how-to-app-screen.png", alt: "「電話をかける」ボタンがあるつながるQRの案内画面" },
+  { title: "電話をかける", image: "/images/how-to-app-screen.webp", alt: "「電話をかける」ボタンがあるつながるQRの案内画面" },
   { title: "持ち主へつながる", image: "/images/how-it-works-step-03.png", alt: "電話番号を相手に公開せず通話するイメージ" },
 ];
 const belongings = [

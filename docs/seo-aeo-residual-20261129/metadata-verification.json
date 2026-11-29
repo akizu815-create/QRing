@@ -1,0 +1,141 @@
+{
+  "pageMetadata": [
+    {
+      "route": "/",
+      "ogImage": "https://www.qring.jp/images/hero-clean.webp",
+      "dimensions": [
+        1586,
+        992
+      ],
+      "alt": "女性、犬とバッグ。つながるQRの活用イメージ",
+      "twitterCard": "summary_large_image",
+      "titleDescriptionCanonicalUnchanged": true,
+      "previousOgImage": null
+    },
+    {
+      "route": "/service/",
+      "ogImage": "https://www.qring.jp/images/service-hero-lost-bag.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alt": "バッグのQRタグから持ち主へ連絡するイメージ",
+      "twitterCard": "summary_large_image",
+      "titleDescriptionCanonicalUnchanged": true,
+      "previousOgImage": null
+    },
+    {
+      "route": "/price/",
+      "ogImage": "https://www.qring.jp/images/session-same-caller.webp",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "alt": "同じ登録者と発見者が通話するイメージ",
+      "twitterCard": "summary_large_image",
+      "titleDescriptionCanonicalUnchanged": true,
+      "previousOgImage": null
+    },
+    {
+      "route": "/use-cases/elderly/",
+      "ogImage": "https://www.qring.jp/images/municipalities-hero.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alt": "高齢の女性と家族が並んで歩くイメージ",
+      "twitterCard": "summary_large_image",
+      "titleDescriptionCanonicalUnchanged": true,
+      "previousOgImage": null
+    },
+    {
+      "route": "/use-cases/pets/",
+      "ogImage": "https://www.qring.jp/images/pets/hero.webp",
+      "dimensions": [
+        1536,
+        864
+      ],
+      "alt": "QRタグを身につけた犬と飼い主のイメージ",
+      "twitterCard": "summary_large_image",
+      "titleDescriptionCanonicalUnchanged": true,
+      "previousOgImage": null
+    },
+    {
+      "route": "/use-cases/belongings/",
+      "ogImage": "https://www.qring.jp/images/belongings/keys.webp",
+      "dimensions": [
+        1536,
+        921
+      ],
+      "alt": "QRタグ付きキーケースと鍵",
+      "twitterCard": "summary_large_image",
+      "titleDescriptionCanonicalUnchanged": true,
+      "previousOgImage": null
+    },
+    {
+      "route": "/municipalities/",
+      "ogImage": "https://www.qring.jp/images/municipalities-hero.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alt": "高齢者の外出と地域の見守りのイメージ",
+      "twitterCard": "summary_large_image",
+      "titleDescriptionCanonicalUnchanged": true,
+      "previousOgImage": null
+    },
+    {
+      "route": "/collaboration/",
+      "ogImage": "https://www.qring.jp/images/collaboration/hero.webp",
+      "dimensions": [
+        776,
+        344
+      ],
+      "alt": "QRタグを組み合わせたバッグと小物のイメージ",
+      "twitterCard": "summary_large_image",
+      "titleDescriptionCanonicalUnchanged": true,
+      "previousOgImage": null
+    },
+    {
+      "route": "/about/",
+      "ogImage": "https://www.qring.jp/images/about-vision-city-walk.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alt": "人々が行き交う緑のある街並み",
+      "twitterCard": "summary_large_image",
+      "titleDescriptionCanonicalUnchanged": true,
+      "previousOgImage": null
+    },
+    {
+      "route": "/faq/",
+      "ogImage": "https://www.qring.jp/images/hero-clean.webp",
+      "dimensions": [
+        1586,
+        992
+      ],
+      "alt": "つながるQRの活用イメージ",
+      "twitterCard": "summary_large_image",
+      "titleDescriptionCanonicalUnchanged": true,
+      "previousOgImage": null
+    },
+    {
+      "route": "/news/",
+      "ogImage": "https://www.qring.jp/images/hero-clean.webp",
+      "dimensions": [
+        1586,
+        992
+      ],
+      "alt": "つながるQRの活用イメージ",
+      "twitterCard": "summary_large_image",
+      "titleDescriptionCanonicalUnchanged": true,
+      "previousOgImage": null
+    }
+  ],
+  "organizationCount": 1,
+  "alternateName": "QRing",
+  "sitemapByteIdentical": true,
+  "columnMainAndStructuredDataIdentical": 36,
+  "protectedTrackedPathsUnchanged": true
+}

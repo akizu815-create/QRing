@@ -1,0 +1,272 @@
+[
+  {
+    "route": "/404/",
+    "ogImage": null,
+    "twitterCard": "summary"
+  },
+  {
+    "route": "/about/",
+    "ogImage": "https://www.qring.jp/images/about-vision-city-walk.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/collaboration/",
+    "ogImage": "https://www.qring.jp/images/collaboration/hero.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/audience/municipal/",
+    "ogImage": null,
+    "twitterCard": "summary"
+  },
+  {
+    "route": "/column/audience/municipal/page/1/",
+    "ogImage": null,
+    "twitterCard": "summary"
+  },
+  {
+    "route": "/column/care-insurance-age/",
+    "ogImage": "https://www.qring.jp/images/columns/care-insurance-age.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/care-levels/",
+    "ogImage": "https://www.qring.jp/images/columns/care-levels-4eff2d4e8937.jpg",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/cat-owner-memory/",
+    "ogImage": "https://www.qring.jp/images/columns/cat-owner-memory.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/dementia-early-signs/",
+    "ogImage": "https://www.qring.jp/images/columns/dementia-early-signs-ac0d4195991d.jpg",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/dementia-forgetfulness/",
+    "ogImage": "https://www.qring.jp/images/columns/dementia-forgetfulness.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/disaster-family-contact/",
+    "ogImage": "https://www.qring.jp/images/columns/disaster-family-contact.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/dog-microchip/",
+    "ogImage": "https://www.qring.jp/images/columns/dog-microchip.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/dog-owner-voice/",
+    "ogImage": "https://www.qring.jp/images/columns/dog-owner-voice.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/elderly-fall-prevention/",
+    "ogImage": "https://www.qring.jp/images/columns/elderly-fall-prevention.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/elderly-monitoring/",
+    "ogImage": "https://www.qring.jp/images/columns/elderly-monitoring-0afb6c1f3e48.jpg",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/elderly-monitoring-contact-system/",
+    "ogImage": "https://www.qring.jp/images/columns/elderly-monitoring-contact-system.jpg",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/",
+    "ogImage": null,
+    "twitterCard": "summary"
+  },
+  {
+    "route": "/column/lost-dog-preparation/",
+    "ogImage": "https://www.qring.jp/images/columns/lost-dog-preparation.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/lost-item-preparation/",
+    "ogImage": "https://www.qring.jp/images/columns/lost-item-preparation-633d92196383.jpg",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/lost-property-retention/",
+    "ogImage": "https://www.qring.jp/images/columns/lost-property-retention.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/lost-wallet/",
+    "ogImage": "https://www.qring.jp/images/columns/lost-wallet.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/monitoring-and-surveillance/",
+    "ogImage": "https://www.qring.jp/images/columns/monitoring-and-surveillance.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/page/1/",
+    "ogImage": null,
+    "twitterCard": "summary"
+  },
+  {
+    "route": "/column/page/2/",
+    "ogImage": null,
+    "twitterCard": "summary"
+  },
+  {
+    "route": "/column/page/3/",
+    "ogImage": null,
+    "twitterCard": "summary"
+  },
+  {
+    "route": "/column/page/4/",
+    "ogImage": null,
+    "twitterCard": "summary"
+  },
+  {
+    "route": "/column/pets-earthquake-prediction/",
+    "ogImage": "https://www.qring.jp/images/columns/pets-earthquake-prediction.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/phone-number-personal-information/",
+    "ogImage": "https://www.qring.jp/images/columns/phone-number-personal-information.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/photo-location-privacy/",
+    "ogImage": "https://www.qring.jp/images/columns/photo-location-privacy.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/qr-code-inventor/",
+    "ogImage": "https://www.qring.jp/images/columns/qr-code-inventor.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/qr-code-scan-mechanism/",
+    "ogImage": "https://www.qring.jp/images/columns/qr-code-scan-mechanism.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/school-contact-list-privacy/",
+    "ogImage": "https://www.qring.jp/images/columns/school-contact-list-privacy-2545e6604a1f.jpg",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/senior-care-facility-types/",
+    "ogImage": "https://www.qring.jp/images/columns/senior-care-facility-types-98d3b63c37f1.jpg",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/smartphone-emergency-sos/",
+    "ogImage": "https://www.qring.jp/images/columns/smartphone-emergency-sos.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/unidentified-elderly/",
+    "ogImage": "https://www.qring.jp/images/columns/unidentified-elderly.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/unknown-calls/",
+    "ogImage": "https://www.qring.jp/images/columns/unknown-calls.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/wallet-contents-safety/",
+    "ogImage": "https://www.qring.jp/images/columns/wallet-contents-safety.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/why-we-misplace-things/",
+    "ogImage": "https://www.qring.jp/images/columns/why-we-misplace-things.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/column/young-onset-dementia/",
+    "ogImage": "https://www.qring.jp/images/columns/young-onset-dementia.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/contact/",
+    "ogImage": null,
+    "twitterCard": "summary"
+  },
+  {
+    "route": "/faq/",
+    "ogImage": "https://www.qring.jp/images/hero-clean.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/",
+    "ogImage": "https://www.qring.jp/images/hero-clean.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/law/",
+    "ogImage": null,
+    "twitterCard": "summary"
+  },
+  {
+    "route": "/municipalities/",
+    "ogImage": "https://www.qring.jp/images/municipalities-hero.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/news/",
+    "ogImage": "https://www.qring.jp/images/hero-clean.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/news/newmarket-support/",
+    "ogImage": null,
+    "twitterCard": "summary"
+  },
+  {
+    "route": "/price/",
+    "ogImage": "https://www.qring.jp/images/session-same-caller.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/privacy/",
+    "ogImage": null,
+    "twitterCard": "summary"
+  },
+  {
+    "route": "/service/",
+    "ogImage": "https://www.qring.jp/images/service-hero-lost-bag.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/shop/",
+    "ogImage": null,
+    "twitterCard": "summary"
+  },
+  {
+    "route": "/terms/",
+    "ogImage": null,
+    "twitterCard": "summary"
+  },
+  {
+    "route": "/use-cases/belongings/",
+    "ogImage": "https://www.qring.jp/images/belongings/keys.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/use-cases/elderly/",
+    "ogImage": "https://www.qring.jp/images/municipalities-hero.webp",
+    "twitterCard": "summary_large_image"
+  },
+  {
+    "route": "/use-cases/pets/",
+    "ogImage": "https://www.qring.jp/images/pets/hero.webp",
+    "twitterCard": "summary_large_image"
+  }
+]

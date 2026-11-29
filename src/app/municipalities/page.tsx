@@ -55,7 +55,7 @@ export default function MunicipalitiesPage() {
             <p className="body-jp mt-5 text-sm text-ink/70 md:text-base">つながるQRは、発見後にご家族などの登録先へ連絡する手段として、自治体の見守り施策を補完します。配布対象・費用負担・登録先の応答体制をあわせて検討します。</p>
             <a href={contactUrl} target="_blank" rel="noopener noreferrer" className="btn-primary mt-9 normal-case">自治体での導入を相談する</a>
           </div>
-          <div className="lg:col-span-6"><Image src="/images/municipalities-hero.png" alt="屋外を一緒に歩く高齢女性と若い女性。高齢女性のバッグにQRコードのタグが付いている" width={1672} height={941} priority sizes="(min-width: 1024px) 48vw, 100vw" className="h-auto w-full" /></div>
+          <div className="lg:col-span-6"><Image src="/images/municipalities-hero.webp" alt="屋外を一緒に歩く高齢女性と若い女性。高齢女性のバッグにQRコードのタグが付いている" width={1672} height={941} priority sizes="(min-width: 1024px) 48vw, 100vw" className="h-auto w-full" /></div>
         </div>
       </section>
 
@@ -67,7 +67,7 @@ export default function MunicipalitiesPage() {
 
       <section className={sectionClass} aria-labelledby="use-cases-title">
         <div className="container-wide"><SectionHeading en="USE CASES" title="一つの仕組みを、地域のさまざまな場面に。" id="use-cases-title" />
-          <Image src="/images/municipalities-challenges.png" alt="ご本人が連絡先を伝えられない、家族の連絡先確認、関係機関の連絡調整、GPS等の機器未携行、特殊詐欺が疑われる場面の5つを示す既存イラスト" width={1536} height={1024} sizes="(min-width: 1280px) 1152px, 100vw" className="mb-10 h-auto w-full" />
+          <Image src="/images/municipalities-challenges.webp" alt="ご本人が連絡先を伝えられない、家族の連絡先確認、関係機関の連絡調整、GPS等の機器未携行、特殊詐欺が疑われる場面の5つを示す既存イラスト" width={1536} height={1024} sizes="(min-width: 1280px) 1152px, 100vw" className="mb-10 h-auto w-full" />
           <div className="divide-y divide-ink/10 border-y border-ink/10">{useCases.map((item, i) => <article key={item.title} className="grid gap-3 py-5 md:grid-cols-[2rem_12rem_minmax(0,1fr)] md:items-baseline md:gap-6"><p className="text-xs tracking-[0.2em] text-ink/60">0{i + 1}</p><h3 className="font-serif text-xl font-light text-ink">{item.title}</h3><p className="body-jp text-sm text-ink/70">{item.body}</p></article>)}</div>
           <p className="body-jp mt-5 text-xs text-ink/65">※いずれも想定する活用場面です。各機関での導入・運用が決定しているものではなく、正式な業務手順や緊急通報に代わるものではありません。金融機関での利用は本人の了承を得られる場合を想定しています。</p>
         </div>
