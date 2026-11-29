@@ -1,0 +1,1767 @@
+[
+  {
+    "day": 1,
+    "articleId": "php-vulnerability-service-suspension",
+    "plannedTitle": "なぜ突然、インターネット上のサービスが使えなくなるの？",
+    "slug": "php-vulnerability-service-suspension",
+    "plannedPublishedTimestamp": "2026-12-01T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/01-php-vulnerability-service-suspension.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "8387f265e9c65d76d64e82da1bcf8da5ee2e5bb72d543855624e5b287a5b5d12",
+    "seoTitle": "PHPの脆弱性とは？Webサイトが突然停止する理由と安全対策",
+    "metaDescription": "2026年秋に公表されたPHPの脆弱性をきっかけに、Webサイトが一時停止する理由や、予防的な停止と個人情報漏えいの違いを解説します。",
+    "summary": "2026年秋に公表されたPHPの脆弱性をきっかけに、Webサイトが一時停止する理由や、予防的な停止と個人情報漏えいの違いを解説します。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "targetReader": "Webサービスの停止理由を知りたい方",
+    "primaryKeyword": "PHP 脆弱性 サイト停止",
+    "searchIntent": "予防停止と漏えいの違いを理解する",
+    "relatedArticleIds": [
+      "phone-number-personal-information",
+      "why-cybersecurity-is-difficult"
+    ],
+    "internalLinks": [
+      "/column/phone-number-personal-information/",
+      "/column/why-cybersecurity-is-difficult/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/php-vulnerability-service-suspension/",
+    "ogTitle": "PHPの脆弱性とは？Webサイトが突然停止する理由と安全対策",
+    "ogDescription": "2026年秋に公表されたPHPの脆弱性をきっかけに、Webサイトが一時停止する理由や、予防的な停止と個人情報漏えいの違いを解説します。",
+    "ogImage": "/images/columns/php-vulnerability-service-suspension.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "12/9の組織的管理とは異なりサービス停止と予防措置の読み方",
+    "sourceIds": [
+      "php-oct",
+      "php-nov",
+      "tokyo-php"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/01-php-vulnerability-service-suspension.md",
+      "sha256": "a994e9507fc09a1f707908ba86e8672b37d45336e374c318ce39d56718ed066f",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 2,
+    "articleId": "hotel-inbound-communication",
+    "plannedTitle": "言葉が通じなくても安心できるホテルとは？",
+    "slug": "hotel-inbound-communication",
+    "plannedPublishedTimestamp": "2026-12-02T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/02-hotel-inbound-communication.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "4a9b6a5ba24a09d824bc2917c2b3f3d397c6b6bbd4fcf22e7076f1c1d66dd536",
+    "seoTitle": "外国人旅行者とホテルのコミュニケーション｜安心できる宿泊環境とは",
+    "metaDescription": "観光庁の調査をもとに、外国人旅行者が直面するコミュニケーションの課題と、宿泊施設に求められる連絡環境について考えます。",
+    "summary": "観光庁の調査をもとに、外国人旅行者が直面するコミュニケーションの課題と、宿泊施設に求められる連絡環境について考えます。",
+    "category": "business-safety",
+    "primaryAudience": "business",
+    "targetReader": "宿泊施設の受入担当者と旅行者",
+    "primaryKeyword": "ホテル 外国人 コミュニケーション",
+    "searchIntent": "連絡窓口・操作負担を含め宿泊環境を考える",
+    "relatedArticleIds": [
+      "unknown-calls",
+      "hospitality-travel-experience"
+    ],
+    "internalLinks": [
+      "/column/unknown-calls/",
+      "/column/hospitality-travel-experience/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/hotel-inbound-communication/",
+    "ogTitle": "外国人旅行者とホテルのコミュニケーション｜安心できる宿泊環境とは",
+    "ogDescription": "観光庁の調査をもとに、外国人旅行者が直面するコミュニケーションの課題と、宿泊施設に求められる連絡環境について考えます。",
+    "ogImage": "/images/columns/hotel-inbound-communication.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "12/10の文化的体験・12/25の避難安全と異なり連絡窓口の負担",
+    "sourceIds": [
+      "travel-full"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/02-hotel-inbound-communication.md",
+      "sha256": "9e9a086d3e16c874aba5a57cee91911dcd562ace075d5986d4e49b5ee13b74cb",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 3,
+    "articleId": "personal-data-leak-recovery",
+    "plannedTitle": "一度流出した個人情報は取り戻せるの？",
+    "slug": "personal-data-leak-recovery",
+    "plannedPublishedTimestamp": "2026-12-03T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/03-personal-data-leak-recovery.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "8accb86bc4f567d788a8259566b0b76f7016e4587b03d94245176f63c25cdafd",
+    "seoTitle": "流出した個人情報は取り戻せる？情報漏えい後のリスクと対処法",
+    "metaDescription": "一度流出した個人情報は回収できるのでしょうか。パスワード、電話番号、住所などの違いと、流出通知を受け取った際の対応を解説します。",
+    "summary": "一度流出した個人情報は回収できるのでしょうか。パスワード、電話番号、住所などの違いと、流出通知を受け取った際の対応を解説します。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "targetReader": "個人情報の流出通知を受けた方",
+    "primaryKeyword": "個人情報 流出 回収",
+    "searchIntent": "流出情報の回収の限界と対処を知る",
+    "relatedArticleIds": [
+      "phone-number-personal-information",
+      "personal-data-after-account-closure",
+      "phone-number-authentication-risks"
+    ],
+    "internalLinks": [
+      "/column/phone-number-personal-information/",
+      "/column/personal-data-after-account-closure/",
+      "/column/phone-number-authentication-risks/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/personal-data-leak-recovery/",
+    "ogTitle": "流出した個人情報は取り戻せる？情報漏えい後のリスクと対処法",
+    "ogDescription": "一度流出した個人情報は回収できるのでしょうか。パスワード、電話番号、住所などの違いと、流出通知を受け取った際の対応を解説します。",
+    "ogImage": "/images/columns/personal-data-leak-recovery.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "12/12の保存義務・12/29の認証と異なり流出後の回収と対処",
+    "sourceIds": [
+      "leak-notice",
+      "ppc-general"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/03-personal-data-leak-recovery.md",
+      "sha256": "8516c5179426a34ee88462ac0b4d3b476452f644f88b011f19691b36baf04aa5",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 4,
+    "articleId": "dog-homing-senses",
+    "plannedTitle": "犬はどうやって自分の家を見つけるの？帰巣行動の研究を読む",
+    "slug": "dog-homing-senses",
+    "plannedPublishedTimestamp": "2026-12-04T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/04-dog-homing-senses.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "6d68b2df3f67ffe92b82d99de6cdae79a69fc8bfbc594e396a7b57f40389b467",
+    "seoTitle": "犬はどうやって自分の家を見つけるの？帰巣行動の研究を読む",
+    "metaDescription": "犬が道を戻るときの嗅覚や空間の手掛かり、地磁気に関する研究を紹介。実験で分かったことと、自力で帰れるとは限らない理由を分けて考えます。",
+    "summary": "犬が道を戻るときの嗅覚や空間の手掛かり、地磁気に関する研究を紹介。実験で分かったことと、自力で帰れるとは限らない理由を分けて考えます。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "targetReader": "犬と暮らす方、動物の行動に関心がある方",
+    "primaryKeyword": "犬 帰巣本能",
+    "searchIntent": "帰巣行動の仕組みと研究の限界を知る",
+    "relatedArticleIds": [
+      "lost-dog-preparation",
+      "dogs-recognize-their-name"
+    ],
+    "internalLinks": [
+      "/column/lost-dog-preparation/",
+      "/column/dogs-recognize-their-name/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/dog-homing-senses/",
+    "ogTitle": "犬はどうやって自分の家を見つけるの？帰巣行動の研究を読む",
+    "ogDescription": "犬が道を戻るときの嗅覚や空間の手掛かり、地磁気に関する研究を紹介。実験で分かったことと、自力で帰れるとは限らない理由を分けて考えます。",
+    "ogImage": "/images/columns/dog-homing-senses.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "11月の迷子時の対応手順ではなく、方向を知る手掛かりと実験の読み方に焦点を置く。",
+    "sourceIds": [
+      "homing"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/04-dog-homing-senses.md",
+      "sha256": "184de9bcdad9678199ecfc9e001aee50866f410c7f1e1a71d93376c7aeefbcbc",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 5,
+    "articleId": "children-belongings-name-privacy",
+    "plannedTitle": "子どもの持ち物に名前を書くのは危険？見つけやすさと見せ方を考える",
+    "slug": "children-belongings-name-privacy",
+    "plannedPublishedTimestamp": "2026-12-05T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/05-children-belongings-name-privacy.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "0b0d0bcd7a416497b7d85407fd460ddc57bca03d4023d3c1906b516ff063dae5",
+    "seoTitle": "子どもの持ち物に名前を書くのは危険？見つけやすさと見せ方を考える",
+    "metaDescription": "記名には取り違えや紛失を防ぐ役割があります。外から見える名前と内側の記名を分け、学校のルールや子どもの年齢に合わせた考え方を紹介します。",
+    "summary": "記名には取り違えや紛失を防ぐ役割があります。外から見える名前と内側の記名を分け、学校のルールや子どもの年齢に合わせた考え方を紹介します。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "targetReader": "子どもの通園・通学用品を準備する保護者",
+    "primaryKeyword": "子ども 持ち物 名前",
+    "searchIntent": "記名の利便性と情報の見せ方を両立する",
+    "relatedArticleIds": [
+      "school-contact-list-privacy",
+      "qr-scanning-personal-information"
+    ],
+    "internalLinks": [
+      "/column/school-contact-list-privacy/",
+      "/column/qr-scanning-personal-information/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/children-belongings-name-privacy/",
+    "ogTitle": "子どもの持ち物に名前を書くのは危険？見つけやすさと見せ方を考える",
+    "ogDescription": "記名には取り違えや紛失を防ぐ役割があります。外から見える名前と内側の記名を分け、学校のルールや子どもの年齢に合わせた考え方を紹介します。",
+    "ogImage": "/images/columns/children-belongings-name-privacy.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "学校の連絡網の変化ではなく、持ち物に載せる情報と見せる位置を扱う。",
+    "sourceIds": [
+      "school"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/05-children-belongings-name-privacy.md",
+      "sha256": "7442ff705c3de6922806ed89f8035d13256ad3bf70c9a71167941df6851bd299",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 6,
+    "articleId": "community-connections-daily-life",
+    "plannedTitle": "地域のつながりが薄れると、暮らしはどう変わる？関わり方から考える",
+    "slug": "community-connections-daily-life",
+    "plannedPublishedTimestamp": "2026-12-06T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/06-community-connections-daily-life.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "52866bffdee228093136bc4d2b0a447b408c8385d36d7123f1b6172d8da2ec2b",
+    "seoTitle": "地域のつながりが薄れると、暮らしはどう変わる？関わり方から考える",
+    "metaDescription": "近所付き合いの多さだけでは、地域のつながりは測れません。公的調査の見方を手掛かりに、相談先や助けを求める経路、無理のない参加について考えます。",
+    "summary": "近所付き合いの多さだけでは、地域のつながりは測れません。公的調査の見方を手掛かりに、相談先や助けを求める経路、無理のない参加について考えます。",
+    "category": "municipal-community",
+    "primaryAudience": "municipal",
+    "targetReader": "地域との関わり方を考える住民・自治体担当者",
+    "primaryKeyword": "地域 つながり 希薄化",
+    "searchIntent": "地域のつながりを一律の衰退論ではなく生活上の機能から理解する",
+    "relatedArticleIds": [
+      "elderly-monitoring-contact-system",
+      "age-friendly-community"
+    ],
+    "internalLinks": [
+      "/column/elderly-monitoring-contact-system/",
+      "/column/age-friendly-community/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/community-connections-daily-life/",
+    "ogTitle": "地域のつながりが薄れると、暮らしはどう変わる？関わり方から考える",
+    "ogDescription": "近所付き合いの多さだけでは、地域のつながりは測れません。公的調査の見方を手掛かりに、相談先や助けを求める経路、無理のない参加について考えます。",
+    "ogImage": "/images/columns/community-connections-daily-life.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "12月20日の都市環境、27日の概念定義から分け、近隣で助けを求める経路を主題にする。",
+    "sourceIds": [
+      "ties",
+      "ties-method"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/06-community-connections-daily-life.md",
+      "sha256": "3e87f844cc0abead008819ddad2d03c4951480a951f55465bdb655197fa12f7a",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 7,
+    "articleId": "why-we-help-strangers",
+    "plannedTitle": "なぜ人は知らない人を助けるの？気持ちと状況の両方から考える",
+    "slug": "why-we-help-strangers",
+    "plannedPublishedTimestamp": "2026-12-07T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/07-why-we-help-strangers.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "f96f96d6e9e18de5d843a62e2edc9e1f65806cb7b55517501dd1d8caf8d568b0",
+    "seoTitle": "なぜ人は知らない人を助けるの？気持ちと状況の両方から考える",
+    "metaDescription": "知らない人への援助は、共感だけで決まるのでしょうか。心理学の実験を手掛かりに、状況の理解や責任の感じ方、助けを求めやすい伝え方を考えます。",
+    "summary": "知らない人への援助は、共感だけで決まるのでしょうか。心理学の実験を手掛かりに、状況の理解や責任の感じ方、助けを求めやすい伝え方を考えます。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "targetReader": "身近な助け合いの心理に関心がある方",
+    "primaryKeyword": "知らない人 助ける 心理",
+    "searchIntent": "向社会的行動を単一の動機で説明しない",
+    "relatedArticleIds": [
+      "lost-property-retention",
+      "lost-property-return-in-japan"
+    ],
+    "internalLinks": [
+      "/column/lost-property-retention/",
+      "/column/lost-property-return-in-japan/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/why-we-help-strangers/",
+    "ogTitle": "なぜ人は知らない人を助けるの？気持ちと状況の両方から考える",
+    "ogDescription": "知らない人への援助は、共感だけで決まるのでしょうか。心理学の実験を手掛かりに、状況の理解や責任の感じ方、助けを求めやすい伝え方を考えます。",
+    "ogImage": "/images/columns/why-we-help-strangers.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "拾得物の届出方法ではなく、援助判断と依頼の分かりやすさを考える読み物。",
+    "sourceIds": [
+      "help"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/07-why-we-help-strangers.md",
+      "sha256": "c0ad79b728cc3b4d49f8e60ebdc436beae5b666ec9870e08bc7dbc2ce4341656",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 8,
+    "articleId": "older-adults-living-alone-statistics",
+    "plannedTitle": "一人暮らしの高齢者は日本にどれくらいいるの？人数と世帯数を読み解く",
+    "slug": "older-adults-living-alone-statistics",
+    "plannedPublishedTimestamp": "2026-12-08T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/08-older-adults-living-alone-statistics.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "7a906e6818a8df77beed585241cad3b22a32938dbf3db2b10cf6dd6ad1af327a",
+    "seoTitle": "一人暮らしの高齢者は日本にどれくらいいるの？人数と世帯数を読み解く",
+    "metaDescription": "2025年国勢調査と2026年版高齢社会白書を読み比べ、一人暮らしの高齢者の人数・世帯数・割合の違いを解説。数字だけでは分からない暮らしの姿も考えます。",
+    "summary": "2025年国勢調査と2026年版高齢社会白書を読み比べ、一人暮らしの高齢者の人数・世帯数・割合の違いを解説。数字だけでは分からない暮らしの姿も考えます。",
+    "category": "elderly-dementia",
+    "primaryAudience": "personal",
+    "targetReader": "離れて暮らす家族や高齢期の住まいを考える方",
+    "primaryKeyword": "一人暮らし 高齢者 人数",
+    "searchIntent": "最新の公的統計を単位・基準年・集計条件付きで知る",
+    "relatedArticleIds": [
+      "elderly-monitoring",
+      "loneliness-and-social-isolation"
+    ],
+    "internalLinks": [
+      "/column/elderly-monitoring/",
+      "/column/loneliness-and-social-isolation/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/older-adults-living-alone-statistics/",
+    "ogTitle": "一人暮らしの高齢者は日本にどれくらいいるの？人数と世帯数を読み解く",
+    "ogDescription": "2025年国勢調査と2026年版高齢社会白書を読み比べ、一人暮らしの高齢者の人数・世帯数・割合の違いを解説。数字だけでは分からない暮らしの姿も考えます。",
+    "ogImage": "/images/columns/older-adults-living-alone-statistics.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "見守りサービスの選び方ではなく、統計の分母・時点・集計を中心にする。",
+    "sourceIds": [
+      "census",
+      "whitepaper",
+      "connection"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/08-older-adults-living-alone-statistics.md",
+      "sha256": "71df9c39f9568c1a92141b0d6f8519fadddadcc7217cd9037ab4218ab11ac095",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 9,
+    "articleId": "why-cybersecurity-is-difficult",
+    "plannedTitle": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由",
+    "slug": "why-cybersecurity-is-difficult",
+    "plannedPublishedTimestamp": "2026-12-09T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/09-why-cybersecurity-is-difficult.md",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "reviewPacketSha256": "23a70143489a0497e240efc28df4650f6b3758870cf88fa64f6e671bdf6a997d",
+    "seoTitle": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由",
+    "metaDescription": "企業のサイバー対策は、更新だけで完結しません。委託先、認証、日々の業務、発見後の対応まで、組織全体で備える必要がある理由を解説します。",
+    "summary": "企業のサイバー対策は、更新だけで完結しません。委託先、認証、日々の業務、発見後の対応まで、組織全体で備える必要がある理由を解説します。",
+    "category": "business-safety",
+    "primaryAudience": "business",
+    "targetReader": "企業の情報管理や日常の安全に関心がある方",
+    "primaryKeyword": "サイバー攻撃 防ぎきれない 理由",
+    "searchIntent": "完全防御が難しい背景を組織の管理と復旧の観点で知る",
+    "relatedArticleIds": [
+      "php-vulnerability-service-suspension",
+      "ai-personal-information-handling"
+    ],
+    "internalLinks": [
+      "/column/php-vulnerability-service-suspension/",
+      "/column/ai-personal-information-handling/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/why-cybersecurity-is-difficult/",
+    "ogTitle": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由",
+    "ogDescription": "企業のサイバー対策は、更新だけで完結しません。委託先、認証、日々の業務、発見後の対応まで、組織全体で備える必要がある理由を解説します。",
+    "ogImage": "/images/columns/why-cybersecurity-is-difficult.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "12月1日のPHPの脆弱性から分け、資産・委託先・人・復旧を含むリスク管理を説明。",
+    "sourceIds": [
+      "security"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/09-why-cybersecurity-is-difficult.md",
+      "sha256": "0a11d22d43380cb3f7c4f6d315ea78c703fa485a89333fec947ff33a5f378f5a",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 3,
+      "revisionHistory": [
+        {
+          "revision": 3,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 10,
+    "articleId": "hospitality-travel-experience",
+    "plannedTitle": "日本のおもてなしは、外国人旅行者にどう伝わっている？受け手から考える",
+    "slug": "hospitality-travel-experience",
+    "plannedPublishedTimestamp": "2026-12-10T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/10-hospitality-travel-experience.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "ee5d2ecb4e7d39a47de1738ee7cc5aace5c2df7816e4f63560e0617ab68ddec4",
+    "seoTitle": "日本のおもてなしは、外国人旅行者にどう伝わっている？受け手から考える",
+    "metaDescription": "丁寧な対応は、受け手にどう伝わるのでしょうか。訪日旅行者の公的調査を読み、文化や言葉を一括りにせず、選べる案内と旅行体験を考えます。",
+    "summary": "丁寧な対応は、受け手にどう伝わるのでしょうか。訪日旅行者の公的調査を読み、文化や言葉を一括りにせず、選べる案内と旅行体験を考えます。",
+    "category": "business-safety",
+    "primaryAudience": "business",
+    "targetReader": "旅行・接客・異文化理解に関心がある方",
+    "primaryKeyword": "おもてなし 外国人旅行者",
+    "searchIntent": "旅行者の受け止め方と文化差を調査の限界付きで理解する",
+    "relatedArticleIds": [
+      "hotel-inbound-communication",
+      "hotel-guest-safety"
+    ],
+    "internalLinks": [
+      "/column/hotel-inbound-communication/",
+      "/column/hotel-guest-safety/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/hospitality-travel-experience/",
+    "ogTitle": "日本のおもてなしは、外国人旅行者にどう伝わっている？受け手から考える",
+    "ogDescription": "丁寧な対応は、受け手にどう伝わるのでしょうか。訪日旅行者の公的調査を読み、文化や言葉を一括りにせず、選べる案内と旅行体験を考えます。",
+    "ogImage": "/images/columns/hospitality-travel-experience.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "12月2日のホテルへの連絡手段ではなく、丁寧さの受け止め方・説明・本人が選べる体験に焦点。",
+    "sourceIds": [
+      "travel"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/10-hospitality-travel-experience.md",
+      "sha256": "c733fa8bfaac9c1dc34cf91677b1f18ce8db465add229e4ccd034ec998842ff3",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 11,
+    "articleId": "cats-small-hiding-spaces",
+    "plannedTitle": "猫はなぜ狭いところに隠れるの？隠れ場所と安心の関係",
+    "slug": "cats-small-hiding-spaces",
+    "plannedPublishedTimestamp": "2026-12-11T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/11-cats-small-hiding-spaces.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "0db4332eee57dd5bf919d58b3244a2510cddfa6858c9e99db9452bee781987c9",
+    "seoTitle": "猫はなぜ狭いところに隠れるの？隠れ場所と安心の関係",
+    "metaDescription": "箱や家具の隙間に入る猫。保護施設の研究から隠れ場所の役割を読み解き、体温調節の説と混同せず、家庭で観察したい変化を紹介します。",
+    "summary": "箱や家具の隙間に入る猫。保護施設の研究から隠れ場所の役割を読み解き、体温調節の説と混同せず、家庭で観察したい変化を紹介します。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "targetReader": "猫と暮らす方、動物行動に興味がある方",
+    "primaryKeyword": "猫 狭いところ 隠れる 理由",
+    "searchIntent": "隠れる行動を研究と家庭での観察に分けて理解する",
+    "relatedArticleIds": [
+      "cat-owner-memory",
+      "pets-fear-loud-noises"
+    ],
+    "internalLinks": [
+      "/column/cat-owner-memory/",
+      "/column/pets-fear-loud-noises/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/cats-small-hiding-spaces/",
+    "ogTitle": "猫はなぜ狭いところに隠れるの？隠れ場所と安心の関係",
+    "ogDescription": "箱や家具の隙間に入る猫。保護施設の研究から隠れ場所の役割を読み解き、体温調節の説と混同せず、家庭で観察したい変化を紹介します。",
+    "ogImage": "/images/columns/cats-small-hiding-spaces.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "飼い主の記憶や地震予知から分け、隠れ場所による環境への適応を扱う。",
+    "sourceIds": [
+      "cats"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/11-cats-small-hiding-spaces.md",
+      "sha256": "6a602d0cce286219fff53d414123d844a62de6fc047b6a83b8c7b4ae60cec290",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 12,
+    "articleId": "personal-data-after-account-closure",
+    "plannedTitle": "退会したサービスに、私たちの個人情報は残っている？",
+    "slug": "personal-data-after-account-closure",
+    "plannedPublishedTimestamp": "2026-12-12T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/12-personal-data-after-account-closure.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "2519bdc9c256245dc29af67f2bc7b370e3f93f149d93152ce48bda1abb07b8bb",
+    "seoTitle": "退会したサービスに、私たちの個人情報は残っている？",
+    "metaDescription": "サービスの退会と個人データの消去は同じ手続きとは限りません。保存の理由や期間、利用停止・消去の相談で確認したい点を、公的資料から整理します。",
+    "summary": "サービスの退会と個人データの消去は同じ手続きとは限りません。保存の理由や期間、利用停止・消去の相談で確認したい点を、公的資料から整理します。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "targetReader": "退会後の情報の扱いが気になる方",
+    "primaryKeyword": "退会 個人情報 削除",
+    "searchIntent": "退会・消去・法定保存の違いと照会先を知る",
+    "relatedArticleIds": [
+      "personal-data-leak-recovery",
+      "ai-personal-information-handling"
+    ],
+    "internalLinks": [
+      "/column/personal-data-leak-recovery/",
+      "/column/ai-personal-information-handling/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/personal-data-after-account-closure/",
+    "ogTitle": "退会したサービスに、私たちの個人情報は残っている？",
+    "ogDescription": "サービスの退会と個人データの消去は同じ手続きとは限りません。保存の理由や期間、利用停止・消去の相談で確認したい点を、公的資料から整理します。",
+    "ogImage": "/images/columns/personal-data-after-account-closure.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "12月3日の流出後の回収と分け、適法に保有する事業者での退会後の保存を扱う。",
+    "sourceIds": [
+      "retention",
+      "retention-law",
+      "ppc-general"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/12-personal-data-after-account-closure.md",
+      "sha256": "85b8c7c4e94223b0346213746eac48c1f2dfdb55acf6c0e817f81e4f17696df1",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 13,
+    "articleId": "community-support-center-consultation",
+    "plannedTitle": "地域包括支援センターとは？介護の前から相談できること",
+    "slug": "community-support-center-consultation",
+    "plannedPublishedTimestamp": "2026-12-13T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/13-community-support-center-consultation.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "de08f3d5b5e15b051671c39868c0887b07b88228f4526de63f7939cecbe3fafe",
+    "seoTitle": "地域包括支援センターとは？介護の前から相談できること",
+    "metaDescription": "地域包括支援センターは、高齢者の暮らしを総合的に支える相談窓口です。相談例、専門職の役割、担当窓口の探し方と地域ごとの違いを紹介します。",
+    "summary": "地域包括支援センターは、高齢者の暮らしを総合的に支える相談窓口です。相談例、専門職の役割、担当窓口の探し方と地域ごとの違いを紹介します。",
+    "category": "family-care",
+    "primaryAudience": "personal",
+    "targetReader": "高齢の家族の生活や介護について相談先を探す方",
+    "primaryKeyword": "地域包括支援センター 相談",
+    "searchIntent": "制度・役割・相談例・担当窓口を知る",
+    "relatedArticleIds": [
+      "senior-care-facility-types",
+      "age-friendly-community"
+    ],
+    "internalLinks": [
+      "/column/senior-care-facility-types/",
+      "/column/age-friendly-community/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/community-support-center-consultation/",
+    "ogTitle": "地域包括支援センターとは？介護の前から相談できること",
+    "ogDescription": "地域包括支援センターは、高齢者の暮らしを総合的に支える相談窓口です。相談例、専門職の役割、担当窓口の探し方と地域ごとの違いを紹介します。",
+    "ogImage": "/images/columns/community-support-center-consultation.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "介護認定や見守り方法の比較ではなく、相談の入口と専門職の役割を紹介。",
+    "sourceIds": [
+      "support",
+      "aichi"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/13-community-support-center-consultation.md",
+      "sha256": "c172811c6265d5ab74b1d4a06cb5af2130e389a3d5d1c1dac4c785d4c950aaf6",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 14,
+    "articleId": "lost-property-return-in-japan",
+    "plannedTitle": "日本で落とし物が戻る背景は？制度と届ける行動を考える",
+    "slug": "lost-property-return-in-japan",
+    "plannedPublishedTimestamp": "2026-12-14T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/14-lost-property-return-in-japan.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "95ce9fa03b4b00ced6dc51574280f4784c566edbd422cc0b52f18de4b31d3344",
+    "seoTitle": "日本で落とし物が戻る背景は？制度と届ける行動を考える",
+    "metaDescription": "落とし物が戻る背景には、拾う人の行動に加え、届出と照合の仕組みがあります。世界一といった比較を避け、日本の制度が返還を支える流れを解説します。",
+    "summary": "落とし物が戻る背景には、拾う人の行動に加え、届出と照合の仕組みがあります。世界一といった比較を避け、日本の制度が返還を支える流れを解説します。",
+    "category": "lost-items",
+    "primaryAudience": "personal",
+    "targetReader": "日本の落とし物文化や返還の仕組みに関心がある方",
+    "primaryKeyword": "日本 落とし物 戻る 理由",
+    "searchIntent": "返還を支える制度と行動を、国民性の断定なしに理解する",
+    "relatedArticleIds": [
+      "why-we-help-strangers",
+      "lost-property-retention"
+    ],
+    "internalLinks": [
+      "/column/why-we-help-strangers/",
+      "/column/lost-property-retention/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/lost-property-return-in-japan/",
+    "ogTitle": "日本で落とし物が戻る背景は？制度と届ける行動を考える",
+    "ogDescription": "落とし物が戻る背景には、拾う人の行動に加え、届出と照合の仕組みがあります。世界一といった比較を避け、日本の制度が返還を支える流れを解説します。",
+    "ogImage": "/images/columns/lost-property-return-in-japan.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "保管期限や紛失後の手順の再掲を避け、返還の仕組みと国際比較の限界を中心にする。",
+    "sourceIds": [
+      "lost",
+      "lost-stats"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/14-lost-property-return-in-japan.md",
+      "sha256": "ccb80034441d703fd6a26dfb47fa02c8a2637482f5c692668009e2cfab918a74",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 15,
+    "articleId": "qr-error-correction",
+    "plannedTitle": "QRコードは、なぜ一部が欠けても読み取れるの？誤り訂正の仕組み",
+    "slug": "qr-error-correction",
+    "plannedPublishedTimestamp": "2026-12-15T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/15-qr-error-correction.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "0a09b7e0bc8b29e6747f64e0b3d38896c0c59778a0799c9a792ddb8bb84de280",
+    "seoTitle": "QRコードは、なぜ一部が欠けても読み取れるの？誤り訂正の仕組み",
+    "metaDescription": "QRコードの復元を支える誤り訂正を、余分な情報を加える考え方から解説。復元率と欠けた面積の違いや、読み取りを保証できない理由も整理します。",
+    "summary": "QRコードの復元を支える誤り訂正を、余分な情報を加える考え方から解説。復元率と欠けた面積の違いや、読み取りを保証できない理由も整理します。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "targetReader": "QRコードの技術に興味がある一般読者",
+    "primaryKeyword": "QRコード 誤り訂正",
+    "searchIntent": "誤り訂正を面積の保証と混同せず理解する",
+    "relatedArticleIds": [
+      "qr-code-inventor",
+      "qr-scanning-personal-information"
+    ],
+    "internalLinks": [
+      "/column/qr-code-inventor/",
+      "/column/qr-scanning-personal-information/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/qr-error-correction/",
+    "ogTitle": "QRコードは、なぜ一部が欠けても読み取れるの？誤り訂正の仕組み",
+    "ogDescription": "QRコードの復元を支える誤り訂正を、余分な情報を加える考え方から解説。復元率と欠けた面積の違いや、読み取りを保証できない理由も整理します。",
+    "ogImage": "/images/columns/qr-error-correction.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "発明史や読取からWebアクセスまでの説明ではなく、符号の冗長性と復元限界を扱う。",
+    "sourceIds": [
+      "qr-primary"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/15-qr-error-correction.md",
+      "sha256": "e009cadcfe2ecfdadb5e0c564e96f652ebb47cddc01f39c85b630f6164597e31",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 16,
+    "articleId": "identity-document-images",
+    "plannedTitle": "なぜ本人確認で運転免許証の画像を求められるの？目的と確認したいこと",
+    "slug": "identity-document-images",
+    "plannedPublishedTimestamp": "2026-12-16T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/16-identity-document-images.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "66c7cee7635c25545a591a923c3b5ab229fc847bc0a7b12bb1b253c110e34522",
+    "seoTitle": "なぜ本人確認で運転免許証の画像を求められるの？目的と確認したいこと",
+    "metaDescription": "本人確認書類の画像を求める理由は、法令や取引、確認方法によって異なります。画像の提出と保管を分け、目的・窓口・代替方法の確認点を解説します。",
+    "summary": "本人確認書類の画像を求める理由は、法令や取引、確認方法によって異なります。画像の提出と保管を分け、目的・窓口・代替方法の確認点を解説します。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "targetReader": "オンラインの本人確認に不安や疑問がある方",
+    "primaryKeyword": "本人確認 免許証 画像 なぜ",
+    "searchIntent": "本人確認の目的と画像提出・保存の条件の違いを知る",
+    "relatedArticleIds": [
+      "wallet-contents-safety",
+      "personal-data-after-account-closure"
+    ],
+    "internalLinks": [
+      "/column/wallet-contents-safety/",
+      "/column/personal-data-after-account-closure/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/identity-document-images/",
+    "ogTitle": "なぜ本人確認で運転免許証の画像を求められるの？目的と確認したいこと",
+    "ogDescription": "本人確認書類の画像を求める理由は、法令や取引、確認方法によって異なります。画像の提出と保管を分け、目的・窓口・代替方法の確認点を解説します。",
+    "ogImage": "/images/columns/identity-document-images.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "免許証紛失や電話番号の情報量ではなく、本人確認の目的・法令範囲・保管の区別を扱う。",
+    "sourceIds": [
+      "identity",
+      "retention-law",
+      "ppc-general"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/16-identity-document-images.md",
+      "sha256": "bc3a1eaff3af79f6093baf6c7ce14363bbf227b6c66a9d50f276a0093e0530bb",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 17,
+    "articleId": "children-lost-in-crowds",
+    "plannedTitle": "子どもはなぜ人混みで迷子になるの？見える景色と注意の違い",
+    "slug": "children-lost-in-crowds",
+    "plannedPublishedTimestamp": "2026-12-17T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/17-children-lost-in-crowds.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "9c800a8ef6d99a5012ea3498e888b25892f2cd785faf3399e614dab1901ab0ea",
+    "seoTitle": "子どもはなぜ人混みで迷子になるの？見える景色と注意の違い",
+    "metaDescription": "人混みで子どもが見る景色は、大人と同じとは限りません。注意や視覚の発達研究の限界を踏まえ、責めるより先にできる準備と対応を考えます。",
+    "summary": "人混みで子どもが見る景色は、大人と同じとは限りません。注意や視覚の発達研究の限界を踏まえ、責めるより先にできる準備と対応を考えます。",
+    "category": "family-care",
+    "primaryAudience": "personal",
+    "targetReader": "子どもと混雑する場所へ出掛ける保護者",
+    "primaryKeyword": "子ども 人混み 迷子",
+    "searchIntent": "発達・見通し・事前の約束を単一の原因へまとめず理解する",
+    "relatedArticleIds": [
+      "losing-sight-in-crowds"
+    ],
+    "internalLinks": [
+      "/column/losing-sight-in-crowds/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/children-lost-in-crowds/",
+    "ogTitle": "子どもはなぜ人混みで迷子になるの？見える景色と注意の違い",
+    "ogDescription": "人混みで子どもが見る景色は、大人と同じとは限りません。注意や視覚の発達研究の限界を踏まえ、責めるより先にできる準備と対応を考えます。",
+    "ogImage": "/images/columns/children-lost-in-crowds.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "12月30日の成人の注意課題と分け、目線・年齢差・保護者との事前の約束を中心にする。",
+    "sourceIds": [
+      "child-vision"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/17-children-lost-in-crowds.md",
+      "sha256": "df003fbaad218819aa039bd04993bd4fd587622177def276fcde7c741e728689",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 18,
+    "articleId": "emergency-family-contact-away",
+    "plannedTitle": "外出先で倒れたとき、家族にはどうやって連絡がいくの？",
+    "slug": "emergency-family-contact-away",
+    "plannedPublishedTimestamp": "2026-12-18T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/18-emergency-family-contact-away.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "23d33ccb86c1553ac486887078ed30cfdff8b83d3c1b656ad0fccff31ed6c32b",
+    "seoTitle": "外出先で倒れたとき、家族にはどうやって連絡がいくの？",
+    "metaDescription": "救急対応と家族への連絡は別の手続きです。119番通報を優先しながら、連絡先や医療情報を必要なときに確認できる備えと、その限界を説明します。",
+    "summary": "救急対応と家族への連絡は別の手続きです。119番通報を優先しながら、連絡先や医療情報を必要なときに確認できる備えと、その限界を説明します。",
+    "category": "family-care",
+    "primaryAudience": "personal",
+    "targetReader": "外出時のもしもに備えたい本人・家族",
+    "primaryKeyword": "外出先 倒れた 家族 連絡",
+    "searchIntent": "救命の優先順位と家族への連絡の備えを区別する",
+    "relatedArticleIds": [
+      "smartphone-emergency-sos",
+      "winter-accidents-older-adults"
+    ],
+    "internalLinks": [
+      "/column/smartphone-emergency-sos/",
+      "/column/winter-accidents-older-adults/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/emergency-family-contact-away/",
+    "ogTitle": "外出先で倒れたとき、家族にはどうやって連絡がいくの？",
+    "ogDescription": "救急対応と家族への連絡は別の手続きです。119番通報を優先しながら、連絡先や医療情報を必要なときに確認できる備えと、その限界を説明します。",
+    "ogImage": "/images/columns/emergency-family-contact-away.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "スマートフォンの特定操作や身元不明者の捜索ではなく、救命と家族連絡の優先順位を中心にする。",
+    "sourceIds": [
+      "emergency",
+      "emergency-card"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/18-emergency-family-contact-away.md",
+      "sha256": "df1faf63a4bce05eebd228ed6dc99806fcdd776aebc7fc4da5b8ae35137bb6b6",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 19,
+    "articleId": "dogs-recognize-their-name",
+    "plannedTitle": "犬は自分の名前を理解しているの？音への反応と「意味」の違い",
+    "slug": "dogs-recognize-their-name",
+    "plannedPublishedTimestamp": "2026-12-19T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/19-dogs-recognize-their-name.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "5f032fe9dd138c4cae5899930b7e56aa9054a08d1f7fc1cdd2055a2877bad05a",
+    "seoTitle": "犬は自分の名前を理解しているの？音への反応と「意味」の違い",
+    "metaDescription": "名前を呼ぶと振り向く犬。発音を変えて反応を調べた研究から、音の識別と、人間のように自分を理解することの違いを考えます。",
+    "summary": "名前を呼ぶと振り向く犬。発音を変えて反応を調べた研究から、音の識別と、人間のように自分を理解することの違いを考えます。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "targetReader": "犬と暮らす方、言葉と動物の認知に関心がある方",
+    "primaryKeyword": "犬 自分の名前 理解",
+    "searchIntent": "名前への反応から分かることと分からないことを知る",
+    "relatedArticleIds": [
+      "dog-homing-senses",
+      "dog-owner-voice"
+    ],
+    "internalLinks": [
+      "/column/dog-homing-senses/",
+      "/column/dog-owner-voice/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/dogs-recognize-their-name/",
+    "ogTitle": "犬は自分の名前を理解しているの？音への反応と「意味」の違い",
+    "ogDescription": "名前を呼ぶと振り向く犬。発音を変えて反応を調べた研究から、音の識別と、人間のように自分を理解することの違いを考えます。",
+    "ogImage": "/images/columns/dogs-recognize-their-name.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "11月の話者である飼い主の声の識別と分け、呼び名の音型・学習・自己概念の区別を扱う。",
+    "sourceIds": [
+      "dog-name"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/19-dogs-recognize-their-name.md",
+      "sha256": "f32e591de5694f20e036865441ed303a60cb2da56692535f3964a99094527a25",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 20,
+    "articleId": "age-friendly-community",
+    "plannedTitle": "高齢者が安心して暮らせる街には、何が必要なの？",
+    "slug": "age-friendly-community",
+    "plannedPublishedTimestamp": "2026-12-20T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/20-age-friendly-community.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "3fcf55fd1e5c6d4c2d9c3c4391d3a1701fb4df3ad223cebc2af0dbc86762a28d",
+    "seoTitle": "高齢者が安心して暮らせる街には、何が必要なの？",
+    "metaDescription": "見守りだけで街の安心はつくれるのでしょうか。WHOの8領域を手掛かりに、交通、住まい、社会参加、情報へのアクセスを暮らしの場面から考えます。",
+    "summary": "見守りだけで街の安心はつくれるのでしょうか。WHOの8領域を手掛かりに、交通、住まい、社会参加、情報へのアクセスを暮らしの場面から考えます。",
+    "category": "municipal-community",
+    "primaryAudience": "municipal",
+    "targetReader": "地域の暮らしや高齢者支援を考える方",
+    "primaryKeyword": "高齢者 安心 街づくり",
+    "searchIntent": "高齢者にやさしい街の要素を本人の参加・選択も含めて知る",
+    "relatedArticleIds": [
+      "community-connections-daily-life",
+      "community-support-center-consultation"
+    ],
+    "internalLinks": [
+      "/column/community-connections-daily-life/",
+      "/column/community-support-center-consultation/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/age-friendly-community/",
+    "ogTitle": "高齢者が安心して暮らせる街には、何が必要なの？",
+    "ogDescription": "見守りだけで街の安心はつくれるのでしょうか。WHOの8領域を手掛かりに、交通、住まい、社会参加、情報へのアクセスを暮らしの場面から考えます。",
+    "ogImage": "/images/columns/age-friendly-community.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "12月6日の近所付き合いから分け、公共空間・交通・情報を含む環境の設計を中心にする。",
+    "sourceIds": [
+      "age-city",
+      "participation"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/20-age-friendly-community.md",
+      "sha256": "36e288bfc521131fc21ed709adfa009dafd1604240dc2cce80e70c4d3517c07a",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 21,
+    "articleId": "smart-tags-location-mechanism",
+    "plannedTitle": "スマートタグはなぜ遠くにある物の場所が分かるの？通信の仕組みを整理",
+    "slug": "smart-tags-location-mechanism",
+    "plannedPublishedTimestamp": "2026-12-21T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/21-smart-tags-location-mechanism.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "a7630ed9c9e277f89cb594e39d4a8c50e95a0fe2344e4e45f6202d397515ac70",
+    "seoTitle": "スマートタグはなぜ遠くにある物の場所が分かるの？通信の仕組みを整理",
+    "metaDescription": "近距離の電波しか届かないタグが、遠くで見つかるのはなぜでしょう。周辺端末を介する方式とGPS・通信回線の違い、位置表示の限界を解説します。",
+    "summary": "近距離の電波しか届かないタグが、遠くで見つかるのはなぜでしょう。周辺端末を介する方式とGPS・通信回線の違い、位置表示の限界を解説します。",
+    "category": "lost-items",
+    "primaryAudience": "personal",
+    "targetReader": "持ち物の位置情報の仕組みに興味がある方",
+    "primaryKeyword": "スマートタグ 仕組み 遠く",
+    "searchIntent": "近距離無線・周辺端末のネットワーク・GPSの役割の違いを知る",
+    "relatedArticleIds": [
+      "qr-error-correction",
+      "qr-scanning-personal-information"
+    ],
+    "internalLinks": [
+      "/column/qr-error-correction/",
+      "/column/qr-scanning-personal-information/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/smart-tags-location-mechanism/",
+    "ogTitle": "スマートタグはなぜ遠くにある物の場所が分かるの？通信の仕組みを整理",
+    "ogDescription": "近距離の電波しか届かないタグが、遠くで見つかるのはなぜでしょう。周辺端末を介する方式とGPS・通信回線の違い、位置表示の限界を解説します。",
+    "ogImage": "/images/columns/smart-tags-location-mechanism.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "11月の紛失対策から分け、測位と通信と周辺ネットワークの役割に絞る。",
+    "sourceIds": [
+      "tag",
+      "gps"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/21-smart-tags-location-mechanism.md",
+      "sha256": "dba79480ff9b0d4e7d83dd6cc1668dbdfcdbba81a8228472083adb019090d64c",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 22,
+    "articleId": "ai-personal-information-handling",
+    "plannedTitle": "AIが普及すると、私たちの個人情報はどうなる？入力の前に知りたいこと",
+    "slug": "ai-personal-information-handling",
+    "plannedPublishedTimestamp": "2026-12-22T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/22-ai-personal-information-handling.md",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "reviewPacketSha256": "e107cf2ef8b747ee3b8cf8e5ec48b646f7b3d67d3070f3d7af5f09c9452effac",
+    "seoTitle": "AIが普及すると、私たちの個人情報はどうなる？入力の前に知りたいこと",
+    "metaDescription": "AIへ入力した情報は、保存・学習・第三者への提供で扱いが異なります。全サービスを一括りにせず、契約や設定、必要な情報だけを渡す考え方を解説します。",
+    "summary": "AIへ入力した情報は、保存・学習・第三者への提供で扱いが異なります。全サービスを一括りにせず、契約や設定、必要な情報だけを渡す考え方を解説します。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "targetReader": "日常や仕事で生成AIを利用する方",
+    "primaryKeyword": "生成AI 個人情報 入力",
+    "searchIntent": "入力・保存・学習利用・提供を区別して利用条件を確かめる",
+    "relatedArticleIds": [
+      "why-cybersecurity-is-difficult",
+      "personal-data-after-account-closure"
+    ],
+    "internalLinks": [
+      "/column/why-cybersecurity-is-difficult/",
+      "/column/personal-data-after-account-closure/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/ai-personal-information-handling/",
+    "ogTitle": "AIが普及すると、私たちの個人情報はどうなる？入力の前に知りたいこと",
+    "ogDescription": "AIへ入力した情報は、保存・学習・第三者への提供で扱いが異なります。全サービスを一括りにせず、契約や設定、必要な情報だけを渡す考え方を解説します。",
+    "ogImage": "/images/columns/ai-personal-information-handling.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "12月12日の退会後保存とは分け、入力前の選択と学習・保存・提供の区別を中心にする。",
+    "sourceIds": [
+      "ai",
+      "retention-law"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/22-ai-personal-information-handling.md",
+      "sha256": "b8a85b58818631c89a109a4cbd2b754c32ea80a64d7dc92e7c3d1a7b50717100",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 3,
+      "revisionHistory": [
+        {
+          "revision": 3,
+          "change": "12/22画像のみ代表者指定の新画へ差替。他の本文・画像は承認済みのまま。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 23,
+    "articleId": "aging-and-social-relationships",
+    "plannedTitle": "なぜ年齢を重ねると人とのつながりが変化するの？暮らしの節目から考える",
+    "slug": "aging-and-social-relationships",
+    "plannedPublishedTimestamp": "2026-12-23T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/23-aging-and-social-relationships.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "ee41645153d22974d97de32c92cefef38c8bcc168a49e1574c805f908e67fbcf",
+    "seoTitle": "なぜ年齢を重ねると人とのつながりが変化するの？暮らしの節目から考える",
+    "metaDescription": "退職、転居、家族の変化で、人と会う機会は変わります。加齢を一律の減少と捉えず、つながりの形と本人が望む関係を公的調査から考えます。",
+    "summary": "退職、転居、家族の変化で、人と会う機会は変わります。加齢を一律の減少と捉えず、つながりの形と本人が望む関係を公的調査から考えます。",
+    "category": "elderly-dementia",
+    "primaryAudience": "personal",
+    "targetReader": "高齢期の暮らしや家族との関係を考える方",
+    "primaryKeyword": "加齢 人間関係 変化",
+    "searchIntent": "年齢そのものと生活上の出来事を分けて関係の変化を考える",
+    "relatedArticleIds": [
+      "loneliness-and-social-isolation",
+      "monitoring-and-surveillance"
+    ],
+    "internalLinks": [
+      "/column/loneliness-and-social-isolation/",
+      "/column/monitoring-and-surveillance/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/aging-and-social-relationships/",
+    "ogTitle": "なぜ年齢を重ねると人とのつながりが変化するの？暮らしの節目から考える",
+    "ogDescription": "退職、転居、家族の変化で、人と会う機会は変わります。加齢を一律の減少と捉えず、つながりの形と本人が望む関係を公的調査から考えます。",
+    "ogImage": "/images/columns/aging-and-social-relationships.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "12月27日の孤独・孤立の定義ではなく、退職等の生活の節目と関係の作り直しを主題にする。",
+    "sourceIds": [
+      "ties",
+      "participation"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/23-aging-and-social-relationships.md",
+      "sha256": "e57762219e081e0aa2fc7c7847d419d4ecd100bbf72fd59844323b6d038f2609",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 24,
+    "articleId": "pets-fear-loud-noises",
+    "plannedTitle": "犬や猫はなぜ大きな音を怖がるの？反応の違いと落ち着ける備え",
+    "slug": "pets-fear-loud-noises",
+    "plannedPublishedTimestamp": "2026-12-24T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/24-pets-fear-loud-noises.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "40a3680beded1ff78495cf7e975a8f58338fa8cfdcf94b363dbf5d5616aaa2e3",
+    "seoTitle": "犬や猫はなぜ大きな音を怖がるの？反応の違いと落ち着ける備え",
+    "metaDescription": "雷や花火への反応は犬猫それぞれで異なります。獣医大学の案内を基に、恐怖のサイン、安心できる場所の準備、受診を考える場面を整理します。",
+    "summary": "雷や花火への反応は犬猫それぞれで異なります。獣医大学の案内を基に、恐怖のサイン、安心できる場所の準備、受診を考える場面を整理します。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "targetReader": "犬や猫の音への反応が気になる飼い主",
+    "primaryKeyword": "犬 猫 大きな音 怖がる",
+    "searchIntent": "音への恐怖の個体差と無理をさせない対応を知る",
+    "relatedArticleIds": [
+      "cats-small-hiding-spaces",
+      "pets-earthquake-prediction"
+    ],
+    "internalLinks": [
+      "/column/cats-small-hiding-spaces/",
+      "/column/pets-earthquake-prediction/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/pets-fear-loud-noises/",
+    "ogTitle": "犬や猫はなぜ大きな音を怖がるの？反応の違いと落ち着ける備え",
+    "ogDescription": "雷や花火への反応は犬猫それぞれで異なります。獣医大学の案内を基に、恐怖のサイン、安心できる場所の準備、受診を考える場面を整理します。",
+    "ogImage": "/images/columns/pets-fear-loud-noises.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "地震予知ではなく、既に発生した音への恐怖行動と環境の準備を扱う。",
+    "sourceIds": [
+      "noise",
+      "cats"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/24-pets-fear-loud-noises.md",
+      "sha256": "545e8de07949a69905e98455f2269f8444edebc824871031d3c1dc82aff2e7fd",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 25,
+    "articleId": "hotel-guest-safety",
+    "plannedTitle": "世界のホテルでは、宿泊客の安全をどう守っているの？防災と案内の役割",
+    "slug": "hotel-guest-safety",
+    "plannedPublishedTimestamp": "2026-12-25T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/25-hotel-guest-safety.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "811ba52470bd55aa6c675a41f1d68db904983bb05863f8195ea04250c456a0cb",
+    "seoTitle": "世界のホテルでは、宿泊客の安全をどう守っているの？防災と案内の役割",
+    "metaDescription": "宿泊施設の安全を支える設備、訓練、避難案内、連絡手段を紹介。日本と米国の公的資料を読み、国や施設の違いと、宿泊時の確認点を考えます。",
+    "summary": "宿泊施設の安全を支える設備、訓練、避難案内、連絡手段を紹介。日本と米国の公的資料を読み、国や施設の違いと、宿泊時の確認点を考えます。",
+    "category": "business-safety",
+    "primaryAudience": "business",
+    "targetReader": "旅行をする方、宿泊施設の案内に関心がある方",
+    "primaryKeyword": "ホテル 安全対策 防災",
+    "searchIntent": "施設側の備えと宿泊客が確認できることを地域差付きで知る",
+    "relatedArticleIds": [
+      "hospitality-travel-experience",
+      "disaster-family-contact"
+    ],
+    "internalLinks": [
+      "/column/hospitality-travel-experience/",
+      "/column/disaster-family-contact/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/hotel-guest-safety/",
+    "ogTitle": "世界のホテルでは、宿泊客の安全をどう守っているの？防災と案内の役割",
+    "ogDescription": "宿泊施設の安全を支える設備、訓練、避難案内、連絡手段を紹介。日本と米国の公的資料を読み、国や施設の違いと、宿泊時の確認点を考えます。",
+    "ogImage": "/images/columns/hotel-guest-safety.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "12月2日の言語と連絡、10日の文化体験と分け、設備・避難・案内の役割を主題にする。",
+    "sourceIds": [
+      "hotel-jp",
+      "hotel-us"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/25-hotel-guest-safety.md",
+      "sha256": "b0ebfbdddd0d3f55868a519e0d71d2107ab9d0c75177a2f71bbc10070bd11919",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 26,
+    "articleId": "qr-scanning-personal-information",
+    "plannedTitle": "QRコードを読み取るだけで個人情報が知られることはある？",
+    "slug": "qr-scanning-personal-information",
+    "plannedPublishedTimestamp": "2026-12-26T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/26-qr-scanning-personal-information.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "90e8d02ac8e1dd5d3022ab47d594b5c19961df3c8b3813082ca26a7b41940458",
+    "seoTitle": "QRコードを読み取るだけで個人情報が知られることはある？",
+    "metaDescription": "QRの画像を読み取る処理と、リンク先へアクセスする処理は別です。IPアドレスやCookie、位置情報の許可、入力した情報が伝わる場面を分けて説明します。",
+    "summary": "QRの画像を読み取る処理と、リンク先へアクセスする処理は別です。IPアドレスやCookie、位置情報の許可、入力した情報が伝わる場面を分けて説明します。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "targetReader": "日常でQRコードを使う方",
+    "primaryKeyword": "QRコード 読み取り 個人情報",
+    "searchIntent": "読み取り・アクセス・許可・入力の各段階を区別する",
+    "relatedArticleIds": [
+      "children-belongings-name-privacy",
+      "qr-error-correction",
+      "smart-tags-location-mechanism"
+    ],
+    "internalLinks": [
+      "/column/children-belongings-name-privacy/",
+      "/column/qr-error-correction/",
+      "/column/smart-tags-location-mechanism/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/qr-scanning-personal-information/",
+    "ogTitle": "QRコードを読み取るだけで個人情報が知られることはある？",
+    "ogDescription": "QRの画像を読み取る処理と、リンク先へアクセスする処理は別です。IPアドレスやCookie、位置情報の許可、入力した情報が伝わる場面を分けて説明します。",
+    "ogImage": "/images/columns/qr-scanning-personal-information.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "11月の読取手順記事から分け、送信される情報の種類と各段階の違いに焦点を置く。",
+    "sourceIds": [
+      "cookie",
+      "qr-link",
+      "http",
+      "http-cookie"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/26-qr-scanning-personal-information.md",
+      "sha256": "ce0ce7a0169bb0cd9c4ec90f492e6eb452d4fdc952f7de706140df336b5dc551",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 27,
+    "articleId": "loneliness-and-social-isolation",
+    "plannedTitle": "孤独と孤立はどう違うの？一人で過ごすこととの関係",
+    "slug": "loneliness-and-social-isolation",
+    "plannedPublishedTimestamp": "2026-12-27T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/27-loneliness-and-social-isolation.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "eb8165647ab023b55d25c90eb3d6a936de37a062740156ce92a06339a80eeffd",
+    "seoTitle": "孤独と孤立はどう違うの？一人で過ごすこととの関係",
+    "metaDescription": "孤独は本人の感じ方、社会的孤立は関係や交流の乏しさに着目する言葉です。一人暮らしや一人の時間と同一視せず、必要な支えの違いを考えます。",
+    "summary": "孤独は本人の感じ方、社会的孤立は関係や交流の乏しさに着目する言葉です。一人暮らしや一人の時間と同一視せず、必要な支えの違いを考えます。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "targetReader": "自分や身近な人のつながりを考える方",
+    "primaryKeyword": "孤独 孤立 違い",
+    "searchIntent": "孤独感と社会的孤立を区別し生活形態で決めつけない",
+    "relatedArticleIds": [
+      "older-adults-living-alone-statistics",
+      "aging-and-social-relationships"
+    ],
+    "internalLinks": [
+      "/column/older-adults-living-alone-statistics/",
+      "/column/aging-and-social-relationships/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/loneliness-and-social-isolation/",
+    "ogTitle": "孤独と孤立はどう違うの？一人で過ごすこととの関係",
+    "ogDescription": "孤独は本人の感じ方、社会的孤立は関係や交流の乏しさに着目する言葉です。一人暮らしや一人の時間と同一視せず、必要な支えの違いを考えます。",
+    "ogImage": "/images/columns/loneliness-and-social-isolation.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "12月23日の生活の節目から分け、二つの概念と支援を取り違えないことを中心にする。",
+    "sourceIds": [
+      "connection",
+      "ties-method"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/27-loneliness-and-social-isolation.md",
+      "sha256": "13e10728957bd1aa1696f10d5b520c7eabcbff9afbc817397380f42b79c05027",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 28,
+    "articleId": "winter-accidents-older-adults",
+    "plannedTitle": "冬に注意したい高齢者の事故とは？入浴・転倒・暖房の備え",
+    "slug": "winter-accidents-older-adults",
+    "plannedPublishedTimestamp": "2026-12-28T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/28-winter-accidents-older-adults.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "301d48f4d30ebfc24cda6f568c3bcb1f4ee91a282a29225854c57249a2af8818",
+    "seoTitle": "冬に注意したい高齢者の事故とは？入浴・転倒・暖房の備え",
+    "metaDescription": "冬の入浴、掃除中の転倒、暖房器具の火災について、公的な注意喚起から備えを紹介。原因を一つに決めつけず、予防と緊急時の対応を分けて解説します。",
+    "summary": "冬の入浴、掃除中の転倒、暖房器具の火災について、公的な注意喚起から備えを紹介。原因を一つに決めつけず、予防と緊急時の対応を分けて解説します。",
+    "category": "family-care",
+    "primaryAudience": "personal",
+    "targetReader": "高齢者本人と、冬の帰省や生活の備えを考える家族",
+    "primaryKeyword": "高齢者 冬 事故 予防",
+    "searchIntent": "冬の生活環境の点検と緊急対応を混同せず知る",
+    "relatedArticleIds": [
+      "emergency-family-contact-away",
+      "elderly-fall-prevention"
+    ],
+    "internalLinks": [
+      "/column/emergency-family-contact-away/",
+      "/column/elderly-fall-prevention/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/winter-accidents-older-adults/",
+    "ogTitle": "冬に注意したい高齢者の事故とは？入浴・転倒・暖房の備え",
+    "ogDescription": "冬の入浴、掃除中の転倒、暖房器具の火災について、公的な注意喚起から備えを紹介。原因を一つに決めつけず、予防と緊急時の対応を分けて解説します。",
+    "ogImage": "/images/columns/winter-accidents-older-adults.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "11月の転倒の体の仕組みではなく、冬の入浴・暖房・年末掃除を含む季節の生活環境点検。",
+    "sourceIds": [
+      "winter",
+      "heater",
+      "emergency"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/28-winter-accidents-older-adults.md",
+      "sha256": "239216ebfa249915620e1938e554fa8b6aa81e9e3b7a8c91d6dd8849b9185825",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 29,
+    "articleId": "phone-number-authentication-risks",
+    "plannedTitle": "なぜ電話番号は個人情報として狙われるの？認証と連絡先の役割",
+    "slug": "phone-number-authentication-risks",
+    "plannedPublishedTimestamp": "2026-12-29T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/29-phone-number-authentication-risks.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "7e0a0dadf11f50a7f24312b8f2d4c6bc0575cfaf2a5b668162f27913425ad7d6",
+    "seoTitle": "なぜ電話番号は個人情報として狙われるの？認証と連絡先の役割",
+    "metaDescription": "電話番号は連絡先だけでなく、SMS認証やアカウント復旧にも使われます。番号と認証コードを区別し、住所や現在地が分かるという誤解を避けて解説します。",
+    "summary": "電話番号は連絡先だけでなく、SMS認証やアカウント復旧にも使われます。番号と認証コードを区別し、住所や現在地が分かるという誤解を避けて解説します。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "targetReader": "電話番号とアカウントの関係を知りたい方",
+    "primaryKeyword": "電話番号 狙われる 理由",
+    "searchIntent": "番号の情報量ではなく認証・復旧の入口としての役割を知る",
+    "relatedArticleIds": [
+      "personal-data-leak-recovery",
+      "unknown-calls"
+    ],
+    "internalLinks": [
+      "/column/personal-data-leak-recovery/",
+      "/column/unknown-calls/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/phone-number-authentication-risks/",
+    "ogTitle": "なぜ電話番号は個人情報として狙われるの？認証と連絡先の役割",
+    "ogDescription": "電話番号は連絡先だけでなく、SMS認証やアカウント復旧にも使われます。番号と認証コードを区別し、住所や現在地が分かるという誤解を避けて解説します。",
+    "ogImage": "/images/columns/phone-number-authentication-risks.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "11月24日の番号から分かる個人情報から分け、SMSコード・復旧経路・番号変更時の管理に絞る。",
+    "sourceIds": [
+      "phone-auth"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/29-phone-number-authentication-risks.md",
+      "sha256": "987b8e48d80c9a8a2b1346afc028a551843c3d7cd8df1e25e6721df166bf0cc5",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 30,
+    "articleId": "losing-sight-in-crowds",
+    "plannedTitle": "なぜ人混みで知り合いを見失うの？注意と「見えているつもり」の関係",
+    "slug": "losing-sight-in-crowds",
+    "plannedPublishedTimestamp": "2026-12-30T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/30-losing-sight-in-crowds.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "dd3b42ca7af3d12165e24e225472925115c03ab40659ed28dd9afeecbb3b1f4a",
+    "seoTitle": "なぜ人混みで知り合いを見失うの？注意と「見えているつもり」の関係",
+    "metaDescription": "知っている顔でも、人混みでは見失うことがあります。映像を使った注意研究から、見えることと気付くことの違いを読み、待ち合わせの工夫を考えます。",
+    "summary": "知っている顔でも、人混みでは見失うことがあります。映像を使った注意研究から、見えることと気付くことの違いを読み、待ち合わせの工夫を考えます。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "targetReader": "混雑する場所へ出掛ける方、認知心理学に関心がある方",
+    "primaryKeyword": "人混み 見失う 注意",
+    "searchIntent": "注意研究の結果と日常への応用を区別して知る",
+    "relatedArticleIds": [
+      "children-lost-in-crowds",
+      "why-we-misplace-things"
+    ],
+    "internalLinks": [
+      "/column/children-lost-in-crowds/",
+      "/column/why-we-misplace-things/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/losing-sight-in-crowds/",
+    "ogTitle": "なぜ人混みで知り合いを見失うの？注意と「見えているつもり」の関係",
+    "ogDescription": "知っている顔でも、人混みでは見失うことがあります。映像を使った注意研究から、見えることと気付くことの違いを読み、待ち合わせの工夫を考えます。",
+    "ogImage": "/images/columns/losing-sight-in-crowds.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "11月29日の置き場所の記憶、12月17日の子どもの発達と分け、成人の選択的注意を中心にする。",
+    "sourceIds": [
+      "attention"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/30-losing-sight-in-crowds.md",
+      "sha256": "bc7c47eef5c7a5d5d2c07b66d4368881b5e2919897bbde55f05115851805098d",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "day": 31,
+    "articleId": "convenience-and-privacy-choices",
+    "plannedTitle": "便利さとプライバシー、私たちは何を選んでいるのだろう？",
+    "slug": "convenience-and-privacy-choices",
+    "plannedPublishedTimestamp": "2026-12-31T08:00:00+09:00",
+    "status": "scheduled",
+    "publicationPending": false,
+    "manuscript": "manuscripts/31-convenience-and-privacy-choices.md",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "reviewPacketSha256": "8fb7981e0f8c43fcf684e47605591d02c1a0e64f6bd76a28c014bfea06f3d708",
+    "seoTitle": "便利さとプライバシー、私たちは何を選んでいるのだろう？",
+    "metaDescription": "連絡、認証、情報入力を振り返り、便利さのために何を渡すかを考える年末の読み物。必要な情報を選び、後から見直せることの大切さを紹介します。",
+    "summary": "連絡、認証、情報入力を振り返り、便利さのために何を渡すかを考える年末の読み物。必要な情報を選び、後から見直せることの大切さを紹介します。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "targetReader": "一年のデジタル利用や情報の扱いを振り返る方",
+    "primaryKeyword": "便利さ プライバシー 選択",
+    "searchIntent": "必要な情報・利用目的・後からの選択を考える",
+    "relatedArticleIds": [
+      "ai-personal-information-handling",
+      "phone-number-authentication-risks"
+    ],
+    "internalLinks": [
+      "/column/ai-personal-information-handling/",
+      "/column/phone-number-authentication-risks/"
+    ],
+    "cta": "none (既存共通CTAの判定は登録時に確認)",
+    "canonicalCandidate": "https://www.qring.jp/column/convenience-and-privacy-choices/",
+    "ogTitle": "便利さとプライバシー、私たちは何を選んでいるのだろう？",
+    "ogDescription": "連絡、認証、情報入力を振り返り、便利さのために何を渡すかを考える年末の読み物。必要な情報を選び、後から見直せることの大切さを紹介します。",
+    "ogImage": "/images/columns/convenience-and-privacy-choices.webp",
+    "imageStatus": "representative-approved",
+    "articleJsonLd": "既存テンプレートで公開日時到来後のみ生成。承認済み画像・実公開予定日時に一致。",
+    "editorialDifference": "個別制度の再解説を避け、12月の記名・保存・AI・QRの論点を選択と見直しという問いに結ぶ。",
+    "sourceIds": [
+      "retention-law",
+      "ai",
+      "cookie"
+    ],
+    "updatedAt": null,
+    "approvalEvidence": "final-approval.json",
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/31-convenience-and-privacy-choices.md",
+      "sha256": "4610ecc19b8f972e651969c1942a6bffa38d1df915f7040f5a59ccfcfe0d6e9f",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  }
+]

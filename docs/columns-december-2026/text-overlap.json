@@ -1,0 +1,534 @@
+{
+  "historicalArticles": 30,
+  "decemberDrafts": 31,
+  "method": "4-gram Jaccard; not a semantic or fact-verification score",
+  "articles": [
+    {
+      "slug": "php-vulnerability-service-suspension",
+      "closest": [
+        {
+          "slug": "personal-data-leak-recovery",
+          "fourGramJaccard": 0.0507
+        },
+        {
+          "slug": "dementia-early-signs",
+          "fourGramJaccard": 0.0409
+        },
+        {
+          "slug": "qr-code-scan-mechanism",
+          "fourGramJaccard": 0.0359
+        }
+      ]
+    },
+    {
+      "slug": "hotel-inbound-communication",
+      "closest": [
+        {
+          "slug": "hospitality-travel-experience",
+          "fourGramJaccard": 0.069
+        },
+        {
+          "slug": "monitoring-and-surveillance",
+          "fourGramJaccard": 0.0491
+        },
+        {
+          "slug": "elderly-monitoring",
+          "fourGramJaccard": 0.049
+        }
+      ]
+    },
+    {
+      "slug": "personal-data-leak-recovery",
+      "closest": [
+        {
+          "slug": "php-vulnerability-service-suspension",
+          "fourGramJaccard": 0.0507
+        },
+        {
+          "slug": "school-contact-list-privacy",
+          "fourGramJaccard": 0.0506
+        },
+        {
+          "slug": "identity-document-images",
+          "fourGramJaccard": 0.0503
+        }
+      ]
+    },
+    {
+      "slug": "dog-homing-senses",
+      "closest": [
+        {
+          "slug": "dogs-recognize-their-name",
+          "fourGramJaccard": 0.0474
+        },
+        {
+          "slug": "losing-sight-in-crowds",
+          "fourGramJaccard": 0.0329
+        },
+        {
+          "slug": "dog-owner-voice",
+          "fourGramJaccard": 0.0328
+        }
+      ]
+    },
+    {
+      "slug": "children-belongings-name-privacy",
+      "closest": [
+        {
+          "slug": "convenience-and-privacy-choices",
+          "fourGramJaccard": 0.047
+        },
+        {
+          "slug": "identity-document-images",
+          "fourGramJaccard": 0.0451
+        },
+        {
+          "slug": "dementia-forgetfulness",
+          "fourGramJaccard": 0.0444
+        }
+      ]
+    },
+    {
+      "slug": "community-connections-daily-life",
+      "closest": [
+        {
+          "slug": "aging-and-social-relationships",
+          "fourGramJaccard": 0.0518
+        },
+        {
+          "slug": "loneliness-and-social-isolation",
+          "fourGramJaccard": 0.0413
+        },
+        {
+          "slug": "hospitality-travel-experience",
+          "fourGramJaccard": 0.0359
+        }
+      ]
+    },
+    {
+      "slug": "why-we-help-strangers",
+      "closest": [
+        {
+          "slug": "age-friendly-community",
+          "fourGramJaccard": 0.0391
+        },
+        {
+          "slug": "aging-and-social-relationships",
+          "fourGramJaccard": 0.0373
+        },
+        {
+          "slug": "children-belongings-name-privacy",
+          "fourGramJaccard": 0.0352
+        }
+      ]
+    },
+    {
+      "slug": "older-adults-living-alone-statistics",
+      "closest": [
+        {
+          "slug": "loneliness-and-social-isolation",
+          "fourGramJaccard": 0.0539
+        },
+        {
+          "slug": "hospitality-travel-experience",
+          "fourGramJaccard": 0.0335
+        },
+        {
+          "slug": "aging-and-social-relationships",
+          "fourGramJaccard": 0.0333
+        }
+      ]
+    },
+    {
+      "slug": "why-cybersecurity-is-difficult",
+      "closest": [
+        {
+          "slug": "phone-number-authentication-risks",
+          "fourGramJaccard": 0.0396
+        },
+        {
+          "slug": "php-vulnerability-service-suspension",
+          "fourGramJaccard": 0.0347
+        },
+        {
+          "slug": "loneliness-and-social-isolation",
+          "fourGramJaccard": 0.0343
+        }
+      ]
+    },
+    {
+      "slug": "hospitality-travel-experience",
+      "closest": [
+        {
+          "slug": "hotel-inbound-communication",
+          "fourGramJaccard": 0.069
+        },
+        {
+          "slug": "community-connections-daily-life",
+          "fourGramJaccard": 0.0359
+        },
+        {
+          "slug": "convenience-and-privacy-choices",
+          "fourGramJaccard": 0.0342
+        }
+      ]
+    },
+    {
+      "slug": "cats-small-hiding-spaces",
+      "closest": [
+        {
+          "slug": "dogs-recognize-their-name",
+          "fourGramJaccard": 0.0368
+        },
+        {
+          "slug": "dog-owner-voice",
+          "fourGramJaccard": 0.0353
+        },
+        {
+          "slug": "pets-fear-loud-noises",
+          "fourGramJaccard": 0.0353
+        }
+      ]
+    },
+    {
+      "slug": "personal-data-after-account-closure",
+      "closest": [
+        {
+          "slug": "convenience-and-privacy-choices",
+          "fourGramJaccard": 0.0544
+        },
+        {
+          "slug": "identity-document-images",
+          "fourGramJaccard": 0.0542
+        },
+        {
+          "slug": "ai-personal-information-handling",
+          "fourGramJaccard": 0.0473
+        }
+      ]
+    },
+    {
+      "slug": "community-support-center-consultation",
+      "closest": [
+        {
+          "slug": "dementia-early-signs",
+          "fourGramJaccard": 0.0446
+        },
+        {
+          "slug": "elderly-monitoring",
+          "fourGramJaccard": 0.0429
+        },
+        {
+          "slug": "dementia-forgetfulness",
+          "fourGramJaccard": 0.0412
+        }
+      ]
+    },
+    {
+      "slug": "lost-property-return-in-japan",
+      "closest": [
+        {
+          "slug": "children-belongings-name-privacy",
+          "fourGramJaccard": 0.0405
+        },
+        {
+          "slug": "number-private-calls",
+          "fourGramJaccard": 0.0384
+        },
+        {
+          "slug": "phone-number-authentication-risks",
+          "fourGramJaccard": 0.0379
+        }
+      ]
+    },
+    {
+      "slug": "qr-error-correction",
+      "closest": [
+        {
+          "slug": "qr-code-scan-mechanism",
+          "fourGramJaccard": 0.0567
+        },
+        {
+          "slug": "qr-code-inventor",
+          "fourGramJaccard": 0.0507
+        },
+        {
+          "slug": "phone-number-authentication-risks",
+          "fourGramJaccard": 0.0404
+        }
+      ]
+    },
+    {
+      "slug": "identity-document-images",
+      "closest": [
+        {
+          "slug": "personal-data-after-account-closure",
+          "fourGramJaccard": 0.0542
+        },
+        {
+          "slug": "personal-data-leak-recovery",
+          "fourGramJaccard": 0.0503
+        },
+        {
+          "slug": "children-belongings-name-privacy",
+          "fourGramJaccard": 0.0451
+        }
+      ]
+    },
+    {
+      "slug": "children-lost-in-crowds",
+      "closest": [
+        {
+          "slug": "losing-sight-in-crowds",
+          "fourGramJaccard": 0.0436
+        },
+        {
+          "slug": "children-belongings-name-privacy",
+          "fourGramJaccard": 0.0386
+        },
+        {
+          "slug": "why-we-misplace-things",
+          "fourGramJaccard": 0.0341
+        }
+      ]
+    },
+    {
+      "slug": "emergency-family-contact-away",
+      "closest": [
+        {
+          "slug": "lost-wallet",
+          "fourGramJaccard": 0.0415
+        },
+        {
+          "slug": "children-belongings-name-privacy",
+          "fourGramJaccard": 0.0408
+        },
+        {
+          "slug": "dog-microchip",
+          "fourGramJaccard": 0.0404
+        }
+      ]
+    },
+    {
+      "slug": "dogs-recognize-their-name",
+      "closest": [
+        {
+          "slug": "dog-homing-senses",
+          "fourGramJaccard": 0.0474
+        },
+        {
+          "slug": "why-we-misplace-things",
+          "fourGramJaccard": 0.0443
+        },
+        {
+          "slug": "pets-earthquake-prediction",
+          "fourGramJaccard": 0.0417
+        }
+      ]
+    },
+    {
+      "slug": "age-friendly-community",
+      "closest": [
+        {
+          "slug": "hotel-inbound-communication",
+          "fourGramJaccard": 0.0403
+        },
+        {
+          "slug": "aging-and-social-relationships",
+          "fourGramJaccard": 0.0398
+        },
+        {
+          "slug": "why-we-help-strangers",
+          "fourGramJaccard": 0.0391
+        }
+      ]
+    },
+    {
+      "slug": "smart-tags-location-mechanism",
+      "closest": [
+        {
+          "slug": "monitoring-and-surveillance",
+          "fourGramJaccard": 0.0361
+        },
+        {
+          "slug": "emergency-family-contact-away",
+          "fourGramJaccard": 0.0356
+        },
+        {
+          "slug": "identity-document-images",
+          "fourGramJaccard": 0.0351
+        }
+      ]
+    },
+    {
+      "slug": "ai-personal-information-handling",
+      "closest": [
+        {
+          "slug": "convenience-and-privacy-choices",
+          "fourGramJaccard": 0.0519
+        },
+        {
+          "slug": "personal-data-after-account-closure",
+          "fourGramJaccard": 0.0473
+        },
+        {
+          "slug": "identity-document-images",
+          "fourGramJaccard": 0.0436
+        }
+      ]
+    },
+    {
+      "slug": "aging-and-social-relationships",
+      "closest": [
+        {
+          "slug": "community-connections-daily-life",
+          "fourGramJaccard": 0.0518
+        },
+        {
+          "slug": "loneliness-and-social-isolation",
+          "fourGramJaccard": 0.0454
+        },
+        {
+          "slug": "age-friendly-community",
+          "fourGramJaccard": 0.0398
+        }
+      ]
+    },
+    {
+      "slug": "pets-fear-loud-noises",
+      "closest": [
+        {
+          "slug": "pets-earthquake-prediction",
+          "fourGramJaccard": 0.0382
+        },
+        {
+          "slug": "children-belongings-name-privacy",
+          "fourGramJaccard": 0.0372
+        },
+        {
+          "slug": "loneliness-and-social-isolation",
+          "fourGramJaccard": 0.0369
+        }
+      ]
+    },
+    {
+      "slug": "hotel-guest-safety",
+      "closest": [
+        {
+          "slug": "dementia-early-signs",
+          "fourGramJaccard": 0.0343
+        },
+        {
+          "slug": "lost-property-return-in-japan",
+          "fourGramJaccard": 0.0334
+        },
+        {
+          "slug": "hospitality-travel-experience",
+          "fourGramJaccard": 0.0326
+        }
+      ]
+    },
+    {
+      "slug": "qr-scanning-personal-information",
+      "closest": [
+        {
+          "slug": "qr-code-scan-mechanism",
+          "fourGramJaccard": 0.0509
+        },
+        {
+          "slug": "convenience-and-privacy-choices",
+          "fourGramJaccard": 0.0402
+        },
+        {
+          "slug": "personal-data-after-account-closure",
+          "fourGramJaccard": 0.0376
+        }
+      ]
+    },
+    {
+      "slug": "loneliness-and-social-isolation",
+      "closest": [
+        {
+          "slug": "older-adults-living-alone-statistics",
+          "fourGramJaccard": 0.0539
+        },
+        {
+          "slug": "aging-and-social-relationships",
+          "fourGramJaccard": 0.0454
+        },
+        {
+          "slug": "children-belongings-name-privacy",
+          "fourGramJaccard": 0.0443
+        }
+      ]
+    },
+    {
+      "slug": "winter-accidents-older-adults",
+      "closest": [
+        {
+          "slug": "emergency-family-contact-away",
+          "fourGramJaccard": 0.0389
+        },
+        {
+          "slug": "ai-personal-information-handling",
+          "fourGramJaccard": 0.0308
+        },
+        {
+          "slug": "children-belongings-name-privacy",
+          "fourGramJaccard": 0.0304
+        }
+      ]
+    },
+    {
+      "slug": "phone-number-authentication-risks",
+      "closest": [
+        {
+          "slug": "phone-number-personal-information",
+          "fourGramJaccard": 0.0473
+        },
+        {
+          "slug": "personal-data-after-account-closure",
+          "fourGramJaccard": 0.0407
+        },
+        {
+          "slug": "personal-data-leak-recovery",
+          "fourGramJaccard": 0.0406
+        }
+      ]
+    },
+    {
+      "slug": "losing-sight-in-crowds",
+      "closest": [
+        {
+          "slug": "children-lost-in-crowds",
+          "fourGramJaccard": 0.0436
+        },
+        {
+          "slug": "why-we-misplace-things",
+          "fourGramJaccard": 0.0421
+        },
+        {
+          "slug": "dogs-recognize-their-name",
+          "fourGramJaccard": 0.0404
+        }
+      ]
+    },
+    {
+      "slug": "convenience-and-privacy-choices",
+      "closest": [
+        {
+          "slug": "personal-data-after-account-closure",
+          "fourGramJaccard": 0.0544
+        },
+        {
+          "slug": "ai-personal-information-handling",
+          "fourGramJaccard": 0.0519
+        },
+        {
+          "slug": "children-belongings-name-privacy",
+          "fourGramJaccard": 0.047
+        }
+      ]
+    }
+  ]
+}

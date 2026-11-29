@@ -1,0 +1,1335 @@
+[
+  {
+    "slug": "php-vulnerability-service-suspension",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/php-vulnerability-service-suspension/",
+    "openGraph": {
+      "title": "PHPの脆弱性とは？Webサイトが突然停止する理由と安全対策",
+      "description": "2026年秋に公表されたPHPの脆弱性をきっかけに、Webサイトが一時停止する理由や、予防的な停止と個人情報漏えいの違いを解説します。",
+      "url": "https://www.qring.jp/column/php-vulnerability-service-suspension/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/php-vulnerability-service-suspension.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "メンテナンス中の案内が表示された端末を見ながらノートを持つ女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/php-vulnerability-service-suspension/#article",
+      "headline": "なぜ突然、インターネット上のサービスが使えなくなるの？",
+      "description": "2026年秋に公表されたPHPの脆弱性をきっかけに、Webサイトが一時停止する理由や、予防的な停止と個人情報漏えいの違いを解説します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/php-vulnerability-service-suspension/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/php-vulnerability-service-suspension.webp",
+      "datePublished": "2026-12-01T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-01T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "hotel-inbound-communication",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/hotel-inbound-communication/",
+    "openGraph": {
+      "title": "外国人旅行者とホテルのコミュニケーション｜安心できる宿泊環境とは",
+      "description": "観光庁の調査をもとに、外国人旅行者が直面するコミュニケーションの課題と、宿泊施設に求められる連絡環境について考えます。",
+      "url": "https://www.qring.jp/column/hotel-inbound-communication/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/hotel-inbound-communication.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "多言語の案内端末を示しながら旅行者に説明するホテルの受付スタッフ"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/hotel-inbound-communication/#article",
+      "headline": "言葉が通じなくても安心できるホテルとは？",
+      "description": "観光庁の調査をもとに、外国人旅行者が直面するコミュニケーションの課題と、宿泊施設に求められる連絡環境について考えます。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/hotel-inbound-communication/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/hotel-inbound-communication.webp",
+      "datePublished": "2026-12-02T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-02T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "personal-data-leak-recovery",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/personal-data-leak-recovery/",
+    "openGraph": {
+      "title": "流出した個人情報は取り戻せる？情報漏えい後のリスクと対処法",
+      "description": "一度流出した個人情報は回収できるのでしょうか。パスワード、電話番号、住所などの違いと、流出通知を受け取った際の対応を解説します。",
+      "url": "https://www.qring.jp/column/personal-data-leak-recovery/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/personal-data-leak-recovery.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "個人情報に関するお知らせを窓辺で読む女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/personal-data-leak-recovery/#article",
+      "headline": "一度流出した個人情報は取り戻せるの？",
+      "description": "一度流出した個人情報は回収できるのでしょうか。パスワード、電話番号、住所などの違いと、流出通知を受け取った際の対応を解説します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/personal-data-leak-recovery/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/personal-data-leak-recovery.webp",
+      "datePublished": "2026-12-03T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-03T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "dog-homing-senses",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/dog-homing-senses/",
+    "openGraph": {
+      "title": "犬はどうやって自分の家を見つけるの？帰巣行動の研究を読む",
+      "description": "犬が道を戻るときの嗅覚や空間の手掛かり、地磁気に関する研究を紹介。実験で分かったことと、自力で帰れるとは限らない理由を分けて考えます。",
+      "url": "https://www.qring.jp/column/dog-homing-senses/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/dog-homing-senses.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "住宅街の塀沿いで地面のにおいを嗅ぐ犬"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/dog-homing-senses/#article",
+      "headline": "犬はどうやって自分の家を見つけるの？帰巣行動の研究を読む",
+      "description": "犬が道を戻るときの嗅覚や空間の手掛かり、地磁気に関する研究を紹介。実験で分かったことと、自力で帰れるとは限らない理由を分けて考えます。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/dog-homing-senses/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/dog-homing-senses.webp",
+      "datePublished": "2026-12-04T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-04T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "children-belongings-name-privacy",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/children-belongings-name-privacy/",
+    "openGraph": {
+      "title": "子どもの持ち物に名前を書くのは危険？見つけやすさと見せ方を考える",
+      "description": "記名には取り違えや紛失を防ぐ役割があります。外から見える名前と内側の記名を分け、学校のルールや子どもの年齢に合わせた考え方を紹介します。",
+      "url": "https://www.qring.jp/column/children-belongings-name-privacy/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/children-belongings-name-privacy.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "ランドセルの内側にある記名欄を子どもと確かめる女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/children-belongings-name-privacy/#article",
+      "headline": "子どもの持ち物に名前を書くのは危険？見つけやすさと見せ方を考える",
+      "description": "記名には取り違えや紛失を防ぐ役割があります。外から見える名前と内側の記名を分け、学校のルールや子どもの年齢に合わせた考え方を紹介します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/children-belongings-name-privacy/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/children-belongings-name-privacy.webp",
+      "datePublished": "2026-12-05T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-05T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "community-connections-daily-life",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/community-connections-daily-life/",
+    "openGraph": {
+      "title": "地域のつながりが薄れると、暮らしはどう変わる？関わり方から考える",
+      "description": "近所付き合いの多さだけでは、地域のつながりは測れません。公的調査の見方を手掛かりに、相談先や助けを求める経路、無理のない参加について考えます。",
+      "url": "https://www.qring.jp/column/community-connections-daily-life/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/community-connections-daily-life.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "屋外でスマートフォンを見ながら話す高齢男性と女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/community-connections-daily-life/#article",
+      "headline": "地域のつながりが薄れると、暮らしはどう変わる？関わり方から考える",
+      "description": "近所付き合いの多さだけでは、地域のつながりは測れません。公的調査の見方を手掛かりに、相談先や助けを求める経路、無理のない参加について考えます。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/community-connections-daily-life/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/community-connections-daily-life.webp",
+      "datePublished": "2026-12-06T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-06T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "why-we-help-strangers",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/why-we-help-strangers/",
+    "openGraph": {
+      "title": "なぜ人は知らない人を助けるの？気持ちと状況の両方から考える",
+      "description": "知らない人への援助は、共感だけで決まるのでしょうか。心理学の実験を手掛かりに、状況の理解や責任の感じ方、助けを求めやすい伝え方を考えます。",
+      "url": "https://www.qring.jp/column/why-we-help-strangers/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/why-we-help-strangers.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "商店街で落ちた果物を拾い高齢女性へ手渡す女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/why-we-help-strangers/#article",
+      "headline": "なぜ人は知らない人を助けるの？気持ちと状況の両方から考える",
+      "description": "知らない人への援助は、共感だけで決まるのでしょうか。心理学の実験を手掛かりに、状況の理解や責任の感じ方、助けを求めやすい伝え方を考えます。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/why-we-help-strangers/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/why-we-help-strangers.webp",
+      "datePublished": "2026-12-07T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-07T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "older-adults-living-alone-statistics",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/older-adults-living-alone-statistics/",
+    "openGraph": {
+      "title": "一人暮らしの高齢者は日本にどれくらいいるの？人数と世帯数を読み解く",
+      "description": "2025年国勢調査と2026年版高齢社会白書を読み比べ、一人暮らしの高齢者の人数・世帯数・割合の違いを解説。数字だけでは分からない暮らしの姿も考えます。",
+      "url": "https://www.qring.jp/column/older-adults-living-alone-statistics/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/older-adults-living-alone-statistics.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "自宅で一人分の朝食をテーブルに運ぶ高齢男性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/older-adults-living-alone-statistics/#article",
+      "headline": "一人暮らしの高齢者は日本にどれくらいいるの？人数と世帯数を読み解く",
+      "description": "2025年国勢調査と2026年版高齢社会白書を読み比べ、一人暮らしの高齢者の人数・世帯数・割合の違いを解説。数字だけでは分からない暮らしの姿も考えます。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/older-adults-living-alone-statistics/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/older-adults-living-alone-statistics.webp",
+      "datePublished": "2026-12-08T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-08T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "why-cybersecurity-is-difficult",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/why-cybersecurity-is-difficult/",
+    "openGraph": {
+      "title": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由",
+      "description": "企業のサイバー対策は、更新だけで完結しません。委託先、認証、日々の業務、発見後の対応まで、組織全体で備える必要がある理由を解説します。",
+      "url": "https://www.qring.jp/column/why-cybersecurity-is-difficult/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/why-cybersecurity-is-difficult.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "複数の監視画面を見ながら状況を確認する二人の担当者"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/why-cybersecurity-is-difficult/#article",
+      "headline": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由",
+      "description": "企業のサイバー対策は、更新だけで完結しません。委託先、認証、日々の業務、発見後の対応まで、組織全体で備える必要がある理由を解説します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/why-cybersecurity-is-difficult/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/why-cybersecurity-is-difficult.webp",
+      "datePublished": "2026-12-09T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-09T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "hospitality-travel-experience",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/hospitality-travel-experience/",
+    "openGraph": {
+      "title": "日本のおもてなしは、外国人旅行者にどう伝わっている？受け手から考える",
+      "description": "丁寧な対応は、受け手にどう伝わるのでしょうか。訪日旅行者の公的調査を読み、文化や言葉を一括りにせず、選べる案内と旅行体験を考えます。",
+      "url": "https://www.qring.jp/column/hospitality-travel-experience/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/hospitality-travel-experience.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "宿泊施設の入口で旅行者の家族を迎える和服姿のスタッフ"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/hospitality-travel-experience/#article",
+      "headline": "日本のおもてなしは、外国人旅行者にどう伝わっている？受け手から考える",
+      "description": "丁寧な対応は、受け手にどう伝わるのでしょうか。訪日旅行者の公的調査を読み、文化や言葉を一括りにせず、選べる案内と旅行体験を考えます。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/hospitality-travel-experience/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/hospitality-travel-experience.webp",
+      "datePublished": "2026-12-10T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-10T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "cats-small-hiding-spaces",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/cats-small-hiding-spaces/",
+    "openGraph": {
+      "title": "猫はなぜ狭いところに隠れるの？隠れ場所と安心の関係",
+      "description": "箱や家具の隙間に入る猫。保護施設の研究から隠れ場所の役割を読み解き、体温調節の説と混同せず、家庭で観察したい変化を紹介します。",
+      "url": "https://www.qring.jp/column/cats-small-hiding-spaces/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/cats-small-hiding-spaces.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "段ボール箱の中で目を閉じて休む猫"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/cats-small-hiding-spaces/#article",
+      "headline": "猫はなぜ狭いところに隠れるの？隠れ場所と安心の関係",
+      "description": "箱や家具の隙間に入る猫。保護施設の研究から隠れ場所の役割を読み解き、体温調節の説と混同せず、家庭で観察したい変化を紹介します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/cats-small-hiding-spaces/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/cats-small-hiding-spaces.webp",
+      "datePublished": "2026-12-11T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-11T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "personal-data-after-account-closure",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/personal-data-after-account-closure/",
+    "openGraph": {
+      "title": "退会したサービスに、私たちの個人情報は残っている？",
+      "description": "サービスの退会と個人データの消去は同じ手続きとは限りません。保存の理由や期間、利用停止・消去の相談で確認したい点を、公的資料から整理します。",
+      "url": "https://www.qring.jp/column/personal-data-after-account-closure/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/personal-data-after-account-closure.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "退会済みの表示とデータの保管を示すイメージを見て考える男性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/personal-data-after-account-closure/#article",
+      "headline": "退会したサービスに、私たちの個人情報は残っている？",
+      "description": "サービスの退会と個人データの消去は同じ手続きとは限りません。保存の理由や期間、利用停止・消去の相談で確認したい点を、公的資料から整理します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/personal-data-after-account-closure/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/personal-data-after-account-closure.webp",
+      "datePublished": "2026-12-12T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-12T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "community-support-center-consultation",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/community-support-center-consultation/",
+    "openGraph": {
+      "title": "地域包括支援センターとは？介護の前から相談できること",
+      "description": "地域包括支援センターは、高齢者の暮らしを総合的に支える相談窓口です。相談例、専門職の役割、担当窓口の探し方と地域ごとの違いを紹介します。",
+      "url": "https://www.qring.jp/column/community-support-center-consultation/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/community-support-center-consultation.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "地域包括支援センターで相談員と話す高齢女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/community-support-center-consultation/#article",
+      "headline": "地域包括支援センターとは？介護の前から相談できること",
+      "description": "地域包括支援センターは、高齢者の暮らしを総合的に支える相談窓口です。相談例、専門職の役割、担当窓口の探し方と地域ごとの違いを紹介します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/community-support-center-consultation/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/community-support-center-consultation.webp",
+      "datePublished": "2026-12-13T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-13T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "lost-property-return-in-japan",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/lost-property-return-in-japan/",
+    "openGraph": {
+      "title": "日本で落とし物が戻る背景は？制度と届ける行動を考える",
+      "description": "落とし物が戻る背景には、拾う人の行動に加え、届出と照合の仕組みがあります。世界一といった比較を避け、日本の制度が返還を支える流れを解説します。",
+      "url": "https://www.qring.jp/column/lost-property-return-in-japan/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/lost-property-return-in-japan.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "交番の前で財布を受け渡す警察官と二人の利用者"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/lost-property-return-in-japan/#article",
+      "headline": "日本で落とし物が戻る背景は？制度と届ける行動を考える",
+      "description": "落とし物が戻る背景には、拾う人の行動に加え、届出と照合の仕組みがあります。世界一といった比較を避け、日本の制度が返還を支える流れを解説します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/lost-property-return-in-japan/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/lost-property-return-in-japan.webp",
+      "datePublished": "2026-12-14T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-14T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "qr-error-correction",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/qr-error-correction/",
+    "openGraph": {
+      "title": "QRコードは、なぜ一部が欠けても読み取れるの？誤り訂正の仕組み",
+      "description": "QRコードの復元を支える誤り訂正を、余分な情報を加える考え方から解説。復元率と欠けた面積の違いや、読み取りを保証できない理由も整理します。",
+      "url": "https://www.qring.jp/column/qr-error-correction/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/qr-error-correction.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "一部が欠けたQRコードの読み取りと誤り訂正を示すイメージ"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/qr-error-correction/#article",
+      "headline": "QRコードは、なぜ一部が欠けても読み取れるの？誤り訂正の仕組み",
+      "description": "QRコードの復元を支える誤り訂正を、余分な情報を加える考え方から解説。復元率と欠けた面積の違いや、読み取りを保証できない理由も整理します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/qr-error-correction/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/qr-error-correction.webp",
+      "datePublished": "2026-12-15T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-15T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "identity-document-images",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/identity-document-images/",
+    "openGraph": {
+      "title": "なぜ本人確認で運転免許証の画像を求められるの？目的と確認したいこと",
+      "description": "本人確認書類の画像を求める理由は、法令や取引、確認方法によって異なります。画像の提出と保管を分け、目的・窓口・代替方法の確認点を解説します。",
+      "url": "https://www.qring.jp/column/identity-document-images/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/identity-document-images.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "本人確認書類を手にスマートフォンの確認画面を見る女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/identity-document-images/#article",
+      "headline": "なぜ本人確認で運転免許証の画像を求められるの？目的と確認したいこと",
+      "description": "本人確認書類の画像を求める理由は、法令や取引、確認方法によって異なります。画像の提出と保管を分け、目的・窓口・代替方法の確認点を解説します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/identity-document-images/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/identity-document-images.webp",
+      "datePublished": "2026-12-16T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-16T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "children-lost-in-crowds",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/children-lost-in-crowds/",
+    "openGraph": {
+      "title": "子どもはなぜ人混みで迷子になるの？見える景色と注意の違い",
+      "description": "人混みで子どもが見る景色は、大人と同じとは限りません。注意や視覚の発達研究の限界を踏まえ、責めるより先にできる準備と対応を考えます。",
+      "url": "https://www.qring.jp/column/children-lost-in-crowds/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/children-lost-in-crowds.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "人の多い商業施設で周囲を見渡す子ども"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/children-lost-in-crowds/#article",
+      "headline": "子どもはなぜ人混みで迷子になるの？見える景色と注意の違い",
+      "description": "人混みで子どもが見る景色は、大人と同じとは限りません。注意や視覚の発達研究の限界を踏まえ、責めるより先にできる準備と対応を考えます。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/children-lost-in-crowds/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/children-lost-in-crowds.webp",
+      "datePublished": "2026-12-17T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-17T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "emergency-family-contact-away",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/emergency-family-contact-away/",
+    "openGraph": {
+      "title": "外出先で倒れたとき、家族にはどうやって連絡がいくの？",
+      "description": "救急対応と家族への連絡は別の手続きです。119番通報を優先しながら、連絡先や医療情報を必要なときに確認できる備えと、その限界を説明します。",
+      "url": "https://www.qring.jp/column/emergency-family-contact-away/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/emergency-family-contact-away.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "屋外で座り込んだ高齢男性を支えながら電話をかける女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/emergency-family-contact-away/#article",
+      "headline": "外出先で倒れたとき、家族にはどうやって連絡がいくの？",
+      "description": "救急対応と家族への連絡は別の手続きです。119番通報を優先しながら、連絡先や医療情報を必要なときに確認できる備えと、その限界を説明します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/emergency-family-contact-away/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/emergency-family-contact-away.webp",
+      "datePublished": "2026-12-18T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-18T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "dogs-recognize-their-name",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/dogs-recognize-their-name/",
+    "openGraph": {
+      "title": "犬は自分の名前を理解しているの？音への反応と「意味」の違い",
+      "description": "名前を呼ぶと振り向く犬。発音を変えて反応を調べた研究から、音の識別と、人間のように自分を理解することの違いを考えます。",
+      "url": "https://www.qring.jp/column/dogs-recognize-their-name/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/dogs-recognize-their-name.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "公園で犬に向かって声をかける女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/dogs-recognize-their-name/#article",
+      "headline": "犬は自分の名前を理解しているの？音への反応と「意味」の違い",
+      "description": "名前を呼ぶと振り向く犬。発音を変えて反応を調べた研究から、音の識別と、人間のように自分を理解することの違いを考えます。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/dogs-recognize-their-name/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/dogs-recognize-their-name.webp",
+      "datePublished": "2026-12-19T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-19T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "age-friendly-community",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/age-friendly-community/",
+    "openGraph": {
+      "title": "高齢者が安心して暮らせる街には、何が必要なの？",
+      "description": "見守りだけで街の安心はつくれるのでしょうか。WHOの8領域を手掛かりに、交通、住まい、社会参加、情報へのアクセスを暮らしの場面から考えます。",
+      "url": "https://www.qring.jp/column/age-friendly-community/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/age-friendly-community.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "バス停のベンチに座る高齢女性と話す女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/age-friendly-community/#article",
+      "headline": "高齢者が安心して暮らせる街には、何が必要なの？",
+      "description": "見守りだけで街の安心はつくれるのでしょうか。WHOの8領域を手掛かりに、交通、住まい、社会参加、情報へのアクセスを暮らしの場面から考えます。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/age-friendly-community/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/age-friendly-community.webp",
+      "datePublished": "2026-12-20T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-20T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "smart-tags-location-mechanism",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/smart-tags-location-mechanism/",
+    "openGraph": {
+      "title": "スマートタグはなぜ遠くにある物の場所が分かるの？通信の仕組みを整理",
+      "description": "近距離の電波しか届かないタグが、遠くで見つかるのはなぜでしょう。周辺端末を介する方式とGPS・通信回線の違い、位置表示の限界を解説します。",
+      "url": "https://www.qring.jp/column/smart-tags-location-mechanism/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/smart-tags-location-mechanism.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "持ち物の場所を示す地図画面を確認する女性とタグのイメージ"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/smart-tags-location-mechanism/#article",
+      "headline": "スマートタグはなぜ遠くにある物の場所が分かるの？通信の仕組みを整理",
+      "description": "近距離の電波しか届かないタグが、遠くで見つかるのはなぜでしょう。周辺端末を介する方式とGPS・通信回線の違い、位置表示の限界を解説します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/smart-tags-location-mechanism/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/smart-tags-location-mechanism.webp",
+      "datePublished": "2026-12-21T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-21T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "ai-personal-information-handling",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/ai-personal-information-handling/",
+    "openGraph": {
+      "title": "AIが普及すると、私たちの個人情報はどうなる？入力の前に知りたいこと",
+      "description": "AIへ入力した情報は、保存・学習・第三者への提供で扱いが異なります。全サービスを一括りにせず、契約や設定、必要な情報だけを渡す考え方を解説します。",
+      "url": "https://www.qring.jp/column/ai-personal-information-handling/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/ai-personal-information-handling.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "個人情報を示すパソコンとAIの間に鍵付きの盾が描かれたイラスト"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/ai-personal-information-handling/#article",
+      "headline": "AIが普及すると、私たちの個人情報はどうなる？入力の前に知りたいこと",
+      "description": "AIへ入力した情報は、保存・学習・第三者への提供で扱いが異なります。全サービスを一括りにせず、契約や設定、必要な情報だけを渡す考え方を解説します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/ai-personal-information-handling/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/ai-personal-information-handling.webp",
+      "datePublished": "2026-12-22T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-22T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "aging-and-social-relationships",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/aging-and-social-relationships/",
+    "openGraph": {
+      "title": "なぜ年齢を重ねると人とのつながりが変化するの？暮らしの節目から考える",
+      "description": "退職、転居、家族の変化で、人と会う機会は変わります。加齢を一律の減少と捉えず、つながりの形と本人が望む関係を公的調査から考えます。",
+      "url": "https://www.qring.jp/column/aging-and-social-relationships/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/aging-and-social-relationships.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "カフェのテーブルを囲んで話す四人の高齢女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/aging-and-social-relationships/#article",
+      "headline": "なぜ年齢を重ねると人とのつながりが変化するの？暮らしの節目から考える",
+      "description": "退職、転居、家族の変化で、人と会う機会は変わります。加齢を一律の減少と捉えず、つながりの形と本人が望む関係を公的調査から考えます。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/aging-and-social-relationships/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/aging-and-social-relationships.webp",
+      "datePublished": "2026-12-23T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-23T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "pets-fear-loud-noises",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/pets-fear-loud-noises/",
+    "openGraph": {
+      "title": "犬や猫はなぜ大きな音を怖がるの？反応の違いと落ち着ける備え",
+      "description": "雷や花火への反応は犬猫それぞれで異なります。獣医大学の案内を基に、恐怖のサイン、安心できる場所の準備、受診を考える場面を整理します。",
+      "url": "https://www.qring.jp/column/pets-fear-loud-noises/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/pets-fear-loud-noises.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "窓の外の花火に驚き毛布の下に身を寄せる犬と猫に付き添う女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/pets-fear-loud-noises/#article",
+      "headline": "犬や猫はなぜ大きな音を怖がるの？反応の違いと落ち着ける備え",
+      "description": "雷や花火への反応は犬猫それぞれで異なります。獣医大学の案内を基に、恐怖のサイン、安心できる場所の準備、受診を考える場面を整理します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/pets-fear-loud-noises/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/pets-fear-loud-noises.webp",
+      "datePublished": "2026-12-24T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-24T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "hotel-guest-safety",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/hotel-guest-safety/",
+    "openGraph": {
+      "title": "世界のホテルでは、宿泊客の安全をどう守っているの？防災と案内の役割",
+      "description": "宿泊施設の安全を支える設備、訓練、避難案内、連絡手段を紹介。日本と米国の公的資料を読み、国や施設の違いと、宿泊時の確認点を考えます。",
+      "url": "https://www.qring.jp/column/hotel-guest-safety/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/hotel-guest-safety.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "ホテルの廊下で避難経路図を確かめる二人の旅行者"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/hotel-guest-safety/#article",
+      "headline": "世界のホテルでは、宿泊客の安全をどう守っているの？防災と案内の役割",
+      "description": "宿泊施設の安全を支える設備、訓練、避難案内、連絡手段を紹介。日本と米国の公的資料を読み、国や施設の違いと、宿泊時の確認点を考えます。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/hotel-guest-safety/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/hotel-guest-safety.webp",
+      "datePublished": "2026-12-25T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-25T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "qr-scanning-personal-information",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/qr-scanning-personal-information/",
+    "openGraph": {
+      "title": "QRコードを読み取るだけで個人情報が知られることはある？",
+      "description": "QRの画像を読み取る処理と、リンク先へアクセスする処理は別です。IPアドレスやCookie、位置情報の許可、入力した情報が伝わる場面を分けて説明します。",
+      "url": "https://www.qring.jp/column/qr-scanning-personal-information/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/qr-scanning-personal-information.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "QRコードの読み取りと個人情報の扱いを示すイメージ"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/qr-scanning-personal-information/#article",
+      "headline": "QRコードを読み取るだけで個人情報が知られることはある？",
+      "description": "QRの画像を読み取る処理と、リンク先へアクセスする処理は別です。IPアドレスやCookie、位置情報の許可、入力した情報が伝わる場面を分けて説明します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/qr-scanning-personal-information/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/qr-scanning-personal-information.webp",
+      "datePublished": "2026-12-26T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-26T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "loneliness-and-social-isolation",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/loneliness-and-social-isolation/",
+    "openGraph": {
+      "title": "孤独と孤立はどう違うの？一人で過ごすこととの関係",
+      "description": "孤独は本人の感じ方、社会的孤立は関係や交流の乏しさに着目する言葉です。一人暮らしや一人の時間と同一視せず、必要な支えの違いを考えます。",
+      "url": "https://www.qring.jp/column/loneliness-and-social-isolation/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/loneliness-and-social-isolation.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "一人で読書を楽しむ姿と人の輪の中で寂しそうにする姿の対比"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/loneliness-and-social-isolation/#article",
+      "headline": "孤独と孤立はどう違うの？一人で過ごすこととの関係",
+      "description": "孤独は本人の感じ方、社会的孤立は関係や交流の乏しさに着目する言葉です。一人暮らしや一人の時間と同一視せず、必要な支えの違いを考えます。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/loneliness-and-social-isolation/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/loneliness-and-social-isolation.webp",
+      "datePublished": "2026-12-27T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-27T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "winter-accidents-older-adults",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/winter-accidents-older-adults/",
+    "openGraph": {
+      "title": "冬に注意したい高齢者の事故とは？入浴・転倒・暖房の備え",
+      "description": "冬の入浴、掃除中の転倒、暖房器具の火災について、公的な注意喚起から備えを紹介。原因を一つに決めつけず、予防と緊急時の対応を分けて解説します。",
+      "url": "https://www.qring.jp/column/winter-accidents-older-adults/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/winter-accidents-older-adults.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "雪のある道で足を滑らせた高齢女性を支える女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/winter-accidents-older-adults/#article",
+      "headline": "冬に注意したい高齢者の事故とは？入浴・転倒・暖房の備え",
+      "description": "冬の入浴、掃除中の転倒、暖房器具の火災について、公的な注意喚起から備えを紹介。原因を一つに決めつけず、予防と緊急時の対応を分けて解説します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/winter-accidents-older-adults/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/winter-accidents-older-adults.webp",
+      "datePublished": "2026-12-28T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-28T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "phone-number-authentication-risks",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/phone-number-authentication-risks/",
+    "openGraph": {
+      "title": "なぜ電話番号は個人情報として狙われるの？認証と連絡先の役割",
+      "description": "電話番号は連絡先だけでなく、SMS認証やアカウント復旧にも使われます。番号と認証コードを区別し、住所や現在地が分かるという誤解を避けて解説します。",
+      "url": "https://www.qring.jp/column/phone-number-authentication-risks/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/phone-number-authentication-risks.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "電話と個人情報を狙う人物のイメージを背景にスマートフォンを見て心配する高齢女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/phone-number-authentication-risks/#article",
+      "headline": "なぜ電話番号は個人情報として狙われるの？認証と連絡先の役割",
+      "description": "電話番号は連絡先だけでなく、SMS認証やアカウント復旧にも使われます。番号と認証コードを区別し、住所や現在地が分かるという誤解を避けて解説します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/phone-number-authentication-risks/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/phone-number-authentication-risks.webp",
+      "datePublished": "2026-12-29T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-29T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "losing-sight-in-crowds",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/losing-sight-in-crowds/",
+    "openGraph": {
+      "title": "なぜ人混みで知り合いを見失うの？注意と「見えているつもり」の関係",
+      "description": "知っている顔でも、人混みでは見失うことがあります。映像を使った注意研究から、見えることと気付くことの違いを読み、待ち合わせの工夫を考えます。",
+      "url": "https://www.qring.jp/column/losing-sight-in-crowds/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/losing-sight-in-crowds.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "人混みの中で同行者を探して振り返る女性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/losing-sight-in-crowds/#article",
+      "headline": "なぜ人混みで知り合いを見失うの？注意と「見えているつもり」の関係",
+      "description": "知っている顔でも、人混みでは見失うことがあります。映像を使った注意研究から、見えることと気付くことの違いを読み、待ち合わせの工夫を考えます。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/losing-sight-in-crowds/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/losing-sight-in-crowds.webp",
+      "datePublished": "2026-12-30T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-30T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  },
+  {
+    "slug": "convenience-and-privacy-choices",
+    "state": "approved-scheduled-not-yet-served",
+    "canonicalCandidate": "https://www.qring.jp/column/convenience-and-privacy-choices/",
+    "openGraph": {
+      "title": "便利さとプライバシー、私たちは何を選んでいるのだろう？",
+      "description": "連絡、認証、情報入力を振り返り、便利さのために何を渡すかを考える年末の読み物。必要な情報を選び、後から見直せることの大切さを紹介します。",
+      "url": "https://www.qring.jp/column/convenience-and-privacy-choices/",
+      "type": "article",
+      "locale": "ja_JP",
+      "images": [
+        {
+          "url": "https://www.qring.jp/images/columns/convenience-and-privacy-choices.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "スマートフォンを操作する女性と背中合わせに考える男性"
+        }
+      ]
+    },
+    "articleJsonLdCandidate": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "@id": "https://www.qring.jp/column/convenience-and-privacy-choices/#article",
+      "headline": "便利さとプライバシー、私たちは何を選んでいるのだろう？",
+      "description": "連絡、認証、情報入力を振り返り、便利さのために何を渡すかを考える年末の読み物。必要な情報を選び、後から見直せることの大切さを紹介します。",
+      "mainEntityOfPage": {
+        "@id": "https://www.qring.jp/column/convenience-and-privacy-choices/#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.qring.jp/#organization",
+        "name": "株式会社QRing"
+      },
+      "publisher": {
+        "@id": "https://www.qring.jp/#organization"
+      },
+      "inLanguage": "ja-JP",
+      "image": "https://www.qring.jp/images/columns/convenience-and-privacy-choices.webp",
+      "datePublished": "2026-12-31T08:00:00+09:00"
+    },
+    "plannedDatePublished": "2026-12-31T08:00:00+09:00",
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
+  }
+]

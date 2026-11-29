@@ -1,7 +1,7 @@
 import copy
 import json
 import sys
-import subprocess
+import hashlib
 import unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
@@ -22,16 +22,15 @@ class NamingAmendmentTests(unittest.TestCase):
             a=copy.deepcopy(original);a[field]=value
             with self.subTest(field=field),self.assertRaises(AssertionError):verify_revision(a)
     def test_scheduled_november_29_30_are_not_part_of_naming_amendments(self):
-        # Later main commits changed Nov29 to 00:00; this naming-only PR
-        # must preserve the entire current records, rather than undo that change.
-        baseline=json.loads(subprocess.check_output([
-            'git','show','3dd2bc6c0039be91aa4c441963aa727ff961101e:src/content/columns/published.json'
-        ],cwd=ROOT,text=True))
-        for slug in ('why-we-misplace-things','number-private-calls'):
+        # Fingerprints cover the entire records from main 3dd2bc6, including
+        # Nov29's later 00:00 change. Do not depend on Git history: production
+        # Actions uses a shallow checkout, unlike the PR check workflow.
+        expected = {'why-we-misplace-things': 'c7cc1deffbe0031a98b96973e6dd666ff3b4966920a824a78e3813101e61eb6c', 'number-private-calls': '14245abd6765a6efd35a4f4e2f6562f682eb4b1f6ad9f998f97a3e6b18d2deb5'}
+        for slug, fingerprint in expected.items():
             self.assertNotIn(slug,AMENDMENTS)
             actual=next(a for a in self.records if a['slug']==slug)
-            expected=next(a for a in baseline if a['slug']==slug)
-            self.assertEqual(actual,expected)
+            canonical=json.dumps(actual,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
+            self.assertEqual(hashlib.sha256(canonical).hexdigest(),fingerprint)
             self.assertEqual(actual['contentRevision'],2)
     def test_private_brand_removed_from_all_public_fields_of_three(self):
         for a in self.records:

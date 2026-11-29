@@ -1,0 +1,24 @@
+{
+  "approvalDate": "2026-11-29",
+  "representativeApproved": 31,
+  "registryReservations": 31,
+  "mainConfirmation": "after PR189 merge",
+  "monthlyCli": "monthly-registration.json",
+  "boundaryAssertions": 93,
+  "futureAndUnapprovedIsolation": "passed",
+  "imageReplacement": {
+    "day": 22,
+    "bytes": 117332,
+    "sha256": "3427fa3778903a4091cdaafd599532916da299a83a91d087238f32bf75f727f2",
+    "width": 1280,
+    "height": 720
+  },
+  "otherImageFilesUnchanged": 30,
+  "layoutChecks": 62,
+  "replacementImageMetadataViewportChecks": 2,
+  "futureSeoPublicPages": 84,
+  "futureSeoErrors": 0,
+  "futureBrokenInternalLinks": 0,
+  "currentSeoPublicPages": 49,
+  "currentSeoErrors": 0
+}

@@ -1,0 +1,5419 @@
+[
+  {
+    "id": "php-vulnerability-service-suspension",
+    "slug": "php-vulnerability-service-suspension",
+    "title": "なぜ突然、インターネット上のサービスが使えなくなるの？",
+    "summary": "2026年秋に公表されたPHPの脆弱性をきっかけに、Webサイトが一時停止する理由や、予防的な停止と個人情報漏えいの違いを解説します。",
+    "seoTitle": "PHPの脆弱性とは？Webサイトが突然停止する理由と安全対策",
+    "metaDescription": "2026年秋に公表されたPHPの脆弱性をきっかけに、Webサイトが一時停止する理由や、予防的な停止と個人情報漏えいの違いを解説します。",
+    "introduction": [
+      "いつも利用しているWebサイトを開こうとしたら、突然メンテナンス中になっていた。オンラインで手続きを済ませようとしたのに、サービスが一時的に利用できなくなっていた。",
+      "こうした経験をしたことがある方も多いのではないでしょうか。",
+      "2026年10月から11月にかけて、Webサイトや業務システムの開発に広く使われているプログラミング言語「PHP」の脆弱性に関する情報が相次いで公表されました。",
+      "10月には、東京都も一部のサービスを安全確保のため予防的に停止しています。",
+      "なぜ、システムの安全性を守るために、サービスそのものを停止する必要があるのでしょうか。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "Webサービスの停止理由を知りたい方",
+    "tags": [
+      "PHP 脆弱性",
+      "予防的停止"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-01",
+    "editionDate": "2026-12-01",
+    "publishedTimestamp": "2026-12-01T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "phone-number-personal-information",
+      "why-cybersecurity-is-difficult"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "php-oct",
+        "label": "IPA：PHPの脆弱性対策について（CVE-2026-109618、CVE-2026-109619）",
+        "href": "https://www.ipa.go.jp/security/security-alert/2026/alert20261022.html",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "php-nov",
+        "label": "IPA：PHPの脆弱性対策について（2026年11月）",
+        "href": "https://www.ipa.go.jp/security/security-alert/2026/alert20261120.html",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "tokyo-php",
+        "label": "東京都：PHPの重大な脆弱性に対する対応",
+        "href": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/10/2026102215",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "普段は目にすることのない「PHP」とは？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "私たちがインターネット上で利用しているサービスの裏側では、さまざまなプログラムが動いています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "会員情報を登録したり、入力した内容を保存したり、ログインした利用者に応じて異なる画面を表示したりする処理も、その一例です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "PHPは、こうしたWebサイトやWebサービスの開発に使われるプログラミング言語の一つです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "利用者がPHPそのものを操作することはほとんどありませんが、日常生活を支えるシステムの一部として利用されています。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "システムの「脆弱性」とは何か",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "脆弱性とは、ソフトウェアなどに存在する、セキュリティ上の弱点を指します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "例えば、建物に頑丈な扉があっても、別の場所に見落とされていた侵入口があれば、安全性は損なわれます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "コンピューターの世界でも、設計上の問題やプログラムの不具合などによって、本来想定していない操作が可能になる場合があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "脆弱性の内容やシステムの構成によっては、不正アクセス、情報の窃取、データの改ざんなどにつながるおそれがあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、脆弱性が見つかったからといって、必ず被害が発生しているわけではありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "被害を防ぐために、あえてサービスを止める",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "2026年10月に公表されたPHPの脆弱性について、情報処理推進機構（IPA）は、修正版の適用や暫定的な対策を案内しました。"
+          },
+          {
+            "type": "paragraph",
+            "text": "有効な対策を直ちに実施することが難しい場合には、外部からのアクセスを遮断したり、サービスを一時停止したりする必要性についても検討するよう呼びかけています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "11月にも、新たな脆弱性に関する対策情報が公表されました。"
+          },
+          {
+            "type": "paragraph",
+            "text": "東京都の2026年10月22日の発表では、修正プログラムの適用などを進める一方、一部サービスを安全性確保のため予防的に停止していると説明しています。同発表の時点では、東京都などへの被害は確認されていないとも記されています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "これは10月22日時点の発表です。現在の利用可否や、その後の調査結果を示すものではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "サービスを一時停止すれば、利用者は不便を感じることになります。しかし、安全性が確認できない状態でサービスを提供し続けることによって、さらに大きな問題が発生する可能性もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一時停止は、被害を防ぐために選択される対策の一つなのです。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "サービス停止と情報漏えいは同じではない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Webサイトが利用できなくなったとき、何らかのサイバー攻撃が発生したのではないかと心配になるかもしれません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "しかし、サービスが停止する理由はさまざまです。"
+          },
+          {
+            "type": "list",
+            "items": [
+              "定期的なメンテナンス",
+              "ソフトウェアの更新",
+              "脆弱性への予防的な対応",
+              "システムの不具合",
+              "不正アクセスを受けた後の調査"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "サービスが停止したという事実だけで、個人情報が流出したと判断することはできません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "利用しているサービスについて心配なことがある場合は、運営主体の公式発表を確認し、個人情報への影響や利用者に必要な対応が案内されているかを確認するとよいでしょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "便利さを支えているのは、目に見えない安全対策",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "インターネット上のサービスは、画面に表示される機能だけで成り立っているわけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ソフトウェアの更新、アクセス権限の管理、データの保護、障害への備えなど、利用者からは見えにくい多くの取り組みによって支えられています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "サービスが一時的に停止することは不便ですが、その停止が利用者の情報を守るために必要な判断である場合もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "当たり前のように利用しているデジタルサービス。その便利さの裏側には、安全に利用できる状態を維持するための継続的な取り組みがあるのです。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "予防停止と漏えいの違いを理解する",
+    "primaryKeyword": "PHP 脆弱性 サイト停止",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "PHPはWeb開発に利用され、2026年10・11月に脆弱性対策情報が公表された。",
+        "sourceIds": [
+          "php-oct",
+          "php-nov"
+        ],
+        "verified": true
+      },
+      {
+        "text": "修正版・暫定対策を行い、有効な暫定策が難しければアクセス遮断・一時停止の必要性を判断する。",
+        "sourceIds": [
+          "php-oct",
+          "php-nov"
+        ],
+        "verified": true
+      },
+      {
+        "text": "東京都は10/22に予防停止と当日時点の被害未確認を発表した。",
+        "sourceIds": [
+          "tokyo-php"
+        ],
+        "verified": true
+      },
+      {
+        "text": "PHPはWeb向けに利用される。脆弱性公表、悪用情報、東京都当日時点の被害未確認・予防停止は異なる事実。",
+        "sourceIds": [
+          "php-oct",
+          "php-nov",
+          "tokyo-php"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/php-vulnerability-service-suspension.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "メンテナンス中の案内が表示された端末を見ながらノートを持つ女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/01-php-vulnerability-service-suspension.md",
+      "sha256": "a994e9507fc09a1f707908ba86e8672b37d45336e374c318ce39d56718ed066f",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hotel-inbound-communication",
+    "slug": "hotel-inbound-communication",
+    "title": "言葉が通じなくても安心できるホテルとは？",
+    "summary": "観光庁の調査をもとに、外国人旅行者が直面するコミュニケーションの課題と、宿泊施設に求められる連絡環境について考えます。",
+    "seoTitle": "外国人旅行者とホテルのコミュニケーション｜安心できる宿泊環境とは",
+    "metaDescription": "観光庁の調査をもとに、外国人旅行者が直面するコミュニケーションの課題と、宿泊施設に求められる連絡環境について考えます。",
+    "introduction": [
+      "海外を旅行するとき、楽しみなことがたくさんある一方で、少し不安を感じることもあります。",
+      "道に迷ったとき、体調を崩したとき、宿泊先に忘れ物をしたとき。普段なら簡単に解決できることでも、慣れない土地では思うようにいかないことがあります。",
+      "日本を訪れる外国人旅行者にとっても、同じことがいえるでしょう。"
+    ],
+    "category": "business-safety",
+    "primaryAudience": "business",
+    "audienceDescription": "宿泊施設の受入担当者と旅行者",
+    "tags": [
+      "ホテル",
+      "外国人旅行者"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-02",
+    "editionDate": "2026-12-02",
+    "publishedTimestamp": "2026-12-02T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "unknown-calls",
+      "hospitality-travel-experience"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "travel-full",
+        "label": "観光庁：令和7年度 訪日外国人旅行者受入環境調査",
+        "href": "https://www.mlit.go.jp/kankocho/content/001998584.pdf",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "外国人旅行者が日本で困っていること",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "観光庁が2025年度に実施した訪日外国人旅行者の受入環境に関する調査では、4,110件の回答が集まりました。調査は2025年11月18日から2026年1月13日まで、国内5空港で出国前の訪日外国人旅行者を対象に行われました。"
+          },
+          {
+            "type": "paragraph",
+            "text": "複数回答の「旅行中に困ったこと」では、15.4％が施設などのスタッフとのコミュニケーションを挙げています。また、多言語表示の少なさ・分かりにくさを挙げた回答は10.9％でした。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一方、旅行中に困ったことはなかったと回答した割合は43.7％です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "この調査は宿泊施設に限定したものではありませんが、言葉や情報伝達に関する課題が、外国人旅行者の体験に関わっていることが分かります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "ホテルを離れてからも、連絡できるという安心",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "ホテルでのコミュニケーションというと、チェックインや館内設備の説明などを思い浮かべるかもしれません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "しかし、宿泊客がホテルとの連絡を必要とするのは、館内にいるときだけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "例えば、外出先で道に迷ってしまったとき。客室の鍵をなくしてしまったとき。チェックアウトしてから忘れ物に気づいたとき。"
+          },
+          {
+            "type": "paragraph",
+            "text": "このような場面では、宿泊客自身が連絡先を調べ、適切な窓口を見つける必要があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "海外旅行中は、日本国内で利用できる電話番号を持っていない場合や、電話のかけ方に不慣れな場合もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "連絡手段が複数用意されていれば、旅行者は自分の状況に合った方法を選びやすくなります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "言葉以外にも存在するコミュニケーションの壁",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "多言語対応は、外国人旅行者を受け入れるうえで欠かせない取り組みの一つです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、言語を翻訳するだけで、すべての問題が解決するわけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "どこに連絡すればよいのか分からない。連絡先をすぐに見つけられない。慣れない操作が必要になる。"
+          },
+          {
+            "type": "paragraph",
+            "text": "こうした問題は、言葉そのものとは異なるコミュニケーション上の障壁です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "案内表示を分かりやすくすること、連絡窓口を明確にすること、利用する端末や通信環境に応じた選択肢を用意することも、安心して旅行を楽しむための環境整備につながります。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "安心できる宿泊環境をつくるには",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "宿泊施設の立場から考えると、次のような点を確認しておくことが役立ちます。"
+          },
+          {
+            "type": "list",
+            "items": [
+              "宿泊客が必要な連絡先をすぐに確認できるか",
+              "外出先からでも施設へ連絡できるか",
+              "外国人旅行者にも操作方法が伝わるか",
+              "電話、メッセージ、対面などの選択肢があるか",
+              "必要以上に個人の連絡先を共有する仕組みになっていないか"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "高価な設備や複雑なシステムだけが、宿泊客の安心につながるわけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "困ったときに、迷わず必要な相手へ連絡できること。それも、宿泊施設が提供できる大切な価値の一つです。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "言葉を超えたおもてなし",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "旅行先で不安を感じたとき、誰かに相談できるという安心感は、心強いものです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "言葉が異なっていても、必要な情報にたどり着けること。困ったときに助けを求められること。"
+          },
+          {
+            "type": "paragraph",
+            "text": "そのような環境を整えることも、日本を訪れる人々へのおもてなしではないでしょうか。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "連絡窓口・操作負担を含め宿泊環境を考える",
+    "primaryKeyword": "ホテル 外国人 コミュニケーション",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "2025年度の調査は2025/11/18〜2026/1/13、5空港の出国前旅行者4,110件。",
+        "sourceIds": [
+          "travel-full"
+        ],
+        "verified": true
+      },
+      {
+        "text": "旅行中困ったことは複数回答。スタッフとのコミュニケーション15.4％、多言語表示10.9％、困らなかった43.7％。ホテル固有統計ではない。",
+        "sourceIds": [
+          "travel-full"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/hotel-inbound-communication.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "多言語の案内端末を示しながら旅行者に説明するホテルの受付スタッフ"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/02-hotel-inbound-communication.md",
+      "sha256": "9e9a086d3e16c874aba5a57cee91911dcd562ace075d5986d4e49b5ee13b74cb",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "personal-data-leak-recovery",
+    "slug": "personal-data-leak-recovery",
+    "title": "一度流出した個人情報は取り戻せるの？",
+    "summary": "一度流出した個人情報は回収できるのでしょうか。パスワード、電話番号、住所などの違いと、流出通知を受け取った際の対応を解説します。",
+    "seoTitle": "流出した個人情報は取り戻せる？情報漏えい後のリスクと対処法",
+    "metaDescription": "一度流出した個人情報は回収できるのでしょうか。パスワード、電話番号、住所などの違いと、流出通知を受け取った際の対応を解説します。",
+    "introduction": [
+      "インターネット上のサービスを利用するために、氏名や住所、電話番号、メールアドレスなどを登録する機会は少なくありません。",
+      "もし、その情報が外部に流出してしまったら、元の状態に戻すことはできるのでしょうか。",
+      "個人情報の流出が持つ問題は、情報の種類によっても異なります。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "個人情報の流出通知を受けた方",
+    "tags": [
+      "個人情報漏えい",
+      "流出後の対処"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-03",
+    "editionDate": "2026-12-03",
+    "publishedTimestamp": "2026-12-03T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "phone-number-personal-information",
+      "personal-data-after-account-closure",
+      "phone-number-authentication-risks"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "leak-notice",
+        "label": "個人情報保護委員会：漏えい等報告・本人への通知の義務化",
+        "href": "https://www.ppc.go.jp/news/kaiseihou_feature/roueitouhoukoku_gimuka/",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "ppc-general",
+        "label": "個人情報保護委員会：通則編ガイドライン",
+        "href": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "デジタルデータは、なくなっても気づかないことがある",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "財布や鍵をなくした場合、手元からなくなったことに気づくことができます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "しかし、デジタルデータは元の情報を残したまま複製できるため、情報を持っている本人が流出に気づかない場合があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "さらに、第三者によって複製された情報が別の場所に保存されれば、最初に流出したデータを削除しても、すべての複製がなくなるとは限りません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "流出した情報の所在や複製の範囲が分からない場合、完全に回収することは難しくなります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "変更できる情報と、簡単には変更できない情報",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "個人情報には、比較的変更しやすいものと、簡単には変更できないものがあります。"
+          },
+          {
+            "type": "table",
+            "caption": "情報の種類と流出後の対応例",
+            "headers": [
+              "情報",
+              "流出後の対応例"
+            ],
+            "rows": [
+              [
+                "パスワード",
+                "新しいものに変更する"
+              ],
+              [
+                "クレジットカード番号",
+                "発行会社へ相談し、必要に応じて再発行する"
+              ],
+              [
+                "メールアドレス",
+                "変更できるが、登録先の更新が必要になる"
+              ],
+              [
+                "電話番号",
+                "変更できるが、生活上の影響が大きい"
+              ],
+              [
+                "氏名・生年月日",
+                "セキュリティ対策を目的とした変更は容易ではない"
+              ],
+              [
+                "住所",
+                "生活の拠点に関わるため、簡単には変更できない"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "パスワードは、新しいものに変更することが対処の一つになります。ただし、流出した情報の複製そのものを回収できるわけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一方、電話番号や住所などは、仕事や家族との連絡、さまざまな手続きに使われているため、変更すること自体が大きな負担になる場合があります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "情報流出の通知を受け取ったら",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "個人情報保護法では、個人の権利利益を害するおそれがある一定の個人データの漏えい等について、事業者に報告や本人への通知が求められています。本人への通知が困難で、権利利益を保護するために必要な代替措置を取る場合など、条件や例外もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "情報流出の通知を受け取った場合は、まず何の情報が対象になっているのかを確認します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "パスワードが含まれる場合は変更し、同じパスワードを他のサービスで使っている場合は、そちらも見直します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "決済情報が含まれる場合には、カード発行会社などの正規の窓口へ相談します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "また、情報流出に便乗した不審な電話やメールにも注意が必要です。通知を装った連絡に含まれるリンクを安易に開かず、公式サイトなどから直接情報を確認する方法が有効です。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "必要な情報だけを共有するという考え方",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "私たちの暮らしには、個人情報を提供しなければ利用できないサービスがあります。本人確認や商品の配送など、情報を必要とする合理的な理由があるためです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一方で、すべての場面で同じ情報を提供する必要があるわけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一時的に連絡を取りたいだけの相手に、自分の電話番号を知らせる必要はあるのか。特定の目的を達成した後も、情報を保管し続ける必要があるのか。"
+          },
+          {
+            "type": "paragraph",
+            "text": "利用目的に応じて必要な情報を考えることは、個人情報を守るうえでの一つの視点です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "情報流出のリスクを完全になくすことは容易ではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "だからこそ、情報を安全に管理することと同時に、必要以上の情報を共有しないという選択肢にも目を向けていきたいものです。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "流出情報の回収の限界と対処を知る",
+    "primaryKeyword": "個人情報 流出 回収",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "一定の漏えい等は法26条の報告・本人通知対象であり、通知困難時に必要な代替措置が認められる。",
+        "sourceIds": [
+          "leak-notice",
+          "ppc-general"
+        ],
+        "verified": true
+      },
+      {
+        "text": "情報種類別の変更・通知確認は実用上の提案であり流出データ全複製の消失保証ではない。法的通知対象は一定の個人データである。",
+        "sourceIds": [
+          "ppc-general"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/personal-data-leak-recovery.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "個人情報に関するお知らせを窓辺で読む女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/03-personal-data-leak-recovery.md",
+      "sha256": "8516c5179426a34ee88462ac0b4d3b476452f644f88b011f19691b36baf04aa5",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dog-homing-senses",
+    "slug": "dog-homing-senses",
+    "title": "犬はどうやって自分の家を見つけるの？帰巣行動の研究を読む",
+    "summary": "犬が道を戻るときの嗅覚や空間の手掛かり、地磁気に関する研究を紹介。実験で分かったことと、自力で帰れるとは限らない理由を分けて考えます。",
+    "seoTitle": "犬はどうやって自分の家を見つけるの？帰巣行動の研究を読む",
+    "metaDescription": "犬が道を戻るときの嗅覚や空間の手掛かり、地磁気に関する研究を紹介。実験で分かったことと、自力で帰れるとは限らない理由を分けて考えます。",
+    "introduction": [
+      "散歩中、いつもの角で家の方へ曲がる犬。道を覚えているように見える一方、遠くで迷った犬がどう戻るのかは、まだ分からないことも多いテーマです。「帰巣本能」という一言には、におい、場所の記憶、周囲の風景など、異なる手掛かりが含まれています。"
+    ],
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "犬と暮らす方、動物の行動に関心がある方",
+    "tags": [
+      "犬 帰巣本能"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-04",
+    "editionDate": "2026-12-04",
+    "publishedTimestamp": "2026-12-04T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "lost-dog-preparation",
+      "dogs-recognize-their-name"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "homing",
+        "label": "犬の帰巣行動研究（2020年、研究機関掲載の原著抄録）",
+        "href": "https://vuzv.cz/publikace/magnetic-alignment-enhances-homing-efficiency-of-hunting-dogs/",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "歩いた道を戻るのと、別の道で戻るのは違う",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "2020年の研究では、森林を動く27頭の狩猟犬について、600回を超える試行の軌跡が調べられました。犬が戻る先は、調査中の飼い主の場所です。迷子になった家庭犬が遠方の自宅へ帰る確率を測ったものではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "観察されたのは、行きに通った経路をたどる行動と、別の経路を使って戻る行動です。前者では、歩いてきた道に残るにおいなどが手掛かりになり得ます。後者については、それだけでは説明しきれない方向の判断が問題になります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "人間でも、来た道を引き返すことと、近道を見つけることは別の課題です。犬の帰巣行動も、一つの能力だけで考えない方が研究を理解しやすくなります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "地磁気を使うという説は、どこまで分かった？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "研究では、別の経路で戻る犬が、帰り始めに南北方向へ短く走る傾向が報告されました。その走行と帰路の効率との関連から、研究者は地磁気が方向を定める手掛かりになる可能性を示しています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、南北方向への行動が観察されたことと、犬の体内にある「方位磁針」の仕組みが解明されたことは同じではありません。どの感覚をどの程度使うのか、環境が変わっても同様なのかは、引き続き検討が必要です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "においか磁気か、どちらか一つを選ぶ話でもありません。複数の手掛かりを組み合わせるという見方が、犬の行動を考える出発点になります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "犬の能力を信じることと、帰宅を当てにすること",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "研究の舞台は、特定の犬たちが活動した森林です。交通量の多い街、見知らぬ土地、恐怖で走り出した場面まで、その結果を広げることはできません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "犬が道を覚えていそうでも、リードや扉の管理を省いてよい理由にはなりません。万一はぐれたときも「そのうち帰る」と待つだけにせず、周辺の確認や関係機関への連絡を進めることが大切です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "帰巣行動の不思議は、犬の感覚の豊かさを教えてくれます。同時に、まだ分かっていない部分を知ることも、一緒に暮らす私たちの備えにつながります。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "帰巣行動の仕組みと研究の限界を知る",
+    "primaryKeyword": "犬 帰巣本能",
+    "topicClusterId": "december-2026-pets",
+    "claims": [
+      {
+        "text": "森林内で飼い主に戻る27頭の狩猟犬、600回超の試行で、往路をたどる行動と別経路を選ぶ行動が観察された。",
+        "sourceIds": [
+          "homing"
+        ],
+        "verified": true
+      },
+      {
+        "text": "南北方向の短い走行と帰路の効率の関連は、地磁気利用の仮説を支持するが、受容器の同定や一般家庭犬の帰宅保証ではない。",
+        "sourceIds": [
+          "homing"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/dog-homing-senses.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "住宅街の塀沿いで地面のにおいを嗅ぐ犬"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/04-dog-homing-senses.md",
+      "sha256": "184de9bcdad9678199ecfc9e001aee50866f410c7f1e1a71d93376c7aeefbcbc",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "children-belongings-name-privacy",
+    "slug": "children-belongings-name-privacy",
+    "title": "子どもの持ち物に名前を書くのは危険？見つけやすさと見せ方を考える",
+    "summary": "記名には取り違えや紛失を防ぐ役割があります。外から見える名前と内側の記名を分け、学校のルールや子どもの年齢に合わせた考え方を紹介します。",
+    "seoTitle": "子どもの持ち物に名前を書くのは危険？見つけやすさと見せ方を考える",
+    "metaDescription": "記名には取り違えや紛失を防ぐ役割があります。外から見える名前と内側の記名を分け、学校のルールや子どもの年齢に合わせた考え方を紹介します。",
+    "introduction": [
+      "新しい水筒や上履きに名前を書くとき、「大きく書けば戻りやすいけれど、外から見えてもよいのかな」と迷うことがあります。名前を書くこと自体が、直ちに危険というわけではありません。誰が、いつ、その情報を見る必要があるのかを考えると、判断しやすくなります。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "子どもの通園・通学用品を準備する保護者",
+    "tags": [
+      "子ども 持ち物 名前"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-05",
+    "editionDate": "2026-12-05",
+    "publishedTimestamp": "2026-12-05T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "school-contact-list-privacy",
+      "qr-scanning-personal-information"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "school",
+        "label": "松山市教育委員会：持ち物の記名・名札についての回答",
+        "href": "https://www.city.matsuyama.ehime.jp/wagamachi/detail/3325.html",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "名前には、持ち主を確かめる役割がある",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "似た持ち物が集まる教室では、記名が取り違えの防止や返却の手掛かりになります。まだ文字を十分に読めない年齢なら、本人が自分の物を見つける工夫も必要です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "松山市教育委員会の公表回答も、持ち物の記名には取り違えを防ぎ、拾った際に速やかに持ち主へ届ける目的があると説明しています。名札には、名前を覚えることや緊急時の対応を助ける役割もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一方、同市の回答では、低学年では名札の付け外しが難しい場合など、学校の判断によって運用が異なることも示されています。この事例を全国共通のルールと受け取らないことが大切です。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "読みやすさと、通行人からの見えやすさを分ける",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "教室で先生が確認しやすいことと、道を歩く人にも読めることは別です。バッグの内側、ふたの裏など、必要なときに確認できる位置を候補にすると、名前を使える状態に保ちながら、日常の露出を抑えられます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、内側なら何でもよいわけではありません。毎回奥まで探さないと見つからないと、返却に時間がかかったり、子ども自身が困ったりします。学校指定の位置や書き方があるか、先に確認しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "氏名に加えて自宅住所や電話番号まで必要なのかも、用途ごとに考えられます。情報は多いほど親切とは限りません。求められていない連絡先を一律に書き足す必要はありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "「危ないから禁止」より、使う場面を親子で確認",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "名前が見えたことによって犯罪が起きる確率を、この資料から計算することはできません。「記名すると必ず狙われる」といった説明は、必要以上の不安を生みます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "子どもには、名前を呼ばれただけで相手を知り合いと判断しないことや、困ったときは先生や施設の係員に相談することを、年齢に合わせて話すとよいでしょう。名前を隠す工夫だけに安全を任せない、という意味です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "記名の位置に心配があれば、学校へ相談できます。持ち主が分かること、本人が扱えること、外へ出す情報を絞ること。その三つの釣り合いを、持ち物ごとに探してみてください。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "記名の利便性と情報の見せ方を両立する",
+    "primaryKeyword": "子ども 持ち物 名前",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "松山市教育委員会は、記名の目的を取り違え防止・拾得時の返還等と説明し、名札の運用は学校や年齢で異なるとしている。",
+        "sourceIds": [
+          "school"
+        ],
+        "verified": true
+      },
+      {
+        "text": "同回答は心配がある場合に学校へ個別に相談するよう案内しており、全国一律の記名位置を定めていない。",
+        "sourceIds": [
+          "school"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/children-belongings-name-privacy.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "ランドセルの内側にある記名欄を子どもと確かめる女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/05-children-belongings-name-privacy.md",
+      "sha256": "7442ff705c3de6922806ed89f8035d13256ad3bf70c9a71167941df6851bd299",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "community-connections-daily-life",
+    "slug": "community-connections-daily-life",
+    "title": "地域のつながりが薄れると、暮らしはどう変わる？関わり方から考える",
+    "summary": "近所付き合いの多さだけでは、地域のつながりは測れません。公的調査の見方を手掛かりに、相談先や助けを求める経路、無理のない参加について考えます。",
+    "seoTitle": "地域のつながりが薄れると、暮らしはどう変わる？関わり方から考える",
+    "metaDescription": "近所付き合いの多さだけでは、地域のつながりは測れません。公的調査の見方を手掛かりに、相談先や助けを求める経路、無理のない参加について考えます。",
+    "introduction": [
+      "隣の人の名前は知らなくても、毎朝すれ違えば挨拶をする。地域行事には出られなくても、困ったときに聞ける窓口は知っている。地域のつながりには、こうした濃淡があります。交流が多いか少ないかだけで、暮らしやすさを決めることはできません。"
+    ],
+    "category": "municipal-community",
+    "primaryAudience": "municipal",
+    "audienceDescription": "地域との関わり方を考える住民・自治体担当者",
+    "tags": [
+      "地域 つながり 希薄化"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-06",
+    "editionDate": "2026-12-06",
+    "publishedTimestamp": "2026-12-06T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "elderly-monitoring-contact-system",
+      "age-friendly-community"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "ties",
+        "label": "内閣府：人々のつながりに関する基礎調査（令和7年）",
+        "href": "https://www.cao.go.jp/kodoku_koritsu/torikumi/zenkokuchousa/r7/pdf/tyosakekka_gaiyo.pdf",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "ties-method",
+        "label": "内閣府：令和7年調査の概要",
+        "href": "https://www.cao.go.jp/kodoku_koritsu/torikumi/zenkokuchousa/r7/pdf/tyosa_gaiyo.pdf",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "つながりには、いくつもの測り方がある",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "内閣府の「人々のつながりに関する基礎調査」は、家族や友人との交流、社会活動への参加、困ったときに頼れる人などを分けて尋ねています。会う頻度が同じでも、相談できる相手がいるかどうかは別の問題だからです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "令和7年調査は全国の満16歳以上の個人を対象としています。抽出対象は2万人ですが、これは回答した人数そのものではありません。また、全国の回答を集めた結果から、自分の町でも同じ変化が起きたとは言えません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "地域のつながりを考えるときは、「昔より薄れた」で話を終えず、誰と、どんなときに関われるのかへ問いを細かくすると、必要な工夫が見えてきます。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "もし関わりが減ったら、何が困るのか",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "例えば、ごみ出しの変更を誰に聞けばよいか分からない。体調が悪い日に買い物を頼める相手が思い浮かばない。こうした場面では、顔見知りの少なさより、情報や支援へたどり着く経路の少なさが困りごとになります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "これは生活場面を考えるための例で、近所付き合いが減れば必ず同じ問題が起きるという調査結果ではありません。自治体の窓口や離れた家族との連絡で補える場合もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "都市部と地方でも、移動手段、住まいの距離、昼間に地域にいる人は異なります。長く住む人の多い地域にも、新しく越してきた人が参加しにくい面はあり得ます。交流の量だけでは見えない違いです。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "親密さを強制しない、頼れる入口づくり",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "誰もが自治会や行事に参加できるわけではありません。仕事、介護、健康状態によって、関われる時間や方法は変わります。参加していない人を「地域に無関心」と決めつけると、かえって相談の敷居を上げてしまいます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "掲示や配布物に問い合わせ先を残す、初参加でも役割が分かるようにする、挨拶だけの関係も大切にする。こうした小さな入口なら、関わりの深さを本人が選びやすくなります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "顔見知りを増やすことだけが目的ではありません。困ったときに、誰かへ一歩近づけること。その経路が自分の暮らしにあるか、確かめるところから始められます。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "地域のつながりを一律の衰退論ではなく生活上の機能から理解する",
+    "primaryKeyword": "地域 つながり 希薄化",
+    "topicClusterId": "december-2026-municipal-community",
+    "claims": [
+      {
+        "text": "内閣府の令和7年調査は、交流頻度・社会活動・頼れる相手を別々の質問で調べている。",
+        "sourceIds": [
+          "ties-method"
+        ],
+        "verified": true
+      },
+      {
+        "text": "全国調査の集計を、特定地域で交流が失われた証拠や単一の因果関係として使うことはできない。",
+        "sourceIds": [
+          "ties"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/community-connections-daily-life.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "屋外でスマートフォンを見ながら話す高齢男性と女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/06-community-connections-daily-life.md",
+      "sha256": "3e87f844cc0abead008819ddad2d03c4951480a951f55465bdb655197fa12f7a",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "why-we-help-strangers",
+    "slug": "why-we-help-strangers",
+    "title": "なぜ人は知らない人を助けるの？気持ちと状況の両方から考える",
+    "summary": "知らない人への援助は、共感だけで決まるのでしょうか。心理学の実験を手掛かりに、状況の理解や責任の感じ方、助けを求めやすい伝え方を考えます。",
+    "seoTitle": "なぜ人は知らない人を助けるの？気持ちと状況の両方から考える",
+    "metaDescription": "知らない人への援助は、共感だけで決まるのでしょうか。心理学の実験を手掛かりに、状況の理解や責任の感じ方、助けを求めやすい伝え方を考えます。",
+    "introduction": [
+      "落ちた手袋を拾って追い掛ける。道に迷った人に声を掛ける。相手を知らなくても、私たちはときどき手を差し伸べます。その理由は、相手が心配だから、困った経験を思い出したから、自分にできることがあったから、とさまざまです。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "身近な助け合いの心理に関心がある方",
+    "tags": [
+      "知らない人 助ける 心理"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-07",
+    "editionDate": "2026-12-07",
+    "publishedTimestamp": "2026-12-07T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "lost-property-retention",
+      "lost-property-return-in-japan"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "help",
+        "label": "Darley・Latané：緊急場面の援助行動研究（大学公開原著）",
+        "href": "https://www.ucdenver.edu/docs/librariesprovider102/default-document-library/bystander-intervention-john-darley-and-bibb-latane.pdf",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "優しさだけで、行動は決まる？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "人の利益になるような行動は、心理学で向社会的行動と呼ばれます。ただ、外から見える行動が同じでも、その人の動機が一つとは限りません。相手への共感と「助けるべきだ」という考えが、一緒に働くこともあるでしょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "逆に、すぐ動けなかったからといって、相手を心配していなかったとは限りません。何が起きたか分からない、自分が関わってよいか迷う、どう助ければよいか知らない。行動の前には、いくつもの判断があります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "「ほかの人もいる」と思うと変わること",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "1968年の援助行動の実験では、参加者は離れた場所の相手と話していると思わされ、録音された緊急場面を聞きました。自分以外にも聞いている人がいると考える条件と、そうでない条件で、知らせる行動の速さが異なりました。"
+          },
+          {
+            "type": "paragraph",
+            "text": "研究は、援助しない理由を性格の冷たさだけで説明できないことを示しています。ほかの人が対応するかもしれない、という責任の感じ方も、行動に関わり得るのです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、これは特定の条件を整えた実験です。「人数が多いと誰も助けない」という決まりではありません。危険の分かりやすさ、相手との関係、できる援助の内容が変われば、同じようにはいかないことがあります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "助けたい気持ちが、行動へ移りやすい伝え方",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "「誰かお願いします」よりも、「そこの方、係員を呼んでください」の方が、何を頼まれているか分かりやすくなります。これは実験結果を日常へ生かすための工夫であり、声を掛ければ必ず助けてもらえるという保証ではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "落とし物なら、拾った人が持ち主へ近づくほか、施設の窓口へ届ける方法もあります。直接関わることだけを善意の基準にせず、無理のない安全な方法を選べることが大切です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "緊急の場面では、自分の安全を確かめ、必要な通報や係員への連絡を優先します。人を助ける力は、気持ちの強さだけでなく、「今、自分に何ができるか」が分かることにも支えられています。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "向社会的行動を単一の動機で説明しない",
+    "primaryKeyword": "知らない人 助ける 心理",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "1968年の原著では、録音された緊急場面を聞く参加者が、他にも聞き手がいると考える条件で通報の速さが異なった。",
+        "sourceIds": [
+          "help"
+        ],
+        "verified": true
+      },
+      {
+        "text": "実験は援助判断に状況が関わることを示すが、全ての人・現実の緊急場面へ無条件に一般化できない。",
+        "sourceIds": [
+          "help"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/why-we-help-strangers.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "商店街で落ちた果物を拾い高齢女性へ手渡す女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/07-why-we-help-strangers.md",
+      "sha256": "c0ad79b728cc3b4d49f8e60ebdc436beae5b666ec9870e08bc7dbc2ce4341656",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "older-adults-living-alone-statistics",
+    "slug": "older-adults-living-alone-statistics",
+    "title": "一人暮らしの高齢者は日本にどれくらいいるの？人数と世帯数を読み解く",
+    "summary": "2025年国勢調査と2026年版高齢社会白書を読み比べ、一人暮らしの高齢者の人数・世帯数・割合の違いを解説。数字だけでは分からない暮らしの姿も考えます。",
+    "seoTitle": "一人暮らしの高齢者は日本にどれくらいいるの？人数と世帯数を読み解く",
+    "metaDescription": "2025年国勢調査と2026年版高齢社会白書を読み比べ、一人暮らしの高齢者の人数・世帯数・割合の違いを解説。数字だけでは分からない暮らしの姿も考えます。",
+    "introduction": [
+      "「一人暮らしの高齢者が増えている」と聞くと、何人くらいなのか気になります。2025年国勢調査の公表資料では、65歳以上で単独世帯に属する人は、男女を合わせて約815万人です。ただし、この数字には、調査時点や集計の条件があります。"
+    ],
+    "category": "elderly-dementia",
+    "primaryAudience": "personal",
+    "audienceDescription": "離れて暮らす家族や高齢期の住まいを考える方",
+    "tags": [
+      "一人暮らし 高齢者 人数"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-08",
+    "editionDate": "2026-12-08",
+    "publishedTimestamp": "2026-12-08T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "elderly-monitoring",
+      "loneliness-and-social-isolation"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "census",
+        "label": "総務省統計局：令和7年国勢調査 人口等基本集計（厚生労働省掲載）",
+        "href": "https://www.mhlw.go.jp/content/12602000/001770215.pdf",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "whitepaper",
+        "label": "内閣府：令和8年版高齢社会白書「家族と世帯」",
+        "href": "https://www8.cao.go.jp/kourei/whitepaper/w-2026/html/zenbun/s1_1_3.html",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "connection",
+        "label": "WHO：Social connection Q&A",
+        "href": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "約815万人は、どの数字を足したもの？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "2026年9月29日に公表された令和7年国勢調査の資料は、2025年10月1日の状況を示しています。表Ⅴ－1－4の「65歳以上」は、男性2,981,117人、女性5,171,476人。この二つを合計すると8,152,593人となります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "この表は、年齢などが不詳だった回答を統計的に補った「不詳補完値」による集計です。補う前の原数値と、同じ条件の数字として混ぜて比べないよう注意が必要です。ここでは、人口を「約815万人」と丸めて紹介しています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "また、2026年12月の人数をリアルタイムに数えたものではありません。新しい資料を読んでいても、調査した日は別にあります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "人数、世帯数、割合はそれぞれ別の問い",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "「単独世帯」は、世帯人員が1人の世帯です。65歳以上の単独世帯なら、人数と世帯数は対応します。しかし、「65歳以上の人がいる世帯」には、夫婦や子どもと暮らす世帯も含まれます。その数を一人暮らしの人数として紹介することはできません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "割合にも分母があります。「一人暮らしの人のうち高齢者が何割か」と、「高齢者のうち一人暮らしが何割か」は別です。同じ数字のように聞こえても、答えている質問が違います。"
+          },
+          {
+            "type": "paragraph",
+            "text": "2026年版高齢社会白書の図1－1－9では、2020年の一人暮らし割合と将来の見込みが示されています。白書の刊行年だけを見て、2026年の実測値と受け取らないことが大切です。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "数字からは分からない、一人ひとりの暮らし",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "一人で住んでいても、仕事や趣味で毎日人に会う方もいれば、同居家族がいても寂しさを感じる方もいます。一人暮らしと、孤独感や社会的な孤立は同じ意味ではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "家族の備えを考えるときも、統計だけで「危ない暮らし」と決めつけず、本人が何に困っているか、頼れる相手がいるかを聞くことが出発点です。人数を知ることは社会全体を考える入口であり、その人の生活を知ることとは、役割が違うのです。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "最新の公的統計を単位・基準年・集計条件付きで知る",
+    "primaryKeyword": "一人暮らし 高齢者 人数",
+    "topicClusterId": "december-2026-elderly-dementia",
+    "claims": [
+      {
+        "text": "2025年国勢調査の不詳補完値では、65歳以上の単独世帯人員は男性2,981,117人、女性5,171,476人。合計8,152,593人は本稿の加算。",
+        "sourceIds": [
+          "census"
+        ],
+        "verified": true
+      },
+      {
+        "text": "2026年白書の図1-1-9で用いられる一人暮らし割合の実績は2020年。刊行年と統計対象年は異なる。",
+        "sourceIds": [
+          "whitepaper"
+        ],
+        "verified": true
+      },
+      {
+        "text": "一人暮らしという住まい方だけで主観的孤独や客観的な関係の乏しさを判断できない。",
+        "sourceIds": [
+          "connection"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/older-adults-living-alone-statistics.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "自宅で一人分の朝食をテーブルに運ぶ高齢男性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/08-older-adults-living-alone-statistics.md",
+      "sha256": "71df9c39f9568c1a92141b0d6f8519fadddadcc7217cd9037ab4218ab11ac095",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "why-cybersecurity-is-difficult",
+    "slug": "why-cybersecurity-is-difficult",
+    "title": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由",
+    "summary": "企業のサイバー対策は、更新だけで完結しません。委託先、認証、日々の業務、発見後の対応まで、組織全体で備える必要がある理由を解説します。",
+    "seoTitle": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由",
+    "metaDescription": "企業のサイバー対策は、更新だけで完結しません。委託先、認証、日々の業務、発見後の対応まで、組織全体で備える必要がある理由を解説します。",
+    "introduction": [
+      "大きな組織なら、専門家も設備も十分にそろっていそうです。それでもサイバー対策が難しいのは、守る対象が一つの装置ではなく、人や委託先、日々変わる仕組みを含んでいるからです。企業の規模だけで、安全性や被害の起きやすさを判断することはできません。"
+    ],
+    "category": "business-safety",
+    "primaryAudience": "business",
+    "audienceDescription": "企業の情報管理や日常の安全に関心がある方",
+    "tags": [
+      "サイバー攻撃 防ぎきれない 理由"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-09",
+    "editionDate": "2026-12-09",
+    "publishedTimestamp": "2026-12-09T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "php-vulnerability-service-suspension",
+      "ai-personal-information-handling"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "security",
+        "label": "IPA：情報セキュリティ10大脅威2026",
+        "href": "https://www.ipa.go.jp/security/10threats/10threats2026.html",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "守る範囲は、会社の中だけではない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "業務で使う仕組みには、自社で管理するものもあれば、外部に委託するものもあります。共同作業のアカウントや、仕入先とのデータ連携など、境界を越えた接点もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "IPAの「情報セキュリティ10大脅威2026」組織編には、サプライチェーンや委託先を狙った攻撃が挙げられています。自社の対策が充実していても、接続先や契約上の役割まで含めて考える必要がある、という論点です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、この一覧は専門家の審議・投票によるものです。順位から「次に自社が遭う確率」や、企業規模別の安全性を計算することはできません。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "更新すれば終わり、とはならない理由",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "ソフトウェアの弱点への対処は重要ですが、その前に、どの部署で何を使っているかを把握する必要があります。使っていることに気付いていない仕組みは、更新の対象から漏れてしまいます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "加えて、権限の設定、退職者のアカウント、メールの誤送信など、日常業務にも確認すべき点があります。ここで必要なのは、担当者の注意力だけに頼ることではなく、確認の手順や不要な権限を減らす運用です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "IPAの一覧には、脆弱性を悪用した攻撃に加え、内部不正による情報漏えい等やビジネスメール詐欺も挙げられています。対策を一つの製品の導入だけで説明できないのは、そのためです。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "防ぐことと、早く気付いて戻すこと",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "攻撃の入口を減らす対策と、異常を見つけた後に影響を抑える対策は、役割が違います。連絡先を決める、状況を記録する、復旧に使うデータを守るといった準備も、業務を続けるための備えです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "利用者から見てサービスが止まっていても、原因が攻撃なのか、保守なのか、通常の障害なのかは、その事実だけでは分かりません。運営元の公式案内で、確認されたことと調査中のことを分けて読む必要があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "「防ぎきれない」は、対策に意味がないという意味ではありません。防ぐ、気付く、被害を抑える、戻す。それぞれの仕事を途切れさせないことが、組織の備えになります。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "完全防御が難しい背景を組織の管理と復旧の観点で知る",
+    "primaryKeyword": "サイバー攻撃 防ぎきれない 理由",
+    "topicClusterId": "december-2026-business-safety",
+    "claims": [
+      {
+        "text": "IPAの2026年組織向け10大脅威にはサプライチェーン・委託先、脆弱性、人為的な情報漏えい等が含まれる。",
+        "sourceIds": [
+          "security"
+        ],
+        "verified": true
+      },
+      {
+        "text": "10大脅威は前年の事案に対する専門家の審議・投票であり、企業規模別の被害確率を示していない。",
+        "sourceIds": [
+          "security"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/why-cybersecurity-is-difficult.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "複数の監視画面を見ながら状況を確認する二人の担当者"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/09-why-cybersecurity-is-difficult.md",
+      "sha256": "0a11d22d43380cb3f7c4f6d315ea78c703fa485a89333fec947ff33a5f378f5a",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 3,
+      "revisionHistory": [
+        {
+          "revision": 3,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hospitality-travel-experience",
+    "slug": "hospitality-travel-experience",
+    "title": "日本のおもてなしは、外国人旅行者にどう伝わっている？受け手から考える",
+    "summary": "丁寧な対応は、受け手にどう伝わるのでしょうか。訪日旅行者の公的調査を読み、文化や言葉を一括りにせず、選べる案内と旅行体験を考えます。",
+    "seoTitle": "日本のおもてなしは、外国人旅行者にどう伝わっている？受け手から考える",
+    "metaDescription": "丁寧な対応は、受け手にどう伝わるのでしょうか。訪日旅行者の公的調査を読み、文化や言葉を一括りにせず、選べる案内と旅行体験を考えます。",
+    "introduction": [
+      "先回りして荷物を持つ。食べ方を丁寧に説明する。こうした心遣いがうれしい人もいれば、まず自分で選びたい人もいます。「おもてなしが伝わる」とは、用意したサービスの多さより、受け手が無理なく利用できたか、という問いなのかもしれません。"
+    ],
+    "category": "business-safety",
+    "primaryAudience": "business",
+    "audienceDescription": "旅行・接客・異文化理解に関心がある方",
+    "tags": [
+      "おもてなし 外国人旅行者"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-10",
+    "editionDate": "2026-12-10",
+    "publishedTimestamp": "2026-12-10T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "hotel-inbound-communication",
+      "hotel-guest-safety"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "travel",
+        "label": "観光庁：令和7年度 訪日外国人旅行者の受入環境調査",
+        "href": "https://www.mlit.go.jp/kankocho/content/001998583.pdf",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "公的調査は、何を聞いている？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "観光庁の令和7年度「訪日外国人旅行者の受入環境に関する調査」では、出国前の旅行者に旅行中の困りごとを尋ねています。2025年11月18日から2026年1月13日まで、5空港で集めた4,110件の回答です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "「施設等のスタッフとのコミュニケーション」に困ったという回答は15.4％でした。ただし、これはホテルだけの調査でも、「日本のおもてなしに不満がある人」の割合でもありません。何を尋ねた数字なのかを保つことが、旅行者の声を正しく読む第一歩です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "困りごとが少ないことと、心に残る体験があったことも別です。一つの調査だけで、日本の接客が世界でどう評価されているかまで結論づけることはできません。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "丁寧さの形が、同じとは限らない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "案内が詳しくても、説明が長くて次の予定に間に合わなければ、受け手は困るかもしれません。逆に、簡潔さを優先した説明が、必要な情報まで省いてしまう場合もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ここで考えたいのは、「外国人はこう感じる」という分類ではなく、その人が何を知りたいかです。言葉への慣れ、旅行経験、体調、同行者によって、必要な支援は変わります。同じ国や地域から来た人を、一つの好みでまとめることはできません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "例えば、料理を提供する前に内容を確認できる案内や、説明を聞くか自分で読むかを選べる方法なら、受け手が必要な情報へ近づきやすくなります。これは個別の施設の成果を示すものではなく、案内を考える際の工夫です。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "心遣いを「選べる形」にする",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "何でも察してもらえることより、分からないと伝えやすいことが安心になる場面もあります。「こちらでよろしいですか」と確認する一言は、提供する側の想定と利用者の希望をすり合わせる入口です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "便利さや親切さを一方的に決めず、本人が選べる余地を残す。文化の違いを知ることと同じくらい、目の前の一人へ確かめる姿勢が大切なのでしょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "旅の体験は、立派な設備や名所だけでできているわけではありません。迷わず選べた、遠慮せず聞けたという小さな経験にも、心遣いは表れます。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "旅行者の受け止め方と文化差を調査の限界付きで理解する",
+    "primaryKeyword": "おもてなし 外国人旅行者",
+    "topicClusterId": "december-2026-business-safety",
+    "claims": [
+      {
+        "text": "令和7年度の受入環境調査は5空港の出国前旅行者4,110件、2025年11月〜2026年1月に実施。",
+        "sourceIds": [
+          "travel"
+        ],
+        "verified": true
+      },
+      {
+        "text": "施設等スタッフとのコミュニケーションに困った回答は15.4％。ホテル限定の数字やおもてなし満足度ではない。",
+        "sourceIds": [
+          "travel"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/hospitality-travel-experience.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "宿泊施設の入口で旅行者の家族を迎える和服姿のスタッフ"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/10-hospitality-travel-experience.md",
+      "sha256": "c733fa8bfaac9c1dc34cf91677b1f18ce8db465add229e4ccd034ec998842ff3",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cats-small-hiding-spaces",
+    "slug": "cats-small-hiding-spaces",
+    "title": "猫はなぜ狭いところに隠れるの？隠れ場所と安心の関係",
+    "summary": "箱や家具の隙間に入る猫。保護施設の研究から隠れ場所の役割を読み解き、体温調節の説と混同せず、家庭で観察したい変化を紹介します。",
+    "seoTitle": "猫はなぜ狭いところに隠れるの？隠れ場所と安心の関係",
+    "metaDescription": "箱や家具の隙間に入る猫。保護施設の研究から隠れ場所の役割を読み解き、体温調節の説と混同せず、家庭で観察したい変化を紹介します。",
+    "introduction": [
+      "空いた段ボールを置いたら、いつの間にか猫が入っている。狭そうなのに、なぜそこへ、と不思議になります。隠れ場所は、猫にとって周囲との距離を調整する場所なのかもしれません。ただ、「狭いほど落ち着く」と一律には言えません。"
+    ],
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "猫と暮らす方、動物行動に興味がある方",
+    "tags": [
+      "猫 狭いところ 隠れる 理由"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-11",
+    "editionDate": "2026-12-11",
+    "publishedTimestamp": "2026-12-11T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "cat-owner-memory",
+      "pets-fear-loud-noises"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "cats",
+        "label": "隠れ箱と保護猫のストレス：無作為化比較研究",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6791553/",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "箱を置く実験で分かったこと",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "2019年の研究では、オランダの保護施設に入った23頭の猫を、隠れ箱のある12頭と、ない11頭に無作為に分けて観察しました。対象は1〜10歳で、観察期間は12日間です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "箱のある群では、姿勢や行動から評価するストレススコアが、箱のない群より早く下がりました。慣れない環境で、自分を隠せる場所を用意することに意味がある、という結果です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、両群とも体重が減り、箱によって体重減少が有意に改善したわけではありません。落ち着いて見えることと、体調が十分に保たれていることは、分けて確認する必要があります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "「狭さ」だけを試した研究ではない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "この実験が比べたのは、箱の有無です。大きさを少しずつ変えて、猫にとって最適な狭さを決めた研究ではありません。また、保護施設に来たばかりの猫の結果を、そのまま全ての家庭猫へ当てはめることもできません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "箱の中では体が囲われ、視線を避けられます。こうした環境の違いがあるので、「猫は体が圧迫されるのが好き」と一つの理由に決めない方がよいでしょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "暖かさを求めて狭い場所へ行く、という説明も耳にしますが、この研究は温度の効果を切り分けていません。隠れる行動の全てを、体温調節で説明する根拠にはなりません。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "家では、隠れた回数より「いつもとの違い」を",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "家庭で用意するなら、自分で出入りでき、物が倒れたり閉じ込められたりしない場所が候補になります。どの場所を使うかは猫に任せ、休んでいるところを何度も引き出さないようにします。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一方、急に隠れ続けるようになった、食事量が落ちた、動き方が違うという変化があれば、「箱が好きだから」で片付けず、獣医師への相談を考えてください。隠れるという行動一つだけで、気持ちや病気は判断できません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "人がそばにいる時間と、一人で休める時間。その両方を選べる環境として隠れ場所を見ると、いつもの箱も、猫の暮らしを支える大切な空間に見えてきます。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "隠れる行動を研究と家庭での観察に分けて理解する",
+    "primaryKeyword": "猫 狭いところ 隠れる 理由",
+    "topicClusterId": "december-2026-pets",
+    "claims": [
+      {
+        "text": "保護施設の23頭を箱あり12頭・なし11頭へ無作為に分けた12日間の研究では、箱あり群の行動上のストレススコアがより早く下がった。",
+        "sourceIds": [
+          "cats"
+        ],
+        "verified": true
+      },
+      {
+        "text": "両群の体重減少には箱による有意な差がなく、行動スコア改善だけで健康全体の改善を断定できない。",
+        "sourceIds": [
+          "cats"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/cats-small-hiding-spaces.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "段ボール箱の中で目を閉じて休む猫"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/11-cats-small-hiding-spaces.md",
+      "sha256": "6a602d0cce286219fff53d414123d844a62de6fc047b6a83b8c7b4ae60cec290",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "personal-data-after-account-closure",
+    "slug": "personal-data-after-account-closure",
+    "title": "退会したサービスに、私たちの個人情報は残っている？",
+    "summary": "サービスの退会と個人データの消去は同じ手続きとは限りません。保存の理由や期間、利用停止・消去の相談で確認したい点を、公的資料から整理します。",
+    "seoTitle": "退会したサービスに、私たちの個人情報は残っている？",
+    "metaDescription": "サービスの退会と個人データの消去は同じ手続きとは限りません。保存の理由や期間、利用停止・消去の相談で確認したい点を、公的資料から整理します。",
+    "introduction": [
+      "退会ボタンを押せば、自分の情報も全部なくなるのでしょうか。利用を終える手続きと、保存してある情報を消す手続きは、必ずしも同じではありません。残っていることだけで直ちに不適切とも、退会したから全て消えたとも言い切れません。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "退会後の情報の扱いが気になる方",
+    "tags": [
+      "退会 個人情報 削除"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-12",
+    "editionDate": "2026-12-12",
+    "publishedTimestamp": "2026-12-12T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "personal-data-leak-recovery",
+      "ai-personal-information-handling"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "retention",
+        "label": "個人情報保護委員会：退会後の個人データの削除",
+        "href": "https://www.ppc.go.jp/all_fad_index/fad1-2-1-q1/",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "retention-law",
+        "label": "個人情報保護委員会：個人情報の保存期間 Q5-2",
+        "href": "https://www.ppc.go.jp/all_faq_index/faq1-q5-2/",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "ppc-general",
+        "label": "個人情報保護委員会：通則編ガイドライン",
+        "href": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "退会で終わるのは、何か",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "退会によってログインやサービス利用が終わっても、取引の記録などが別に保管される場合があります。重要なのは、何を、何のために、いつまで残すのかです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "個人情報保護委員会の事例集も、退会後に削除を求めたが一定期間の保管が必要と言われたケースを取り上げています。そこでは、利用する必要がなくなった個人データは消去するよう努める一方、他の法令で保存が必要な場合があると説明しています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "例えば記録を残す義務があっても、全ての情報を何にでも使ってよいことにはなりません。保存の必要性と、利用目的の範囲は別の確認事項です。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "保存期間は、全サービスで共通ではない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "個人情報保護法には、あらゆる個人情報を何年後に捨てる、という一律の期限はありません。扱う記録、目的、他の法令の条件によって変わります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "したがって「退会後は必ず何年残る」と一般化したり、期間が明示されていないから永遠に保存されると決めつけたりすることはできません。プライバシーポリシーや退会案内で、自分の情報に当たる説明を探す必要があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "利用停止や消去を求める権利にも条件があります。どんな情報でも希望した瞬間に全て消せる、という制度ではありません。個別の請求が認められるかは、情報の状態や取り扱いによって判断されます。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "問い合わせでは、対象を具体的に",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "確認するなら、「退会後も保存する情報の種類」「保存の目的と期間」「消去を求める窓口」を分けて尋ねると整理しやすくなります。回答をもらったら、問い合わせ日時と一緒に記録しておく方法もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "削除の確認に本人確認を求められる場合でも、届いたメールのリンクだけを頼りにせず、公式の窓口から手続きを確かめましょう。問い合わせのために、新たな個人情報を過剰に渡してしまわないことも大切です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "退会は、情報との関係を見直すよい機会です。利用をやめること、通知を止めること、記録を消すことを分けて考えると、自分が何を希望しているのかも伝えやすくなります。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "退会・消去・法定保存の違いと照会先を知る",
+    "primaryKeyword": "退会 個人情報 削除",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "個人情報保護法は個人情報について一律の保存期間を定めず、利用不要の個人データの消去に努めることを求める。",
+        "sourceIds": [
+          "retention-law"
+        ],
+        "verified": true
+      },
+      {
+        "text": "他法令で一定期間の保存が必要な場合があり、個人情報保護委員会は消去できない理由を事業者へ確認するよう案内している。",
+        "sourceIds": [
+          "retention"
+        ],
+        "verified": true
+      },
+      {
+        "text": "消去請求には法35条の条件があり、退会だけで全データが即時消える義務ではない。",
+        "sourceIds": [
+          "ppc-general"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/personal-data-after-account-closure.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "退会済みの表示とデータの保管を示すイメージを見て考える男性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/12-personal-data-after-account-closure.md",
+      "sha256": "85b8c7c4e94223b0346213746eac48c1f2dfdb55acf6c0e817f81e4f17696df1",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "community-support-center-consultation",
+    "slug": "community-support-center-consultation",
+    "title": "地域包括支援センターとは？介護の前から相談できること",
+    "summary": "地域包括支援センターは、高齢者の暮らしを総合的に支える相談窓口です。相談例、専門職の役割、担当窓口の探し方と地域ごとの違いを紹介します。",
+    "seoTitle": "地域包括支援センターとは？介護の前から相談できること",
+    "metaDescription": "地域包括支援センターは、高齢者の暮らしを総合的に支える相談窓口です。相談例、専門職の役割、担当窓口の探し方と地域ごとの違いを紹介します。",
+    "introduction": [
+      "親の暮らしが少し心配。でも、介護が必要かどうかは分からない。そんなときに、最初から制度名や必要なサービスを選ぶのは難しいものです。地域包括支援センターは、困りごとを整理するところから相談できる、高齢者の身近な窓口です。"
+    ],
+    "category": "family-care",
+    "primaryAudience": "personal",
+    "audienceDescription": "高齢の家族の生活や介護について相談先を探す方",
+    "tags": [
+      "地域包括支援センター 相談"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-13",
+    "editionDate": "2026-12-13",
+    "publishedTimestamp": "2026-12-13T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "senior-care-facility-types",
+      "age-friendly-community"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "support",
+        "label": "厚生労働省：地域包括支援センターの役割",
+        "href": "https://www.mhlw.go.jp/content/12200000/000651547.pdf",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "aichi",
+        "label": "愛知県：地域包括支援センター",
+        "href": "https://www.pref.aichi.jp/soshiki/fukushi-kikaku/chiikihoukatu-center.html",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "介護サービスの申し込みだけをする場所ではない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "地域包括支援センターは、地域で暮らす高齢者を保健・医療・福祉などの面から総合的に支える機関です。厚生労働省の資料では、総合相談、権利擁護、介護予防、継続的な支援の調整などが役割として示されています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "例えば、最近外へ出なくなった、家事が負担になってきた、どこへ介護の相談をすればよいか分からない、といった話が入口になります。本人だけでなく、家族が生活の変化を相談することも考えられます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、相談しただけで介護認定や希望するサービスの利用が決まるわけではありません。必要に応じて、別の手続きや関係機関へつながります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "違う専門を持つ人が、連携して考える",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "保健師等、社会福祉士、主任介護支援専門員などの専門職が連携することが、センターの特徴です。健康のこと、生活上の困難、権利を守ることを、別々の問題として放置せずに考えられます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一人の担当者が全てを解決するというより、相談内容に応じて医療機関や介護事業所などと調整する役割があります。お金の使い方が心配、支援を受ける手続きが分からない、といった相談も、まず状況を話すきっかけになります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "どの窓口へ、何を持って相談する？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "担当は一般に、本人が住んでいる地域ごとに分かれます。自治体の公式サイトや担当部署で、住所を伝えて窓口を確認しましょう。名称が異なる場合や、受付時間、訪問相談の対応などに地域差があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "愛知県の公式案内では相談は無料とされています。利用を考える地域の案内でも、相談方法や予約の要否を確認すると安心です。離れて暮らす家族から連絡するときは、自分の住所ではなく、支援を受ける本人の地域を確認します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "相談前には「いつ頃から」「どんな場面で」「本人はどう感じているか」をメモしておくと、話の助けになります。必要なことがまだ分からなくても構いません。個人情報を含む資料は、担当者から案内された必要な範囲で共有してください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "全てを家族だけで判断してから相談する必要はありません。心配の輪郭を一緒に整理できる窓口を知っておくことも、暮らしの備えの一つです。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "制度・役割・相談例・担当窓口を知る",
+    "primaryKeyword": "地域包括支援センター 相談",
+    "topicClusterId": "december-2026-family-care",
+    "claims": [
+      {
+        "text": "地域包括支援センターは総合相談、権利擁護、介護予防等を担い、保健師等・社会福祉士・主任介護支援専門員が連携する。",
+        "sourceIds": [
+          "support"
+        ],
+        "verified": true
+      },
+      {
+        "text": "愛知県の案内では相談無料とされ、居住地域を担当する窓口へ相談するよう案内されている。",
+        "sourceIds": [
+          "aichi"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/community-support-center-consultation.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "地域包括支援センターで相談員と話す高齢女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/13-community-support-center-consultation.md",
+      "sha256": "c172811c6265d5ab74b1d4a06cb5af2130e389a3d5d1c1dac4c785d4c950aaf6",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lost-property-return-in-japan",
+    "slug": "lost-property-return-in-japan",
+    "title": "日本で落とし物が戻る背景は？制度と届ける行動を考える",
+    "summary": "落とし物が戻る背景には、拾う人の行動に加え、届出と照合の仕組みがあります。世界一といった比較を避け、日本の制度が返還を支える流れを解説します。",
+    "seoTitle": "日本で落とし物が戻る背景は？制度と届ける行動を考える",
+    "metaDescription": "落とし物が戻る背景には、拾う人の行動に加え、届出と照合の仕組みがあります。世界一といった比較を避け、日本の制度が返還を支える流れを解説します。",
+    "introduction": [
+      "なくした手袋が案内所に届いていた。財布が警察から戻ってきた。そんな経験をすると、「日本ではどうして落とし物が戻るのだろう」と考えたくなります。ただ、日本が世界一だと比べられる根拠があるかどうかは、別の問いです。"
+    ],
+    "category": "lost-items",
+    "primaryAudience": "personal",
+    "audienceDescription": "日本の落とし物文化や返還の仕組みに関心がある方",
+    "tags": [
+      "日本 落とし物 戻る 理由"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-14",
+    "editionDate": "2026-12-14",
+    "publishedTimestamp": "2026-12-14T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "why-we-help-strangers",
+      "lost-property-retention"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "lost",
+        "label": "警察庁：遺失届のポイント",
+        "href": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/loss.html",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "lost-stats",
+        "label": "警察庁：令和8年警察白書「遺失物の取扱い」",
+        "href": "https://www.npa.go.jp/hakusyo/r08/honbun/html/cc2231000.html",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "返還には、いくつもの段階がある",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "落とし物が戻るには、誰かが気付き、届け、保管され、持ち主と結び付く必要があります。拾った人の善意だけでなく、それを受け取る窓口や、情報を照合する仕組みも関わっています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "警察庁の案内では、拾得物として届けられた物件と、遺失届の内容を照合して持ち主を探します。落とした側の情報と、見つかった側の情報が、同じ仕組みへ入ることに意味があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "例えば「黒い財布」だけでは、似た物がたくさんあるかもしれません。特徴やなくした場所などを具体的に伝えることは、持ち主を確かめる手掛かりになります。届出があるだけで返還が保証されるわけではありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "「戻った物の数」と「戻る確率」は違う",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "2026年の警察白書によると、2025年中の届出拾得物は約3,200万点です。これは、一定の施設が届け出たうえで自ら保管する分も含みます。一方、物品の返還は、警察へ提出された物のうち約1,130万点とされています。対象範囲が違うので、この二つを割って返還率にはできません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "警察に届けられた物の記録があっても、届けられずに失われた物の全体数まで分かるとは限りません。そのため、記録から安易に「日本で落とした物の何割が戻る」と計算することはできません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "国ごとに制度、集計対象、保管方法が違えば、数字をそのまま並べることも難しくなります。国際的な共通条件の比較がないまま「世界一」と書くことは避けたいところです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "身近な体験は大切ですが、自分に戻った一度の出来事だけで、社会全体の確率を決めることもできません。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "善意を受け渡せる、分かりやすい仕組み",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "拾った物をどこへ届ければよいか分かることは、行動を選びやすくします。持ち主も、施設や警察の窓口を探せることで、探す範囲を整理できます。制度には、知らない人同士の行動をつなぐ役割があるのです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "「落とし物を届けるのが望ましい」という規範も背景として考えられます。ただし、制度や規範がそれぞれ返還にどれだけ寄与するかは、この案内だけでは測れません。国民性を一つの性格として説明する必要もありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "物が戻るという出来事は、拾った人、受け付ける人、探す人の行動が重なって生まれます。日本の落とし物文化を考えるなら、その連携を支える身近な窓口にも目を向けてみてください。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "返還を支える制度と行動を、国民性の断定なしに理解する",
+    "primaryKeyword": "日本 落とし物 戻る 理由",
+    "topicClusterId": "december-2026-lost-items",
+    "claims": [
+      {
+        "text": "警察庁は、届けられた拾得物と遺失届の内容を照合して遺失者を探す仕組みを説明している。",
+        "sourceIds": [
+          "lost"
+        ],
+        "verified": true
+      },
+      {
+        "text": "届出資料だけでは、届けられなかった落とし物全てを含む返還率や国際順位は求められない。",
+        "sourceIds": [
+          "lost"
+        ],
+        "verified": true
+      },
+      {
+        "text": "2025年中の届出拾得物約3,200万点は特例施設占有者保管分を含み、警察提出物品の返還約1,130万点とは母集団が異なる。",
+        "sourceIds": [
+          "lost-stats"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/lost-property-return-in-japan.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "交番の前で財布を受け渡す警察官と二人の利用者"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/14-lost-property-return-in-japan.md",
+      "sha256": "ccb80034441d703fd6a26dfb47fa02c8a2637482f5c692668009e2cfab918a74",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qr-error-correction",
+    "slug": "qr-error-correction",
+    "title": "QRコードは、なぜ一部が欠けても読み取れるの？誤り訂正の仕組み",
+    "summary": "QRコードの復元を支える誤り訂正を、余分な情報を加える考え方から解説。復元率と欠けた面積の違いや、読み取りを保証できない理由も整理します。",
+    "seoTitle": "QRコードは、なぜ一部が欠けても読み取れるの？誤り訂正の仕組み",
+    "metaDescription": "QRコードの復元を支える誤り訂正を、余分な情報を加える考え方から解説。復元率と欠けた面積の違いや、読み取りを保証できない理由も整理します。",
+    "introduction": [
+      "少し汚れたQRコードでも、読み取れることがあります。これは、読み取り機が画像の続きを想像しているからではありません。QRコードには、情報の一部が正しく読めなくても、元のデータを取り戻すための仕組みが組み込まれています。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "QRコードの技術に興味がある一般読者",
+    "tags": [
+      "QRコード 誤り訂正"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-15",
+    "editionDate": "2026-12-15",
+    "publishedTimestamp": "2026-12-15T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "qr-code-inventor",
+      "qr-scanning-personal-information"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "qr-primary",
+        "label": "デンソーウェーブ｜QRコードの誤り訂正機能について",
+        "href": "https://www.qrcode.com/about/error_correction.html",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "元の情報に、復元のための情報を加える",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "この仕組みを「誤り訂正」といいます。QRコードでは、元のデータに数学的な関係を持つ情報を追加する、リード・ソロモン符号が使われています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "たとえるなら、受け取った数字が条件に合うかを確かめる手掛かりを、本文とは別に添えるようなものです。ただし、同じ文章を丸ごと二つ書いているわけではありません。決められた計算の関係を使って、一定の範囲で誤りを訂正します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "そのため、見た目の全てを読めなかった場合でも、元の文字列などを復元できることがあります。汚れを無視しているのではなく、余分に持たせた情報を役立てているのです。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "「何％まで」は、紙の面積の話ではない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "QRコードにはL・M・Q・Hという誤り訂正レベルがあります。復元能力について割合が示されることがありますが、これはデータを扱う単位であるコードワードに関する目安です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "紙の30％を好きな場所から切り取っても必ず読める、といった意味ではありません。同じ面積の汚れでも、どの情報が、どのように影響を受けるかが違います。"
+          },
+          {
+            "type": "paragraph",
+            "text": "また、コードの位置や向きを見つけるための模様まで、無条件に復元できるわけではありません。データの誤り訂正と、まず画像からコードを見つける処理は、役割が異なります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "強い誤り訂正なら、何も気にしなくてよい？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "復元用の情報を増やすと、その分だけ場所が必要です。同じ大きさのコードへ多くの情報を入れれば、模様が細かくなる場合もあります。訂正能力だけでなく、印刷の状態や読み取る環境も考える必要があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "大切なのは、誤り訂正を「わざと傷つけてよい余裕」と考えないことです。読めるかどうかを一度試しただけで、別の端末や明るさでも同じ結果になるとは限りません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "復元の仕組みがあるからこそ、日常の小さな汚れに耐えられることがあります。それでも、きれいに保ち、読み取りを確かめる。その基本を支える、目に見えない工夫が誤り訂正なのです。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "誤り訂正を面積の保証と混同せず理解する",
+    "primaryKeyword": "QRコード 誤り訂正",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "QRコードのデータにはリード・ソロモン符号による誤り訂正用の情報が加えられる。",
+        "sourceIds": [
+          "qr-primary"
+        ],
+        "verified": true
+      },
+      {
+        "text": "L・M・Q・Hの復元能力はコードワードに関する値であり、任意の同割合の面積欠損を保証するものではない。",
+        "sourceIds": [
+          "qr-primary"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/qr-error-correction.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "一部が欠けたQRコードの読み取りと誤り訂正を示すイメージ"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/15-qr-error-correction.md",
+      "sha256": "e009cadcfe2ecfdadb5e0c564e96f652ebb47cddc01f39c85b630f6164597e31",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "identity-document-images",
+    "slug": "identity-document-images",
+    "title": "なぜ本人確認で運転免許証の画像を求められるの？目的と確認したいこと",
+    "summary": "本人確認書類の画像を求める理由は、法令や取引、確認方法によって異なります。画像の提出と保管を分け、目的・窓口・代替方法の確認点を解説します。",
+    "seoTitle": "なぜ本人確認で運転免許証の画像を求められるの？目的と確認したいこと",
+    "metaDescription": "本人確認書類の画像を求める理由は、法令や取引、確認方法によって異なります。画像の提出と保管を分け、目的・窓口・代替方法の確認点を解説します。",
+    "introduction": [
+      "手続きの途中で「本人確認書類の画像を送ってください」と表示されると、なぜ必要なのか気になります。本人確認には、名前を入力するだけでは分からない、手続きをしている人と名義人の関係を確かめる役割があります。ただし、どのサービスでも免許証の画像が必要というわけではありません。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "オンラインの本人確認に不安や疑問がある方",
+    "tags": [
+      "本人確認 免許証 画像 なぜ"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-16",
+    "editionDate": "2026-12-16",
+    "publishedTimestamp": "2026-12-16T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "wallet-contents-safety",
+      "personal-data-after-account-closure"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "identity",
+        "label": "警察庁：犯罪収益移転防止に関する年次報告書（令和7年）",
+        "href": "https://www.npa.go.jp/sosikihanzai/jafic/nenzihokoku/data/jafic_2025.pdf",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "retention-law",
+        "label": "個人情報保護委員会：個人情報の保存期間 Q5-2",
+        "href": "https://www.ppc.go.jp/all_faq_index/faq1-q5-2/",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "ppc-general",
+        "label": "個人情報保護委員会：通則編ガイドライン",
+        "href": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "法令による確認と、運営上の確認を分ける",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "金融機関など一定の事業者には、犯罪収益移転防止法に基づき、対象となる取引で本人特定事項などを確認する義務があります。警察庁の資料では、対象業種や取引、確認の方法が整理されています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一方、あらゆる会員登録に同じ法律が当てはまるわけではありません。事業者が不正利用防止などのため、独自に確認を行う場合もあります。「法律で必要」と説明されているときは、何の手続きについての話かを見ることが大切です。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "画像を送ることだけが、本人確認ではない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "画像で書類を確認する方法のほかにも、ICチップの情報を利用するなど、複数の確認方法があります。利用できる方法は、法令、手続き、本人が用意できるものによって異なります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "運転免許証も、全ての人が持っている書類ではありません。別の書類や確認方法が使えるかは、公式の案内や窓口で確認します。手続きが必要だからといって、届いた不審なメールへ直接画像を返信しないようにしましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "制度には改正や施行時期の違いもあります。将来の方式見直しの案内を、すでに全サービスで義務になったルールと受け取らないことも必要です。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "確認のための取得と、その後の保存は別の問い",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "画像を使って確認する必要があることと、その画像をどれだけ長く保管する必要があるかは別です。保存する記録の種類や期間は、適用される法令と利用目的などによって変わります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "個人情報保護法は、あらゆる個人情報に同じ保存期間を定めているわけではありません。だからこそ、提出前に、取得する項目、使う目的、保管や削除の方針を確認する意味があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "説明が分からないときは、公式サイトから問い合わせ先を確かめ、「この手続きに必要な情報」「画像を保存するか」「代替方法があるか」を分けて尋ねると整理しやすくなります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本人確認は、情報を多く集めるほどよいものではありません。確認したいことに対して必要な方法なのか。その説明が、利用する側にも届いていることが大切です。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "本人確認の目的と画像提出・保存の条件の違いを知る",
+    "primaryKeyword": "本人確認 免許証 画像 なぜ",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "犯罪収益移転防止法による取引時確認は、対象事業者・取引に応じた条件で求められる。",
+        "sourceIds": [
+          "identity"
+        ],
+        "verified": true
+      },
+      {
+        "text": "個人情報保護法による保存の考え方から、全サービスへ免許証画像の一律・永久保存義務があるとはいえない。",
+        "sourceIds": [
+          "retention-law"
+        ],
+        "verified": true
+      },
+      {
+        "text": "個人データの取得目的・保存・消去は別に確認する。保存期間に全データ共通の期限はない。",
+        "sourceIds": [
+          "ppc-general"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/identity-document-images.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "本人確認書類を手にスマートフォンの確認画面を見る女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/16-identity-document-images.md",
+      "sha256": "bc3a1eaff3af79f6093baf6c7ce14363bbf227b6c66a9d50f276a0093e0530bb",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "children-lost-in-crowds",
+    "slug": "children-lost-in-crowds",
+    "title": "子どもはなぜ人混みで迷子になるの？見える景色と注意の違い",
+    "summary": "人混みで子どもが見る景色は、大人と同じとは限りません。注意や視覚の発達研究の限界を踏まえ、責めるより先にできる準備と対応を考えます。",
+    "seoTitle": "子どもはなぜ人混みで迷子になるの？見える景色と注意の違い",
+    "metaDescription": "人混みで子どもが見る景色は、大人と同じとは限りません。注意や視覚の発達研究の限界を踏まえ、責めるより先にできる準備と対応を考えます。",
+    "introduction": [
+      "さっきまで隣にいたのに、ふと姿が見えない。人混みでは、ほんの短い間に親子の間へ人が入り込むことがあります。子どもが迷子になる理由を「言うことを聞かなかったから」だけで考えると、見落としてしまうことがあります。"
+    ],
+    "category": "family-care",
+    "primaryAudience": "personal",
+    "audienceDescription": "子どもと混雑する場所へ出掛ける保護者",
+    "tags": [
+      "子ども 人混み 迷子"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-17",
+    "editionDate": "2026-12-17",
+    "publishedTimestamp": "2026-12-17T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "losing-sight-in-crowds"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "child-vision",
+        "label": "発達期の視覚とクラウディングに関する原著研究",
+        "href": "https://discovery.ucl.ac.uk/id/eprint/10148072/",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "同じ場所でも、目線からの景色は違う",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "大人には先まで見える通路でも、子どもの高さからは人の体や荷物で見通せない場合があります。振り向いたとき、目印にしていた大人の服が、別の人に隠れることもあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "これは、子どもが不注意だという説明とは違います。周囲の情報がどのように届くか、という環境側の問題もあるのです。年齢、背の高さ、歩く速さが違えば、大人と同じ判断や移動を求めることはできません。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "見えているものを、全て見分けられるわけではない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "視覚研究では、周囲に模様などが集まると対象を見分けにくくなる「クラウディング」が調べられています。発達期の子どもの視覚でも検討される現象です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、実験用の刺激を見る課題は、実際に親を探す場面とは異なります。この結果から、迷子の原因の何割が視覚にあるかを計算したり、全ての子どもの能力を一律に説明したりすることはできません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "気になる物へ注意が向くこと、通路が分かれること、保護者も別のことに気を取られることなどが重なる場面もあります。一つの原因を探すより、離れやすい状況を減らす視点が役に立ちます。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "「はぐれない約束」と「はぐれた後の約束」",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "混雑する場所へ入る前に、移動の仕方を決めておくと安心です。手をつなぐ、曲がる前に声を掛ける、保護者が複数いるときも誰が見ているか曖昧にしない、といった具体的な約束です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "もし離れたら、施設の係員や案内所へ助けを求めることを、年齢に合わせて伝えておきましょう。「入口で待つ」という約束も、大きな施設に入口が複数あれば曖昧になります。実際の場所で、子どもが理解できる目印を一緒に確かめます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "見失ったときは、施設の係員などへ速やかに相談し、年齢や服装、最後に一緒にいた場所を伝えます。再会した後は、まず無事を確かめ、どこで分からなくなったかを落ち着いて聞いてください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "子どもに注意を求めるだけでなく、子どもの位置から場面を見直す。そのひと手間が、次の外出の準備になります。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "発達・見通し・事前の約束を単一の原因へまとめず理解する",
+    "primaryKeyword": "子ども 人混み 迷子",
+    "topicClusterId": "december-2026-family-care",
+    "claims": [
+      {
+        "text": "視覚のクラウディング研究では、周囲の刺激が対象の見分けを妨げる現象を発達期の視覚でも検討している。",
+        "sourceIds": [
+          "child-vision"
+        ],
+        "verified": true
+      },
+      {
+        "text": "視覚実験は迷子の発生率・全原因を測ったものではなく、日常の迷子への適用は考察にとどまる。",
+        "sourceIds": [
+          "child-vision"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/children-lost-in-crowds.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "人の多い商業施設で周囲を見渡す子ども"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/17-children-lost-in-crowds.md",
+      "sha256": "df003fbaad218819aa039bd04993bd4fd587622177def276fcde7c741e728689",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "emergency-family-contact-away",
+    "slug": "emergency-family-contact-away",
+    "title": "外出先で倒れたとき、家族にはどうやって連絡がいくの？",
+    "summary": "救急対応と家族への連絡は別の手続きです。119番通報を優先しながら、連絡先や医療情報を必要なときに確認できる備えと、その限界を説明します。",
+    "seoTitle": "外出先で倒れたとき、家族にはどうやって連絡がいくの？",
+    "metaDescription": "救急対応と家族への連絡は別の手続きです。119番通報を優先しながら、連絡先や医療情報を必要なときに確認できる備えと、その限界を説明します。",
+    "introduction": [
+      "一人で外出しているときに体調を崩したら、家族へ知らせてもらえるのでしょうか。救急隊や医療機関が対応しても、本人の身元や連絡先がすぐ分かるとは限りません。「助けを呼ぶこと」と「家族へ連絡すること」は、分けて備えておく必要があります。"
+    ],
+    "category": "family-care",
+    "primaryAudience": "personal",
+    "audienceDescription": "外出時のもしもに備えたい本人・家族",
+    "tags": [
+      "外出先 倒れた 家族 連絡"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-18",
+    "editionDate": "2026-12-18",
+    "publishedTimestamp": "2026-12-18T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "smartphone-emergency-sos",
+      "winter-accidents-older-adults"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "emergency",
+        "label": "消防庁：応急手当WEB講習・119番通報とAEDの依頼",
+        "href": "https://www.fdma.go.jp/relocation/kyukyukikaku/oukyu/01futsu/05shinpai/01_05_02.html",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "emergency-card",
+        "label": "気象庁下関地方気象台：防災ワークショップ資料",
+        "href": "https://www.data.jma.go.jp/shimonoseki/shosai/ws/shiryo/WSmanual_Ver202309.pdf",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "まず優先するのは、救急対応",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "倒れている人を見つけたときは、周囲の安全を確認し、呼び掛けへの反応などを確かめます。反応がなければ応援を求め、119番通報やAEDの手配を行い、通信指令員の指示に従ってください。家族の番号を探すために、通報を遅らせないことが大切です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "心肺蘇生などの対応は、呼吸の状態などによって判断が必要です。ここでは全手順を代用せず、指令員の案内や応急手当講習を頼ってください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "家族へつながることは大切ですが、家族の到着を待たないと救急車を呼べない、ということではありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "連絡先が分かるかどうかは、その場で異なる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "本人が話せれば、名前や連絡したい相手を伝えられます。意識がなく話せない場合には、所持品やその場の状況などが手掛かりになる可能性がありますが、必ず特定できるとはいえません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "スマートフォンを持っていても、ロックされた端末の中を誰でも確認できるわけではありません。緊急時に表示できる情報の設定も、機種や設定内容によって違います。登録してあるつもりでも、別の人が必要な場面で見つけられるかは、確かめておきたい点です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "救急隊や医療機関がどの順序で家族へ連絡するかは、本人の状態や現場の事情などで異なります。「病院へ着けば自動的に家族へ電話が入る」と一律には考えない方がよいでしょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "連絡のために、持ち歩く情報を選ぶ",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "公的な防災資料には、緊急時に名前や連絡先を伝えるカードを携帯する備えが紹介されています。連絡を受ける相手に了承を取り、普段つながる番号かを確かめておくことが重要です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "必要に応じて、持病や服薬など、医療者へ伝えたい情報も別に整理できます。ただし、通り掛かりの人へ常に全てを見せる必要はありません。誰に何を伝えるかを分けて考えます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "住所や電話番号が変わったら、紙も端末も更新します。家族で「外出中に何かあったら、まず誰に連絡してほしいか」を話しておくことも、情報を探す負担を減らす準備です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "備えは、救急対応や連絡の成功を保証するものではありません。それでも、必要な情報へたどり着く手掛かりを整えておくことには意味があります。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "救命の優先順位と家族への連絡の備えを区別する",
+    "primaryKeyword": "外出先 倒れた 家族 連絡",
+    "topicClusterId": "december-2026-family-care",
+    "claims": [
+      {
+        "text": "反応がない人を見つけた際は応援・119番通報・AEDの依頼と指令員の案内が重要になる。",
+        "sourceIds": [
+          "emergency"
+        ],
+        "verified": true
+      },
+      {
+        "text": "気象庁の防災資料は、氏名や緊急連絡先等を伝えられない場合に備えた携帯カードを紹介している。",
+        "sourceIds": [
+          "emergency-card"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/emergency-family-contact-away.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "屋外で座り込んだ高齢男性を支えながら電話をかける女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/18-emergency-family-contact-away.md",
+      "sha256": "df1faf63a4bce05eebd228ed6dc99806fcdd776aebc7fc4da5b8ae35137bb6b6",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dogs-recognize-their-name",
+    "slug": "dogs-recognize-their-name",
+    "title": "犬は自分の名前を理解しているの？音への反応と「意味」の違い",
+    "summary": "名前を呼ぶと振り向く犬。発音を変えて反応を調べた研究から、音の識別と、人間のように自分を理解することの違いを考えます。",
+    "seoTitle": "犬は自分の名前を理解しているの？音への反応と「意味」の違い",
+    "metaDescription": "名前を呼ぶと振り向く犬。発音を変えて反応を調べた研究から、音の識別と、人間のように自分を理解することの違いを考えます。",
+    "introduction": [
+      "名前を呼ぶと、犬が顔を上げる。私たちには自然な会話のように感じられます。でも犬は、その音をどんなふうに聞いているのでしょう。「反応できること」と、「これは自分の名前だと人間と同じように理解すること」は、分けて考える必要があります。"
+    ],
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "犬と暮らす方、言葉と動物の認知に関心がある方",
+    "tags": [
+      "犬 自分の名前 理解"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-19",
+    "editionDate": "2026-12-19",
+    "publishedTimestamp": "2026-12-19T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "dog-homing-senses",
+      "dog-owner-voice"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "dog-name",
+        "label": "犬の母音・子音の識別研究（メリーランド大学公開原著）",
+        "href": "https://dogs.umd.edu/publications/Mallikarjun2021.pdf",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "名前の発音を変えて、反応を見る",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "犬が自分の名前をどう聞き分けるかを調べた研究があります。メリーランド大学の研究者らは、いつもの名前と、母音や子音を変えた語を聞かせて、反応を比較しました。"
+          },
+          {
+            "type": "paragraph",
+            "text": "その結果、名前と母音を変えた語との間には、聞く反応の違いが見られました。一方、子音を変えた語については、同じようには区別されない結果が示されています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "これは、犬が名前をただの物音と全く同じように聞いているわけではないことを考える手掛かりになります。同時に、人間が文字や発音を細かく区別する仕方を、そのまま犬へ当てはめられないことも示しています。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "音を覚えることと、自分を指すと理解すること",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "名前の後に遊びが始まる、ごはんが出る、飼い主がこちらを見る。日々の経験の中で、その音は注意を向ける合図になり得ます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、呼ばれて振り向くという行動だけから、犬が人間と同じ「自分」という概念を持ち、そのラベルとして名前を捉えていると結論づけることはできません。紹介した実験も、自己認識の全体を測ったものではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "名前への反応には、声を出した人、声の調子、距離、そのとき犬が何をしていたかも関係する可能性があります。呼んでも振り向かなかった一度の出来事を、「名前を忘れた」「無視した」と決めない方がよいでしょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "名前は、日々の関わりの入口",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "家庭で名前を呼ぶ場面を振り返ると、こちらへ注意を向けてほしいとき、安心させたいときなど、いろいろな役割があります。人間が使う意味の全てが、そのまま犬へ伝わっているとは限りません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "遠くから呼んだ場合に必ず戻ることも、この研究からは保証できません。名前を知っていそうだからといって、外でリードを外してよい理由にはならないのです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "犬が何を理解しているかを考えるときは、できることを小さく区切って観察するのが役立ちます。音の違いに気付くこと、合図と行動を結び付けること、自分を表す言葉として理解すること。それらを一緒にしないほど、身近な反応の面白さが見えてきます。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "名前への反応から分かることと分からないことを知る",
+    "primaryKeyword": "犬 自分の名前 理解",
+    "topicClusterId": "december-2026-pets",
+    "claims": [
+      {
+        "text": "名前と母音・子音を変えた語を聞かせる研究では、母音を変えた語との反応差と子音を変えた語との違いが報告された。",
+        "sourceIds": [
+          "dog-name"
+        ],
+        "verified": true
+      },
+      {
+        "text": "音の違いへの反応を調べた実験は、人間と同じ自己概念を犬が持つかを検証していない。",
+        "sourceIds": [
+          "dog-name"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/dogs-recognize-their-name.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "公園で犬に向かって声をかける女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/19-dogs-recognize-their-name.md",
+      "sha256": "f32e591de5694f20e036865441ed303a60cb2da56692535f3964a99094527a25",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "age-friendly-community",
+    "slug": "age-friendly-community",
+    "title": "高齢者が安心して暮らせる街には、何が必要なの？",
+    "summary": "見守りだけで街の安心はつくれるのでしょうか。WHOの8領域を手掛かりに、交通、住まい、社会参加、情報へのアクセスを暮らしの場面から考えます。",
+    "seoTitle": "高齢者が安心して暮らせる街には、何が必要なの？",
+    "metaDescription": "見守りだけで街の安心はつくれるのでしょうか。WHOの8領域を手掛かりに、交通、住まい、社会参加、情報へのアクセスを暮らしの場面から考えます。",
+    "introduction": [
+      "安心して暮らせる街と聞くと、見守る人や相談窓口を思い浮かべるかもしれません。けれど、外へ出るための段差、休める場所、読める案内も、暮らしやすさに関わります。支援を受けることだけでなく、本人が望むことを続けられる環境が大切です。"
+    ],
+    "category": "municipal-community",
+    "primaryAudience": "municipal",
+    "audienceDescription": "地域の暮らしや高齢者支援を考える方",
+    "tags": [
+      "高齢者 安心 街づくり"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-20",
+    "editionDate": "2026-12-20",
+    "publishedTimestamp": "2026-12-20T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "community-connections-daily-life",
+      "community-support-center-consultation"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "age-city",
+        "label": "WHO：高齢者にやさしい都市・地域の8領域",
+        "href": "https://www.who.int/news/item/19-04-2023-who-releases-new-guide-on-developing-national-programmes-for-age-friendly-cities-and-communities",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "participation",
+        "label": "内閣府：令和8年版高齢社会白書「学習・社会参加」",
+        "href": "https://www8.cao.go.jp/kourei/whitepaper/w-2026/html/zenbun/s1_2_3.html",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "安心を、暮らしの場面へ分けてみる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "WHOは、高齢者にやさしい都市や地域を考える枠組みとして、住居、交通、屋外空間と建物、地域支援と保健サービス、コミュニケーションと情報、社会参加、尊重と包摂、市民参加と雇用の8領域を挙げています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "例えば、診療所が近くにあっても、そこへ行く道に休める場所がなければ通いにくいかもしれません。行事が開かれていても、案内が読めなければ参加を選べません。一つの設備や制度だけでは、行動の途中にある困難を捉えきれないのです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "8領域は、整えれば全ての事故や不安がなくなるという保証ではありません。何が参加の妨げになっているかを点検するための視点です。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "「安全のため」が、本人の選択を狭めていないか",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "転ばないように外出を控えてもらう。心配だから家族が全て決める。善意からの対応でも、本人が続けたい活動を失ってしまう場合があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "高齢者といっても、体力、視力、聞こえ方、生活の希望は異なります。年齢で一括りにするより、どの場面が負担か、どこは自分で行いたいかを聞く必要があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "情報の出し方も同じです。端末を使う方法に加えて、紙や窓口など別の入口があれば、使い慣れた方法を選びやすくなります。詳しい説明があっても、たどり着けなければ役立ちません。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "街を使う人の声を、改善の手掛かりに",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "高齢社会白書には、社会活動への参加と生きがいの感じ方に関連がある集計が載っています。ただし、参加すれば必ず生きがいが増えるという実験結果ではありません。参加しやすい健康状態や環境など、ほかの条件も考えられます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "だからこそ、活動へ誘うだけでなく、移動、費用、時間、情報の分かりやすさといった条件も見直したいところです。参加しない選択を否定する必要もありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "家から目的地まで一緒に歩いてみると、地図では分からない困難が見つかることがあります。安心して暮らせる街は、守る側の想定だけではなく、実際に暮らす人の経験から考え続ける街でもあるのでしょう。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "高齢者にやさしい街の要素を本人の参加・選択も含めて知る",
+    "primaryKeyword": "高齢者 安心 街づくり",
+    "topicClusterId": "december-2026-municipal-community",
+    "claims": [
+      {
+        "text": "WHOは住居・交通・屋外空間等を含む8領域を高齢者にやさしい都市・地域の枠組みとして示している。",
+        "sourceIds": [
+          "age-city"
+        ],
+        "verified": true
+      },
+      {
+        "text": "高齢社会白書の社会活動と生きがいの集計は関連を示すもので、参加の因果効果の証明ではない。",
+        "sourceIds": [
+          "participation"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/age-friendly-community.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "バス停のベンチに座る高齢女性と話す女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/20-age-friendly-community.md",
+      "sha256": "36e288bfc521131fc21ed709adfa009dafd1604240dc2cce80e70c4d3517c07a",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "smart-tags-location-mechanism",
+    "slug": "smart-tags-location-mechanism",
+    "title": "スマートタグはなぜ遠くにある物の場所が分かるの？通信の仕組みを整理",
+    "summary": "近距離の電波しか届かないタグが、遠くで見つかるのはなぜでしょう。周辺端末を介する方式とGPS・通信回線の違い、位置表示の限界を解説します。",
+    "seoTitle": "スマートタグはなぜ遠くにある物の場所が分かるの？通信の仕組みを整理",
+    "metaDescription": "近距離の電波しか届かないタグが、遠くで見つかるのはなぜでしょう。周辺端末を介する方式とGPS・通信回線の違い、位置表示の限界を解説します。",
+    "introduction": [
+      "鍵につけた小さなタグが、離れた場所で見つかったと表示される。タグから自分のスマートフォンまで、電波が直接届いているのでしょうか。実は「スマートタグ」と呼ばれる物でも、場所を知る方法は一種類ではありません。"
+    ],
+    "category": "lost-items",
+    "primaryAudience": "personal",
+    "audienceDescription": "持ち物の位置情報の仕組みに興味がある方",
+    "tags": [
+      "スマートタグ 仕組み 遠く"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-21",
+    "editionDate": "2026-12-21",
+    "publishedTimestamp": "2026-12-21T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "qr-error-correction",
+      "qr-scanning-personal-information"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "tag",
+        "label": "IETF：Finding Tracking Tags（技術草案01）",
+        "href": "https://datatracker.ietf.org/doc/html/draft-ietf-dult-finding-01",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "gps",
+        "label": "GPS.gov：GPSの構成と受信機",
+        "href": "https://www.gps.gov/gps",
+        "checkedAt": "2026-11-29"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "近くの端末が、場所の手掛かりを届ける方式",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "近距離の無線を使うタグの中には、近くを通った対応端末に存在を検出してもらい、その端末の場所を手掛かりに、所有者へ情報を届ける方式があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "IETFの技術草案「Finding Tracking Tags」も、周辺の端末が見つけたタグと場所を報告し、所有者が確認するネットワークを説明しています。これは方式を理解する資料であり、現在は期限切れの草案です。全ての製品が同じ仕様に従うという意味ではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "このような方式では、タグが遠方の持ち主へ直接長距離通信をする必要はありません。近くの端末と、その先のネットワークが、別々の役割を担っています。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "GPSと、場所を知らせる通信は別",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "GPSなどの衛星測位は、受信した信号を使って位置を求める技術です。一方、その位置を離れた人へ届けるには、別に通信の経路が必要になります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "タグ自体が測位し、携帯電話の回線などで知らせる機器もあれば、近距離無線で近くを探すことを中心とする物もあります。「スマートタグだからGPSが入っている」「どこでも遠隔で分かる」とは言えません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "購入や利用を考えるときは、何で位置を求め、何を介して知らせるのかを分けて確認すると、説明を読みやすくなります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "表示された場所は、「今そこにある」と同じ？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "周辺端末が検出した情報なら、表示は検出時点の手掛かりです。その後に物が移動した場合や、近くに対応端末がない場合には、新しい情報が届かないことがあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "したがって、地図に点が出たことだけで、今もその場所にあると保証されるわけではありません。更新時刻や利用条件まで見ることが大切です。精度や使える環境も方式によって異なります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "物の位置を探す機能と、見つけた人から連絡を受ける方法も、役割が異なります。何に備えたいかを先に考えると、必要な仕組みを選びやすくなります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "小さなタグの便利さは、それだけで完結しているとは限りません。周りの端末や通信網まで含めて見ると、遠くの物が見つかる理由と、分からない場面の両方が見えてきます。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "近距離無線・周辺端末のネットワーク・GPSの役割の違いを知る",
+    "primaryKeyword": "スマートタグ 仕組み 遠く",
+    "topicClusterId": "december-2026-lost-items",
+    "claims": [
+      {
+        "text": "IETFの技術草案は、周辺端末が検出したタグとその場所を報告し、所有者が最後に検出された位置を確認する方式を説明する。",
+        "sourceIds": [
+          "tag"
+        ],
+        "verified": true
+      },
+      {
+        "text": "この草案は期限切れで標準化済みの仕様ではなく、全タグの実装・精度を保証するものではない。",
+        "sourceIds": [
+          "tag"
+        ],
+        "verified": true
+      },
+      {
+        "text": "GPS衛星の一方向信号を受け取った機器が位置を計算する。遠方所有者への通知には別の通信経路が必要。",
+        "sourceIds": [
+          "gps",
+          "tag"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/smart-tags-location-mechanism.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "持ち物の場所を示す地図画面を確認する女性とタグのイメージ"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/21-smart-tags-location-mechanism.md",
+      "sha256": "dba79480ff9b0d4e7d83dd6cc1668dbdfcdbba81a8228472083adb019090d64c",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ai-personal-information-handling",
+    "slug": "ai-personal-information-handling",
+    "title": "AIが普及すると、私たちの個人情報はどうなる？入力の前に知りたいこと",
+    "summary": "AIへ入力した情報は、保存・学習・第三者への提供で扱いが異なります。全サービスを一括りにせず、契約や設定、必要な情報だけを渡す考え方を解説します。",
+    "seoTitle": "AIが普及すると、私たちの個人情報はどうなる？入力の前に知りたいこと",
+    "metaDescription": "AIへ入力した情報は、保存・学習・第三者への提供で扱いが異なります。全サービスを一括りにせず、契約や設定、必要な情報だけを渡す考え方を解説します。",
+    "introduction": [
+      "長い文章を要約してほしい。相談文を整えてほしい。便利な生成AIですが、入力欄に貼り付けた文章には、自分やほかの人の情報が含まれていることがあります。「AIに渡す」とき、何が起きるのかを一段ずつ分けてみましょう。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "日常や仕事で生成AIを利用する方",
+    "tags": [
+      "生成AI 個人情報 入力"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-22",
+    "editionDate": "2026-12-22",
+    "publishedTimestamp": "2026-12-22T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "why-cybersecurity-is-difficult",
+      "personal-data-after-account-closure"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "ai",
+        "label": "個人情報保護委員会：生成AIサービスの利用に関する注意喚起",
+        "href": "https://www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "retention-law",
+        "label": "個人情報保護委員会：個人情報の保存期間 Q5-2",
+        "href": "https://www.ppc.go.jp/all_faq_index/faq1-q5-2/",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "入力、保存、学習は同じことではない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "入力を処理すること、履歴や記録として保存すること、モデルの学習へ利用することは、別の扱いです。入力を一時的に処理したからといって、必ず学習に使われるとは限りません。逆に、画面上の履歴を消しただけで、あらゆる記録が同時に消えるとも限りません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "個人情報保護委員会は、生成AIへ入力した個人情報が学習に利用される場合などに注意し、利用規約やプライバシーポリシーを確認するよう案内しています。保存や利用の条件は、サービス、契約、設定によって異なります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "「有料なら全て同じ」「学習しない設定なら何を入れてもよい」といった一言では判断できません。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "自分の情報と、他人から預かった情報",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "自分の予定を入力する場合と、仕事で預かった顧客の情報や、家族の病歴を入力する場合では、考えるべき条件が違います。自分が使いたいというだけで、ほかの人の情報を自由に渡せるとは限りません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "個人情報保護委員会の注意喚起は、個人情報を扱う事業者について、特定した利用目的との関係などを確認する必要も示しています。仕事で使うときは、所属先のルールや利用を認められた環境も確かめましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "第三者への提供と、内部での処理や学習利用も同じ概念ではありません。法的な判断は個別の取り扱いによるため、「AIへ入れたら全て第三者公開」と決めつけることもできません。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "入力前に、目的から情報を絞る",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "例えば文章の言い回しだけを直したいなら、実名、電話番号、住所をそのまま残す必要があるでしょうか。「担当者」「相談者」などへ置き換えても、目的を達成できるかもしれません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、名前を消すだけで必ず個人を特定できなくなるわけではありません。珍しい出来事や所属、日時の組み合わせが手掛かりになることもあります。文章全体を見て、必要な範囲に絞ることが大切です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "AIの便利さと情報の扱いは、どちらか一つを選ぶ話ではありません。何を頼みたいのか、何を渡す必要があるのか、渡した後はどう扱われるのか。その順に確かめることが、納得して使うための準備になります。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "入力・保存・学習利用・提供を区別して利用条件を確かめる",
+    "primaryKeyword": "生成AI 個人情報 入力",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "個人情報保護委員会は、入力した個人情報が学習利用等される可能性について利用規約・プライバシーポリシーを確認するよう注意喚起している。",
+        "sourceIds": [
+          "ai"
+        ],
+        "verified": true
+      },
+      {
+        "text": "全AIで同一保存期間や学習条件になるとはいえず、保存と消去は目的や適用条件を個別に確認する必要がある。",
+        "sourceIds": [
+          "retention-law"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/ai-personal-information-handling.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "個人情報を示すパソコンとAIの間に鍵付きの盾が描かれたイラスト"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/22-ai-personal-information-handling.md",
+      "sha256": "b8a85b58818631c89a109a4cbd2b754c32ea80a64d7dc92e7c3d1a7b50717100",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 3,
+      "revisionHistory": [
+        {
+          "revision": 3,
+          "change": "12/22画像のみ代表者指定の新画へ差替。他の本文・画像は承認済みのまま。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "aging-and-social-relationships",
+    "slug": "aging-and-social-relationships",
+    "title": "なぜ年齢を重ねると人とのつながりが変化するの？暮らしの節目から考える",
+    "summary": "退職、転居、家族の変化で、人と会う機会は変わります。加齢を一律の減少と捉えず、つながりの形と本人が望む関係を公的調査から考えます。",
+    "seoTitle": "なぜ年齢を重ねると人とのつながりが変化するの？暮らしの節目から考える",
+    "metaDescription": "退職、転居、家族の変化で、人と会う機会は変わります。加齢を一律の減少と捉えず、つながりの形と本人が望む関係を公的調査から考えます。",
+    "introduction": [
+      "職場で毎日顔を合わせていた人と、退職してから会わなくなった。一方で、近所や趣味の仲間と過ごす時間が増えた。年齢を重ねたときの人間関係は、単に「人数が減る」とは限りません。暮らしの形が変わることで、会う相手や関わり方も変化します。"
+    ],
+    "category": "elderly-dementia",
+    "primaryAudience": "personal",
+    "audienceDescription": "高齢期の暮らしや家族との関係を考える方",
+    "tags": [
+      "加齢 人間関係 変化"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-23",
+    "editionDate": "2026-12-23",
+    "publishedTimestamp": "2026-12-23T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "loneliness-and-social-isolation",
+      "monitoring-and-surveillance"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "ties",
+        "label": "内閣府：人々のつながりに関する基礎調査（令和7年）",
+        "href": "https://www.cao.go.jp/kodoku_koritsu/torikumi/zenkokuchousa/r7/pdf/tyosakekka_gaiyo.pdf",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "participation",
+        "label": "内閣府：令和8年版高齢社会白書「学習・社会参加」",
+        "href": "https://www8.cao.go.jp/kourei/whitepaper/w-2026/html/zenbun/s1_2_3.html",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "年齢と、一緒に起きる出来事を分ける",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "退職、転居、家族の独立、介護、親しい人との別れ。こうした出来事は、日々の時間の使い方や移動の範囲に影響します。以前と同じように会わなくなった理由を、年齢だけに求めないことが大切です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "内閣府の「人々のつながりに関する基礎調査」でも、孤独感に影響したと思う出来事として、転居や退職、家族との死別などが尋ねられています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、これは回答者自身がどう捉えたかを聞いた調査です。ある出来事が起きると必ず孤独になる、という因果関係を証明するものではありません。同じ節目でも、新しい関係を築く人や、一人の時間を心地よく感じる人もいます。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "付き合う人数だけでは、分からないこと",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "顔を合わせる相手が多くても、相談できる相手がいないことがあります。頻繁には会わなくても、必要なときに連絡できる関係が支えになる場合もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "関係の変化を考えるときは、人数や回数だけでなく、本人がその関わりをどう感じているかが重要です。家族が「外へ出た方がよい」と思っても、本人は静かに休む時間を求めているかもしれません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "高齢社会白書には社会活動と生きがいの関連が示されていますが、参加を増やせば全て解決するという意味ではありません。体調や移動、費用など、参加するための条件も異なります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "新しい関係を、以前と同じ形にしなくてもよい",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "毎日会う関係を作り直すだけが方法ではありません。時々近況を送る、短い時間だけ集まりへ出る、用事がなくても連絡してよい相手を決める、といった形もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "家族ができることは、予定を一方的に埋めるより、「今はどんな付き合いが心地よいか」を聞くことかもしれません。体調や環境が変われば、その答えも変わります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "人とのつながりは、若いときの状態をそのまま保つ競争ではありません。今の生活に合う関わりを選び直せること、望むときに誰かへ近づけること。その余地を残しておきたいものです。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "年齢そのものと生活上の出来事を分けて関係の変化を考える",
+    "primaryKeyword": "加齢 人間関係 変化",
+    "topicClusterId": "december-2026-elderly-dementia",
+    "claims": [
+      {
+        "text": "内閣府の調査では、孤独感に影響したと本人が考える出来事として転居・退職・家族との死別等を尋ねている。",
+        "sourceIds": [
+          "ties"
+        ],
+        "verified": true
+      },
+      {
+        "text": "高齢社会白書は社会活動への参加と生きがいの関連を集計しているが、活動の強制や因果の断定の根拠ではない。",
+        "sourceIds": [
+          "participation"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/aging-and-social-relationships.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "カフェのテーブルを囲んで話す四人の高齢女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/23-aging-and-social-relationships.md",
+      "sha256": "e57762219e081e0aa2fc7c7847d419d4ecd100bbf72fd59844323b6d038f2609",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pets-fear-loud-noises",
+    "slug": "pets-fear-loud-noises",
+    "title": "犬や猫はなぜ大きな音を怖がるの？反応の違いと落ち着ける備え",
+    "summary": "雷や花火への反応は犬猫それぞれで異なります。獣医大学の案内を基に、恐怖のサイン、安心できる場所の準備、受診を考える場面を整理します。",
+    "seoTitle": "犬や猫はなぜ大きな音を怖がるの？反応の違いと落ち着ける備え",
+    "metaDescription": "雷や花火への反応は犬猫それぞれで異なります。獣医大学の案内を基に、恐怖のサイン、安心できる場所の準備、受診を考える場面を整理します。",
+    "introduction": [
+      "雷が鳴ると歩き回る犬。花火の音で家具の陰へ入る猫。同じ音でも、平気な動物もいれば、強く怖がる動物もいます。人には遠くの音でも、動物にとっては、どこから来るか分からない出来事なのかもしれません。"
+    ],
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "犬や猫の音への反応が気になる飼い主",
+    "tags": [
+      "犬 猫 大きな音 怖がる"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-24",
+    "editionDate": "2026-12-24",
+    "publishedTimestamp": "2026-12-24T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "cats-small-hiding-spaces",
+      "pets-earthquake-prediction"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "noise",
+        "label": "バージニア工科大学獣医教育病院：犬猫の雷・花火への不安",
+        "href": "https://vth.vetmed.vt.edu/animal-care-tips/noise-phobia.html",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "cats",
+        "label": "隠れ箱と保護猫のストレス：無作為化比較研究",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6791553/",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "音の大きさだけで、反応は決まらない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "犬や猫の反応を「耳がよいから」の一言で説明することはできません。突然始まること、予測しにくいこと、過去の経験など、音の受け止め方に関わる条件があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "バージニア工科大学の獣医教育病院は、雷や花火に対する犬猫の不安を取り上げています。犬が歩き回る一方で、猫は動かず隠れるなど、困っている様子の見え方が違う場合もあると説明しています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "静かだから怖くない、吠えるから気が強い、と外見だけで判断しないことが大切です。同じ種類の動物でも、個体による違いがあります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "音が始まる前に、逃げ込める場所を",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "音を完全になくすのは難しくても、室内で落ち着ける場所を用意することはできます。窓や扉を閉め、安全に休める場所へ行けるようにし、脱走につながる出入口を確認します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "猫が安全な場所に隠れているなら、無理に引き出して見せる必要はありません。犬が人のそばへ来る場合も、落ち着いた態度で接します。「怖がってはいけない」と叱っても、その場面の受け止め方が変わるとは限りません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "隠れ箱が保護施設の猫の行動上のストレスを減らした研究はありますが、それだけで雷や花火への恐怖を治せるわけではありません。場所づくりと、個別の治療は役割が異なります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "慣れさせようと、大きな音を聞かせない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "怖がる音をわざと大きくして「そのうち慣れる」と待つ対応は避けたいところです。練習を行う場合も、その動物の反応に応じた進め方を、獣医師などへ相談してください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "強い震えや逃走を繰り返す、普段の食事や生活に影響する、以前は平気だったのに急に反応が変わった場合は、受診を考える理由になります。必要な対策や薬は、個体を診た獣医師が判断するものです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "人にとって楽しみな行事でも、動物には休める時間が必要なことがあります。怖がり方を比べるのではなく、その子が落ち着ける条件を、音が始まる前から整えておきましょう。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "音への恐怖の個体差と無理をさせない対応を知る",
+    "primaryKeyword": "犬 猫 大きな音 怖がる",
+    "topicClusterId": "december-2026-pets",
+    "claims": [
+      {
+        "text": "獣医大学の案内は犬猫で不安の表れ方が異なり得ること、安心できる室内環境や獣医師への相談を勧めている。",
+        "sourceIds": [
+          "noise"
+        ],
+        "verified": true
+      },
+      {
+        "text": "隠れ場所の保護猫研究は、雷や花火による恐怖を全個体で治療できることを示していない。",
+        "sourceIds": [
+          "cats"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/pets-fear-loud-noises.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "窓の外の花火に驚き毛布の下に身を寄せる犬と猫に付き添う女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/24-pets-fear-loud-noises.md",
+      "sha256": "545e8de07949a69905e98455f2269f8444edebc824871031d3c1dc82aff2e7fd",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hotel-guest-safety",
+    "slug": "hotel-guest-safety",
+    "title": "世界のホテルでは、宿泊客の安全をどう守っているの？防災と案内の役割",
+    "summary": "宿泊施設の安全を支える設備、訓練、避難案内、連絡手段を紹介。日本と米国の公的資料を読み、国や施設の違いと、宿泊時の確認点を考えます。",
+    "seoTitle": "世界のホテルでは、宿泊客の安全をどう守っているの？防災と案内の役割",
+    "metaDescription": "宿泊施設の安全を支える設備、訓練、避難案内、連絡手段を紹介。日本と米国の公的資料を読み、国や施設の違いと、宿泊時の確認点を考えます。",
+    "introduction": [
+      "旅先の部屋でくつろぐ前に、避難案内を見たことはありますか。宿泊施設は、建物に慣れていない人が、夜間も過ごす場所です。安全を支えるのは設備だけでなく、働く人の準備や、宿泊客へ届く情報も含まれます。"
+    ],
+    "category": "business-safety",
+    "primaryAudience": "business",
+    "audienceDescription": "旅行をする方、宿泊施設の案内に関心がある方",
+    "tags": [
+      "ホテル 安全対策 防災"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-25",
+    "editionDate": "2026-12-25",
+    "publishedTimestamp": "2026-12-25T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "hospitality-travel-experience",
+      "disaster-family-contact"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "hotel-jp",
+        "label": "消防庁：宿泊施設の防火安全情報表示制度",
+        "href": "https://www.fdma.go.jp/relocation/kasai_yobo/hyoujiseido/outline/use.html",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "hotel-us",
+        "label": "米国消防局：ホテル・短期滞在施設の火災安全",
+        "href": "https://www.usfa.fema.gov/prevention/hotel-fires/index.html",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "設備、訓練、案内はそれぞれ役割が違う",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "日本の消防庁は、宿泊施設の防火対策として、初期消火や避難誘導の計画、訓練、消火・警報設備、階段や避難口の管理などを説明しています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "火災を知らせる仕組みがあっても、避難の仕方が分からなければ移動に迷います。経路が示されていても、通路へ荷物が置かれていれば使いにくくなります。異なる備えがつながることが大切なのです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、求められる設備や手続きは、国、地域、建物の用途や規模などによって異なります。同じ「ホテル」という名称だけで、世界中で同じ基準が適用されるとはいえません。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "表示があること、ないことをどう読む？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "日本には、防火安全に関する一定の基準への適合を知らせる表示制度があります。消防機関が審査し、法令や重要な建築構造等の基準に適合すると認めた建物が対象です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、対象となる規模には条件があり、地域の実情による違いもあります。表示がないという理由だけで、その施設が危険だと判断することはできません。また、表示があれば全ての事故が防げるという保証でもありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "制度の意味を知り、説明されている範囲で読むことが、旅行先を考える際にも役立ちます。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "到着したときに確認できる、小さなこと",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "米国消防局の宿泊者向け案内は、避難計画を読み、部屋から近い二つの出口を確かめることなどを勧めています。これは米国の案内であり、世界共通の法的義務を述べたものではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "旅行者としては、部屋の場所、避難経路、フロントへの連絡方法を到着時に確認しておくと、分からない点をその場で聞けます。同行者に移動や聞こえの面で配慮が必要なら、利用できる支援も相談しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "緊急時の番号や案内は滞在先の国・地域で違います。日本の番号や慣れた方法が、そのまま使えるとは限りません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "豪華さや新しさだけで安全性は測れません。異常を知らせる、行き先を伝える、必要な助けへつなぐ。宿泊客が迷わず動けるよう、その間を埋める工夫も施設の備えの一部です。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "施設側の備えと宿泊客が確認できることを地域差付きで知る",
+    "primaryKeyword": "ホテル 安全対策 防災",
+    "topicClusterId": "december-2026-business-safety",
+    "claims": [
+      {
+        "text": "日本の消防庁は宿泊施設における計画・訓練・設備・避難経路管理を説明し、表示制度には対象規模・地域差があるとしている。",
+        "sourceIds": [
+          "hotel-jp"
+        ],
+        "verified": true
+      },
+      {
+        "text": "米国消防局は避難計画を読み、部屋から近い二つの出口などを確かめるよう案内している。",
+        "sourceIds": [
+          "hotel-us"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/hotel-guest-safety.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "ホテルの廊下で避難経路図を確かめる二人の旅行者"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/25-hotel-guest-safety.md",
+      "sha256": "b0ebfbdddd0d3f55868a519e0d71d2107ab9d0c75177a2f71bbc10070bd11919",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qr-scanning-personal-information",
+    "slug": "qr-scanning-personal-information",
+    "title": "QRコードを読み取るだけで個人情報が知られることはある？",
+    "summary": "QRの画像を読み取る処理と、リンク先へアクセスする処理は別です。IPアドレスやCookie、位置情報の許可、入力した情報が伝わる場面を分けて説明します。",
+    "seoTitle": "QRコードを読み取るだけで個人情報が知られることはある？",
+    "metaDescription": "QRの画像を読み取る処理と、リンク先へアクセスする処理は別です。IPアドレスやCookie、位置情報の許可、入力した情報が伝わる場面を分けて説明します。",
+    "introduction": [
+      "お店の案内や施設の受付で、QRコードを読み取る機会が増えました。その瞬間に名前や電話番号まで相手へ伝わるのでしょうか。考える際は、「画像を読み取る」「Webサイトを開く」「情報を入力する」を分けると、仕組みを整理できます。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "日常でQRコードを使う方",
+    "tags": [
+      "QRコード 読み取り 個人情報"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-26",
+    "editionDate": "2026-12-26",
+    "publishedTimestamp": "2026-12-26T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "children-belongings-name-privacy",
+      "qr-error-correction",
+      "smart-tags-location-mechanism"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "cookie",
+        "label": "個人情報保護委員会：Cookie等の端末識別子 Q8-1",
+        "href": "https://www.ppc.go.jp/all_faq_index/faq1-q8-1/",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "qr-link",
+        "label": "米国連邦取引委員会：QRコードに隠されたリンクへの注意",
+        "href": "https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "http",
+        "label": "IETF RFC 9110：HTTP Semantics",
+        "href": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "id": "http-cookie",
+        "label": "IETF RFC 6265：HTTP State Management Mechanism",
+        "href": "https://www.rfc-editor.org/rfc/rfc6265.html",
+        "checkedAt": "2026-11-29"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "読み取ることと、リンクを開くこと",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "QRコードには文字列などの情報が入っています。読み取りは、その模様を解析して情報を取り出す処理です。URLが入っていれば、端末にリンクが表示されたり、読み取りに使う機能に応じてWebサイトが開いたりします。"
+          },
+          {
+            "type": "paragraph",
+            "text": "画像の解析だけで、氏名や電話番号が必ず自動送信されるわけではありません。ただし、使うアプリや、その後に行う操作は別に確認が必要です。「QRだから情報が伝わる」「QRだから何も伝わらない」と、一括りにはできません。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Webサイトへアクセスすると届く情報",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Webへのアクセスでは、通信のためのIPアドレスや、ブラウザ・端末に関する情報などが、サイト側へ届く場合があります。Cookie等を利用して閲覧を識別する仕組みもあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "個人情報保護委員会は、Cookie等の端末識別子について、個人情報に当たるかどうかを個別に判断し、そうでない場合も通常は個人関連情報に当たり得ると説明しています。単に氏名が含まれていないから、何の情報でもないということではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "位置情報の許可、ログイン状態、個別のURLに含まれる識別情報などによって、サイトが扱える情報は変わります。アクセスだけから、全ての人の氏名や現在地が分かるわけではありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "入力や許可は、その先の別の操作",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "リンク先で氏名や電話番号を入力すれば、その送信先へ情報が渡ります。撮影や位置情報の利用を求められたら、その目的に必要なのかを確かめたいところです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "米国連邦取引委員会も、QRコードのリンクから偽サイトへ誘導する手口に注意を促しています。読み取り結果に表示されたURLを見て、急いで認証情報などを入れるよう求める案内には、別の公式な経路で確かめることが役立ちます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "これはQRの利用全てを避ける話ではありません。誰が設置した案内か、どのサイトを開くか、その先で何を渡すか。操作を段階に分けて確認すると、便利さを使いながら情報の渡し方も選びやすくなります。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "読み取り・アクセス・許可・入力の各段階を区別する",
+    "primaryKeyword": "QRコード 読み取り 個人情報",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "Cookie等の端末識別子は個別の条件により個人情報または個人関連情報として扱われる。",
+        "sourceIds": [
+          "cookie"
+        ],
+        "verified": true
+      },
+      {
+        "text": "FTCはQRのリンクから偽サイトへ誘導し入力を求める手口と、開く前のURL確認を説明している。",
+        "sourceIds": [
+          "qr-link"
+        ],
+        "verified": true
+      },
+      {
+        "text": "HTTPアクセスではユーザーエージェント情報やネットワークアドレスが処理される場合があり、画像解析そのものと通信は別の処理。",
+        "sourceIds": [
+          "http"
+        ],
+        "verified": true
+      },
+      {
+        "text": "Cookieはサーバーとユーザーエージェント間の状態管理であり、識別とプライバシーを考える必要がある。",
+        "sourceIds": [
+          "http-cookie",
+          "cookie"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/qr-scanning-personal-information.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "QRコードの読み取りと個人情報の扱いを示すイメージ"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/26-qr-scanning-personal-information.md",
+      "sha256": "ce0ce7a0169bb0cd9c4ec90f492e6eb452d4fdc952f7de706140df336b5dc551",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "loneliness-and-social-isolation",
+    "slug": "loneliness-and-social-isolation",
+    "title": "孤独と孤立はどう違うの？一人で過ごすこととの関係",
+    "summary": "孤独は本人の感じ方、社会的孤立は関係や交流の乏しさに着目する言葉です。一人暮らしや一人の時間と同一視せず、必要な支えの違いを考えます。",
+    "seoTitle": "孤独と孤立はどう違うの？一人で過ごすこととの関係",
+    "metaDescription": "孤独は本人の感じ方、社会的孤立は関係や交流の乏しさに着目する言葉です。一人暮らしや一人の時間と同一視せず、必要な支えの違いを考えます。",
+    "introduction": [
+      "一人で静かに過ごしたい日もあれば、人に囲まれていても寂しい日もあります。「孤独」と「孤立」は似た言葉ですが、同じ状態を指しているわけではありません。違いを知ると、自分や身近な人に必要な支えも考えやすくなります。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "自分や身近な人のつながりを考える方",
+    "tags": [
+      "孤独 孤立 違い"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-27",
+    "editionDate": "2026-12-27",
+    "publishedTimestamp": "2026-12-27T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "older-adults-living-alone-statistics",
+      "aging-and-social-relationships"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "connection",
+        "label": "WHO：Social connection Q&A",
+        "href": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "ties-method",
+        "label": "内閣府：令和7年調査の概要",
+        "href": "https://www.cao.go.jp/kodoku_koritsu/torikumi/zenkokuchousa/r7/pdf/tyosa_gaiyo.pdf",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "孤独は、本人が感じる隔たり",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "WHOは孤独を、自分が持つつながりと、望む・必要とするつながりの間に隔たりがあるときに生じる、主観的でつらい感覚として説明しています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "重要なのは、人数だけでは決まらないことです。話し相手がいても、分かってもらえないと感じることがあります。反対に、一人でいても、それを望んで穏やかに過ごしているなら、その時間をそのまま孤独の問題と扱う必要はありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "周囲が「友達がいるから大丈夫」と決めると、本人の感じていることを聞きそびれるかもしれません。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "孤立は、関係や交流の状況を見る言葉",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "社会的孤立は、他者との関係や交流、社会での役割が乏しいという、客観的な側面に着目します。例えば、連絡を取る相手や、困ったときに頼れる相手がいるか、といった見方です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "内閣府の全国調査も、孤独感を尋ねる質問と、交流の頻度や支援の状況を尋ねる質問を分けています。本人の気持ちと、周囲との関係の状態は、どちらも知る必要があるからです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、電話の回数など一つの数字だけで全てを判断することはできません。対面、電話、手紙など、関わり方にも違いがあります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "同じ「一人暮らし」でも、必要な備えは違う",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "一人暮らしは住まい方の分類です。孤独や孤立そのものを意味しません。日中は仕事や活動で多くの人と会う方もいれば、同居していても気持ちを話せない方もいます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本人が寂しさを感じているなら、ただ予定を増やすより、どんな関係を求めているかを聞くことが役に立つ場合があります。一方、寂しさを訴えていなくても、病気のときに頼れる相手がいないなら、連絡先や相談窓口を一緒に考える意味があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "気持ちの問題を交流回数だけで解こうとしたり、支援の必要性を気分だけで測ったりしないことが大切です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "「一人でいるのはよくない」と決めつけず、一人の時間を選べることと、助けが必要なときにつながれることを両方大切にする。言葉の違いは、その人の暮らしを丁寧に見るための手掛かりになります。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "孤独感と社会的孤立を区別し生活形態で決めつけない",
+    "primaryKeyword": "孤独 孤立 違い",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "WHOは、望むつながりと実際との隔たりから生じる主観的な苦痛として孤独を、関係や交流の少なさという客観的状態として社会的孤立を説明する。",
+        "sourceIds": [
+          "connection"
+        ],
+        "verified": true
+      },
+      {
+        "text": "内閣府の調査も孤独に関する質問と孤立に関する交流・支援等の質問を分ける。",
+        "sourceIds": [
+          "ties-method"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/loneliness-and-social-isolation.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "一人で読書を楽しむ姿と人の輪の中で寂しそうにする姿の対比"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/27-loneliness-and-social-isolation.md",
+      "sha256": "13e10728957bd1aa1696f10d5b520c7eabcbff9afbc817397380f42b79c05027",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "winter-accidents-older-adults",
+    "slug": "winter-accidents-older-adults",
+    "title": "冬に注意したい高齢者の事故とは？入浴・転倒・暖房の備え",
+    "summary": "冬の入浴、掃除中の転倒、暖房器具の火災について、公的な注意喚起から備えを紹介。原因を一つに決めつけず、予防と緊急時の対応を分けて解説します。",
+    "seoTitle": "冬に注意したい高齢者の事故とは？入浴・転倒・暖房の備え",
+    "metaDescription": "冬の入浴、掃除中の転倒、暖房器具の火災について、公的な注意喚起から備えを紹介。原因を一つに決めつけず、予防と緊急時の対応を分けて解説します。",
+    "introduction": [
+      "冬は外出時の寒さだけでなく、家の中でも環境が変わる季節です。入浴前の脱衣所、暖房の周り、年末の掃除。普段の習慣を少し見直せる場面があります。事故を全て年齢のせいにせず、場所と行動を分けて確かめてみましょう。"
+    ],
+    "category": "family-care",
+    "primaryAudience": "personal",
+    "audienceDescription": "高齢者本人と、冬の帰省や生活の備えを考える家族",
+    "tags": [
+      "高齢者 冬 事故 予防"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-28",
+    "editionDate": "2026-12-28",
+    "publishedTimestamp": "2026-12-28T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "emergency-family-contact-away",
+      "elderly-fall-prevention"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "winter",
+        "label": "消費者庁：年末年始の高齢者の事故",
+        "href": "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_084",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "heater",
+        "label": "NITE：暖房器具と可燃物の離隔距離",
+        "href": "https://www.nite.go.jp/data/000162851.pdf",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "emergency",
+        "label": "消防庁：応急手当WEB講習・119番通報とAEDの依頼",
+        "href": "https://www.fdma.go.jp/relocation/kyukyukikaku/oukyu/01futsu/05shinpai/01_05_02.html",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "入浴は、温度差と入り方を見直す",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "消費者庁は、入浴前に脱衣所や浴室を暖めること、熱いお湯や長時間の入浴を避けることなどを案内しています。部屋の温度や入浴時間を、感覚だけでなく温度計や時計で確認する方法もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "入浴中の事故の背景は一つではありません。温度差による血圧の変動だけでなく、長く熱い湯につかることなども考慮されます。「冬のお風呂の事故は全て同じ原因」とは言えません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "持病や服薬がある場合は、入浴方法を医療者へ相談してください。飲酒後などの入浴を避け、同居者がいれば入る前に声を掛けることも、様子に気付く手掛かりになります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "掃除で、普段と違う高さへ手を伸ばさない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "年末は棚の上や窓の掃除など、慣れない姿勢を取りがちです。椅子などを足場にして無理に高い場所へ手を伸ばすより、作業の方法を変える、人に頼む、といった選択もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "床のコードや物を片付けること、足元が濡れていれば拭くことも、環境を整える工夫です。「気を付けて歩く」だけを本人に求めず、つまずく物や不安定な動作を減らす方へ目を向けます。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "暖かさと、可燃物との距離",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "NITEの2026年の注意喚起は、暖房器具と衣類や布団などの可燃物との距離を確保することを重視しています。必要な距離は機器の取扱説明書などで確認します。どの器具でも同じ距離で十分とは限りません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "洗濯物を乾かすために近づけない、就寝時や外出時は火や電源を切るなど、使い方も点検できます。この資料は全体の製品事故についてのもので、高齢者だけの発生率を示すものではありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "予防の話と、起きた後の対応を分ける",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "倒れて反応がないなど、緊急の状態では、家族への報告より119番通報などの対応を優先し、指令員の指示に従います。予防のための声掛けをしていることが、救急対応の代わりになるわけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "久しぶりに会う家族が一緒に確認するなら、本人のやり方を責めるより、手間を減らせる場所を探してみてください。いつもの暮らしを続けるために、環境の方を整えるという備えです。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "冬の生活環境の点検と緊急対応を混同せず知る",
+    "primaryKeyword": "高齢者 冬 事故 予防",
+    "topicClusterId": "december-2026-family-care",
+    "claims": [
+      {
+        "text": "消費者庁は冬の入浴事故への対策として浴室・脱衣所の温度差、長湯等に配慮するよう案内している。",
+        "sourceIds": [
+          "winter"
+        ],
+        "verified": true
+      },
+      {
+        "text": "NITEの2026年10月29日資料は可燃物と暖房器具の距離や就寝・外出時の消火を注意喚起している。",
+        "sourceIds": [
+          "heater"
+        ],
+        "verified": true
+      },
+      {
+        "text": "反応のない人への対応は119番通報などの緊急対応を優先する。",
+        "sourceIds": [
+          "emergency"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/winter-accidents-older-adults.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "雪のある道で足を滑らせた高齢女性を支える女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/28-winter-accidents-older-adults.md",
+      "sha256": "239216ebfa249915620e1938e554fa8b6aa81e9e3b7a8c91d6dd8849b9185825",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "phone-number-authentication-risks",
+    "slug": "phone-number-authentication-risks",
+    "title": "なぜ電話番号は個人情報として狙われるの？認証と連絡先の役割",
+    "summary": "電話番号は連絡先だけでなく、SMS認証やアカウント復旧にも使われます。番号と認証コードを区別し、住所や現在地が分かるという誤解を避けて解説します。",
+    "seoTitle": "なぜ電話番号は個人情報として狙われるの？認証と連絡先の役割",
+    "metaDescription": "電話番号は連絡先だけでなく、SMS認証やアカウント復旧にも使われます。番号と認証コードを区別し、住所や現在地が分かるという誤解を避けて解説します。",
+    "introduction": [
+      "電話番号は、人へ電話をかけるための連絡先です。それだけでなく、ログイン時のSMSや、アカウントを取り戻すための連絡先にも使われます。情報として重要なのは、番号から何かを調べられる場合だけではありません。その番号が、別の手続きの入口になっていることにも意味があります。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "電話番号とアカウントの関係を知りたい方",
+    "tags": [
+      "電話番号 狙われる 理由"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-29",
+    "editionDate": "2026-12-29",
+    "publishedTimestamp": "2026-12-29T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "personal-data-leak-recovery",
+      "unknown-calls"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "phone-auth",
+        "label": "NIST：デジタルIDガイドライン SP800-63B-4",
+        "href": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "番号を知ることと、認証できることは違う",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "SMS認証では、送られてきた一時的なコードを入力して、指定の連絡先で受け取れることなどを確かめます。電話番号を知っているだけで、同じように認証を通過できるわけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一方、コードを他人へ伝えてしまえば、認証のための情報を渡すことになります。「電話番号は知られているから、届いた数字も教えてよい」とはなりません。連絡先の情報と、その時だけ使う秘密を分けて扱う必要があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "米国のNISTの認証指針でも、電話網を使う方式には制約やリスクがあるとされています。これは日本の全サービスへの法的義務ではなく、認証の設計を考えるための指針です。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "連絡先が、アカウントの復旧先になる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "パスワードを忘れたとき、登録した番号へ案内が届く場合があります。ここで困るのは、以前の番号を登録したままにしているケースです。使っていない連絡先では、必要な案内を受け取れないことがあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "番号を変える際は、よく使うアカウントで登録先を見直し、別の復旧方法も確認しておくと整理しやすくなります。ただし、利用できる認証・復旧方法はサービスごとに異なります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "電話番号を受け取れることは、その人の住所や現在地、身元の全てが分かったことを意味しません。認証は、何を確かめた仕組みなのかという範囲があります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "不審な連絡では、急がせる説明から距離を置く",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "番号が分かれば、電話やSMSを送る相手先にできます。しかし、それだけで自宅や現在地が自動的に分かると考える必要はありません。番号を持っている相手が、本物の窓口とも限りません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "認証コードの入力や連絡先の変更を急がせる案内が来たら、そのメッセージだけで手続きを進めず、自分で確認した公式の窓口から状況を確かめましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "年末に連絡先を整理するなら、電話帳だけでなく、認証と復旧に使う番号も見直してみてください。電話番号を守るとは、むやみに隠すことだけでなく、その番号に結び付く手続きを把握することでもあります。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "番号の情報量ではなく認証・復旧の入口としての役割を知る",
+    "primaryKeyword": "電話番号 狙われる 理由",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "NISTの認証指針はSMS等の電話網を使う別経路認証を扱い、認証の制約・リスクを説明している。",
+        "sourceIds": [
+          "phone-auth"
+        ],
+        "verified": true
+      },
+      {
+        "text": "番号の利用やSMS受信の確認は、住所・所在地や本人の身元全体を証明することとは異なる。",
+        "sourceIds": [
+          "phone-auth"
+        ],
+        "verified": true
+      },
+      {
+        "text": "SMS等の帯域外認証は短期秘密で受信先の制御を確かめる。PSTN利用には制約・リスクがある。",
+        "sourceIds": [
+          "phone-auth"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/phone-number-authentication-risks.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "電話と個人情報を狙う人物のイメージを背景にスマートフォンを見て心配する高齢女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/29-phone-number-authentication-risks.md",
+      "sha256": "987b8e48d80c9a8a2b1346afc028a551843c3d7cd8df1e25e6721df166bf0cc5",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "losing-sight-in-crowds",
+    "slug": "losing-sight-in-crowds",
+    "title": "なぜ人混みで知り合いを見失うの？注意と「見えているつもり」の関係",
+    "summary": "知っている顔でも、人混みでは見失うことがあります。映像を使った注意研究から、見えることと気付くことの違いを読み、待ち合わせの工夫を考えます。",
+    "seoTitle": "なぜ人混みで知り合いを見失うの？注意と「見えているつもり」の関係",
+    "metaDescription": "知っている顔でも、人混みでは見失うことがあります。映像を使った注意研究から、見えることと気付くことの違いを読み、待ち合わせの工夫を考えます。",
+    "introduction": [
+      "目の前を歩いていた友人を、人混みで見失った。よく知る顔なのに、どうしてでしょう。人が間へ入って見えなくなることに加え、私たちの注意の向け方も関わります。視界に入ることと、その存在に気付くことは、必ずしも同じではありません。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "混雑する場所へ出掛ける方、認知心理学に関心がある方",
+    "tags": [
+      "人混み 見失う 注意"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-30",
+    "editionDate": "2026-12-30",
+    "publishedTimestamp": "2026-12-30T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "children-lost-in-crowds",
+      "why-we-misplace-things"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "attention",
+        "label": "Simons・Chabris：動的場面の不注意による見落とし（原著）",
+        "href": "https://chabris.com/Simons1999.pdf",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "見る範囲が広くても、全てに気付けるわけではない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "1999年の認知心理学の研究では、映像の中でボールのパスを数えるよう求められた人が、予期しない目立つ出来事を見落とすことが調べられました。"
+          },
+          {
+            "type": "paragraph",
+            "text": "何かを数えるために注意を向けると、別の出来事が十分に意識へ上らない場合があります。このような現象は、不注意による見落としとして知られています。視力の良し悪しだけで説明できるものではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ただし、実験は映像と特定の課題を使っています。「人は必ず何割の知人を見落とす」「混雑時の迷子は全てこの仕組みが原因」と結論づけることはできません。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "探すことと、歩くことが重なる場面",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "人混みでは、相手を探すだけでなく、前から来る人を避け、進む方向を確かめ、荷物にも注意を向けています。同時に行うことが多ければ、見ているつもりでも、相手の移動を追いきれない場面が考えられます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "友人の服の色を目印にしていても、似た色の人が周りにいれば、手掛かりは曖昧になります。振り返った一瞬に相手が曲がることもあるでしょう。これらは日常の場面についての考察であり、紹介した実験が一つずつ検証した原因ではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "「知っている人だからすぐ見つかる」という期待と、実際に使える手掛かりには、差があるのです。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "見失ってから探し続ける前に、目印を共有する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "出掛ける前に、別れたらどこで待つかを決めておくと、相手が動いたかどうかを推測する負担を減らせます。「入口」だけでなく、どの入口の、どの目印かまで確かめたいところです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "端末へ連絡を入れるときも、歩きながら画面に集中せず、安全な場所へ寄って状況を確認します。お互いが探し回って、行き違いを重ねないための約束にもなります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "こうした工夫は研究から考えられる実用上の提案で、見失うことを完全に防ぐ保証ではありません。それでも、注意力だけに頼らない準備はできます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "よく知っていることと、いつでも気付けることは違う。その違いを知ると、見失った相手や自分を責める前に、次の待ち合わせ方を考えやすくなります。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "注意研究の結果と日常への応用を区別して知る",
+    "primaryKeyword": "人混み 見失う 注意",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "1999年の原著研究は、映像内のパスを数えるなどの課題中、目立つ予期しない出来事を見落とす現象を検討した。",
+        "sourceIds": [
+          "attention"
+        ],
+        "verified": true
+      },
+      {
+        "text": "この実験から日常の人混みで知人を見失う確率や全原因を求めることはできない。",
+        "sourceIds": [
+          "attention"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/losing-sight-in-crowds.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "人混みの中で同行者を探して振り返る女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/30-losing-sight-in-crowds.md",
+      "sha256": "bc7c47eef5c7a5d5d2c07b66d4368881b5e2919897bbde55f05115851805098d",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "convenience-and-privacy-choices",
+    "slug": "convenience-and-privacy-choices",
+    "title": "便利さとプライバシー、私たちは何を選んでいるのだろう？",
+    "summary": "連絡、認証、情報入力を振り返り、便利さのために何を渡すかを考える年末の読み物。必要な情報を選び、後から見直せることの大切さを紹介します。",
+    "seoTitle": "便利さとプライバシー、私たちは何を選んでいるのだろう？",
+    "metaDescription": "連絡、認証、情報入力を振り返り、便利さのために何を渡すかを考える年末の読み物。必要な情報を選び、後から見直せることの大切さを紹介します。",
+    "introduction": [
+      "名前を覚えていてくれる窓口は便利です。いつもの情報を入力し直さずに済むのも助かります。一方で、使わなくなった場所に何が残っているのか、気になることもあります。便利さを選ぶとき、私たちは何を一緒に選んでいるのでしょうか。"
+    ],
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "一年のデジタル利用や情報の扱いを振り返る方",
+    "tags": [
+      "便利さ プライバシー 選択"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2026-12-31",
+    "editionDate": "2026-12-31",
+    "publishedTimestamp": "2026-12-31T08:00:00+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-11-29",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 2,
+    "approvalRevision": 2,
+    "relatedArticleIds": [
+      "ai-personal-information-handling",
+      "phone-number-authentication-risks"
+    ],
+    "relatedService": null,
+    "sources": [
+      {
+        "id": "retention-law",
+        "label": "個人情報保護委員会：個人情報の保存期間 Q5-2",
+        "href": "https://www.ppc.go.jp/all_faq_index/faq1-q5-2/",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "ai",
+        "label": "個人情報保護委員会：生成AIサービスの利用に関する注意喚起",
+        "href": "https://www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "cookie",
+        "label": "個人情報保護委員会：Cookie等の端末識別子 Q8-1",
+        "href": "https://www.ppc.go.jp/all_faq_index/faq1-q8-1/",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "情報を渡す目的を、一つずつ分ける",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "持ち物の名前は返却の手掛かりになります。連絡先は、必要なときに声を届ける入口になります。同じ情報でも、誰へ何のために渡すかで役割は変わります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "だから、情報は多いほど安心とも、渡さないほどよいとも言い切れません。例えば、落とし物の持ち主へ連絡する目的と、その人の住所を誰にでも見せることは別です。目的を小さく分けると、必要な情報も考えやすくなります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "「使う」には、その先の扱いも含まれる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "今月は、退会後のデータやAIへの入力、QRコードからのWebアクセスなどを考えました。それぞれ違う仕組みですが、「渡した後にどう扱われるか」という問いが共通しています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "入力を処理することと、保存すること、別の目的に使うことは同じではありません。個人情報保護委員会も、生成AIの条件の確認や、個人データを利用する必要がなくなったときの消去について、それぞれの資料で説明しています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "全ての文章を一度に理解するのが難しくても、何を取得するか、何に使うか、やめたいときにどうするかを分けて読むことはできます。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "一度の同意で、選択が終わるわけではない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "利用を始めたときは必要だった通知が、今は多すぎるかもしれません。以前の電話番号が登録されたままの場所もあるかもしれません。暮らしが変われば、必要な連絡や共有の範囲も変わります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "年末に見直すなら、まず使っていないもの、不要な通知、古い連絡先を少しずつ確認する方法があります。退会だけで情報が全て消えるとは限らないので、必要なら保存や消去の案内も確かめます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "これは全てを閉じるための整理ではありません。残しておきたいつながりを、自分が納得できる形で持つための整理です。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "分からないまま、選ばせないために",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "情報を受け取る側にも、目的を分かりやすく示し、必要以上に求めず、選び直せる案内を用意する役割があります。利用者の注意力だけで全てを解決することはできません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "便利さとプライバシーは、いつも反対向きとは限りません。伝える情報を絞ることで、必要な連絡だけがしやすくなる場面もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "来年、何を使い続けたいか。誰と、どんな形でつながっていたいか。設定の画面を開く前に、その問いから一年を振り返ってみるのもよいかもしれません。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "必要な情報・利用目的・後からの選択を考える",
+    "primaryKeyword": "便利さ プライバシー 選択",
+    "topicClusterId": "december-2026-privacy-life",
+    "claims": [
+      {
+        "text": "利用不要の個人データの消去について法は努力義務を定めるが、全データの一律保存期間を設定していない。",
+        "sourceIds": [
+          "retention-law"
+        ],
+        "verified": true
+      },
+      {
+        "text": "生成AI入力情報の扱いとCookie等の識別子の扱いは、それぞれ条件や利用目的を確かめる必要がある。",
+        "sourceIds": [
+          "ai",
+          "cookie"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/convenience-and-privacy-choices.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "スマートフォンを操作する女性と背中合わせに考える男性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/31-convenience-and-privacy-choices.md",
+      "sha256": "4610ecc19b8f972e651969c1942a6bffa38d1df915f7040f5a59ccfcfe0d6e9f",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
+    }
+  }
+]

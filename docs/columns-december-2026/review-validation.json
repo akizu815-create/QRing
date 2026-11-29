@@ -1,0 +1,17 @@
+{
+  "result": "scheduled-contract-pass",
+  "plannedSlots": 31,
+  "registeredArticles": 31,
+  "providedImages": 31,
+  "approvedRevisions": 31,
+  "registryReservations": 31,
+  "mainConfirmation": "verify after merge",
+  "sourceLedgerRows": 81,
+  "bodyCharacterRange": [
+    836,
+    1600
+  ],
+  "decemberBoundaryAssertions": 93,
+  "unapprovedDraftIsolation": true,
+  "checks": "schema, identities, approval evidence, manuscript/receipt hashes, image parity, registry equality, scheduled boundaries and unapproved isolation"
+}

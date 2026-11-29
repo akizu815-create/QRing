@@ -1,0 +1,16 @@
+{
+  "month": "2026-12",
+  "articles": 31,
+  "dates": 31,
+  "images": 31,
+  "uniqueImages": 31,
+  "approvedArticles": 31,
+  "scheduledArticles": 31,
+  "missingDates": [],
+  "duplicateDates": [],
+  "missingTimestamps": [],
+  "duplicateTimestamps": [],
+  "nonDefaultTimes": [],
+  "reviewFieldsConsistent": true,
+  "applied": true
+}
