@@ -1,0 +1,47 @@
+{
+  "screenshotsCreated": false,
+  "checks": [
+    {
+      "width": 390,
+      "slug": "photo-location-privacy",
+      "h1": "写真の位置情報、大丈夫？",
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "slug": "smartphone-emergency-sos",
+      "h1": "スマホの緊急SOS機能、使ったことある？もしものときの備え方",
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "width": 390,
+      "slug": "phone-number-personal-information",
+      "h1": "電話番号から個人情報はどこまでわかる？知られたときのリスクと対策",
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "width": 1280,
+      "slug": "photo-location-privacy",
+      "h1": "写真の位置情報、大丈夫？",
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "width": 1280,
+      "slug": "smartphone-emergency-sos",
+      "h1": "スマホの緊急SOS機能、使ったことある？もしものときの備え方",
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "width": 1280,
+      "slug": "phone-number-personal-information",
+      "h1": "電話番号から個人情報はどこまでわかる？知られたときのリスクと対策",
+      "overflow": false,
+      "brokenImages": 0
+    }
+  ]
+}
