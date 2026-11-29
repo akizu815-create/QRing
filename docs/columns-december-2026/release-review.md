@@ -22,3 +22,7 @@
 ## 差替後の実測検査
 
 通常の公開29件のbuild/export/navigationとSEO49ページが成功。隔離コピーで全61件のbuild/export/navigation、SEO84ページ（エラー・内部リンク切れ0）と、PC1280px／スマートフォン390pxで全31件・計62画面が成功。12/22は両幅で画像の実寸／縦横比／alt／OGP／ArticleとHTTP配信画像のSHA256一致を追加検証。検証用の未来時計は隔離コピーだけで使用し、本番の公開時計は変更しない。
+
+## 本番checkoutとの差異の修正
+
+#188の本番buildで、保護テストがGit履歴を参照できず停止した（CIはfetch-depth0、本番は浅いcheckout）。#189で履歴参照を、同じ3dd2bc6の11/29・30レコード全体のcanonical JSON SHA256照合へ置換。テストを削除せず、保護するデータ・日時も変更しない。depth1 cloneで24公開テストを追加確認し、最終CIを再実行する。公開workflowは変更しない。
