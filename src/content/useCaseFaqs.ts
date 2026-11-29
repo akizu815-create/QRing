@@ -9,24 +9,24 @@ export type UseCaseQuestion = {
 export const elderlyQuestions: readonly UseCaseQuestion[] = [
   {
     question: "見守りQRシールを付けると、行方不明を自動で知らせてくれますか？",
-    answer: "つながるQRは、発見した方がQRコードをスキャンし、発信をタップして登録先へ電話する仕組みです。スキャンだけで自動的に通話が始まったり、行方不明を自動で検知したりするものではありません。発見者の操作と、登録先が電話に出られることが必要です。",
+    answer: "自動では知らせません。発見者のスキャン・発信操作と、登録先の応答が必要です。",
     link: { href: "/service/", label: "登録者・発見者の使い方を確認する" },
   },
   {
     question: "高齢の家族がスマートフォンを操作できなくても使えますか？",
-    answer: "外出する方がQRコードを身につけ、発見した方のスマートフォンから登録先へ連絡する仕組みです。QRコードを身につける方ご本人のスマートフォン操作を前提としていません。",
+    answer: "ご本人のスマートフォン操作は不要です。発見した方のスマートフォンから登録先へ連絡します。",
   },
   {
     question: "自宅での安否確認や、転倒の自動検知もできますか？",
-    answer: "つながるQRは、QRコードを見つけた方から登録先へ電話するサービスです。自宅の様子を監視したり、転倒を自動で検知したりする機能はありません。",
+    answer: "自宅の監視や転倒の自動検知はできません。発見した方から登録先への連絡を支えるサービスです。",
   },
   {
     question: "GPSのように、現在地を追跡できますか？",
-    answer: "つながるQRには現在地を追跡する機能はありません。QRコードをスキャンした方とご家族が、通話で場所や状況を伝え合うための連絡手段です。",
+    answer: "位置を追跡する機能はありません。場所や状況は通話で伝え合います。",
   },
   {
     question: "家族の電話番号は発見者に分かりますか？",
-    answer: `つながるQRは、プライバシー電話番号を経由して、ご家族と発見者が互いの本来の電話番号を公開せずに通話できる連絡サービスです。見つけた方が身につけたQRコードをスキャンし、画面の「電話をかける」をタップして登録先へ連絡します。${CONSUMER_SERVICE.notice}`,
+    answer: "本来の電話番号を公開せず、プライバシー電話番号を介して通話できます。",
     link: { href: "/service/#privacy-call", label: "電話番号を公開しない通話の仕組み" },
   },
 ];
@@ -34,7 +34,7 @@ export const elderlyQuestions: readonly UseCaseQuestion[] = [
 export const belongingsQuestions: readonly UseCaseQuestion[] = [
   {
     question: "なくした持ち物の位置を確認できますか？",
-    answer: "つながるQRに位置を追跡する機能はありません。事前に付けたQRコードを見つけた方がスキャンし、持ち主へ連絡する仕組みです。位置を確認する方法と、発見後に連絡を受ける方法は、役割を確かめて選べます。",
+    answer: "位置を追跡する機能はありません。事前に付けたQRコードを発見した方から、通話で連絡を受ける仕組みです。",
   },
   {
     question: "拾った方も専用アプリが必要ですか？",
@@ -61,4 +61,26 @@ export const commonQuestions: readonly UseCaseQuestion[] = [
     answer: CONSUMER_SERVICE.faq.answer,
     link: CONSUMER_SERVICE.faq.link,
   },
+];
+
+// Search-intent copy proposals; avoid repeating the general app/price FAQ.
+export const petsSearchQuestions: readonly UseCaseQuestion[] = [
+  {
+    question: "電話番号を書かないQR迷子札で、保護した方はどう連絡しますか？",
+    answer: "登録済みのQRコードをスキャンし、「電話をかける」をタップします。番号を公開せずに通話できますが、発見者の操作と登録先の応答が必要です。",
+    link: { href: "/service/#privacy-call", label: "番号を公開しない通話の仕組み" },
+  },
+  {
+    question: "QR迷子札は、マイクロチップの代わりになりますか？",
+    answer: "代わりにはなりません。マイクロチップは専用リーダーで識別番号を読み取り登録情報と照合するもの、QR迷子札は発見後の連絡を助けるものです。",
+    link: { href: "/column/dog-microchip/", label: "マイクロチップと連絡手段の役割を読む" },
+  },
+];
+export const belongingsSearchQuestions: readonly UseCaseQuestion[] = [
+  {
+    question: "持ち物に名前や電話番号を書かずに、連絡手段を用意できますか？",
+    answer: "はい。事前登録したQRコードを持ち物に付ければ、タグに名前や本来の電話番号を記載せずに連絡手段を用意できます。",
+    link: { href: "/service/", label: "登録から連絡までの使い方を確認する" },
+  },
+  belongingsQuestions[0],
 ];

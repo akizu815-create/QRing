@@ -1,0 +1,98 @@
+{
+  "/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/service/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/price/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/use-cases/elderly/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/use-cases/pets/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/use-cases/belongings/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/municipalities/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/collaboration/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/faq/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/about/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/shop/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/contact/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/news/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/news/newmarket-support/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/column/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  },
+  "/column/audience/municipal/": {
+    "h1Unchanged": true,
+    "titleDescriptionCanonicalUnchanged": true,
+    "imageSrcAndAltUnchanged": true,
+    "existingLinkDestinationsRetained": true
+  }
+}

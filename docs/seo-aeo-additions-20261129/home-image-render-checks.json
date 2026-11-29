@@ -1,0 +1,202 @@
+[
+  {
+    "viewport": 390,
+    "dpr": 2,
+    "src": "/images/use-case-family.webp",
+    "w": 342,
+    "h": 171,
+    "naturalW": 1774,
+    "naturalH": 887,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 390,
+    "dpr": 2,
+    "src": "/images/use-case-pet.webp",
+    "w": 342,
+    "h": 171,
+    "naturalW": 1774,
+    "naturalH": 887,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 390,
+    "dpr": 2,
+    "src": "/images/use-case-belongings.webp",
+    "w": 342,
+    "h": 171,
+    "naturalW": 1774,
+    "naturalH": 887,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 390,
+    "dpr": 2,
+    "src": "/images/business-pilot-project.webp",
+    "w": 340,
+    "h": 191,
+    "naturalW": 1672,
+    "naturalH": 941,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 390,
+    "dpr": 2,
+    "src": "/images/business-collaboration.webp",
+    "w": 340,
+    "h": 191,
+    "naturalW": 1672,
+    "naturalH": 941,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 767,
+    "dpr": 2,
+    "src": "/images/use-case-family.webp",
+    "w": 719,
+    "h": 360,
+    "naturalW": 1774,
+    "naturalH": 887,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 767,
+    "dpr": 2,
+    "src": "/images/use-case-pet.webp",
+    "w": 719,
+    "h": 360,
+    "naturalW": 1774,
+    "naturalH": 887,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 767,
+    "dpr": 2,
+    "src": "/images/use-case-belongings.webp",
+    "w": 719,
+    "h": 360,
+    "naturalW": 1774,
+    "naturalH": 887,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 767,
+    "dpr": 2,
+    "src": "/images/business-pilot-project.webp",
+    "w": 717,
+    "h": 403,
+    "naturalW": 1672,
+    "naturalH": 941,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 767,
+    "dpr": 2,
+    "src": "/images/business-collaboration.webp",
+    "w": 717,
+    "h": 403,
+    "naturalW": 1672,
+    "naturalH": 941,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 1280,
+    "dpr": 2,
+    "src": "/images/use-case-family.webp",
+    "w": 330,
+    "h": 165,
+    "naturalW": 1774,
+    "naturalH": 887,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 1280,
+    "dpr": 2,
+    "src": "/images/use-case-pet.webp",
+    "w": 330,
+    "h": 165,
+    "naturalW": 1774,
+    "naturalH": 887,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 1280,
+    "dpr": 2,
+    "src": "/images/use-case-belongings.webp",
+    "w": 330,
+    "h": 165,
+    "naturalW": 1774,
+    "naturalH": 887,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 1280,
+    "dpr": 2,
+    "src": "/images/business-pilot-project.webp",
+    "w": 490,
+    "h": 276,
+    "naturalW": 1672,
+    "naturalH": 941,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 1280,
+    "dpr": 2,
+    "src": "/images/business-collaboration.webp",
+    "w": 490,
+    "h": 276,
+    "naturalW": 1672,
+    "naturalH": 941,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 1536,
+    "dpr": 2,
+    "src": "/images/use-case-family.webp",
+    "w": 330,
+    "h": 165,
+    "naturalW": 1774,
+    "naturalH": 887,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 1536,
+    "dpr": 2,
+    "src": "/images/use-case-pet.webp",
+    "w": 330,
+    "h": 165,
+    "naturalW": 1774,
+    "naturalH": 887,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 1536,
+    "dpr": 2,
+    "src": "/images/use-case-belongings.webp",
+    "w": 330,
+    "h": 165,
+    "naturalW": 1774,
+    "naturalH": 887,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 1536,
+    "dpr": 2,
+    "src": "/images/business-pilot-project.webp",
+    "w": 490,
+    "h": 276,
+    "naturalW": 1672,
+    "naturalH": 941,
+    "loading": "lazy"
+  },
+  {
+    "viewport": 1536,
+    "dpr": 2,
+    "src": "/images/business-collaboration.webp",
+    "w": 490,
+    "h": 276,
+    "naturalW": 1672,
+    "naturalH": 941,
+    "loading": "lazy"
+  }
+]

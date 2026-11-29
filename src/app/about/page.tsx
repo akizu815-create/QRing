@@ -34,9 +34,8 @@ export default function AboutPage() {
               人の善意を、<br /><span className="text-moss">行動につなぐ。</span>
             </h2>
             <div className="body-jp mt-8 space-y-5 text-sm text-ink/75 md:mt-10 md:text-base">
-              <p>誰かを助けたいと思う気持ちは、私たちの身近なところにあります。</p>
-              <p>その気持ちを、安心して行動に移せるように。</p>
-              <p>QRingは、人と人をつなぐ仕組みを、技術の力でつくっていきます。</p>
+              <p>誰かを助けたい気持ちを、安心して行動に移せるように。QRingは、技術の力で人と人をつなぐ仕組みをつくります。</p>
+
             </div>
             <div id="approach" className="scroll-mt-24 mt-7">
               <Link href="/service/" className="link-underline inline-block text-sm leading-7 text-ink/75 transition-colors duration-300 hover:text-moss">つながるQRについて詳しく見る →</Link>

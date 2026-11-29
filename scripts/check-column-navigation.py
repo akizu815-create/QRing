@@ -73,11 +73,21 @@ assert seo.Page(aux).links==['/faq/','/news/'],'Auxiliary NEWS/FAQ access lost'
 assert 'https://axb.qring.jp/' in home,'My-page access lost'
 footer=re.search(r'<nav[^>]*aria-label="フッターナビゲーション".*?</nav>',home,re.S)[0]
 assert 'COLUMN' in footer and 'コラム' in footer and '見守り・紛失対策の選び方' not in footer
-for slug in ['elderly','belongings','pets']:
-    related=[a for a in articles if ((a.get('relatedService') or {}).get('href')==f'/use-cases/{slug}/' or any(link['href']==f'/use-cases/{slug}/' for link in a.get('relatedLinks',[])))][:3]
-    view=html('/use-cases/'+slug+'/')
-    if related:assert all(path(a) in parsed('/use-cases/'+slug+'/').links for a in related)
-    else:assert f'id="{slug}-columns"' not in view,'Empty related section'
+# Service pages now use explicit, intent-matched selections; resolve the same
+# config against released articles, retaining exact order and no future links.
+service_picks=json.loads(Path('src/config/serviceColumnPicks.json').read_text())
+for page, selection in service_picks.items():
+    related=[a for slug in selection['slugs'] for a in articles if a['slug']==slug]
+    section_id=page.strip('/').split('/')[-1]+'-columns'
+    view=html(page)
+    block=re.search(r'<section[^>]*aria-labelledby="'+section_id+r'".*?</section>',view,re.S)
+    if related:
+        assert block, 'Missing curated article section: '+page
+        assert seo.Page(block[0]).links==[path(a) for a in related], 'Curated article order/release mismatch: '+page
+        # Older build cutoffs can legitimately have fewer released selections.
+        assert len(related)<=4, 'Curated article count: '+page
+    else:
+        assert not block, 'Empty curated article section: '+page
 city=html('/municipalities/')
 assert all(path(a) in parsed('/municipalities/').links for a in municipal[:3])
 for alias in ['/column/page/1/','/column/audience/municipal/page/1/']:

@@ -18,12 +18,11 @@ const REGISTER_STEPS = [
   {
     no: "③",
     title: "登録完了",
-    body: "登録が完了すると、マイページへ進めます。",
+    body: "",
     alt: "登録完了画面",
     image: "/images/how-to-registration-complete.png",
   },
 ] as const;
-
 
 export default function HowToUse() {
   return (
@@ -36,9 +35,6 @@ export default function HowToUse() {
           <h2 className="mt-7 font-serif text-3xl font-light leading-[1.35] md:text-5xl">
             ご利用方法
           </h2>
-          <p className="body-jp mx-auto mt-7 max-w-2xl text-sm text-ink/70 md:text-base">
-            ご利用になる方に合わせて、操作方法をご確認いただけます。
-          </p>
         </div>
 
         <div className="mx-auto mt-12 max-w-5xl md:mt-16">
@@ -64,9 +60,9 @@ export default function HowToUse() {
                     sizes="220px"
                     className="mx-auto mt-3 h-auto w-full max-w-[220px]"
                   />
-                  <p className="body-jp mx-auto mt-4 max-w-[15rem] text-sm text-ink/70">
+                  {step.body && <p className="body-jp mx-auto mt-4 max-w-[15rem] text-sm text-ink/70">
                     {step.body}
-                  </p>
+                  </p>}
                 </li>
               ))}
             </ol>
@@ -86,9 +82,6 @@ export default function HowToUse() {
             <h3 id="how-to-finder-heading" className="font-serif text-2xl font-light md:text-3xl">
               発見した方
             </h3>
-            <p className="body-jp mt-5 text-sm text-ink/75 md:text-base">
-              QRコードをスキャンし、画面の『電話をかける』をタップすると、登録先につながります。
-            </p>
             <p className="body-jp mt-3 text-sm text-ink/70">
               専用アプリや、発見した方による電話番号の手入力は不要です。
             </p>

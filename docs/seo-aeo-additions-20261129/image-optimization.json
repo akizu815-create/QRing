@@ -1,0 +1,112 @@
+[
+  {
+    "name": "use-case-family",
+    "source": "public/images/use-case-family.png",
+    "optimized": "public/images/use-case-family.webp",
+    "sourceBytes": 2198836,
+    "optimizedBytes": 284888,
+    "width": 1774,
+    "height": 887,
+    "mode": "RGB",
+    "transparentPixels": false,
+    "pixelsIdentical": false,
+    "sourceSha256": "54f9062b1277dbbcedaee8c81814470e8d92fa0fb7785676ede917a8b37bcd0a",
+    "optimizedSha256": "c648a5bc2f986fc040f6643caa39bc4c58b4c77baff672e3aaae2aa070d5772f",
+    "encoding": "lossy WebP quality95 method6; original dimensions; no resize/crop/recolour",
+    "comparisonBytes": {
+      "png": 2198836,
+      "lossless": 1474562,
+      "q85": 119608,
+      "q90": 176856,
+      "q95": 284888
+    }
+  },
+  {
+    "name": "use-case-pet",
+    "source": "public/images/use-case-pet.png",
+    "optimized": "public/images/use-case-pet.webp",
+    "sourceBytes": 2121763,
+    "optimizedBytes": 279814,
+    "width": 1774,
+    "height": 887,
+    "mode": "RGB",
+    "transparentPixels": false,
+    "pixelsIdentical": false,
+    "sourceSha256": "079c51e7993e74a91cc8470780859871b7906556812de591d3c245592a712260",
+    "optimizedSha256": "5d8a31fd2b07844d917c759f546aafbf57315e821f8e6fc4559584bd430318a8",
+    "encoding": "lossy WebP quality95 method6; original dimensions; no resize/crop/recolour",
+    "comparisonBytes": {
+      "png": 2121763,
+      "lossless": 1420482,
+      "q85": 125974,
+      "q90": 173628,
+      "q95": 279814
+    }
+  },
+  {
+    "name": "use-case-belongings",
+    "source": "public/images/use-case-belongings.png",
+    "optimized": "public/images/use-case-belongings.webp",
+    "sourceBytes": 2089464,
+    "optimizedBytes": 250962,
+    "width": 1774,
+    "height": 887,
+    "mode": "RGB",
+    "transparentPixels": false,
+    "pixelsIdentical": false,
+    "sourceSha256": "260997cb6565f7896f456af6dcc9dbd6020fcc93fc4358401530537023b6632b",
+    "optimizedSha256": "2ee7726807cbf78e5d265d51acd03bbe24ff0c711342cf7875ddf0ddcc7d9dfb",
+    "encoding": "lossy WebP quality95 method6; original dimensions; no resize/crop/recolour",
+    "comparisonBytes": {
+      "png": 2089464,
+      "lossless": 1401854,
+      "q85": 111274,
+      "q90": 151654,
+      "q95": 250962
+    }
+  },
+  {
+    "name": "business-pilot-project",
+    "source": "public/images/business-pilot-project.png",
+    "optimized": "public/images/business-pilot-project.webp",
+    "sourceBytes": 1925514,
+    "optimizedBytes": 209450,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "transparentPixels": false,
+    "pixelsIdentical": false,
+    "sourceSha256": "800fa30597ce8198f40b96dcace05e438da2821d9531b0868a0ef38afb7bb0a5",
+    "optimizedSha256": "92f86e99f47729137a4b52911619f5334855608d6c4a9facfcf08b42870c1c79",
+    "encoding": "lossy WebP quality95 method6; original dimensions; no resize/crop/recolour",
+    "comparisonBytes": {
+      "png": 1925514,
+      "lossless": 1329402,
+      "q85": 98848,
+      "q90": 130996,
+      "q95": 209450
+    }
+  },
+  {
+    "name": "business-collaboration",
+    "source": "public/images/business-collaboration.png",
+    "optimized": "public/images/business-collaboration.webp",
+    "sourceBytes": 2075508,
+    "optimizedBytes": 249070,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "transparentPixels": false,
+    "pixelsIdentical": false,
+    "sourceSha256": "e36d26cac1475dafc640f5c414648529827162fb82e36c967825bc522f232628",
+    "optimizedSha256": "214f8f7b96725b5362f69f3f5dc7a6be3a316c2f897af3abe1d137d4add9d1e5",
+    "encoding": "lossy WebP quality95 method6; original dimensions; no resize/crop/recolour",
+    "comparisonBytes": {
+      "png": 2075508,
+      "lossless": 1363678,
+      "q85": 109682,
+      "q90": 145846,
+      "q95": 249070
+    }
+  }
+]

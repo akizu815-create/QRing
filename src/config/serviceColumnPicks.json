@@ -1,0 +1,43 @@
+{
+  "/service/": {
+    "slugs": [
+      "number-private-calls",
+      "phone-number-personal-information",
+      "qr-code-scan-mechanism"
+    ]
+  },
+  "/price/": {
+    "slugs": [
+      "number-private-calls",
+      "phone-number-personal-information",
+      "qr-code-scan-mechanism"
+    ]
+  },
+  "/faq/": {
+    "slugs": [
+      "qr-code-scan-mechanism",
+      "unknown-calls",
+      "phone-number-personal-information"
+    ]
+  },
+  "/use-cases/elderly/": {
+    "slugs": [
+      "elderly-monitoring",
+      "dementia-forgetfulness",
+      "elderly-monitoring-contact-system"
+    ]
+  },
+  "/use-cases/pets/": {
+    "slugs": [
+      "lost-dog-preparation",
+      "dog-microchip"
+    ]
+  },
+  "/use-cases/belongings/": {
+    "slugs": [
+      "lost-item-preparation",
+      "lost-wallet",
+      "lost-property-retention"
+    ]
+  }
+}

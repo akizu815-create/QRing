@@ -1,0 +1,66 @@
+{
+  "scope": "Draft PR only; technical changes approved, copy and layout await final review",
+  "mainBase": "be719186128f00d5e8872c48d979417a5adee4c6",
+  "previousPr191Head": "5078a11b7d6be3ed9d7d7ad39381687f27324ee8",
+  "build": "passed",
+  "seoPages": 49,
+  "seoErrors": 0,
+  "brokenInternalLinks": 0,
+  "columnAndScheduleTests": "passed",
+  "dateAndCuratedLinkTests": "passed",
+  "heroReviewExportTests": "passed; existing approved-copy marker retained",
+  "metadataAndImageRetention": "16 page comparisons passed; see retention-checks.json",
+  "approvedHomeImageBytes": 1274184,
+  "approvedImageHashes": "unchanged from 5078a11",
+  "organizationAndProvider": "Organization unchanged; Service.provider keeps same @id; description follows concise visible definition",
+  "sitemap": "byte-identical to prior PR191 export",
+  "curatedSelections": "same article slugs and release guards; intro copy removed",
+  "protectedSources": "No diff against 5078a11 for columns, approvals, article images, legal text, statistics data, support-approved copy, consumer availability settings, Muse or publication/monitoring workflows",
+  "visualChecks": {
+    "pages": 14,
+    "widths": [
+      390,
+      1280
+    ],
+    "phases": [
+      "before",
+      "after"
+    ],
+    "checks": 56,
+    "overflow": 0,
+    "visibleBrokenImages": 0,
+    "invalidAriaReferences": 0,
+    "originalFontFamiliesRetained": true,
+    "method": "Images decoded before full-page capture; instant scroll reset avoids smooth-scroll capture artifacts; closed NEWS images verified without treating deferred load as a broken image"
+  },
+  "ci": "Check the latest head run linked in PR #191; earlier runs do not certify this copy revision",
+  "production": "Not merged or deployed",
+  "sharedHttpPreview": "Not issued; GitHub screenshots and local static preview bundle supplied",
+  "keyboardAndHero": {
+    "faqKeyboard": "Enter/Space and aria-expanded passed",
+    "nativeDetailsKeyboard": "Enter/Space passed",
+    "home": [
+      {
+        "width": 390,
+        "overflow": false,
+        "definitionVisible": true,
+        "definitionFontSize": 14,
+        "ctaClipped": false
+      },
+      {
+        "width": 767,
+        "overflow": false,
+        "definitionVisible": true,
+        "definitionFontSize": 14,
+        "ctaClipped": false
+      },
+      {
+        "width": 1280,
+        "overflow": false,
+        "definitionVisible": true,
+        "definitionFontSize": 16,
+        "ctaClipped": false
+      }
+    ]
+  }
+}

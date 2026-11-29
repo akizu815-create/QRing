@@ -22,7 +22,8 @@
     "test:editorial": "python3 -m unittest discover -s tests/editorial -v",
     "editorial:plan": "python3 -m scripts.editorial.cli plan",
     "editorial:serve": "python3 -m scripts.editorial.server",
-    "test:publication-matrix": "python3 scripts/test-scheduled-export.py"
+    "test:publication-matrix": "python3 scripts/test-scheduled-export.py",
+    "test:seo-additions": "node scripts/test-seo-additions.cjs && python3 -m unittest discover -s tests/seo -v"
   },
   "dependencies": {
     "next": "^15.0.0",

@@ -1,0 +1,72 @@
+{
+  "baseCommit": "be719186128f00d5e8872c48d979417a5adee4c6",
+  "scope": "Draft only; no main merge/production changes",
+  "build": "passed",
+  "columnContract": "passed",
+  "scheduledColumns": "passed",
+  "columnExport": "passed",
+  "navigation": "passed",
+  "seoPublicPages": 49,
+  "seoErrors": 0,
+  "brokenInternalLinks": 0,
+  "layoutChecks": 28,
+  "viewports": [
+    390,
+    1280
+  ],
+  "uniqueHomeOrganization": true,
+  "serviceProviderReferencesSameOrganization": true,
+  "newFaqPageSchema": false,
+  "renderedHeadings": "no overflow/one H1; decorative labels keep styles",
+  "images": {
+    "count": 5,
+    "beforeBytes": 10411085,
+    "afterBytes": 1274184,
+    "pixelsIdentical": false,
+    "dimensionsAndLazyLoadingUnchanged": true,
+    "encoding": "lossy WebP quality95 method6",
+    "comparison": "image-comparison.md"
+  },
+  "newDateAndLinkChecks": "passed (4 audit date tests + actual date/6 page release assertions)",
+  "psi": {
+    "status": "unavailable",
+    "LCP": null,
+    "INP": null,
+    "CLS": null
+  },
+  "localImageLab": {
+    "scope": "Previous lossless candidate only; not latest quality95 and not CWV",
+    "beforeMedianMs": 405.2,
+    "afterMedianMs": 494.5,
+    "conclusion": "byte savings verified, speed improvement not established"
+  },
+  "protectedData": "No diff in articles/approvals/images, HOME picks, legal text, generator or publication workflows",
+  "publicationMatrix": "passed: two actual static builds and HTTP verification before/exact due, simultaneous articles, held draft, future payload/image absence",
+  "production": "not deployed; direct local-to-production HTTP unavailable",
+  "historicalCutoff": "passed: 2026-11-09 07:59 JST isolated real build/export/navigation/SEO25, question and curated future links excluded",
+  "previousLosslessHomePixelEquality": {
+    "home-hero-390": {
+      "dimensionsEqual": true,
+      "pixelsIdentical": true,
+      "differenceBounds": null
+    },
+    "home-390": {
+      "dimensionsEqual": true,
+      "pixelsIdentical": true,
+      "differenceBounds": null
+    },
+    "home-hero-1280": {
+      "dimensionsEqual": true,
+      "pixelsIdentical": true,
+      "differenceBounds": null
+    },
+    "home-1280": {
+      "dimensionsEqual": true,
+      "pixelsIdentical": true,
+      "differenceBounds": null
+    }
+  },
+  "additionalValidation": "passed: quality95 build, 14 page checks, 20 HOME DPR2 image checks, column/schedule/export/navigation/SEO49; see final-review.md",
+  "quality95LayoutChecks": 14,
+  "quality95HomeDpr2Checks": 20
+}

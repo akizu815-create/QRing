@@ -97,9 +97,23 @@ def audit(root):
     result = {'pages': pages, 'brokenInternalLinks': broken, 'sitemap': urls,
         'orphanPublicRoutes': sorted(public - reached),
         'sitemapHasLastModified': bool(sitemap.findall('.//{*}lastmod')),
+        'sitemapLastModified': {entry.findtext('{*}loc'): entry.findtext('{*}lastmod') for entry in sitemap.findall('.//{*}url')},
         'robotsTxt': (root / 'robots.txt').read_text() if (root / 'robots.txt').exists() else None,
         'has404': (root / '404.html').exists()}
     return result
+
+def validate_sitemap_lastmods(pages, lastmods):
+    errors = []
+    for route, page in pages.items():
+        url = BASE + '/' + route + ('/' if route else '')
+        if url not in lastmods:
+            continue
+        nodes = [node for schema in page['structuredData'] for node in schema.get('@graph', [schema])]
+        articles = [node for node in nodes if node.get('@type') == 'Article']
+        expected = (articles[0].get('dateModified') or articles[0].get('datePublished')) if len(articles) == 1 else None
+        if lastmods[url] != expected:
+            errors.append(route + ': lastmod must match recorded Article publication/update date, not build/review time')
+    return errors
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('--out', default='out'); ap.add_argument('--json', required=True); ap.add_argument('--check', action='store_true'); args = ap.parse_args()
@@ -115,7 +129,7 @@ if __name__ == '__main__':
     if args.check:
         expected = [BASE + '/' + r + ('/' if r else '') for r in ROUTES]
         if set(result['sitemap']) != set(expected): errors.append('sitemap routes differ from public canonical routes')
-        if result['sitemapHasLastModified']: errors.append('lastModified must not be a fabricated build date')
+        errors.extend(validate_sitemap_lastmods(result['pages'], result['sitemapLastModified']))
         if not result['robotsTxt'] or BASE + '/sitemap.xml' not in result['robotsTxt']: errors.append('robots.txt/sitemap declaration missing')
         if result['brokenInternalLinks']: errors.append('broken internal links')
         if result['orphanPublicRoutes']: errors.append('public canonical pages unreachable from HOME')

@@ -1,0 +1,25 @@
+{
+  "scope": "Historical 5e5588a lossless comparison only, superseded for HOME lower five images by quality95; see image-comparison.md",
+  "results": {
+    "home-hero-390": {
+      "dimensionsEqual": true,
+      "pixelsIdentical": true,
+      "differenceBounds": null
+    },
+    "home-390": {
+      "dimensionsEqual": true,
+      "pixelsIdentical": true,
+      "differenceBounds": null
+    },
+    "home-hero-1280": {
+      "dimensionsEqual": true,
+      "pixelsIdentical": true,
+      "differenceBounds": null
+    },
+    "home-1280": {
+      "dimensionsEqual": true,
+      "pixelsIdentical": true,
+      "differenceBounds": null
+    }
+  }
+}

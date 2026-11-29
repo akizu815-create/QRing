@@ -5,12 +5,12 @@ type Step = { title: string; detail?: string; image: string; alt: string };
 
 const REGISTER_STEPS: Step[] = [
   { title: "QRコードをスキャン", detail: "「登録者の方」を選択", image: "/images/how-register-scan-479d85a78ee1.jpg", alt: "手に持った丸型QRタグをスマートフォンで読み取る登録操作のイメージ" },
-  { title: "必要事項を登録", detail: "連絡先の電話番号・メールアドレス・パスワードなど", image: "/images/how-register-account-9a67a5009767.jpg", alt: "新規登録の入力欄と登録ボタンを操作するスマートフォンのイメージ" },
-  { title: "取り付ける", detail: "バッグや身近な持ち物などに取り付けます。", image: "/images/how-it-works-step-01.png", alt: "バッグに丸型QRキーホルダーが取り付けられているイラスト" },
+  { title: "必要事項を登録", image: "/images/how-register-account-9a67a5009767.jpg", alt: "新規登録の入力欄と登録ボタンを操作するスマートフォンのイメージ" },
+  { title: "取り付ける", image: "/images/how-it-works-step-01.png", alt: "バッグに丸型QRキーホルダーが取り付けられているイラスト" },
 ];
 const FINDER_STEPS: Step[] = [
   { title: "QRコードをスキャン", image: "/images/how-it-works-step-02.png", alt: "持ち物に付いたQRタグをスマートフォンでスキャンする発見者の操作イメージ" },
-  { title: "「電話をかける」をタップ", detail: "登録先へ電話をかけられます。お互いの電話番号は表示されません。", image: "/images/how-it-works-step-03.png", alt: "スマートフォンを持つ女性と通話先の人物を描いたイラスト" },
+  { title: "「電話をかける」をタップ", image: "/images/how-it-works-step-03.png", alt: "スマートフォンを持つ女性と通話先の人物を描いたイラスト" },
 ];
 
 function StepList({ steps }: { steps: Step[] }) {
@@ -43,7 +43,7 @@ export default function HowItWorks() {
         <section className="py-6 md:py-8 lg:grid lg:grid-cols-[230px_minmax(0,1fr)] lg:gap-10" aria-labelledby="home-register-heading">
           <div>
             <h3 id="home-register-heading" className="font-serif text-2xl font-light leading-relaxed">登録する方</h3>
-            <p className="body-jp mt-3 text-sm text-ink/70">最初に設定して、備えておくだけ。</p>
+
           </div>
           <StepList steps={REGISTER_STEPS} />
         </section>

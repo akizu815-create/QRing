@@ -1,3 +1,5 @@
+import { SERVICE_DEFINITION } from "@/content/serviceDefinition";
+import RelatedServiceColumns from "@/components/columns/RelatedServiceColumns";
 import NewmarketSupportPlacement from "@/components/NewmarketSupportPlacement";
 import { pageMetadata } from "@/lib/seo";
 import PageStructuredData from "@/components/PageStructuredData";
@@ -7,7 +9,6 @@ import Link from "next/link";
 import PageHeader from "@/components/PageHeader";
 import Reveal from "@/components/Reveal";
 import HowToUse from "@/components/HowToUse";
-
 
 export const metadata = pageMetadata("service");
 
@@ -21,51 +22,17 @@ export default function ServicePage() {
         heading="つながるQRについて"
       />
 
-      {/* INTRO */}
-      <section className="py-24 md:py-40">
-        <div className="container-wide grid md:grid-cols-12 gap-12 lg:gap-20 items-center">
-          <div className="md:col-span-6">
-            <Reveal>
-              <h2 className="display text-3xl leading-[1.55] md:text-5xl lg:text-6xl">
-                小さな<span>QR</span>コードに、
-                <br />
-                大きな<span className="text-moss">安心</span>を。
-              </h2>
-            </Reveal>
-            <Reveal delay={120}>
-              <div className="mt-10">
-                <h3 className="font-serif text-2xl font-light leading-relaxed text-ink md:text-[28px]">電話番号を教えずに、<span className="inline-block text-moss">直接話せる。</span></h3>
-                <div className="body-jp mt-5 space-y-3 text-base text-ink/75 md:text-lg">
-                  <p>QRコードに連絡先の電話番号を表示する方法とは異なり、プライバシー電話番号で通話を接続します。</p>
-                  <p>発見した方は、登録者の電話番号を知らなくても、画面からそのまま電話をかけられます。</p>
-                </div>
-                <div className="mt-7 border-t border-ink/15 pt-5">
-                  <h3 className="font-serif font-light leading-relaxed">
-                    <span className="block font-sans text-sm text-ink/65">特許技術を活用した、</span>
-                    <span className="mt-1 block text-2xl text-ink md:text-[28px]">独自の通話接続方式。</span>
-                  </h3>
-                  <p className="mt-3 text-xs leading-7 tracking-[0.08em] text-ink/65">活用技術：特許第7460140号</p>
-                </div>
-              </div>
-              <p id="use-cases" className="mt-7 scroll-mt-28 text-sm">
-                <Link href="/#use-cases" className="link-underline text-ink/70 transition-colors hover:text-moss">
-                  活用シーンはHOMEで見る →
-                </Link>
-              </p>
-            </Reveal>
+      <section className="py-16 md:py-24" aria-labelledby="service-definition-title">
+        <div className="container-wide grid items-center gap-10 md:grid-cols-2 lg:gap-16">
+          <div>
+            <h2 id="service-definition-title" className="font-serif text-2xl font-light leading-relaxed md:text-3xl">つながるQRとは？</h2>
+            <p className="body-jp mt-5 text-sm text-ink/80 md:text-base">{SERVICE_DEFINITION}</p>
+            <p className="body-jp mt-4 text-sm text-ink/75">高齢者や子どもの外出時の連絡、ペットの迷子対策、落とし物への備えに活用できます。</p>
+            <p className="body-jp mt-4 text-sm text-ink/65">事前登録と、発見した方の操作・登録先の応答が必要です。通話は日本国内のみ対応します。</p>
+            <p id="use-cases" className="mt-6 scroll-mt-28"><Link href="/#use-cases" className="link-underline inline-flex min-h-11 items-center text-sm text-moss">活用シーンはHOMEで見る →</Link></p>
           </div>
-          <div className="md:col-span-6">
-            <Reveal delay={240}>
-              <div className="relative aspect-[4/3] overflow-hidden">
-                <Image
-                  src="/images/service-hero-lost-bag.png"
-                  alt=""
-                  fill
-                  sizes="(min-width: 768px) 50vw, 100vw"
-                  className="object-cover"
-                />
-              </div>
-            </Reveal>
+          <div className="relative aspect-[4/3] overflow-hidden">
+            <Image src="/images/service-hero-lost-bag.png" alt="" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
           </div>
         </div>
       </section>
@@ -82,14 +49,14 @@ export default function ServicePage() {
             </Reveal>
             <Reveal delay={100}>
               <h2 className="mt-7 font-serif text-3xl font-light leading-[1.4] md:text-5xl">
-                電話番号を知らせずに、声で<span className="text-moss">つながる</span>。
+                電話番号を公開しない仕組み
               </h2>
             </Reveal>
             <Reveal delay={180}>
               <div className="body-jp mx-auto mt-7 max-w-3xl space-y-3 text-sm text-ink/70 md:text-base">
-                <p>発見した方は登録者の電話番号を、登録者は発見した方の電話番号を知る必要がありません。</p>
-                <p>プライバシー電話番号が通話をつなぎ、双方の電話番号を相手へ公開せずに、直接会話できます。</p>
-                <p>専用アプリや、発見者による電話番号・IDの入力は不要です。</p>
+                <p>プライバシー電話番号を介して通話を接続し、お互いの本来の電話番号を相手に表示しません。</p>
+                <p>位置追跡や行方不明の自動検知を行う機能はありません。</p>
+                <p>特許第7460140号を活用した通話接続方式です。</p>
               </div>
             </Reveal>
           </div>
@@ -132,7 +99,7 @@ export default function ServicePage() {
           <Reveal delay={400}>
             <div className="body-jp mx-auto mt-10 max-w-4xl space-y-3 text-sm text-ink/65">
               <p>
-                QRコードのスキャンから1時間以内は、同じプライバシー電話番号で再通話・折り返しができます。
+                スキャンから1時間以内は、同じ登録者と発見者の組み合わせで再通話・折り返しができます。
               </p>
               <p>
                 着信には03-6555-8100〜03-6555-8199の電話番号を使用します。登録者の方は、この番号帯から着信する場合があることを事前にご確認ください。
@@ -154,7 +121,7 @@ export default function ServicePage() {
             Get Started
           </p>
           <h2 className="display mt-7 text-3xl md:text-5xl">
-            {CONSUMER_SERVICE.heading}
+            ご利用開始について
           </h2>
           <p className="mx-auto mt-8 max-w-xl text-sm leading-loose text-ivory/70 md:text-base">
             {CONSUMER_SERVICE.notice}
@@ -177,6 +144,7 @@ export default function ServicePage() {
           </div>
         </div>
       </section>
+      <RelatedServiceColumns serviceHref="/service/" id="service-columns" />
     </>
   );
 }
