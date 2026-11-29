@@ -53,8 +53,9 @@ export default function AboutPage() {
         <div className="container-wide grid gap-9 md:grid-cols-12 md:gap-12">
           <div className="md:col-span-4"><h2 id="message-heading" className="text-sm font-medium leading-8 tracking-[0.08em]"><span className="text-ink/65">MESSAGE</span><span className="mx-3 text-ink/30">｜</span>代表挨拶</h2></div>
           <div className="body-jp space-y-6 text-sm text-ink/75 md:col-span-8 md:max-w-2xl md:text-base">
-            <p>優しさや思いやりが、人を動かすと考えています。その気持ちが自然に届く仕組みをつくってまいります。</p>
-
+            <p>技術だけで、人を助けることはできません。</p>
+            <p>人を動かすのは、一人ひとりの中にある優しさや思いやりだと考えています。</p>
+            <p>私たちは、その気持ちが自然に届く仕組みをつくり、人と人とのつながりを大切に育ててまいります。</p>
             <div className="pt-3 text-right text-sm leading-loose"><p>株式会社QRing</p><p>代表取締役 木津 愛子</p></div>
           </div>
         </div>
