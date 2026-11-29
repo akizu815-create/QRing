@@ -14,7 +14,7 @@ export default function PageHeader({ eyebrow, en, jp, heading, tone }: Props) {
     return (
       <section data-page-header-tone={tone} className={`${styles.header} ${tone === "charcoal" ? styles.charcoal : styles.ivory}`}>
         <div className={`container-wide ${styles.frame}`}>
-          <div className={styles.englishRail}>
+          <div className={`${styles.englishRail} ${en.length > 12 ? styles.longRail : ""}`}>
             {!en.startsWith(eyebrow) && <span className={styles.label}>{eyebrow}</span>}
             <DisplayTag className={`${styles.english} ${en.length > 12 ? styles.englishLong : ""}`} aria-hidden={heading ? true : undefined}>{en}</DisplayTag>
           </div>

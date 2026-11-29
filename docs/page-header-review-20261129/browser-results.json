@@ -1,0 +1,2952 @@
+[
+  {
+    "width": 375,
+    "variant": "current",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 413,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nSERVICE\n\nつながるQRについて",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 375,
+    "variant": "current",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 413,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\nPRICE\n\n料金について",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 375,
+    "variant": "current",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 358,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\nABOUT\n\n私たちについて",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 375,
+    "variant": "current",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 413,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nFAQ\n\nよくあるご質問",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 375,
+    "variant": "current",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 438,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS\nNEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 375,
+    "variant": "ivory",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 257,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 327,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 172,
+      "width": 327,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nつながるQRについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 375,
+    "variant": "ivory",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 257,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 327,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 172,
+      "width": 327,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\n料金について",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 375,
+    "variant": "ivory",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 257,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 327,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 172,
+      "width": 327,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\n\n私たちについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 375,
+    "variant": "ivory",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 257,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 327,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 172,
+      "width": 327,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nよくあるご質問",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 375,
+    "variant": "ivory",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 250.6875,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 327,
+      "height": 35.6875,
+      "font": "34px",
+      "line": "35.7px",
+      "spacing": "0.68px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 165.6875,
+      "width": 327,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 375,
+    "variant": "charcoal",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 296,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 295,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 235,
+      "width": 327,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nつながるQRについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 375,
+    "variant": "charcoal",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 296,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 295,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 235,
+      "width": 327,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\n料金について",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 375,
+    "variant": "charcoal",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 296,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 295,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 235,
+      "width": 327,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\n\n私たちについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 375,
+    "variant": "charcoal",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 296,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 295,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 235,
+      "width": 327,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nよくあるご質問",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 375,
+    "variant": "charcoal",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 289.6875,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 295,
+      "height": 35.6875,
+      "font": "34px",
+      "line": "35.7px",
+      "spacing": "0.68px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 228.6875,
+      "width": 327,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "current",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 413,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nSERVICE\n\nつながるQRについて",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "current",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 413,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\nPRICE\n\n料金について",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "current",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 358,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\nABOUT\n\n私たちについて",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "current",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 413,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nFAQ\n\nよくあるご質問",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "current",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 438,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS\nNEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "ivory",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 257,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 342,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 172,
+      "width": 342,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nつながるQRについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "ivory",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 257,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 342,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 172,
+      "width": 342,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\n料金について",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "ivory",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 257,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 342,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 172,
+      "width": 342,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\n\n私たちについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "ivory",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 257,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 342,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 172,
+      "width": 342,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nよくあるご質問",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "ivory",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 250.6875,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 342,
+      "height": 35.6875,
+      "font": "34px",
+      "line": "35.7px",
+      "spacing": "0.68px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 165.6875,
+      "width": 342,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "charcoal",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 296,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 310,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 235,
+      "width": 342,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nつながるQRについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "charcoal",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 296,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 310,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 235,
+      "width": 342,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\n料金について",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "charcoal",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 296,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 310,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 235,
+      "width": 342,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\n\n私たちについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "charcoal",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 296,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 310,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 235,
+      "width": 342,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nよくあるご質問",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 390,
+    "variant": "charcoal",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 289.6875,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 310,
+      "height": 35.6875,
+      "font": "34px",
+      "line": "35.7px",
+      "spacing": "0.68px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 228.6875,
+      "width": 342,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "current",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 413,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nSERVICE\n\nつながるQRについて",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "current",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 413,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\nPRICE\n\n料金について",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "current",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 358,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\nABOUT\n\n私たちについて",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "current",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 413,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nFAQ\n\nよくあるご質問",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "current",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 390,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS\nNEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "ivory",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 257,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 382,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 172,
+      "width": 382,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nつながるQRについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "ivory",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 257,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 382,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 172,
+      "width": 382,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\n料金について",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "ivory",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 257,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 382,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 172,
+      "width": 382,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\n\n私たちについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "ivory",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 257,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 382,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 172,
+      "width": 382,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nよくあるご質問",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "ivory",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 250.6875,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 24,
+      "y": 116,
+      "width": 382,
+      "height": 35.6875,
+      "font": "34px",
+      "line": "35.7px",
+      "spacing": "0.68px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 165.6875,
+      "width": 382,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "charcoal",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 296,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 350,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 235,
+      "width": 382,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nつながるQRについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "charcoal",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 296,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 350,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 235,
+      "width": 382,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\n料金について",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "charcoal",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 296,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 350,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 235,
+      "width": 382,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\n\n私たちについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "charcoal",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 296,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 350,
+      "height": 42,
+      "font": "40px",
+      "line": "42px",
+      "spacing": "2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 235,
+      "width": 382,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nよくあるご質問",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 430,
+    "variant": "charcoal",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 289.6875,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 40,
+      "y": 138,
+      "width": 350,
+      "height": 35.6875,
+      "font": "34px",
+      "line": "35.7px",
+      "spacing": "0.68px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 24,
+      "y": 228.6875,
+      "width": 382,
+      "height": 33,
+      "font": "20px",
+      "line": "33px",
+      "spacing": "1.2px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "current",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 576.5,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nSERVICE\n\nつながるQRについて",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "current",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 576.5,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\nPRICE\n\n料金について",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "current",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 474,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\nABOUT\n\n私たちについて",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "current",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 576.5,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nFAQ\n\nよくあるご質問",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "current",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 538,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS\nNEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "ivory",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 291.515625,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 64,
+      "y": 148,
+      "width": 578.28125,
+      "height": 75.515625,
+      "font": "75.52px",
+      "line": "75.52px",
+      "spacing": "3.3984px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 690.28125,
+      "y": 178.859375,
+      "width": 525.71875,
+      "height": 41.65625,
+      "font": "26.88px",
+      "line": "41.664px",
+      "spacing": "2.1504px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nつながるQRについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "ivory",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 291.515625,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 64,
+      "y": 148,
+      "width": 578.28125,
+      "height": 75.515625,
+      "font": "75.52px",
+      "line": "75.52px",
+      "spacing": "3.3984px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 690.28125,
+      "y": 178.859375,
+      "width": 525.71875,
+      "height": 41.65625,
+      "font": "26.88px",
+      "line": "41.664px",
+      "spacing": "2.1504px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\n料金について",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "ivory",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 291.515625,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 64,
+      "y": 148,
+      "width": 578.28125,
+      "height": 75.515625,
+      "font": "75.52px",
+      "line": "75.52px",
+      "spacing": "3.3984px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 690.28125,
+      "y": 178.859375,
+      "width": 525.71875,
+      "height": 41.65625,
+      "font": "26.88px",
+      "line": "41.664px",
+      "spacing": "2.1504px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\n\n私たちについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "ivory",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 291.515625,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 64,
+      "y": 148,
+      "width": 578.28125,
+      "height": 75.515625,
+      "font": "75.52px",
+      "line": "75.52px",
+      "spacing": "3.3984px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 690.28125,
+      "y": 178.859375,
+      "width": 525.71875,
+      "height": 41.65625,
+      "font": "26.88px",
+      "line": "41.664px",
+      "spacing": "2.1504px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nよくあるご質問",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "ivory",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 276,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 64,
+      "y": 148,
+      "width": 578.28125,
+      "height": 60,
+      "font": "60px",
+      "line": "60px",
+      "spacing": "0.6px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 690.28125,
+      "y": 163.34375,
+      "width": 525.71875,
+      "height": 41.65625,
+      "font": "26.88px",
+      "line": "41.664px",
+      "spacing": "2.1504px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "charcoal",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 315.515625,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 96,
+      "y": 172,
+      "width": 456.59375,
+      "height": 75.515625,
+      "font": "75.52px",
+      "line": "75.52px",
+      "spacing": "3.3984px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 640.59375,
+      "y": 198.921875,
+      "width": 575.390625,
+      "height": 41.65625,
+      "font": "26.88px",
+      "line": "41.664px",
+      "spacing": "2.1504px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nつながるQRについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "charcoal",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 315.515625,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 96,
+      "y": 172,
+      "width": 456.59375,
+      "height": 75.515625,
+      "font": "75.52px",
+      "line": "75.52px",
+      "spacing": "3.3984px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 640.59375,
+      "y": 198.921875,
+      "width": 575.390625,
+      "height": 41.65625,
+      "font": "26.88px",
+      "line": "41.664px",
+      "spacing": "2.1504px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\n料金について",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "charcoal",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 315.515625,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 96,
+      "y": 172,
+      "width": 456.59375,
+      "height": 75.515625,
+      "font": "75.52px",
+      "line": "75.52px",
+      "spacing": "3.3984px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 640.59375,
+      "y": 198.921875,
+      "width": 575.390625,
+      "height": 41.65625,
+      "font": "26.88px",
+      "line": "41.664px",
+      "spacing": "2.1504px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\n\n私たちについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "charcoal",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 315.515625,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 96,
+      "y": 172,
+      "width": 456.59375,
+      "height": 75.515625,
+      "font": "75.52px",
+      "line": "75.52px",
+      "spacing": "3.3984px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 640.59375,
+      "y": 198.921875,
+      "width": 575.390625,
+      "height": 41.65625,
+      "font": "26.88px",
+      "line": "41.664px",
+      "spacing": "2.1504px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nよくあるご質問",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1280,
+    "variant": "charcoal",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 300,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 76,
+      "y": 172,
+      "width": 496.59375,
+      "height": 60,
+      "font": "60px",
+      "line": "60px",
+      "spacing": "0.6px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 640.59375,
+      "y": 191.171875,
+      "width": 575.390625,
+      "height": 41.65625,
+      "font": "26.88px",
+      "line": "41.664px",
+      "spacing": "2.1504px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "current",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 576.5,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nSERVICE\n\nつながるQRについて",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "current",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 576.5,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\nPRICE\n\n料金について",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "current",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 474,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\nABOUT\n\n私たちについて",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "current",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 576.5,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nFAQ\n\nよくあるご質問",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "current",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 538,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": null,
+    "japanese": null,
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS\nNEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(239, 233, 221)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "ivory",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 300,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 144,
+      "y": 148,
+      "width": 578.28125,
+      "height": 84,
+      "font": "84px",
+      "line": "84px",
+      "spacing": "3.78px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 770.28125,
+      "y": 182.5,
+      "width": 525.71875,
+      "height": 46.5,
+      "font": "30px",
+      "line": "46.5px",
+      "spacing": "2.4px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nつながるQRについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "ivory",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 300,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 144,
+      "y": 148,
+      "width": 578.28125,
+      "height": 84,
+      "font": "84px",
+      "line": "84px",
+      "spacing": "3.78px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 770.28125,
+      "y": 182.5,
+      "width": 525.71875,
+      "height": 46.5,
+      "font": "30px",
+      "line": "46.5px",
+      "spacing": "2.4px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\n料金について",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "ivory",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 300,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 144,
+      "y": 148,
+      "width": 578.28125,
+      "height": 84,
+      "font": "84px",
+      "line": "84px",
+      "spacing": "3.78px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 770.28125,
+      "y": 182.5,
+      "width": 525.71875,
+      "height": 46.5,
+      "font": "30px",
+      "line": "46.5px",
+      "spacing": "2.4px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\n\n私たちについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "ivory",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 300,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 144,
+      "y": 148,
+      "width": 578.28125,
+      "height": 84,
+      "font": "84px",
+      "line": "84px",
+      "spacing": "3.78px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 770.28125,
+      "y": 182.5,
+      "width": 525.71875,
+      "height": 46.5,
+      "font": "30px",
+      "line": "46.5px",
+      "spacing": "2.4px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nよくあるご質問",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "ivory",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 276,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 144,
+      "y": 148,
+      "width": 578.28125,
+      "height": 60,
+      "font": "60px",
+      "line": "60px",
+      "spacing": "0.6px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "japanese": {
+      "x": 770.28125,
+      "y": 158.5,
+      "width": 525.71875,
+      "height": 46.5,
+      "font": "30px",
+      "line": "46.5px",
+      "spacing": "2.4px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "charcoal",
+    "page": "service",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 324,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 176,
+      "y": 172,
+      "width": 456.59375,
+      "height": 84,
+      "font": "84px",
+      "line": "84px",
+      "spacing": "3.78px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 720.59375,
+      "y": 200.75,
+      "width": 575.390625,
+      "height": 46.5,
+      "font": "30px",
+      "line": "46.5px",
+      "spacing": "2.4px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "つながるQRについて"
+    ],
+    "overflow": false,
+    "headerText": "SERVICE\n\nつながるQRについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "charcoal",
+    "page": "price",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 324,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 176,
+      "y": 172,
+      "width": 456.59375,
+      "height": 84,
+      "font": "84px",
+      "line": "84px",
+      "spacing": "3.78px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 720.59375,
+      "y": 200.75,
+      "width": 575.390625,
+      "height": 46.5,
+      "font": "30px",
+      "line": "46.5px",
+      "spacing": "2.4px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "料金について"
+    ],
+    "overflow": false,
+    "headerText": "PRICE\n\n料金について",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "charcoal",
+    "page": "about",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 324,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 176,
+      "y": 172,
+      "width": 456.59375,
+      "height": 84,
+      "font": "84px",
+      "line": "84px",
+      "spacing": "3.78px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 720.59375,
+      "y": 200.75,
+      "width": 575.390625,
+      "height": 46.5,
+      "font": "30px",
+      "line": "46.5px",
+      "spacing": "2.4px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "ABOUT"
+    ],
+    "overflow": false,
+    "headerText": "ABOUT\n\n私たちについて",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgb(247, 244, 238)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "charcoal",
+    "page": "faq",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 324,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 176,
+      "y": 172,
+      "width": 456.59375,
+      "height": 84,
+      "font": "84px",
+      "line": "84px",
+      "spacing": "3.78px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 720.59375,
+      "y": 200.75,
+      "width": 575.390625,
+      "height": 46.5,
+      "font": "30px",
+      "line": "46.5px",
+      "spacing": "2.4px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "よくあるご質問"
+    ],
+    "overflow": false,
+    "headerText": "FAQ\n\nよくあるご質問",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  },
+  {
+    "width": 1440,
+    "variant": "charcoal",
+    "page": "news",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 300,
+      "font": "16px",
+      "line": "24px",
+      "spacing": "normal",
+      "fontFamily": "\"Noto Sans JP\", \"Yu Gothic\", \"Hiragino Kaku Gothic ProN\", system-ui, sans-serif, system-ui, sans-serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "english": {
+      "x": 156,
+      "y": 172,
+      "width": 496.59375,
+      "height": 60,
+      "font": "60px",
+      "line": "60px",
+      "spacing": "0.6px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(247, 244, 238)"
+    },
+    "japanese": {
+      "x": 720.59375,
+      "y": 188.75,
+      "width": 575.390625,
+      "height": 46.5,
+      "font": "30px",
+      "line": "46.5px",
+      "spacing": "2.4px",
+      "fontFamily": "\"QRing Cormorant\", \"Times New Roman\", serif, \"Noto Serif JP\", \"Yu Mincho\", \"Hiragino Mincho ProN\", serif, serif",
+      "color": "rgb(31, 26, 20)"
+    },
+    "h1": [
+      "NEWS & UPDATES"
+    ],
+    "overflow": false,
+    "headerText": "NEWS & UPDATES\n\nお知らせ・更新情報",
+    "background": "rgb(247, 244, 238)",
+    "nextBackground": "rgba(0, 0, 0, 0)",
+    "invalidAria": []
+  }
+]
