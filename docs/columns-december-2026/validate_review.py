@@ -21,16 +21,21 @@ existing = {a['id']: a for a in registry}
 assert len(packet) == 31 and len(manifest) == len(images) == 31
 assert [m['day'] for m in manifest] == list(range(1, 32))
 assert len({m['plannedPublishedTimestamp'] for m in manifest}) == 31
-assert all(m['status'] == 'draft' for m in manifest)
+assert all(m['status'] == 'scheduled' and m['approvalRevision'] == m['contentRevision'] for m in manifest)
 assert all(m['manuscript'] and m['slug'] and m['seoTitle'] for m in manifest)
 assert len({a['id'] for a in packet}) == len({a['slug'] for a in packet}) == 31
-assert not ({a['slug'] for a in packet} & {a['slug'] for a in registry}), 'Monthly candidates must not duplicate runtime records'
+assert len({a['slug'] for a in registry}) == len(registry)
+assert {a['slug'] for a in registry if a['publishedAt'].startswith('2026-12-')} == {a['slug'] for a in packet}
 assert sum((ROOT/'public'/i['plannedPath'].lstrip('/')).is_file() for i in images) == len(receipts)
 lengths = []
 for a, m in zip(packet, manifest):
     assert a['id'] == m['articleId']
-    assert a['status'] == 'draft' and a['publicationPending'] is True
-    assert a['approvalRevision'] is None and 'approvalRecord' not in a
+    assert a['status'] == 'scheduled' and a['publicationPending'] is False
+    assert existing[a['id']] == a
+    assert a['approvalRevision'] == a['contentRevision']
+    record = a['approvalRecord']
+    assert record['approvedOn'] == '2026-11-29'
+    assert hashlib.sha256((ROOT/record['sourceFile']).read_bytes()).hexdigest() == record['sha256']
     if a['slug'] in received:
         r = received[a['slug']]
         assert a['image']['src'] == r['registeredPath']
@@ -42,7 +47,8 @@ for a, m in zip(packet, manifest):
     assert a['publishedTimestamp'] == m['plannedPublishedTimestamp'] == a['publishedAt'] + 'T08:00:00+09:00'
     assert datetime.fromisoformat(a['publishedTimestamp']).utcoffset().total_seconds() == 9*3600
     assert a['updatedAt'] is None
-    assert any(c['passed'] is False for c in a['validationResults'])
+    assert all(c['passed'] for c in a['validationResults'])
+    assert all(c['verified'] for c in a['claims'])
     known = {**existing, **{d['id']: d for d in packet}}
     assert all(i in known for i in a['relatedArticleIds'])
     assert m['internalLinks'] == ['/column/'+known[i]['slug']+'/' for i in a['relatedArticleIds']]
@@ -71,7 +77,7 @@ for a, m in zip(packet, manifest):
     # Existing validator validates every draft, not just a filtered array.
     check = subprocess.run(['node','scripts/editorial/validate.cjs'], input=json.dumps(a), text=True, cwd=ROOT, capture_output=True)
     assert check.returncode == 0, (a['slug'],check.stderr)
-# Even far after December, drafts must never become public without approval.
-code = "const p=require('./docs/columns-december-2026/draft-packet.json');const r=require('./src/lib/columns/releasePolicy.js');if(r.selectReleased(p,Date.parse('2027-01-01T00:00:00Z')).length)process.exit(1);"
+# Preserve the existing release policy: all 31 boundaries and unapproved isolation.
+code = """const p=require('./docs/columns-december-2026/draft-packet.json');const r=require('./src/lib/columns/releasePolicy.js');const assert=require('node:assert/strict');for(let day=1;day<=31;day++){const t=Date.parse('2026-12-'+String(day).padStart(2,'0')+'T08:00:00+09:00');assert.equal(r.selectReleased(p,t-1).length,day-1);assert.equal(r.selectReleased(p,t).length,day);assert.equal(r.selectReleased(p,t+1).length,day);}const drafts=p.map(a=>({...a,status:'draft',publicationPending:true,approvalRevision:null}));assert.equal(r.selectReleased(drafts,Date.parse('2027-01-01T00:00:00Z')).length,0);"""
 subprocess.run(['node','-e',code],cwd=ROOT,check=True)
-print(json.dumps(dict(result='review-contract-pass',plannedSlots=31,actualDrafts=31,missingApprovedOriginals=[],providedImages=len(receipts),approvedRevisions=0,confirmedReservations=0,sourceLedgerRows=len(ledger),bodyCharacterRange=[min(lengths),max(lengths)],releaseSelectionAfterDecember=0,publicationReady=False,checks='schema, identities, dates, references, manuscript parity, receipt hashes, image-receipts/no-approval, release exclusion'),ensure_ascii=False,indent=2))
+print(json.dumps(dict(result='scheduled-contract-pass',plannedSlots=31,registeredArticles=31,providedImages=len(receipts),approvedRevisions=31,registryReservations=31,mainConfirmation='verify after merge',sourceLedgerRows=len(ledger),bodyCharacterRange=[min(lengths),max(lengths)],decemberBoundaryAssertions=93,unapprovedDraftIsolation=True,checks='schema, identities, approval evidence, manuscript/receipt hashes, image parity, registry equality, scheduled boundaries and unapproved isolation'),ensure_ascii=False,indent=2))

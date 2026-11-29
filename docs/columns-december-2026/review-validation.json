@@ -1,17 +1,17 @@
 {
-  "result": "review-contract-pass",
+  "result": "scheduled-contract-pass",
   "plannedSlots": 31,
-  "actualDrafts": 31,
-  "missingApprovedOriginals": [],
+  "registeredArticles": 31,
   "providedImages": 31,
-  "approvedRevisions": 0,
-  "confirmedReservations": 0,
+  "approvedRevisions": 31,
+  "registryReservations": 31,
+  "mainConfirmation": "verify after merge",
   "sourceLedgerRows": 81,
   "bodyCharacterRange": [
     836,
     1600
   ],
-  "releaseSelectionAfterDecember": 0,
-  "publicationReady": false,
-  "checks": "schema, identities, dates, references, manuscript parity, receipt hashes, image-receipts/no-approval, release exclusion"
+  "decemberBoundaryAssertions": 93,
+  "unapprovedDraftIsolation": true,
+  "checks": "schema, identities, approval evidence, manuscript/receipt hashes, image parity, registry equality, scheduled boundaries and unapproved isolation"
 }

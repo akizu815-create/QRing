@@ -20,18 +20,18 @@
       "PHP 脆弱性",
       "予防的停止"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-01",
     "editionDate": "2026-12-01",
     "publishedTimestamp": "2026-12-01T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "phone-number-personal-information",
       "why-cybersecurity-is-difficult"
@@ -240,7 +240,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -248,7 +248,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -258,6 +258,20 @@
       "width": 1280,
       "height": 720,
       "alt": "メンテナンス中の案内が表示された端末を見ながらノートを持つ女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/01-php-vulnerability-service-suspension.md",
+      "sha256": "a994e9507fc09a1f707908ba86e8672b37d45336e374c318ce39d56718ed066f",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -279,18 +293,18 @@
       "ホテル",
       "外国人旅行者"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-02",
     "editionDate": "2026-12-02",
     "publishedTimestamp": "2026-12-02T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "unknown-calls",
       "hospitality-travel-experience"
@@ -457,7 +471,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -465,7 +479,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -475,6 +489,20 @@
       "width": 1280,
       "height": 720,
       "alt": "多言語の案内端末を示しながら旅行者に説明するホテルの受付スタッフ"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/02-hotel-inbound-communication.md",
+      "sha256": "9e9a086d3e16c874aba5a57cee91911dcd562ace075d5986d4e49b5ee13b74cb",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -496,18 +524,18 @@
       "個人情報漏えい",
       "流出後の対処"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-03",
     "editionDate": "2026-12-03",
     "publishedTimestamp": "2026-12-03T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "phone-number-personal-information",
       "personal-data-after-account-closure",
@@ -688,7 +716,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -696,7 +724,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -706,6 +734,20 @@
       "width": 1280,
       "height": 720,
       "alt": "個人情報に関するお知らせを窓辺で読む女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/03-personal-data-leak-recovery.md",
+      "sha256": "8516c5179426a34ee88462ac0b4d3b476452f644f88b011f19691b36baf04aa5",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -724,18 +766,18 @@
     "tags": [
       "犬 帰巣本能"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-04",
     "editionDate": "2026-12-04",
     "publishedTimestamp": "2026-12-04T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "lost-dog-preparation",
       "dogs-recognize-their-name"
@@ -832,7 +874,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -840,7 +882,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -850,6 +892,20 @@
       "width": 1280,
       "height": 720,
       "alt": "住宅街の塀沿いで地面のにおいを嗅ぐ犬"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/04-dog-homing-senses.md",
+      "sha256": "184de9bcdad9678199ecfc9e001aee50866f410c7f1e1a71d93376c7aeefbcbc",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -868,18 +924,18 @@
     "tags": [
       "子ども 持ち物 名前"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-05",
     "editionDate": "2026-12-05",
     "publishedTimestamp": "2026-12-05T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "school-contact-list-privacy",
       "qr-scanning-personal-information"
@@ -976,7 +1032,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -984,7 +1040,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -994,6 +1050,20 @@
       "width": 1280,
       "height": 720,
       "alt": "ランドセルの内側にある記名欄を子どもと確かめる女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/05-children-belongings-name-privacy.md",
+      "sha256": "7442ff705c3de6922806ed89f8035d13256ad3bf70c9a71167941df6851bd299",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -1012,18 +1082,18 @@
     "tags": [
       "地域 つながり 希薄化"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-06",
     "editionDate": "2026-12-06",
     "publishedTimestamp": "2026-12-06T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "elderly-monitoring-contact-system",
       "age-friendly-community"
@@ -1126,7 +1196,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -1134,7 +1204,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -1144,6 +1214,20 @@
       "width": 1280,
       "height": 720,
       "alt": "屋外でスマートフォンを見ながら話す高齢男性と女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/06-community-connections-daily-life.md",
+      "sha256": "3e87f844cc0abead008819ddad2d03c4951480a951f55465bdb655197fa12f7a",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -1162,18 +1246,18 @@
     "tags": [
       "知らない人 助ける 心理"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-07",
     "editionDate": "2026-12-07",
     "publishedTimestamp": "2026-12-07T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "lost-property-retention",
       "lost-property-return-in-japan"
@@ -1266,7 +1350,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -1274,7 +1358,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -1284,6 +1368,20 @@
       "width": 1280,
       "height": 720,
       "alt": "商店街で落ちた果物を拾い高齢女性へ手渡す女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/07-why-we-help-strangers.md",
+      "sha256": "c0ad79b728cc3b4d49f8e60ebdc436beae5b666ec9870e08bc7dbc2ce4341656",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -1302,18 +1400,18 @@
     "tags": [
       "一人暮らし 高齢者 人数"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-08",
     "editionDate": "2026-12-08",
     "publishedTimestamp": "2026-12-08T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "elderly-monitoring",
       "loneliness-and-social-isolation"
@@ -1425,7 +1523,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -1433,7 +1531,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -1443,6 +1541,20 @@
       "width": 1280,
       "height": 720,
       "alt": "自宅で一人分の朝食をテーブルに運ぶ高齢男性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/08-older-adults-living-alone-statistics.md",
+      "sha256": "71df9c39f9568c1a92141b0d6f8519fadddadcc7217cd9037ab4218ab11ac095",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -1461,18 +1573,18 @@
     "tags": [
       "サイバー攻撃 防ぎきれない 理由"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-09",
     "editionDate": "2026-12-09",
     "publishedTimestamp": "2026-12-09T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 3,
-    "approvalRevision": null,
+    "approvalRevision": 3,
     "relatedArticleIds": [
       "php-vulnerability-service-suspension",
       "ai-personal-information-handling"
@@ -1569,7 +1681,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -1577,7 +1689,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -1587,6 +1699,20 @@
       "width": 1280,
       "height": 720,
       "alt": "複数の監視画面を見ながら状況を確認する二人の担当者"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/09-why-cybersecurity-is-difficult.md",
+      "sha256": "0a11d22d43380cb3f7c4f6d315ea78c703fa485a89333fec947ff33a5f378f5a",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 3,
+      "revisionHistory": [
+        {
+          "revision": 3,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -1605,18 +1731,18 @@
     "tags": [
       "おもてなし 外国人旅行者"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-10",
     "editionDate": "2026-12-10",
     "publishedTimestamp": "2026-12-10T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "hotel-inbound-communication",
       "hotel-guest-safety"
@@ -1713,7 +1839,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -1721,7 +1847,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -1731,6 +1857,20 @@
       "width": 1280,
       "height": 720,
       "alt": "宿泊施設の入口で旅行者の家族を迎える和服姿のスタッフ"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/10-hospitality-travel-experience.md",
+      "sha256": "c733fa8bfaac9c1dc34cf91677b1f18ce8db465add229e4ccd034ec998842ff3",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -1749,18 +1889,18 @@
     "tags": [
       "猫 狭いところ 隠れる 理由"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-11",
     "editionDate": "2026-12-11",
     "publishedTimestamp": "2026-12-11T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "cat-owner-memory",
       "pets-fear-loud-noises"
@@ -1857,7 +1997,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -1865,7 +2005,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -1875,6 +2015,20 @@
       "width": 1280,
       "height": 720,
       "alt": "段ボール箱の中で目を閉じて休む猫"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/11-cats-small-hiding-spaces.md",
+      "sha256": "6a602d0cce286219fff53d414123d844a62de6fc047b6a83b8c7b4ae60cec290",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -1893,18 +2047,18 @@
     "tags": [
       "退会 個人情報 削除"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-12",
     "editionDate": "2026-12-12",
     "publishedTimestamp": "2026-12-12T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "personal-data-leak-recovery",
       "ai-personal-information-handling"
@@ -2020,7 +2174,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -2028,7 +2182,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -2038,6 +2192,20 @@
       "width": 1280,
       "height": 720,
       "alt": "退会済みの表示とデータの保管を示すイメージを見て考える男性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/12-personal-data-after-account-closure.md",
+      "sha256": "85b8c7c4e94223b0346213746eac48c1f2dfdb55acf6c0e817f81e4f17696df1",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -2056,18 +2224,18 @@
     "tags": [
       "地域包括支援センター 相談"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-13",
     "editionDate": "2026-12-13",
     "publishedTimestamp": "2026-12-13T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "senior-care-facility-types",
       "age-friendly-community"
@@ -2170,7 +2338,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -2178,7 +2346,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -2188,6 +2356,20 @@
       "width": 1280,
       "height": 720,
       "alt": "地域包括支援センターで相談員と話す高齢女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/13-community-support-center-consultation.md",
+      "sha256": "c172811c6265d5ab74b1d4a06cb5af2130e389a3d5d1c1dac4c785d4c950aaf6",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -2206,18 +2388,18 @@
     "tags": [
       "日本 落とし物 戻る 理由"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-14",
     "editionDate": "2026-12-14",
     "publishedTimestamp": "2026-12-14T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "why-we-help-strangers",
       "lost-property-retention"
@@ -2331,7 +2513,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -2339,7 +2521,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -2349,6 +2531,20 @@
       "width": 1280,
       "height": 720,
       "alt": "交番の前で財布を受け渡す警察官と二人の利用者"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/14-lost-property-return-in-japan.md",
+      "sha256": "ccb80034441d703fd6a26dfb47fa02c8a2637482f5c692668009e2cfab918a74",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -2367,18 +2563,18 @@
     "tags": [
       "QRコード 誤り訂正"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-15",
     "editionDate": "2026-12-15",
     "publishedTimestamp": "2026-12-15T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "qr-code-inventor",
       "qr-scanning-personal-information"
@@ -2475,7 +2671,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -2483,7 +2679,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -2493,6 +2689,20 @@
       "width": 1280,
       "height": 720,
       "alt": "一部が欠けたQRコードの読み取りと誤り訂正を示すイメージ"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/15-qr-error-correction.md",
+      "sha256": "e009cadcfe2ecfdadb5e0c564e96f652ebb47cddc01f39c85b630f6164597e31",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -2511,18 +2721,18 @@
     "tags": [
       "本人確認 免許証 画像 なぜ"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-16",
     "editionDate": "2026-12-16",
     "publishedTimestamp": "2026-12-16T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "wallet-contents-safety",
       "personal-data-after-account-closure"
@@ -2638,7 +2848,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -2646,7 +2856,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -2656,6 +2866,20 @@
       "width": 1280,
       "height": 720,
       "alt": "本人確認書類を手にスマートフォンの確認画面を見る女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/16-identity-document-images.md",
+      "sha256": "bc3a1eaff3af79f6093baf6c7ce14363bbf227b6c66a9d50f276a0093e0530bb",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -2674,18 +2898,18 @@
     "tags": [
       "子ども 人混み 迷子"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-17",
     "editionDate": "2026-12-17",
     "publishedTimestamp": "2026-12-17T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "losing-sight-in-crowds"
     ],
@@ -2781,7 +3005,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -2789,7 +3013,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -2799,6 +3023,20 @@
       "width": 1280,
       "height": 720,
       "alt": "人の多い商業施設で周囲を見渡す子ども"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/17-children-lost-in-crowds.md",
+      "sha256": "df003fbaad218819aa039bd04993bd4fd587622177def276fcde7c741e728689",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -2817,18 +3055,18 @@
     "tags": [
       "外出先 倒れた 家族 連絡"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-18",
     "editionDate": "2026-12-18",
     "publishedTimestamp": "2026-12-18T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "smartphone-emergency-sos",
       "winter-accidents-older-adults"
@@ -2935,7 +3173,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -2943,7 +3181,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -2953,6 +3191,20 @@
       "width": 1280,
       "height": 720,
       "alt": "屋外で座り込んだ高齢男性を支えながら電話をかける女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/18-emergency-family-contact-away.md",
+      "sha256": "df1faf63a4bce05eebd228ed6dc99806fcdd776aebc7fc4da5b8ae35137bb6b6",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -2971,18 +3223,18 @@
     "tags": [
       "犬 自分の名前 理解"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-19",
     "editionDate": "2026-12-19",
     "publishedTimestamp": "2026-12-19T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "dog-homing-senses",
       "dog-owner-voice"
@@ -3079,7 +3331,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -3087,7 +3339,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -3097,6 +3349,20 @@
       "width": 1280,
       "height": 720,
       "alt": "公園で犬に向かって声をかける女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/19-dogs-recognize-their-name.md",
+      "sha256": "f32e591de5694f20e036865441ed303a60cb2da56692535f3964a99094527a25",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -3115,18 +3381,18 @@
     "tags": [
       "高齢者 安心 街づくり"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-20",
     "editionDate": "2026-12-20",
     "publishedTimestamp": "2026-12-20T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "community-connections-daily-life",
       "community-support-center-consultation"
@@ -3229,7 +3495,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -3237,7 +3503,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -3247,6 +3513,20 @@
       "width": 1280,
       "height": 720,
       "alt": "バス停のベンチに座る高齢女性と話す女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/20-age-friendly-community.md",
+      "sha256": "36e288bfc521131fc21ed709adfa009dafd1604240dc2cce80e70c4d3517c07a",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -3265,18 +3545,18 @@
     "tags": [
       "スマートタグ 仕組み 遠く"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-21",
     "editionDate": "2026-12-21",
     "publishedTimestamp": "2026-12-21T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "qr-error-correction",
       "qr-scanning-personal-information"
@@ -3391,7 +3671,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -3399,7 +3679,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -3409,6 +3689,20 @@
       "width": 1280,
       "height": 720,
       "alt": "持ち物の場所を示す地図画面を確認する女性とタグのイメージ"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/21-smart-tags-location-mechanism.md",
+      "sha256": "dba79480ff9b0d4e7d83dd6cc1668dbdfcdbba81a8228472083adb019090d64c",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -3427,18 +3721,18 @@
     "tags": [
       "生成AI 個人情報 入力"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-22",
     "editionDate": "2026-12-22",
     "publishedTimestamp": "2026-12-22T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 2,
-    "approvalRevision": null,
+    "contentRevision": 3,
+    "approvalRevision": 3,
     "relatedArticleIds": [
       "why-cybersecurity-is-difficult",
       "personal-data-after-account-closure"
@@ -3541,7 +3835,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -3549,7 +3843,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -3558,7 +3852,21 @@
       "src": "/images/columns/ai-personal-information-handling.webp",
       "width": 1280,
       "height": 720,
-      "alt": "AIと個人情報の関係を示すイメージを思い浮かべながらパソコンの前で考える女性"
+      "alt": "個人情報を示すパソコンとAIの間に鍵付きの盾が描かれたイラスト"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/22-ai-personal-information-handling.md",
+      "sha256": "b8a85b58818631c89a109a4cbd2b754c32ea80a64d7dc92e7c3d1a7b50717100",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 3,
+      "revisionHistory": [
+        {
+          "revision": 3,
+          "change": "12/22画像のみ代表者指定の新画へ差替。他の本文・画像は承認済みのまま。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -3577,18 +3885,18 @@
     "tags": [
       "加齢 人間関係 変化"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-23",
     "editionDate": "2026-12-23",
     "publishedTimestamp": "2026-12-23T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "loneliness-and-social-isolation",
       "monitoring-and-surveillance"
@@ -3691,7 +3999,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -3699,7 +4007,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -3709,6 +4017,20 @@
       "width": 1280,
       "height": 720,
       "alt": "カフェのテーブルを囲んで話す四人の高齢女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/23-aging-and-social-relationships.md",
+      "sha256": "e57762219e081e0aa2fc7c7847d419d4ecd100bbf72fd59844323b6d038f2609",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -3727,18 +4049,18 @@
     "tags": [
       "犬 猫 大きな音 怖がる"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-24",
     "editionDate": "2026-12-24",
     "publishedTimestamp": "2026-12-24T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "cats-small-hiding-spaces",
       "pets-earthquake-prediction"
@@ -3841,7 +4163,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -3849,7 +4171,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -3859,6 +4181,20 @@
       "width": 1280,
       "height": 720,
       "alt": "窓の外の花火に驚き毛布の下に身を寄せる犬と猫に付き添う女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/24-pets-fear-loud-noises.md",
+      "sha256": "545e8de07949a69905e98455f2269f8444edebc824871031d3c1dc82aff2e7fd",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -3877,18 +4213,18 @@
     "tags": [
       "ホテル 安全対策 防災"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-25",
     "editionDate": "2026-12-25",
     "publishedTimestamp": "2026-12-25T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "hospitality-travel-experience",
       "disaster-family-contact"
@@ -3995,7 +4331,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -4003,7 +4339,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -4013,6 +4349,20 @@
       "width": 1280,
       "height": 720,
       "alt": "ホテルの廊下で避難経路図を確かめる二人の旅行者"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/25-hotel-guest-safety.md",
+      "sha256": "b0ebfbdddd0d3f55868a519e0d71d2107ab9d0c75177a2f71bbc10070bd11919",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -4031,18 +4381,18 @@
     "tags": [
       "QRコード 読み取り 個人情報"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-26",
     "editionDate": "2026-12-26",
     "publishedTimestamp": "2026-12-26T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "children-belongings-name-privacy",
       "qr-error-correction",
@@ -4169,7 +4519,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -4177,7 +4527,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -4187,6 +4537,20 @@
       "width": 1280,
       "height": 720,
       "alt": "QRコードの読み取りと個人情報の扱いを示すイメージ"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/26-qr-scanning-personal-information.md",
+      "sha256": "ce0ce7a0169bb0cd9c4ec90f492e6eb452d4fdc952f7de706140df336b5dc551",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -4205,18 +4569,18 @@
     "tags": [
       "孤独 孤立 違い"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-27",
     "editionDate": "2026-12-27",
     "publishedTimestamp": "2026-12-27T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "older-adults-living-alone-statistics",
       "aging-and-social-relationships"
@@ -4323,7 +4687,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -4331,7 +4695,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -4341,6 +4705,20 @@
       "width": 1280,
       "height": 720,
       "alt": "一人で読書を楽しむ姿と人の輪の中で寂しそうにする姿の対比"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/27-loneliness-and-social-isolation.md",
+      "sha256": "13e10728957bd1aa1696f10d5b520c7eabcbff9afbc817397380f42b79c05027",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -4359,18 +4737,18 @@
     "tags": [
       "高齢者 冬 事故 予防"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-28",
     "editionDate": "2026-12-28",
     "publishedTimestamp": "2026-12-28T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "emergency-family-contact-away",
       "elderly-fall-prevention"
@@ -4492,7 +4870,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -4500,7 +4878,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -4510,6 +4888,20 @@
       "width": 1280,
       "height": 720,
       "alt": "雪のある道で足を滑らせた高齢女性を支える女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/28-winter-accidents-older-adults.md",
+      "sha256": "239216ebfa249915620e1938e554fa8b6aa81e9e3b7a8c91d6dd8849b9185825",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -4528,18 +4920,18 @@
     "tags": [
       "電話番号 狙われる 理由"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-29",
     "editionDate": "2026-12-29",
     "publishedTimestamp": "2026-12-29T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "personal-data-leak-recovery",
       "unknown-calls"
@@ -4643,7 +5035,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -4651,7 +5043,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -4661,6 +5053,20 @@
       "width": 1280,
       "height": 720,
       "alt": "電話と個人情報を狙う人物のイメージを背景にスマートフォンを見て心配する高齢女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/29-phone-number-authentication-risks.md",
+      "sha256": "987b8e48d80c9a8a2b1346afc028a551843c3d7cd8df1e25e6721df166bf0cc5",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -4679,18 +5085,18 @@
     "tags": [
       "人混み 見失う 注意"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-30",
     "editionDate": "2026-12-30",
     "publishedTimestamp": "2026-12-30T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "children-lost-in-crowds",
       "why-we-misplace-things"
@@ -4791,7 +5197,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -4799,7 +5205,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -4809,6 +5215,20 @@
       "width": 1280,
       "height": 720,
       "alt": "人混みの中で同行者を探して振り返る女性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/30-losing-sight-in-crowds.md",
+      "sha256": "bc7c47eef5c7a5d5d2c07b66d4368881b5e2919897bbde55f05115851805098d",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   },
   {
@@ -4827,18 +5247,18 @@
     "tags": [
       "便利さ プライバシー 選択"
     ],
-    "status": "draft",
+    "status": "scheduled",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-31",
     "editionDate": "2026-12-31",
     "publishedTimestamp": "2026-12-31T08:00:00+09:00",
-    "publicationPending": true,
+    "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": null,
+    "reviewedAt": "2026-11-29",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
     "contentRevision": 2,
-    "approvalRevision": null,
+    "approvalRevision": 2,
     "relatedArticleIds": [
       "ai-personal-information-handling",
       "phone-number-authentication-risks"
@@ -4962,7 +5382,7 @@
       },
       {
         "check": "representative-final-review",
-        "passed": false
+        "passed": true
       },
       {
         "check": "illustration-received-and-reviewed",
@@ -4970,7 +5390,7 @@
       },
       {
         "check": "publication-approval",
-        "passed": false
+        "passed": true
       }
     ],
     "generationRunId": null,
@@ -4980,6 +5400,20 @@
       "width": 1280,
       "height": 720,
       "alt": "スマートフォンを操作する女性と背中合わせに考える男性"
+    },
+    "approvalRecord": {
+      "sourceFile": "docs/columns-december-2026/manuscripts/31-convenience-and-privacy-choices.md",
+      "sha256": "4610ecc19b8f972e651969c1942a6bffa38d1df915f7040f5a59ccfcfe0d6e9f",
+      "approvedOn": "2026-11-29",
+      "receivedRevision": 2,
+      "revisionHistory": [
+        {
+          "revision": 2,
+          "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
+          "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
+          "approvedOn": "2026-11-29"
+        }
+      ]
     }
   }
 ]

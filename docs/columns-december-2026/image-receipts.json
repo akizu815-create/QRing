@@ -331,7 +331,7 @@
     "width": 1280,
     "height": 720,
     "encoding": "WebP quality=90 method=6; no crop/resize/recolour",
-    "visualReview": "全体と小マークを拡大して目視。白いタグ中央の薄いマークは判読保留。特定企業のロゴと断定せず、画像は加工しない。代表者レビュー事項。",
+    "visualReview": "代表者が中央のマークを蝶のような装飾と確認し、現状画像を明示承認。ファイル変更なし。",
     "descriptionDifference": "",
     "receivedBatch": "DCAA07D8-D47E-4BB8-A9D5-43388DAC80D7"
   },
@@ -339,21 +339,22 @@
     "day": 22,
     "slug": "ai-personal-information-handling",
     "originalFilename": "1-写真1.jpg",
-    "originalSha256": "bddb38fd1e37a2d178d1b5fc6dd0bb6dbdd64d260c4f6f5d73604df75593c969",
-    "sourceBytes": 320761,
+    "originalSha256": "10b71f8e2e10566e74f872045afa191fa952562d5858e6e5ddfe151a43135f0f",
+    "sourceBytes": 192269,
     "registeredPath": "/images/columns/ai-personal-information-handling.webp",
-    "outputSha256": "4220250156b228da1fd46788179148063e9d67faf53068ab0e2080ae5320be23",
-    "outputBytes": 183534,
+    "outputSha256": "3427fa3778903a4091cdaafd599532916da299a83a91d087238f32bf75f727f2",
+    "outputBytes": 117332,
     "width": 1280,
     "height": 720,
-    "encoding": "WebP quality=90 method=6; contain with neutral padding if required; no crop/recolour",
+    "encoding": "WebP quality=90 method=6; no crop/resize/recolour",
     "originalSize": [
       1280,
-      853
+      720
     ],
-    "visualReview": "実画像を目視。識別可能な他社名・ロゴ・透かしなし。小さな判読不能な文字から企業名を推測しない。",
-    "descriptionDifference": "",
-    "receivedBatch": "4AB5DEBB-D93B-4691-B03C-8B01F52D1F3E"
+    "visualReview": "差替原画を目視確認。個人情報を示すPC、鍵付きの盾、AIの概念図。識別可能な企業名・ロゴ・透かしなし。",
+    "descriptionDifference": "2026-11-29代表者指示により新規受領画へ差替。盾は概念表現で、安全性・漏えい防止の保証として説明しない。",
+    "receivedBatch": "5DE424DE-473D-4F84-B8E8-8314EB0962CA",
+    "supersedesOutputSha256": "4220250156b228da1fd46788179148063e9d67faf53068ab0e2080ae5320be23"
   },
   {
     "day": 23,

@@ -1,10 +1,10 @@
-> **画像統合後の最新版：** [全31記事の承認レビュー](release-review.md)／[承認一覧](approval-review.csv)。本文31・画像31、最終承認0・予約確定0。最終候補の検証と承認待ち事項は上記レビューを参照。
+> **画像統合後の最新版：** [全31記事の承認レビュー](release-review.md)／[承認一覧](approval-review.csv)。本文31・画像31、代表者承認31。既存月次CLIでscheduled登録済み。main反映・本番確認はPR189参照。最終候補の検証と承認待ち事項は上記レビューを参照。
 
 # 2026年12月 公式コラム制作・登録準備
 
 基点：main `662337682c8680280d192faa2c72a0e97bba10d0`（PR #186マージ後）。作成日：2026-11-28。PR #184の改訂済み30記事・#185の公開判定・#186の29/30日第2版を維持する。
 
-**本文統合：12/1〜31の全31記事。承認済み1〜3日の受領稿を基本として最小限の校閲を実施。実画像31件、予約準備31件、予約確定0件。**
+**本文統合：12/1〜31の全31記事。承認済み1〜3日の受領稿を基本として最小限の校閲を実施。実画像31件、代表者承認31件、月次登録31件。**
 
 全文再読・SEO整合・重複校閲は31件実施。主要主張73件と出典の対応81行、資料47件、362段落を確認した。原著全文未確認2資料は抄録の範囲へ記述を限定。最終結果は [画像統合後の承認レビュー](release-review.md) を参照。
 
@@ -12,7 +12,7 @@
 
 | 成果物 | 保存先 | 状態 |
 |---|---|---|
-| A 本文 | [31記事の目次](manuscripts/README.md)／[既存Article形式の下書き](draft-packet.json) | 31記事、manifest記載の最新版、最終承認前 |
+| A 本文 | [31記事の目次](manuscripts/README.md)／[既存Article形式の下書き](draft-packet.json) | 31記事、manifest記載の最新版、代表者承認済み |
 | B SEO・公開予定 | [一覧CSV](seo-and-publication.csv)／[詳細JSON](manifest.json)／[OGP・Article候補](seo-proposals.json) | 31件。日時は予定のみ |
 | C 出典確認 | [主張別CSV](claims-ledger.csv)／[JSON](claims-ledger.json)／[資料の確認範囲](source-catalog.json)／[確認上の注意](source-verification-notes.md) | 原文・原著抄録の範囲を区別 |
 | D イラスト | [制作一覧CSV](illustrations.csv)／[JSON](illustrations.json) | 31件の制作指示・確定alt。実画像31件 |

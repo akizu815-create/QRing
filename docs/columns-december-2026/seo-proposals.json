@@ -1,7 +1,7 @@
 [
   {
     "slug": "php-vulnerability-service-suspension",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/php-vulnerability-service-suspension/",
     "openGraph": {
       "title": "PHPの脆弱性とは？Webサイトが突然停止する理由と安全対策",
@@ -36,14 +36,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/php-vulnerability-service-suspension.webp"
+      "image": "https://www.qring.jp/images/columns/php-vulnerability-service-suspension.webp",
+      "datePublished": "2026-12-01T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-01T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "hotel-inbound-communication",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/hotel-inbound-communication/",
     "openGraph": {
       "title": "外国人旅行者とホテルのコミュニケーション｜安心できる宿泊環境とは",
@@ -78,14 +79,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/hotel-inbound-communication.webp"
+      "image": "https://www.qring.jp/images/columns/hotel-inbound-communication.webp",
+      "datePublished": "2026-12-02T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-02T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "personal-data-leak-recovery",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/personal-data-leak-recovery/",
     "openGraph": {
       "title": "流出した個人情報は取り戻せる？情報漏えい後のリスクと対処法",
@@ -120,14 +122,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/personal-data-leak-recovery.webp"
+      "image": "https://www.qring.jp/images/columns/personal-data-leak-recovery.webp",
+      "datePublished": "2026-12-03T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-03T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "dog-homing-senses",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/dog-homing-senses/",
     "openGraph": {
       "title": "犬はどうやって自分の家を見つけるの？帰巣行動の研究を読む",
@@ -162,14 +165,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/dog-homing-senses.webp"
+      "image": "https://www.qring.jp/images/columns/dog-homing-senses.webp",
+      "datePublished": "2026-12-04T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-04T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "children-belongings-name-privacy",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/children-belongings-name-privacy/",
     "openGraph": {
       "title": "子どもの持ち物に名前を書くのは危険？見つけやすさと見せ方を考える",
@@ -204,14 +208,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/children-belongings-name-privacy.webp"
+      "image": "https://www.qring.jp/images/columns/children-belongings-name-privacy.webp",
+      "datePublished": "2026-12-05T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-05T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "community-connections-daily-life",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/community-connections-daily-life/",
     "openGraph": {
       "title": "地域のつながりが薄れると、暮らしはどう変わる？関わり方から考える",
@@ -246,14 +251,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/community-connections-daily-life.webp"
+      "image": "https://www.qring.jp/images/columns/community-connections-daily-life.webp",
+      "datePublished": "2026-12-06T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-06T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "why-we-help-strangers",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/why-we-help-strangers/",
     "openGraph": {
       "title": "なぜ人は知らない人を助けるの？気持ちと状況の両方から考える",
@@ -288,14 +294,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/why-we-help-strangers.webp"
+      "image": "https://www.qring.jp/images/columns/why-we-help-strangers.webp",
+      "datePublished": "2026-12-07T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-07T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "older-adults-living-alone-statistics",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/older-adults-living-alone-statistics/",
     "openGraph": {
       "title": "一人暮らしの高齢者は日本にどれくらいいるの？人数と世帯数を読み解く",
@@ -330,14 +337,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/older-adults-living-alone-statistics.webp"
+      "image": "https://www.qring.jp/images/columns/older-adults-living-alone-statistics.webp",
+      "datePublished": "2026-12-08T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-08T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "why-cybersecurity-is-difficult",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/why-cybersecurity-is-difficult/",
     "openGraph": {
       "title": "なぜ大企業でもサイバー攻撃を防ぎきれないの？組織全体で備える理由",
@@ -372,14 +380,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/why-cybersecurity-is-difficult.webp"
+      "image": "https://www.qring.jp/images/columns/why-cybersecurity-is-difficult.webp",
+      "datePublished": "2026-12-09T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-09T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "hospitality-travel-experience",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/hospitality-travel-experience/",
     "openGraph": {
       "title": "日本のおもてなしは、外国人旅行者にどう伝わっている？受け手から考える",
@@ -414,14 +423,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/hospitality-travel-experience.webp"
+      "image": "https://www.qring.jp/images/columns/hospitality-travel-experience.webp",
+      "datePublished": "2026-12-10T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-10T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "cats-small-hiding-spaces",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/cats-small-hiding-spaces/",
     "openGraph": {
       "title": "猫はなぜ狭いところに隠れるの？隠れ場所と安心の関係",
@@ -456,14 +466,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/cats-small-hiding-spaces.webp"
+      "image": "https://www.qring.jp/images/columns/cats-small-hiding-spaces.webp",
+      "datePublished": "2026-12-11T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-11T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "personal-data-after-account-closure",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/personal-data-after-account-closure/",
     "openGraph": {
       "title": "退会したサービスに、私たちの個人情報は残っている？",
@@ -498,14 +509,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/personal-data-after-account-closure.webp"
+      "image": "https://www.qring.jp/images/columns/personal-data-after-account-closure.webp",
+      "datePublished": "2026-12-12T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-12T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "community-support-center-consultation",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/community-support-center-consultation/",
     "openGraph": {
       "title": "地域包括支援センターとは？介護の前から相談できること",
@@ -540,14 +552,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/community-support-center-consultation.webp"
+      "image": "https://www.qring.jp/images/columns/community-support-center-consultation.webp",
+      "datePublished": "2026-12-13T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-13T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "lost-property-return-in-japan",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/lost-property-return-in-japan/",
     "openGraph": {
       "title": "日本で落とし物が戻る背景は？制度と届ける行動を考える",
@@ -582,14 +595,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/lost-property-return-in-japan.webp"
+      "image": "https://www.qring.jp/images/columns/lost-property-return-in-japan.webp",
+      "datePublished": "2026-12-14T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-14T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "qr-error-correction",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/qr-error-correction/",
     "openGraph": {
       "title": "QRコードは、なぜ一部が欠けても読み取れるの？誤り訂正の仕組み",
@@ -624,14 +638,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/qr-error-correction.webp"
+      "image": "https://www.qring.jp/images/columns/qr-error-correction.webp",
+      "datePublished": "2026-12-15T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-15T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "identity-document-images",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/identity-document-images/",
     "openGraph": {
       "title": "なぜ本人確認で運転免許証の画像を求められるの？目的と確認したいこと",
@@ -666,14 +681,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/identity-document-images.webp"
+      "image": "https://www.qring.jp/images/columns/identity-document-images.webp",
+      "datePublished": "2026-12-16T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-16T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "children-lost-in-crowds",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/children-lost-in-crowds/",
     "openGraph": {
       "title": "子どもはなぜ人混みで迷子になるの？見える景色と注意の違い",
@@ -708,14 +724,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/children-lost-in-crowds.webp"
+      "image": "https://www.qring.jp/images/columns/children-lost-in-crowds.webp",
+      "datePublished": "2026-12-17T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-17T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "emergency-family-contact-away",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/emergency-family-contact-away/",
     "openGraph": {
       "title": "外出先で倒れたとき、家族にはどうやって連絡がいくの？",
@@ -750,14 +767,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/emergency-family-contact-away.webp"
+      "image": "https://www.qring.jp/images/columns/emergency-family-contact-away.webp",
+      "datePublished": "2026-12-18T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-18T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "dogs-recognize-their-name",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/dogs-recognize-their-name/",
     "openGraph": {
       "title": "犬は自分の名前を理解しているの？音への反応と「意味」の違い",
@@ -792,14 +810,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/dogs-recognize-their-name.webp"
+      "image": "https://www.qring.jp/images/columns/dogs-recognize-their-name.webp",
+      "datePublished": "2026-12-19T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-19T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "age-friendly-community",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/age-friendly-community/",
     "openGraph": {
       "title": "高齢者が安心して暮らせる街には、何が必要なの？",
@@ -834,14 +853,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/age-friendly-community.webp"
+      "image": "https://www.qring.jp/images/columns/age-friendly-community.webp",
+      "datePublished": "2026-12-20T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-20T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "smart-tags-location-mechanism",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/smart-tags-location-mechanism/",
     "openGraph": {
       "title": "スマートタグはなぜ遠くにある物の場所が分かるの？通信の仕組みを整理",
@@ -876,14 +896,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/smart-tags-location-mechanism.webp"
+      "image": "https://www.qring.jp/images/columns/smart-tags-location-mechanism.webp",
+      "datePublished": "2026-12-21T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-21T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "ai-personal-information-handling",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/ai-personal-information-handling/",
     "openGraph": {
       "title": "AIが普及すると、私たちの個人情報はどうなる？入力の前に知りたいこと",
@@ -896,7 +917,7 @@
           "url": "https://www.qring.jp/images/columns/ai-personal-information-handling.webp",
           "width": 1280,
           "height": 720,
-          "alt": "AIと個人情報の関係を示すイメージを思い浮かべながらパソコンの前で考える女性"
+          "alt": "個人情報を示すパソコンとAIの間に鍵付きの盾が描かれたイラスト"
         }
       ]
     },
@@ -918,14 +939,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/ai-personal-information-handling.webp"
+      "image": "https://www.qring.jp/images/columns/ai-personal-information-handling.webp",
+      "datePublished": "2026-12-22T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-22T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "aging-and-social-relationships",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/aging-and-social-relationships/",
     "openGraph": {
       "title": "なぜ年齢を重ねると人とのつながりが変化するの？暮らしの節目から考える",
@@ -960,14 +982,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/aging-and-social-relationships.webp"
+      "image": "https://www.qring.jp/images/columns/aging-and-social-relationships.webp",
+      "datePublished": "2026-12-23T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-23T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "pets-fear-loud-noises",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/pets-fear-loud-noises/",
     "openGraph": {
       "title": "犬や猫はなぜ大きな音を怖がるの？反応の違いと落ち着ける備え",
@@ -1002,14 +1025,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/pets-fear-loud-noises.webp"
+      "image": "https://www.qring.jp/images/columns/pets-fear-loud-noises.webp",
+      "datePublished": "2026-12-24T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-24T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "hotel-guest-safety",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/hotel-guest-safety/",
     "openGraph": {
       "title": "世界のホテルでは、宿泊客の安全をどう守っているの？防災と案内の役割",
@@ -1044,14 +1068,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/hotel-guest-safety.webp"
+      "image": "https://www.qring.jp/images/columns/hotel-guest-safety.webp",
+      "datePublished": "2026-12-25T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-25T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "qr-scanning-personal-information",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/qr-scanning-personal-information/",
     "openGraph": {
       "title": "QRコードを読み取るだけで個人情報が知られることはある？",
@@ -1086,14 +1111,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/qr-scanning-personal-information.webp"
+      "image": "https://www.qring.jp/images/columns/qr-scanning-personal-information.webp",
+      "datePublished": "2026-12-26T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-26T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "loneliness-and-social-isolation",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/loneliness-and-social-isolation/",
     "openGraph": {
       "title": "孤独と孤立はどう違うの？一人で過ごすこととの関係",
@@ -1128,14 +1154,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/loneliness-and-social-isolation.webp"
+      "image": "https://www.qring.jp/images/columns/loneliness-and-social-isolation.webp",
+      "datePublished": "2026-12-27T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-27T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "winter-accidents-older-adults",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/winter-accidents-older-adults/",
     "openGraph": {
       "title": "冬に注意したい高齢者の事故とは？入浴・転倒・暖房の備え",
@@ -1170,14 +1197,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/winter-accidents-older-adults.webp"
+      "image": "https://www.qring.jp/images/columns/winter-accidents-older-adults.webp",
+      "datePublished": "2026-12-28T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-28T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "phone-number-authentication-risks",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/phone-number-authentication-risks/",
     "openGraph": {
       "title": "なぜ電話番号は個人情報として狙われるの？認証と連絡先の役割",
@@ -1212,14 +1240,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/phone-number-authentication-risks.webp"
+      "image": "https://www.qring.jp/images/columns/phone-number-authentication-risks.webp",
+      "datePublished": "2026-12-29T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-29T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "losing-sight-in-crowds",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/losing-sight-in-crowds/",
     "openGraph": {
       "title": "なぜ人混みで知り合いを見失うの？注意と「見えているつもり」の関係",
@@ -1254,14 +1283,15 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/losing-sight-in-crowds.webp"
+      "image": "https://www.qring.jp/images/columns/losing-sight-in-crowds.webp",
+      "datePublished": "2026-12-30T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-30T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   },
   {
     "slug": "convenience-and-privacy-choices",
-    "state": "review-only-not-served",
+    "state": "approved-scheduled-not-yet-served",
     "canonicalCandidate": "https://www.qring.jp/column/convenience-and-privacy-choices/",
     "openGraph": {
       "title": "便利さとプライバシー、私たちは何を選んでいるのだろう？",
@@ -1296,9 +1326,10 @@
         "@id": "https://www.qring.jp/#organization"
       },
       "inLanguage": "ja-JP",
-      "image": "https://www.qring.jp/images/columns/convenience-and-privacy-choices.webp"
+      "image": "https://www.qring.jp/images/columns/convenience-and-privacy-choices.webp",
+      "datePublished": "2026-12-31T08:00:00+09:00"
     },
     "plannedDatePublished": "2026-12-31T08:00:00+09:00",
-    "note": "既存テンプレートと同じフィールド対応。受領画像を候補へ設定済み。未承認のためdatePublishedは未確定。承認・月次登録後に既存テンプレートで正式生成する。構造化データを別実装しない。"
+    "note": "代表者承認済み。既存の公開時刻判定を通過した時点で既存テンプレートから生成。予定前の記事・画像・構造化データは公開しない。"
   }
 ]
