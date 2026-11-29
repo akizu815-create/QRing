@@ -91,7 +91,7 @@ export default function NewsPage() {
     <>
       <PageStructuredData page="news" />
       <NewsHashTarget />
-      <PageHeader
+      <PageHeader tone="ivory"
         eyebrow="NEWS"
         en="NEWS & UPDATES"
         jp="お知らせ・更新情報"

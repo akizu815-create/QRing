@@ -1,12 +1,31 @@
+import styles from "./PageHeaderEditorial.module.css";
+
 type Props = {
+  tone?: "ivory" | "charcoal";
   eyebrow: string;
   en: string;
   jp?: string;
   heading?: string;
 };
 
-export default function PageHeader({ eyebrow, en, jp, heading }: Props) {
+export default function PageHeader({ eyebrow, en, jp, heading, tone }: Props) {
   const DisplayTag = heading ? "p" : "h1";
+  if (tone) {
+    return (
+      <section data-page-header-tone={tone} className={`${styles.header} ${tone === "charcoal" ? styles.charcoal : styles.ivory}`}>
+        <div className={`container-wide ${styles.frame}`}>
+          <div className={styles.englishRail}>
+            {!en.startsWith(eyebrow) && <span className={styles.label}>{eyebrow}</span>}
+            <DisplayTag className={`${styles.english} ${en.length > 12 ? styles.englishLong : ""}`} aria-hidden={heading ? true : undefined}>{en}</DisplayTag>
+          </div>
+          <div className={styles.japaneseRail}>
+            {heading && <h1 className={styles.japanese}>{heading}</h1>}
+            {jp && <p className={styles.japanese}>{jp}</p>}
+          </div>
+        </div>
+      </section>
+    );
+  }
   return (
     <section className="relative pt-40 pb-20 md:pt-52 md:pb-32 bg-cream overflow-hidden">
       <div className="absolute inset-0 grain pointer-events-none" />

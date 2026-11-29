@@ -10,7 +10,7 @@ export default function FaqPage() {
   return (
     <>
       <PageStructuredData page="faq" />
-      <PageHeader eyebrow="FAQ" en="FAQ" heading="よくあるご質問" />
+      <PageHeader tone="ivory" eyebrow="FAQ" en="FAQ" heading="よくあるご質問" />
       <section className="py-24 md:py-32">
         <div className="container-narrow">
 
