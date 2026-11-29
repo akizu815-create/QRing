@@ -17,7 +17,7 @@ const BUSINESS_CARDS: BusinessCardData[] = [
     title: "自治体・地域の見守り",
     body: "認知症高齢者の見守りをはじめ、地域の安心を支える新たな連絡手段をご提案します。",
     image: "/images/business-pilot-project.webp",
-    imageAlt: "温かみのある施設でサービスについて相談する様子",
+    imageAlt: "地域課題についてテーブルを囲んで協議するイメージ",
     href: "/municipalities/",
   },
   {
@@ -25,7 +25,7 @@ const BUSINESS_CARDS: BusinessCardData[] = [
     title: "コラボ製品パートナー",
     body: "ブランドやメーカーとともに、つながるQRを活用した新しい製品を。",
     image: "/images/business-collaboration.webp",
-    imageAlt: "バッグや革小物のコラボレーション製品を相談する様子",
+    imageAlt: "ベージュのバッグや革小物、設計図を囲んで商品開発を検討する手元のイメージ",
     href: "/collaboration/",
   },
 ];
