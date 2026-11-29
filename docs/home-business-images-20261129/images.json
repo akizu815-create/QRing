@@ -1,0 +1,24 @@
+[
+  {
+    "source": "docs/home-business-images-20261129/originals/business-pilot-project.png",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "sourceBytes": 2139950,
+    "previousWebpBytes": 209450,
+    "optimizedBytes": 279594,
+    "sourceSHA256": "57c372b6d5670a7586de086dbf11618c1c0f9bb9b703e5e6d1cf5db43d919b6a"
+  },
+  {
+    "source": "docs/home-business-images-20261129/originals/business-collaboration.png",
+    "dimensions": [
+      1671,
+      941
+    ],
+    "sourceBytes": 2255262,
+    "previousWebpBytes": 249070,
+    "optimizedBytes": 330588,
+    "sourceSHA256": "e128baf139bb568c172109aeb21de898c2ca39986cba398351523e6aac14029e"
+  }
+]
