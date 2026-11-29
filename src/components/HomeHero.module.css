@@ -17,8 +17,11 @@
   .heroBrand { font-size: 12.5px; line-height: 1.6; letter-spacing: .04em; }
   .heroTitle { margin-top: 10px; font-size: clamp(26px, 7.2vw, 30px); line-height: 1.4; }
   .heroTitle > span { white-space: nowrap; }
-  /* 定義と入口は写真の下の通常フローで表示する。提供状況は料金・利用案内へ。 */
-  .heroCopy .heroDetails { display: block; padding-top: 20px; padding-bottom: 28px; }
+  /* モバイルの説明・特徴・入口・提供状況を写真下でひとまとまりにする。 */
+  .heroCopy .heroDetails { display: block; padding-top: 16px; padding-bottom: 20px; }
+  .heroCopy .heroSubcopy { line-height: 1.7; }
+  .heroCopy .heroFeatures { margin-top: 12px; }
+  .heroCopy .heroActions { margin-top: 16px; }
 }
 
 /* PC: 写真は通常フローに置かず、同一ステージの背景レイヤーに固定する。 */

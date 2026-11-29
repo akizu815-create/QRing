@@ -4,6 +4,7 @@
 const NEWS_LINK = { label: "NEWS", href: "/news/" } as const;
 
 export const CONSUMER_SERVICE = {
+  mobileHomeNotice: "一般向けサービスは販売準備中です",
   notice: "一般向けサービスは正式リリースに向けて準備中です。",
   heading: "つながるQRを、あなたの暮らしにも。",
   description: "現在、一般向けサービスの正式リリースに向けて準備を進めています。",
