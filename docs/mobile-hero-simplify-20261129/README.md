@@ -26,8 +26,10 @@
 
 ## 検証と対象外
 
-production build、PC/SP前後4表示確認、画像デコード、H1、横overflow、ARIA参照、JSエラー、SEO追加テスト、HEROレビューテスト、SEO監査（リンク切れ0）、コラム静的出力検査が成功。
+production build、PC/SP前後4表示確認、画像デコード、H1、横overflow、ARIA参照、JSエラー、HEROレビューテスト、SEO監査（リンク切れ0）、コラム静的出力検査が成功。
 
 全ページのmeta・canonical・JSON-LDとサイトマップは変更前と一致。HOME以外54経路のmain本文HTMLも一致。SERVICEの特許説明、ナビゲーション、法人セクション、料金・仕様、画像、法的文書、コラム・予約・Muse・公開設定は変更しない。実装差分はHOME、モバイル限定のHERO CSS、既存提供状況設定の3ファイルだけ。
 
 実データは[表示検査](previews/visual-results.json)。PRのChecksでCloudflareの自動プレビューを確認する。既存コラム編集CIの対象外となる場合、CI設定は変更せず、その旨をPRに記録する。代表者承認前にマージ・本番反映を行わない。
+
+追加検査の留意点：`npm run test:seo-additions` はscripts/test-seo-additions.cjs:20のnumber-private-calls公開境界アサーションで失敗。変更前の最新mainでも同一箇所・同一内容で失敗することを再現した。既存テストが11/30 08:00を境界とする一方、最新mainでは公開時刻が0時へ変更されている。今回のHERO変更とは独立した既存不整合であり、コラム日時やテストは本PRで変更しない。全検査成功とは報告しない。
