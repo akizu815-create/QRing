@@ -1,3 +1,4 @@
+import { MIMARU_PRESS_RELEASE } from "@/content/mimaruPressRelease";
 import { NEWMARKET_SUPPORT } from "@/content/newmarketSupport";
 import type { Metadata } from "next";
 
@@ -5,6 +6,11 @@ export const SITE_URL = "https://www.qring.jp";
 
 // 公開する正規URL・メタ情報を共有し、canonical / sitemap / JSON-LD を一致させる。
 export const SEO_PAGES = {
+  mimaru: {
+    path: MIMARU_PRESS_RELEASE.path,
+    title: `${MIMARU_PRESS_RELEASE.title}｜株式会社QRing`,
+    description: MIMARU_PRESS_RELEASE.description,
+  },
   newmarket: {
     path: NEWMARKET_SUPPORT.path,
     title: NEWMARKET_SUPPORT.title,
@@ -106,6 +112,7 @@ export type SeoPage = keyof typeof SEO_PAGES;
 
 // Existing approved page artwork only. Declare native dimensions without transforming the artwork.
 export const PAGE_SOCIAL_IMAGES: Partial<Record<SeoPage, { url: string; width: number; height: number; alt: string }>> = {
+  mimaru: MIMARU_PRESS_RELEASE.hotelImage,
   home: { url: "/images/hero-clean.webp", width: 1586, height: 992, alt: "女性、犬とバッグ。つながるQRの活用イメージ" },
   service: { url: "/images/service-hero-lost-bag.webp", width: 1672, height: 941, alt: "バッグのQRタグから持ち主へ連絡するイメージ" },
   price: { url: "/images/session-same-caller.webp", width: 1774, height: 887, alt: "同じ登録者と発見者が通話するイメージ" },

@@ -1,3 +1,4 @@
+import { MIMARU_PRESS_RELEASE } from "@/content/mimaruPressRelease";
 import { Fragment } from "react";
 import { SERVICE_MAINTENANCE_NOTICE } from "@/content/serviceMaintenance";
 import Link from "next/link";
@@ -87,6 +88,7 @@ const NEWS: NewsItem[] = [
 export const metadata = pageMetadata("news");
 
 export default function NewsPage() {
+  const release = MIMARU_PRESS_RELEASE;
   return (
     <>
       <PageStructuredData page="news" />
@@ -100,6 +102,26 @@ export default function NewsPage() {
       <section className="py-24 md:py-32">
         <div className="container-wide max-w-5xl">
           <ul>
+            <li>
+              <details className="group border-t border-ink/10">
+                <summary className="grid cursor-pointer list-none items-baseline gap-4 py-8 md:grid-cols-12 md:gap-10 md:py-10">
+                  <div className="flex items-baseline gap-4 md:col-span-3 md:flex-col md:items-start md:gap-3">
+                    <time dateTime={release.publishedOn} className="font-serif text-base text-ink/65">{release.publishedOn.replaceAll("-", ".")}</time>
+                    <span className="text-[10px] tracking-[0.3em] text-ink/65">{release.cat}</span>
+                  </div>
+                  <h2 className="font-serif text-xl leading-tight text-ink transition-colors duration-300 group-hover:text-moss md:col-span-8 md:text-2xl">{release.title}</h2>
+                  <span aria-hidden="true" className="justify-self-end font-serif text-2xl text-moss transition-transform duration-500 group-open:rotate-45">+</span>
+                </summary>
+                <div className="pb-8 md:ml-[25%]">
+                  <p className="body-jp text-sm md:text-base">{release.subtitle}</p>
+                  <figure className="mt-6 max-w-md">
+                    <Image src={release.hotelImage.url} alt={release.hotelImage.alt} width={release.hotelImage.width} height={release.hotelImage.height} className="h-auto w-full" />
+                    <figcaption className="mt-2 text-xs text-ink/65">{release.photoCredit}</figcaption>
+                  </figure>
+                  <Link href={release.path} className="link-underline mt-6 inline-block text-sm text-moss">記事の詳細を見る →</Link>
+                </div>
+              </details>
+            </li>
             {NEWS.map((n, i) => (
               <Fragment key={n.title}>
                 <Reveal as="li" delay={i * 60}>
