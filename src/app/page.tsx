@@ -1,3 +1,4 @@
+import { MIMARU_PRESS_RELEASE } from "@/content/mimaruPressRelease";
 import { CONSUMER_SERVICE } from "@/config/consumerService";
 import { SERVICE_DEFINITION } from "@/content/serviceDefinition";
 import { SERVICE_MAINTENANCE_NOTICE } from "@/content/serviceMaintenance";
@@ -43,11 +44,17 @@ export const metadata = pageMetadata("home");
 
 export default function Home() {
   const newsItems = [
+    {
+      date: MIMARU_PRESS_RELEASE.publishedOn.replaceAll("-", "."),
+      cat: MIMARU_PRESS_RELEASE.cat,
+      title: MIMARU_PRESS_RELEASE.title,
+      href: MIMARU_PRESS_RELEASE.path,
+    },
     { ...SERVICE_MAINTENANCE_NOTICE, href: `/news/#news-${SERVICE_MAINTENANCE_NOTICE.date.replaceAll(".", "")}` },
     ...(isNewmarketSupportActive()
       ? [{ date: NEWMARKET_SUPPORT.publishedOn.replaceAll("-", "."), cat: "NEWS", title: NEWMARKET_SUPPORT.title, href: NEWMARKET_SUPPORT.path }, ...NEWS.slice(0, 1).map((item) => ({ ...item, href: `/news/#news-${item.date.replaceAll(".", "")}` }))]
       : NEWS.slice(0, 2).map((item) => ({ ...item, href: `/news/#news-${item.date.replaceAll(".", "")}` }))),
-  ];
+  ].slice(0, 3);
   return (
     <>
       <PageStructuredData page="home" />
@@ -127,7 +134,7 @@ export default function Home() {
                     <span className="col-span-3 font-serif text-sm text-ink/65">
                       {n.date}
                     </span>
-                    <span className="col-span-3 md:col-span-2 text-[10px] tracking-[0.3em] uppercase text-ink/65">
+                    <span className={`md:col-span-2 text-[10px] tracking-[0.3em] uppercase text-ink/65 ${n.href === MIMARU_PRESS_RELEASE.path ? "col-span-4 whitespace-nowrap" : "col-span-3"}`}>
                       {n.cat}
                     </span>
                     <span className="col-span-12 md:col-span-7 text-sm md:text-base text-ink group-hover:text-moss transition-colors duration-300">
