@@ -63,8 +63,7 @@ const structuredData = {
 
 const overview = [
   ["実施施設", "MIMARU 東京 浅草 STATION"],
-  // 原稿の本文と概要表で時期が異なる。公開前に確定情報で両方を更新する。
-  ["実施期間", "2026年12月1日～31日"],
+  ["実施期間", "2026年12月2日～31日"],
   ["対象", "施設宿泊者"],
   ["実施内容", "宿泊者へ専用QRシールを配布し、紛失物発見時の連絡手段として活用"],
 ];
@@ -124,7 +123,7 @@ export default function MimaruPressReleasePage() {
               <h2 className={subheading}>MIMARUでの実証実験</h2>
               <div className={imageRow}>
                 <div className="body-jp space-y-5">
-                  <p>株式会社QRingは、株式会社コスモスホテルマネジメントが運営するMIMARU 東京 浅草 STATIONにて、宿泊者の忘れ物・紛失物対策を目的とした「つながるQR」の実証実験を2026年10月より実施します。</p>
+                  <p>株式会社QRingは、株式会社コスモスホテルマネジメントが運営するMIMARU 東京 浅草 STATIONにて、宿泊者の忘れ物・紛失物対策を目的とした「つながるQR」の実証実験を2026年12月2日より実施します。</p>
                   <p>本実証実験では、宿泊者へ専用のQRシールを配布し、持ち物の紛失時に、発見者がQRコードをスキャンすることで、電話番号を明かさずにホテルへ直接連絡できる仕組みの有効性を検証します。</p>
                 </div>
                 <figure>
