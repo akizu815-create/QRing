@@ -5,6 +5,7 @@ amendment must match that original before it can supply a revised expectation.
 No publish status or eligibility logic is changed here.
 """
 from column_naming_revision_support import AMENDMENTS, amended_expected, verify_amendment
+from column_improvement_revision_support import AMENDMENTS as IMPROVEMENT_AMENDMENTS, improvement_expected, verify_improvement
 import copy
 import hashlib
 import json
@@ -25,7 +26,7 @@ def reviewed_expected(slug, expected, *, full=False):
         if key in expected or full:
             assert expected.get(key) == change['before'], f'{slug}: historical {key} changed before amendment'
             result[key] = copy.deepcopy(change['after'])
-    return amended_expected(slug, result, full)
+    return improvement_expected(slug, amended_expected(slug, result, full), full=full)
 
 
 def manuscript_text(a):
@@ -50,6 +51,9 @@ def manuscript_text(a):
 
 
 def verify_revision(a):
+    improvement = IMPROVEMENT_AMENDMENTS.get(a['slug'])
+    if improvement and a['contentRevision'] == improvement['baseRevision'] + 1:
+        return verify_improvement(a, verify_revision, manuscript_text)
     amendment = AMENDMENTS.get(a['slug'])
     if amendment and a['contentRevision'] == amendment['baseRevision'] + 1:
         return verify_amendment(a, verify_revision, manuscript_text)
