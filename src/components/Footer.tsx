@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useState, type ReactNode } from "react";
+import ContactLink from "@/components/ContactLink";
+import { CONTACT_URL } from "@/lib/analytics/contact";
 
 const SITE_LINKS = [
   { en: "ABOUT", href: "/about/", children: [
@@ -37,6 +39,9 @@ const SITE_LINKS = [
 ] as const;
 
 function FooterLink({ href, className, children }: { href: string; className: string; children: ReactNode }) {
+  if (href === CONTACT_URL) {
+    return <ContactLink placement="footer" target="_blank" rel="noopener noreferrer" className={className}>{children}</ContactLink>;
+  }
   if (href.startsWith("https://")) {
     return <a href={href} target="_blank" rel="noopener noreferrer" className={className}>{children}</a>;
   }

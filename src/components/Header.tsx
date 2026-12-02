@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import ContactLink from "@/components/ContactLink";
 
-const CONTACT = "https://axb.qring.jp/contact";
 const MY_PAGE = "https://axb.qring.jp/";
 const NAV = [
   { label: "SERVICE", jp: "サービス", href: "/service/" },
@@ -71,7 +71,7 @@ export default function Header() {
               <span className="text-[13px] text-ink">{item.jp}</span>
             </Link>
           ))}
-          <a href={CONTACT} className={`inline-flex min-h-12 items-center border border-moss/50 px-4 text-sm text-deepmoss hover:bg-moss/5 ${focusStyle}`} aria-label="CONTACT お問い合わせ">お問い合わせ</a>
+          <ContactLink placement="header" className={`inline-flex min-h-12 items-center border border-moss/50 px-4 text-sm text-deepmoss hover:bg-moss/5 ${focusStyle}`} ariaLabel="CONTACT お問い合わせ">お問い合わせ</ContactLink>
           <a href={MY_PAGE} className={`inline-flex min-h-12 items-center px-2 text-xs text-ink/65 underline-offset-4 hover:text-moss hover:underline ${focusStyle}`}>マイページ</a>
         </nav>
         <div className="flex items-center gap-2 md:gap-3 xl:hidden">
@@ -89,7 +89,7 @@ export default function Header() {
           </div>
           <nav aria-label="モバイルナビゲーション">
             {NAV.map((item) => <Link key={item.href} href={item.href} onClick={() => setOpen(false)} className={`flex min-h-16 items-center justify-between gap-4 border-b border-ink/10 py-3 ${focusStyle}`}><span className="text-base">{item.jp}</span><span className="text-[10px] tracking-widest text-ink/55">{item.label}</span></Link>)}
-            <a href={CONTACT} onClick={() => setOpen(false)} className={`mt-6 flex min-h-12 items-center justify-center border border-moss/50 text-sm text-deepmoss ${focusStyle}`}>お問い合わせ →</a>
+            <ContactLink placement="header-mobile" onClick={() => setOpen(false)} className={`mt-6 flex min-h-12 items-center justify-center border border-moss/50 text-sm text-deepmoss ${focusStyle}`}>お問い合わせ →</ContactLink>
           </nav>
           <a href={MY_PAGE} onClick={() => setOpen(false)} className={`mt-5 flex min-h-12 items-center justify-between border-t border-ink/10 pt-3 text-sm text-ink/70 ${focusStyle}`}>
             <span>登録済みの方</span><span>マイページにログイン</span>
