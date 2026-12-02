@@ -1,4 +1,6 @@
 import ColumnServiceLink from "./ColumnServiceLink";
+import ContactLink from "@/components/ContactLink";
+import { isTrackedServiceHref } from "@/lib/analytics/service-links";
 import { additionalServiceCta, articleCtaKind } from "@/lib/columns/serviceCta";
 import Link from "next/link";
 import PetSurveyLink from "@/components/PetSurveyLink";
@@ -10,13 +12,15 @@ import ColumnStructuredData from "./ColumnStructuredData";
 import { getPublishedArticles } from "@/lib/columns";
 import { visibleArticleSections } from "@/lib/columns/navigation";
 import { articlePath, articleDisplayDate, articlePublishedTime, audienceLabel, categoryLabel, formatDate, type Article, type Block } from "@/lib/columns/types";
-function ContentBlock({ block }: { block: Block }) {
+function ContentBlock({ block, article }: { block: Block; article: Article }) {
   switch (block.type) {
     case "heading": return <h3 className="pt-3 font-serif text-xl font-light leading-relaxed md:text-2xl">{block.text}</h3>;
     case "paragraph": return <p className={[block.small ? "text-xs text-ink/65" : "", block.text.startsWith("https://") ? "break-all" : ""].filter(Boolean).join(" ") || undefined}>{block.text}</p>;
     case "list": return <ul className="list-disc space-y-3 pl-5">{block.items.map((item, i) => <li key={i}>{item}</li>)}</ul>;
     case "link": {
-      const link = <Link href={block.href} className="link-underline text-moss">{block.label}</Link>;
+      const link = isTrackedServiceHref(block.href)
+        ? <ColumnServiceLink href={block.href} slug={article.slug} category={article.category} placement="in-body" kind={articleCtaKind(article)} className="link-underline text-moss">{block.label}</ColumnServiceLink>
+        : <Link href={block.href} className="link-underline text-moss">{block.label}</Link>;
       return block.prefix || block.suffix ? <p>{block.prefix}{link}{block.suffix}</p> : link;
     }
     case "table": return <div>{block.headers.length > 2 && <p className="mb-3 text-sm text-ink/70 md:hidden">表は横にスクロールして確認できます。</p>}<div className="overflow-x-auto overscroll-x-contain focus-visible:outline focus-visible:outline-2 focus-visible:outline-moss" role="region" aria-label={block.caption} tabIndex={0}>
@@ -50,7 +54,7 @@ export default function ColumnArticle({ article: a, related }: { article: Articl
       </div></header>
       <div className="container-narrow py-8 md:py-12">
         <nav aria-labelledby="article-toc" className="pb-10 pt-3"><h2 id="article-toc" className="font-serif text-xl font-light">この記事の内容</h2><ol className="mt-5 space-y-3 text-sm leading-7 text-moss">{a.sections.map((s) => <li key={s.id}><a className="underline underline-offset-4" href={`#${s.id}`}>{s.title}</a></li>)}</ol></nav>
-        {sections.map((s) => <GuideSection id={s.id} title={s.title} key={s.id}>{s.blocks.map((block, i) => <ContentBlock key={i} block={block} />)}</GuideSection>)}
+        {sections.map((s) => <GuideSection id={s.id} title={s.title} key={s.id}>{s.blocks.map((block, i) => <ContentBlock key={i} block={block} article={a} />)}</GuideSection>)}
       </div>
       {a.contentFormat !== "approved-manuscript" && <section className="bg-cream py-14 md:py-20" aria-labelledby="article-sources"><div className="container-narrow">
         <h2 id="article-sources" className="font-serif text-2xl font-light">参考にした公式情報</h2>
@@ -73,7 +77,7 @@ export default function ColumnArticle({ article: a, related }: { article: Articl
     </aside>}
     {a.primaryAudience === "municipal" && a.cta !== "municipal" && <div className="container-narrow py-8" data-municipal-article-return><Link href="/municipalities/" className="link-underline inline-block py-2 text-sm text-moss">自治体向けサービスについて →</Link></div>}
     {(footerRelated.length > 0 || Boolean(footerLinks?.length)) && <section className="py-14 md:py-20" aria-labelledby="article-related"><div className="container-narrow"><h2 id="article-related" className="font-serif text-2xl font-light">あわせて読む</h2><ul className="mt-6 space-y-4 text-sm leading-7 text-moss">{footerRelated.map((r) => <li key={r.id}><Link className="underline underline-offset-4" href={articlePath(r.slug)}>{r.title}</Link></li>)}{footerLinks?.map((link) => <li key={link.href}>{serviceLink(link.href, link.label, "related-links", "underline underline-offset-4")}</li>)}</ul></div></section>}
-    {a.cta === "municipal" && <section className="border-t border-ink/15 py-16" aria-labelledby="article-next" data-municipal-article-return><div className="container-narrow"><h2 id="article-next" className="font-serif text-2xl font-light">自治体・公共機関の皆さまへ</h2><p className="body-jp mt-6 text-sm">地域の見守りや実証実験に関するご相談を受け付けています。</p><div className="mt-6 flex flex-col items-start gap-5 text-sm text-moss"><a href="https://axb.qring.jp/contact" className="link-underline">見守り・実証実験について相談する →</a><Link href="/municipalities/" className="link-underline">自治体向けサービスについて →</Link></div></div></section>}
+    {a.cta === "municipal" && <section className="border-t border-ink/15 py-16" aria-labelledby="article-next" data-municipal-article-return><div className="container-narrow"><h2 id="article-next" className="font-serif text-2xl font-light">自治体・公共機関の皆さまへ</h2><p className="body-jp mt-6 text-sm">地域の見守りや実証実験に関するご相談を受け付けています。</p><div className="mt-6 flex flex-col items-start gap-5 text-sm text-moss"><ContactLink placement="column-municipal-cta" className="link-underline">見守り・実証実験について相談する →</ContactLink><Link href="/municipalities/" className="link-underline">自治体向けサービスについて →</Link></div></div></section>}
     {a.cta === "contextual" && <section className="py-20 md:py-28" aria-labelledby="article-next"><div className="container-narrow">
       <h2 id="article-next" className="font-serif text-2xl font-light leading-relaxed md:text-3xl">発見した方から、電話番号を公開せず連絡。</h2>
       <p className="body-jp mt-6 text-sm md:text-base">つながるQRは、見つけた方とご家族・持ち主が、番号を公開せず通話できる連絡サービスです。</p>

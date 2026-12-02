@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ContactLink from "@/components/ContactLink";
 
 const CONTACT_URL = "https://axb.qring.jp/contact";
 const title = "お問い合わせ窓口を移動しました｜株式会社QRing";
@@ -28,9 +29,9 @@ export default function ContactPage() {
           <p className="body-jp mt-4">
             自動的に移動しない場合は、以下からお進みください。
           </p>
-          <a href={CONTACT_URL} className="btn-primary mt-8">
+          <ContactLink placement="contact-fallback" className="btn-primary mt-8">
             お問い合わせページへ
-          </a>
+          </ContactLink>
         </div>
       </section>
     </>
