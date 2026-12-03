@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urljoin, unquote
 from xml.etree import ElementTree as ET
 
-ROUTES = ['', 'about', 'service', 'price', 'news', 'faq', 'municipalities', 'collaboration', 'terms', 'privacy', 'law', 'use-cases/elderly', 'use-cases/pets', 'use-cases/belongings', 'column', 'column/elderly-monitoring', 'column/lost-item-preparation']
+ROUTES = ['', 'about', 'service', 'price', 'news', 'news/mimaru-asakusa-station-poc', 'faq', 'municipalities', 'collaboration', 'terms', 'privacy', 'law', 'use-cases/elderly', 'use-cases/pets', 'use-cases/belongings', 'column', 'column/elderly-monitoring', 'column/lost-item-preparation']
 BASE = 'https://www.qring.jp'
 CONTACT_URL = 'https://axb.qring.jp/contact'
 

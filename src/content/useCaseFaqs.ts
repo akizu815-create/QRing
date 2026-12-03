@@ -8,6 +8,10 @@ export type UseCaseQuestion = {
 
 export const elderlyQuestions: readonly UseCaseQuestion[] = [
   {
+    question: "認知症のある高齢者の見守りにQRコードはどう活用できますか？",
+    answer: "衣服や持ち物などにQRコードを付けておくことで、外出先で保護された際に、発見した方からご家族へ連絡できるよう備えられます。ご本人がスマートフォンを操作する必要はなく、ご家族の電話番号も公開されません。",
+  },
+  {
     question: "見守りQRシールを付けると、行方不明を自動で知らせてくれますか？",
     answer: "自動では知らせません。発見者のスキャン・発信操作と、登録先の応答が必要です。",
     link: { href: "/service/", label: "登録者・発見者の使い方を確認する" },
@@ -65,6 +69,10 @@ export const commonQuestions: readonly UseCaseQuestion[] = [
 
 // Search-intent copy proposals; avoid repeating the general app/price FAQ.
 export const petsSearchQuestions: readonly UseCaseQuestion[] = [
+  {
+    question: "QRコード迷子札には、どのような種類がありますか？",
+    answer: "QRコードから飼い主の連絡先を表示するタイプ、メッセージを送るタイプ、通話で連絡するタイプなどがあります。つながるQRは、お互いの電話番号を公開せずに、発見した方と飼い主が直接通話できる仕組みです。",
+  },
   {
     question: "電話番号を書かないQR迷子札で、保護した方はどう連絡しますか？",
     answer: "登録済みのQRコードをスキャンし、「電話をかける」をタップします。番号を公開せずに通話できますが、発見者の操作と登録先の応答が必要です。",

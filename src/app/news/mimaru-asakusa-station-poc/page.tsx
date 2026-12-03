@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { MIMARU_PRESS_RELEASE as release } from "@/content/mimaruPressRelease";
-import { pageMetadata, SITE_URL } from "@/lib/seo";
+import { pageMetadata, SEO_PAGES, SITE_URL } from "@/lib/seo";
 
 const url = `${SITE_URL}${release.path}`;
 const baseMetadata = pageMetadata("mimaru");
@@ -27,6 +27,17 @@ const breadcrumbs = [
 const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${url}#webpage`,
+      url,
+      name: SEO_PAGES.mimaru.title,
+      description: SEO_PAGES.mimaru.description,
+      inLanguage: "ja-JP",
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
+      breadcrumb: { "@id": `${url}#breadcrumb` },
+    },
     {
       "@type": "NewsArticle",
       "@id": `${url}#article`,

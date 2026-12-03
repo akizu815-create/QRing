@@ -10,7 +10,10 @@ import PageHeader from "@/components/PageHeader";
 import Reveal from "@/components/Reveal";
 import HowToUse from "@/components/HowToUse";
 
-export const metadata = pageMetadata("service");
+export const metadata = {
+  ...pageMetadata("service"),
+  title: { absolute: "電話番号を公開しないQRコード｜アプリ不要で通話できるつながるQR" },
+};
 
 export default function ServicePage() {
   return (

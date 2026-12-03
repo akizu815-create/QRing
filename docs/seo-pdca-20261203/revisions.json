@@ -1,0 +1,226 @@
+{
+  "baseCommit": "ba3b67931efc986f1857b698bac65790dddfbea3",
+  "deferred": {
+    "S-02": "Explicit user reply: defer due to existing /faq/ same-intent answer",
+    "E-01": "not approved; unchanged"
+  },
+  "records": [
+    {
+      "id": "pdca-20261203-service",
+      "candidateIds": [
+        "S-01"
+      ],
+      "url": "https://www.qring.jp/service/",
+      "implementationApprovalDate": "2026-12-03",
+      "publicationApproval": false,
+      "publishedAt": null,
+      "mergeCommit": null,
+      "implementationCommit": "see PR commit history; not a publication commit",
+      "recrawledAt": null,
+      "serpReflectedAt": null,
+      "before": {
+        "title": "QRコードで電話番号を公開せず通話する仕組み｜つながるQR",
+        "description": "QRコードを見つけた方と登録先を、プライバシー電話番号でつなぐ「つながるQR」。お互いの番号を公開せず通話する仕組み、登録者・発見者の使い方、料金をご案内します。日本国内向け。一般向けは正式リリース準備中です。",
+        "faqAddition": null
+      },
+      "after": {
+        "title": "電話番号を公開しないQRコード｜アプリ不要で通話できるつながるQR",
+        "description": "QRコードを見つけた方と登録先を、プライバシー電話番号でつなぐ「つながるQR」。お互いの番号を公開せず通話する仕組み、登録者・発見者の使い方、料金をご案内します。日本国内向け。一般向けは正式リリース準備中です。",
+        "faqAddition": null
+      },
+      "baseline": {
+        "source": "user-provided OpenSEO GSC final data; no independent re-query",
+        "startPt": "2026-11-02",
+        "endPt": "2026-11-29",
+        "impressions": 349,
+        "clicks": 7,
+        "ctrPercent": 2.01,
+        "averagePosition": 6.2,
+        "filtersNotReported": [
+          "country",
+          "device"
+        ],
+        "queries": [
+          {
+            "query": "電話番号 qrコード",
+            "metrics": null,
+            "status": "NOT_ACQUIRED"
+          },
+          {
+            "query": "qrコード 電話番号",
+            "metrics": null,
+            "status": "NOT_ACQUIRED"
+          },
+          {
+            "query": "qrコード 電話番号になる",
+            "metrics": null,
+            "status": "NOT_ACQUIRED"
+          },
+          {
+            "query": "電話番号 qr",
+            "metrics": null,
+            "status": "NOT_ACQUIRED"
+          },
+          {
+            "query": "電話番号qrコード",
+            "metrics": null,
+            "status": "NOT_ACQUIRED"
+          }
+        ]
+      },
+      "measurement": {
+        "unit": "page",
+        "windowsDays": [
+          7,
+          14,
+          28
+        ],
+        "anchor": "confirmed Google search-result reflection; actual publication/recrawl tracked separately",
+        "status": "HOLD_NOT_PUBLISHED",
+        "conditions": "Match query/country/device/position band and complete periods; insufficient data stays HOLD. Do not attribute a page effect to an individual simultaneous measure. OpenSEO acquisition; existing GA4 Explore for event details; test-click uncertainty retained."
+      }
+    },
+    {
+      "id": "pdca-20261203-elderly",
+      "candidateIds": [
+        "E-02"
+      ],
+      "url": "https://www.qring.jp/use-cases/elderly/",
+      "implementationApprovalDate": "2026-12-03",
+      "publicationApproval": false,
+      "publishedAt": null,
+      "mergeCommit": null,
+      "implementationCommit": "see PR commit history; not a publication commit",
+      "recrawledAt": null,
+      "serpReflectedAt": null,
+      "before": {
+        "title": "高齢者の見守りQRコード｜認知症の外出・迷子対策｜つながるQR",
+        "description": "認知症のあるご家族など、外出先での迷子・行方不明に備える連絡手段。つながるQRは、身につけたQRコードを発見者がスキャンし、お互いの電話番号を公開せずご家族と通話できるサービスです。仕組みやGPS見守りとの違いをご紹介します。",
+        "faqAddition": null
+      },
+      "after": {
+        "title": "高齢者の見守りQRコード｜認知症の外出・迷子対策｜つながるQR",
+        "description": "認知症のあるご家族など、外出先での迷子・行方不明に備える連絡手段。つながるQRは、身につけたQRコードを発見者がスキャンし、お互いの電話番号を公開せずご家族と通話できるサービスです。仕組みやGPS見守りとの違いをご紹介します。",
+        "faqAddition": {
+          "question": "認知症のある高齢者の見守りにQRコードはどう活用できますか？",
+          "answer": "衣服や持ち物などにQRコードを付けておくことで、外出先で保護された際に、発見した方からご家族へ連絡できるよう備えられます。ご本人がスマートフォンを操作する必要はなく、ご家族の電話番号も公開されません。"
+        }
+      },
+      "baseline": {
+        "source": "user-provided OpenSEO GSC final data; no independent re-query",
+        "startPt": "2026-11-02",
+        "endPt": "2026-11-29",
+        "impressions": 275,
+        "clicks": 4,
+        "ctrPercent": 1.45,
+        "averagePosition": 5.4,
+        "filtersNotReported": [
+          "country",
+          "device"
+        ],
+        "queries": [
+          {
+            "query": "認知症 qrコード",
+            "metrics": null,
+            "status": "NOT_ACQUIRED"
+          },
+          {
+            "query": "認知症迷子対策",
+            "metrics": null,
+            "status": "NOT_ACQUIRED"
+          },
+          {
+            "query": "高齢者 見守り qr",
+            "metrics": null,
+            "status": "NOT_ACQUIRED"
+          }
+        ]
+      },
+      "measurement": {
+        "unit": "page",
+        "windowsDays": [
+          7,
+          14,
+          28
+        ],
+        "anchor": "confirmed Google search-result reflection; actual publication/recrawl tracked separately",
+        "status": "HOLD_NOT_PUBLISHED",
+        "conditions": "Match query/country/device/position band and complete periods; insufficient data stays HOLD. Do not attribute a page effect to an individual simultaneous measure. OpenSEO acquisition; existing GA4 Explore for event details; test-click uncertainty retained."
+      }
+    },
+    {
+      "id": "pdca-20261203-pets",
+      "candidateIds": [
+        "P-01",
+        "P-02"
+      ],
+      "url": "https://www.qring.jp/use-cases/pets/",
+      "implementationApprovalDate": "2026-12-03",
+      "publicationApproval": false,
+      "publishedAt": null,
+      "mergeCommit": null,
+      "implementationCommit": "see PR commit history; not a publication commit",
+      "recrawledAt": null,
+      "serpReflectedAt": null,
+      "before": {
+        "title": "犬・猫の迷子対策｜電話番号を公開しないQRコード迷子札｜つながるQR",
+        "description": "犬や猫の迷子に備えるための連絡方法をご紹介。迷子札に電話番号を書くことへの不安や、マイクロチップとの役割の違いを解説。QRコードで飼い主と直接通話できる、つながるQRの活用例です。",
+        "faqAddition": null
+      },
+      "after": {
+        "title": "犬・猫のQRコード迷子札｜電話番号を書かない迷子対策｜つながるQR",
+        "description": "犬や猫の迷子に備えるための連絡方法をご紹介。迷子札に電話番号を書くことへの不安や、マイクロチップとの役割の違いを解説。QRコードで飼い主と直接通話できる、つながるQRの活用例です。",
+        "faqAddition": {
+          "question": "QRコード迷子札には、どのような種類がありますか？",
+          "answer": "QRコードから飼い主の連絡先を表示するタイプ、メッセージを送るタイプ、通話で連絡するタイプなどがあります。つながるQRは、お互いの電話番号を公開せずに、発見した方と飼い主が直接通話できる仕組みです。"
+        }
+      },
+      "baseline": {
+        "source": "user-provided OpenSEO GSC final data; no independent re-query",
+        "startPt": "2026-11-02",
+        "endPt": "2026-11-29",
+        "impressions": 288,
+        "clicks": 5,
+        "ctrPercent": 1.74,
+        "averagePosition": 7.0,
+        "filtersNotReported": [
+          "country",
+          "device"
+        ],
+        "queries": [
+          {
+            "query": "犬 qrコード",
+            "metrics": null,
+            "status": "NOT_ACQUIRED"
+          },
+          {
+            "query": "犬 迷子札 qrコード",
+            "metrics": null,
+            "status": "NOT_ACQUIRED"
+          },
+          {
+            "query": "猫 qrコード",
+            "metrics": null,
+            "status": "NOT_ACQUIRED"
+          },
+          {
+            "query": "迷子札 qrコード",
+            "metrics": null,
+            "status": "NOT_ACQUIRED"
+          }
+        ]
+      },
+      "measurement": {
+        "unit": "page",
+        "windowsDays": [
+          7,
+          14,
+          28
+        ],
+        "anchor": "confirmed Google search-result reflection; actual publication/recrawl tracked separately",
+        "status": "HOLD_NOT_PUBLISHED",
+        "conditions": "Match query/country/device/position band and complete periods; insufficient data stays HOLD. Do not attribute a page effect to an individual simultaneous measure. OpenSEO acquisition; existing GA4 Explore for event details; test-click uncertainty retained."
+      }
+    }
+  ]
+}
