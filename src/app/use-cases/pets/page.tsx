@@ -7,7 +7,10 @@ import { pageMetadata } from "@/lib/seo";
 import PageStructuredData from "@/components/PageStructuredData";
 import PetSurveyLink from "@/components/PetSurveyLink";
 
-export const metadata = pageMetadata("pets");
+export const metadata = {
+  ...pageMetadata("pets"),
+  title: { absolute: "犬・猫のQRコード迷子札｜電話番号を書かない迷子対策｜つながるQR" },
+};
 
 const linkClass = "link-underline inline-block text-sm leading-7 tracking-[0.08em] text-moss transition-colors duration-300 hover:text-ink";
 const headingClass = "font-serif text-[clamp(26px,3vw,40px)] font-light leading-[1.6]";
