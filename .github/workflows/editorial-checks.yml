@@ -9,8 +9,6 @@ on:
       - 'scripts/check-live-columns.py'
       - 'scripts/*column*'
       - 'scripts/build-site.cjs'
-      - 'scripts/check-publication-watchdog.cjs'
-      - '.github/workflows/publication-watchdog.yml'
       - 'scripts/column_export_support.py'
       - 'scripts/check-column-navigation.py'
       - '.github/workflows/deploy.yml'

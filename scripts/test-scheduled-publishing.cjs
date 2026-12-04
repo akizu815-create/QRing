@@ -1,7 +1,6 @@
 const assert=require('node:assert/strict'),fs=require('node:fs');
 const {selectReleased,publicationInstant,timestamp}=require('../src/lib/columns/releasePolicy.js');
 const {checkPacket,monthlyInventory}=require('./column-month.cjs');
-const {checkHeartbeat}=require('./check-publication-watchdog.cjs');
 const existing=JSON.parse(fs.readFileSync('src/content/columns/published.json'));
 for(const a of existing)if(a.image){
  const actual=require('./column-image-size.cjs')(fs.readFileSync('public'+a.image.src));
@@ -46,7 +45,4 @@ assert.throws(()=>checkPacket([...month,article(1,99)],'2026-12',existing),/dupl
 assert.throws(()=>checkPacket([{...month[0],publishedTimestamp:'2026-12-01T09:00:00+09:00'},...month.slice(1)],'2026-12',existing),/non-08:00/);
 const inventory=monthlyInventory([{...month[0],image:undefined,approvalRevision:null,publicationPending:true,publishedTimestamp:undefined},...month.slice(1)],'2026-12');
 assert.equal(inventory.images,30);assert.equal(inventory.approvedArticles,30);assert.equal(inventory.scheduledArticles,30);assert.equal(inventory.missingTimestamps.length,1);
-const now=Date.parse('2026-12-01T01:00:00Z');const run={id:1,path:'.github/workflows/deploy.yml',head_branch:'main',event:'schedule',conclusion:'success',updated_at:'2026-12-01T00:30:00Z'};
-assert.equal(checkHeartbeat([run],now).lastVerifiedRun,1);
-for(const runs of [[],[{...run,conclusion:'failure'}],[{...run,head_branch:'other'}],[{...run,updated_at:'2026-11-30T01:00:00Z'}]])assert.throws(()=>checkHeartbeat(runs,now),/No successful/);
-console.log('Scheduled publishing: JST/UTC/day/month/year boundaries, two same-day articles, catch-up, holds, invalid clocks/approvals, complete December packet and watchdog passed. No real article was created or published.');
+console.log('Scheduled publishing: JST/UTC/day/month/year boundaries, two same-day articles, catch-up, holds, invalid clocks/approvals and complete December packet passed. No real article was created or published.');

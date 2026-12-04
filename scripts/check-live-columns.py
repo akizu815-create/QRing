@@ -169,10 +169,11 @@ def http_fetch(base, stamp):
 def verify_with_retry(records, base=BASE, attempts=3, sleep=None, fetch_factory=None):
     if not re.fullmatch(r'https://[a-zA-Z0-9.-]+(?::\d+)?',base) and not re.fullmatch(r'http://127\.0\.0\.1:\d+',base): raise ValueError('Invalid verification origin')
     sleep = sleep or time.sleep
+    build_at = os.environ.get('COLUMN_BUILD_AT')
     for attempt in range(1,attempts+1):
         try:
             fetch=(fetch_factory or http_fetch)(base,str(time.time_ns()))
-            return verify(records,dt.datetime.now(dt.timezone.utc),fetch)
+            return verify(records,dt.datetime.fromisoformat(build_at) if build_at else dt.datetime.now(dt.timezone.utc),fetch)
         except Exception as error:
             print(f'Attempt {attempt}: {error}',file=sys.stderr)
             if attempt==attempts: raise
@@ -185,7 +186,7 @@ def main():
             if not any(r['id']==a['id'] or r['slug']==a['slug'] for r in records):records.append(a)
     try: report=verify_with_retry(records,os.environ.get('COLUMN_SITE_ORIGIN',BASE))
     except Exception:
-        print('::error::Live publication verification failed; next scheduled run can rebuild and retry.',file=sys.stderr)
+        print('::error::Live publication verification failed; check the deployment and use manual recovery if needed.',file=sys.stderr)
         raise SystemExit(1)
     print(json.dumps(report,ensure_ascii=False))
     if os.environ.get('GITHUB_STEP_SUMMARY'):
