@@ -4,8 +4,6 @@ import json
 import os
 from pathlib import Path
 import sys
-import subprocess
-import tempfile
 import contextlib
 import io
 import html
@@ -23,37 +21,11 @@ def load(name):
     return module
 
 
-prepare = load('prepare-column-build')
 live = load('check-live-columns')
 from column_export_support import published_articles, home_column_picks
 
 
 class PublicationOps(unittest.TestCase):
-    def test_prepare_writes_real_cutoff_to_actions_outputs(self):
-        with tempfile.TemporaryDirectory() as directory:
-            env_file, output_file = Path(directory)/'env', Path(directory)/'output'
-            before = dt.datetime.now(dt.timezone.utc)-dt.timedelta(seconds=1)
-            subprocess.run([sys.executable, str(ROOT/'scripts/prepare-column-build.py')],
-                           env=dict(os.environ,GITHUB_EVENT_NAME='push',COLUMN_SCHEDULE='',
-                                    GITHUB_ENV=str(env_file),GITHUB_OUTPUT=str(output_file)),
-                           check=True,capture_output=True,text=True)
-            cutoff = env_file.read_text().strip().split('=',1)[1]
-            self.assertLessEqual(before, dt.datetime.fromisoformat(cutoff))
-            self.assertLessEqual(dt.datetime.fromisoformat(cutoff), dt.datetime.now(dt.timezone.utc))
-            self.assertEqual(output_file.read_text(), f'cutoff={cutoff}\n')
-
-    def test_prewarm_waits_without_advancing_date(self):
-        for stamp, expected in [('2026-11-08T22:50:00+00:00', 600),
-                                ('2026-11-08T22:59:59+00:00', 1),
-                                ('2026-11-08T23:00:00+00:00', 0),
-                                ('2026-11-09T01:54:40+00:00', 0)]:
-            self.assertEqual(prepare.wait_seconds(dt.datetime.fromisoformat(stamp), 'schedule', prepare.PREWARM_CRON), expected)
-        before = dt.datetime.fromisoformat('2026-11-08T22:55:00+00:00')
-        self.assertEqual(prepare.wait_seconds(before, 'push', ''), 0)
-        self.assertEqual(prepare.wait_seconds(before, 'schedule', '15,45 23 * * *'), 0)
-        with self.assertRaises(ValueError):
-            prepare.wait_seconds(before.replace(hour=21), 'schedule', prepare.PREWARM_CRON)
-
     def fixture(self, stamp):
         records = json.loads((ROOT/'src/content/columns/published.json').read_text())
         with patch.dict(os.environ, COLUMN_BUILD_AT=stamp):
@@ -155,15 +127,16 @@ class PublicationOps(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, 'individual page'):
             live.verify(records, dt.datetime.fromisoformat(stamp), pages.__getitem__)
 
-    def test_workflow_has_all_day_recovery_and_main_guard(self):
+    def test_workflow_uses_main_updates_and_manual_recovery(self):
         workflow = (ROOT/'.github/workflows/deploy.yml').read_text()
-        self.assertIn('cron: "50 22 * * *"', workflow)
-        self.assertIn('cron: "13,43 * * * *"', workflow)
+        self.assertIn('branches: [main]', workflow)
+        self.assertIn('workflow_dispatch:', workflow)
+        self.assertNotIn('schedule:', workflow)
         self.assertIn("if: github.ref == 'refs/heads/main'", workflow)
         self.assertIn('cancel-in-progress: false', workflow)
         self.assertIn('run: python3 scripts/check-live-columns.py', workflow)
-        self.assertIn('if: always()', workflow)
-        self.assertIn('needs.plan.outputs.source', workflow)
+        self.assertIn('needs.build.outputs.source', workflow)
+        self.assertIn('needs.build.outputs.build_at', workflow)
         self.assertIn('main changed during the build', workflow)
 
     def test_live_network_failure_retries_and_fails_job(self):

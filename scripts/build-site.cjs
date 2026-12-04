@@ -1,17 +1,17 @@
 // Fix one real instant for Next.js and its public snapshot. Never advance time.
 const {execFileSync}=require('node:child_process');
-const {inventory,state,writeExport}=require('./column-publication-state.cjs');
+const {writeExport}=require('./column-publication-state.cjs');
 const path=require('node:path');
-const explicit=process.env.COLUMN_BUILD_AT;
+const fs=require('node:fs');
+const cutoff=process.env.COLUMN_BUILD_AT||new Date().toISOString();
 const preview=process.env.CF_PAGES==='1' && !!process.env.CF_PAGES_BRANCH && process.env.CF_PAGES_BRANCH!=='main';
 const commit=process.env.COLUMN_SOURCE_SHA||process.env.GITHUB_SHA||process.env.CF_PAGES_COMMIT_SHA||'local';
-for(let attempt=0;attempt<2;attempt++){
- const cutoff=explicit||new Date().toISOString();
- execFileSync(process.execPath,[require.resolve('next/dist/bin/next'),'build'],{stdio:'inherit',env:{...process.env,COLUMN_BUILD_AT:cutoff}});
- const result=writeExport(process.cwd(),path.join(process.cwd(),'out'),cutoff,commit,preview);
- if(explicit||preview||state(inventory(),new Date().toISOString(),commit).contentDigest===result.contentDigest){
-  if(!explicit && process.env.GITHUB_ENV)require('node:fs').appendFileSync(process.env.GITHUB_ENV,'COLUMN_BUILD_AT='+cutoff+'\n');
-  break;
- }
- if(attempt===1)throw new Error('A publication deadline crossed both builds; the next schedule will retry.');
+if (process.env.COLUMN_RELEASES === undefined && !preview && fs.existsSync('.git')) {
+ const {recordedReleases}=require('./column-release-commits.cjs');
+ process.env.COLUMN_RELEASES=JSON.stringify(recordedReleases());
+}
+execFileSync(process.execPath,[require.resolve('next/dist/bin/next'),'build'],{stdio:'inherit',env:{...process.env,COLUMN_BUILD_AT:cutoff}});
+writeExport(process.cwd(),path.join(process.cwd(),'out'),cutoff,commit,preview);
+if (!process.env.COLUMN_BUILD_AT && process.env.GITHUB_ENV) {
+ require('node:fs').appendFileSync(process.env.GITHUB_ENV,'COLUMN_BUILD_AT='+cutoff+'\n');
 }
