@@ -35,15 +35,19 @@ def main():
                 private=target/'public/images/columns/private-schedule-image.jpg';shutil.copy2(original,private)
                 a['image']['src']='/images/columns/private-schedule-image.jpg'
             synthetic.append(a)
+        (target/'src/content/columns/published.json').write_text(json.dumps(records+synthetic,ensure_ascii=False))
         class Handler(http.server.SimpleHTTPRequestHandler):
             def log_message(self,*args):pass
         stamp='2026-12-05T09:00:00+09:00'
+        recorded=json.loads(os.environ.get('COLUMN_RELEASES','{}'))
         for release_requested in (False, True):
-            synthetic[0]['status']='published' if release_requested else 'scheduled'
-            (target/'src/content/columns/published.json').write_text(json.dumps(records+synthetic,ensure_ascii=False))
-            selection=subprocess.run(['node','scripts/column-release-indices.cjs'],cwd=target,input=json.dumps({'records':records,'now':stamp}),text=True,capture_output=True,check=True)
-            count=len(json.loads(selection.stdout))+int(release_requested)
             env=dict(os.environ,COLUMN_BUILD_AT=stamp,NEXT_TELEMETRY_DISABLED='1',CF_PAGES='0',COLUMN_SOURCE_SHA='synthetic-test-only')
+            evidence={**recorded}
+            if release_requested:
+                evidence[synthetic[0]['id']]=synthetic[0]['publishedTimestamp']
+            env['COLUMN_RELEASES']=json.dumps(evidence)
+            selection=subprocess.run(['node','scripts/column-release-indices.cjs'],cwd=target,input=json.dumps({'records':records,'now':stamp}),text=True,capture_output=True,check=True,env=env)
+            count=len(json.loads(selection.stdout))+int(release_requested)
             # Simulated future clocks must never escape into later workflow steps.
             for key in ['GITHUB_ENV','GITHUB_OUTPUT','GITHUB_STEP_SUMMARY']:env.pop(key,None)
             log=target/'test-build.log'
@@ -78,5 +82,5 @@ print(json.dumps(m.verify(r,dt.datetime.fromisoformat(sys.argv[1]),m.http_fetch(
                 reports.append(dict(cutoff=stamp,releaseRequested=release_requested,**report));print(json.dumps(reports[-1]),flush=True)
     output=os.environ.get('COLUMN_MATRIX_REPORT')
     if output:Path(output).write_text(json.dumps(reports,ensure_ascii=False,indent=2)+'\n')
-    print('Two real static builds + HTTP verification passed: overdue reservations, explicit release, draft hold, direct 404, no future payload/image; original registry untouched.')
+    print('Two real static builds + HTTP verification passed: overdue reservations, recorded release, draft hold, direct 404, no future payload/image; original registry untouched.')
 if __name__=='__main__':main()

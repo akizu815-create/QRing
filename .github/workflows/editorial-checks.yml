@@ -41,6 +41,9 @@ jobs:
       - run: python3 -m unittest discover -s tests/publication -v
       - run: npm run test:seo-ops
       - run: npm run test:editorial
+      - run: |
+          releases=$(node scripts/column-release-commits.cjs)
+          echo "COLUMN_RELEASES=$releases" >> "$GITHUB_ENV"
       - run: npm run build
       - run: npm run test:publication-matrix
       - run: npm run check:column-export

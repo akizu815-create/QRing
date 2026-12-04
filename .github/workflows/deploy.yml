@@ -25,11 +25,13 @@ jobs:
     outputs:
       source: ${{ steps.source.outputs.sha }}
       build_at: ${{ steps.artifact.outputs.build_at }}
+      column_releases: ${{ steps.releases.outputs.json }}
     steps:
       # Resolve main after acquiring the deployment lock, including on retries.
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - name: Record build source
         id: source
         run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
@@ -37,6 +39,12 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - name: Read column release commits
+        id: releases
+        run: |
+          releases=$(node scripts/column-release-commits.cjs)
+          echo "json=$releases" >> "$GITHUB_OUTPUT"
+          echo "COLUMN_RELEASES=$releases" >> "$GITHUB_ENV"
       - run: npm ci
       - run: npm run test:columns
       - run: node scripts/check-column-schedule.cjs
@@ -86,4 +94,5 @@ jobs:
       - name: Verify deployed column content
         env:
           COLUMN_BUILD_AT: ${{ needs.build.outputs.build_at }}
+          COLUMN_RELEASES: ${{ needs.build.outputs.column_releases }}
         run: python3 scripts/check-live-columns.py

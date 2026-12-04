@@ -9,8 +9,7 @@ try {
   assert.equal(articleSitemapLastModified({publishedAt:'2026-11-01',updatedAt:'2026-10-01'}),'2026-11-01');
   const picks=require('../src/config/serviceColumnPicks.json'),registry=require('../src/content/columns/published.json');
   const {selectReleased,publicationInstant}=require('../src/lib/columns/releasePolicy.js');
-  const calls=registry.find(a=>a.slug==='number-private-calls');
-  const callsAt=publicationInstant(calls);
+  const callsAt=publicationInstant(registry.find(a=>a.slug==='number-private-calls'));
   for(const time of ['2026-11-07T08:00:00+09:00','2026-11-29T13:00:00+09:00',new Date(callsAt-1).toISOString(),new Date(callsAt).toISOString(),'2027-01-01T00:00:00+09:00']) {
     const published=selectReleased(registry,Date.parse(time));
     for(const [page,pick] of Object.entries(picks)) {

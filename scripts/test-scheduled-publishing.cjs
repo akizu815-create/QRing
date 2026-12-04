@@ -13,15 +13,15 @@ function article(day,index=day){const a=structuredClone(existing[0]);delete a.co
  contentRevision:1,approvalRevision:1,relatedArticleIds:[],relatedLinks:[],relatedService:null,claims:[],validationResults:[{check:'test-fixture-only',passed:true}]};}
 for(const instant of ['2026-12-01T08:00:00+09:00','2027-01-01T00:00:00+09:00','2026-12-01T00:00:00+09:00','2026-12-01T00:00:00Z']){
  const a={...article(1),publishedAt:instant.slice(0,10),publishedTimestamp:instant};const at=timestamp(instant);
- const released={...a,status:'published'};
+ const evidence={[a.id]:instant};
  for(const delta of [-86400000,-1,0,1]) {
-  assert.equal(selectReleased([a],at+delta).length,0,'The clock cannot promote a scheduled article');
-  assert.equal(selectReleased([released],at+delta).length,delta<0?0:1,instant+' '+delta);
+  assert.equal(selectReleased([a],at+delta,false,{}).length,0,'A reservation never releases on elapsed time alone');
+  assert.equal(selectReleased([a],at+delta,false,evidence).length,delta<0?0:1,instant+' '+delta);
  }
- assert.equal(selectReleased([{...a,status:'draft',approvalRevision:null}],at+86400000).length,0);
- assert.equal(selectReleased([{...released,publicationPending:true}],at+86400000).length,0);
- assert.throws(()=>selectReleased([{...released,approvalRevision:null}],at),/approval/);
- assert.throws(()=>selectReleased([{...released,validationResults:[{check:'bad',passed:false}]}],at),/quality/);
+ assert.equal(selectReleased([{...a,status:'draft',approvalRevision:null}],at+86400000,false,evidence).length,0);
+ assert.equal(selectReleased([{...a,publicationPending:true}],at+86400000,false,evidence).length,0);
+ assert.throws(()=>selectReleased([{...a,approvalRevision:null}],at,false,evidence),/approval/);
+ assert.throws(()=>selectReleased([{...a,validationResults:[{check:'bad',passed:false}]}],at,false,evidence),/quality/);
 }
 assert.throws(()=>timestamp('2026-12-01'),/timezone/);
 assert.throws(()=>publicationInstant({...article(1),publishedTimestamp:'2026-12-01T08:00:00'}),/timezone/);
@@ -35,10 +35,11 @@ assert.equal(selectReleased([article(1)],timestamp('2026-11-28T00:00:00Z'),true)
 const {state}=require('./column-publication-state.cjs');
 assert.equal(state([previewOnly],'2026-11-28T00:00:00Z','test').articles.length,0);
 assert.equal(state([previewOnly],'2026-11-28T00:00:00Z','test',process.cwd(),true).environment,'preview');
-const released={...article(1),status:'published'};
-const two=[released,{...article(1,99),status:'published'}];assert.equal(selectReleased(two,timestamp('2026-12-01T08:00:00+09:00')).length,2);
-assert.equal(selectReleased([article(1)],timestamp('2026-12-02T09:00:00+09:00')).length,0,'An overdue reservation stays unpublished');
-assert.throws(()=>selectReleased([released,released],Date.parse('2027-01-01')),/duplicate/);
+const two=[article(1),article(1,99)];
+const evidence=Object.fromEntries(two.map(a=>[a.id,a.publishedTimestamp]));
+assert.equal(selectReleased(two,timestamp('2026-12-01T08:00:00+09:00'),false,evidence).length,2);
+assert.equal(selectReleased(two,timestamp('2026-12-02T09:00:00+09:00'),false,{}).length,0);
+assert.throws(()=>selectReleased([two[0],two[0]],Date.parse('2027-01-01'),false,evidence),/duplicate/);
 const month=Array.from({length:31},(_,i)=>article(i+1));
 assert.deepEqual(checkPacket(month,'2026-12',existing),{month:'2026-12',articles:31,dates:31,images:31,uniqueImages:1,approvedArticles:31,scheduledArticles:31,missingDates:[],duplicateDates:[],missingTimestamps:[],duplicateTimestamps:[],nonDefaultTimes:[],reviewFieldsConsistent:true});
 assert.throws(()=>checkPacket([{...month[0],image:{...month[0].image,width:1}},...month.slice(1)],'2026-12',existing),/Image dimensions/);
@@ -50,4 +51,4 @@ assert.throws(()=>checkPacket([...month,article(1,99)],'2026-12',existing),/dupl
 assert.throws(()=>checkPacket([{...month[0],publishedTimestamp:'2026-12-01T09:00:00+09:00'},...month.slice(1)],'2026-12',existing),/non-08:00/);
 const inventory=monthlyInventory([{...month[0],image:undefined,approvalRevision:null,publicationPending:true,publishedTimestamp:undefined},...month.slice(1)],'2026-12');
 assert.equal(inventory.images,30);assert.equal(inventory.approvedArticles,30);assert.equal(inventory.scheduledArticles,30);assert.equal(inventory.missingTimestamps.length,1);
-console.log('Scheduled publishing: JST/UTC/day/month/year boundaries, explicit releases, overdue reservations, holds, invalid clocks/approvals and complete December packet passed. No real article was created or published.');
+console.log('Scheduled publishing: JST/UTC/day/month/year boundaries, recorded releases, overdue reservations, holds, invalid clocks/approvals and complete December packet passed. No real article was created or published.');

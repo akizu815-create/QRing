@@ -11,15 +11,16 @@ function publicationInstant(article) {
   if (article.publishedTimestamp && !article.publishedTimestamp.startsWith(day + 'T')) throw new Error('Publication timestamp/date mismatch');
   return timestamp(article.publishedTimestamp || day + 'T00:00:00+09:00');
 }
-function eligibleState(article, previewPending = false) {
-  // Passing the scheduled time never promotes an article to published.
-  return !!article && (article.status === 'published' || (previewPending && article.status === 'approved' && article.publicationPending === true));
+function eligibleState(article, previewPending = false, releases = JSON.parse(process.env.COLUMN_RELEASES || '{}')) {
+  const recorded = article?.status === 'scheduled'
+    && (previewPending || (typeof article.publishedTimestamp === 'string' && releases[article.id] === article.publishedTimestamp));
+  return !!article && (article.status === 'published' || recorded || (previewPending && article.status === 'approved' && article.publicationPending === true));
 }
-function selectReleased(records, now, previewPending = false) {
+function selectReleased(records, now, previewPending = false, releases = JSON.parse(process.env.COLUMN_RELEASES || '{}')) {
   if (!Number.isFinite(now)) throw new Error('Invalid publication clock');
   const result = [], ids = new Set(), slugs = new Set();
   for (const article of records) {
-    if (!eligibleState(article, previewPending)) continue;
+    if (!eligibleState(article, previewPending, releases)) continue;
     if (!article.id || !article.slug || ids.has(article.id) || slugs.has(article.slug)) throw new Error('duplicate or invalid article identity');
     ids.add(article.id); slugs.add(article.slug);
     const due = publicationInstant(article);
