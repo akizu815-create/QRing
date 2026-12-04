@@ -56,7 +56,7 @@ class NamingAmendmentTests(unittest.TestCase):
         for field,value in [('publishedAt','2026-11-22'),('publicationPending',True),('image',None),('summary','未記録の変更')]:
             a=copy.deepcopy(original);a[field]=value
             with self.subTest(field=field),self.assertRaises(AssertionError):verify_revision(a)
-    def test_scheduled_november_29_30_are_not_part_of_naming_amendments(self):
+    def test_november_29_30_keep_their_original_records_after_release(self):
         # Fingerprints cover the entire records from main 3dd2bc6, including
         # Nov29's later 00:00 change and number-private-calls after its
         # Nov30 00:00 change. Do not depend on Git history: production
@@ -65,7 +65,9 @@ class NamingAmendmentTests(unittest.TestCase):
         for slug, fingerprint in expected.items():
             self.assertNotIn(slug,AMENDMENTS)
             actual=next(a for a in self.records if a['slug']==slug)
-            canonical=json.dumps(actual,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
+            self.assertEqual(actual['status'], 'published')
+            historical = dict(actual, status='scheduled')
+            canonical=json.dumps(historical,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
             self.assertEqual(hashlib.sha256(canonical).hexdigest(),fingerprint)
             self.assertEqual(actual['contentRevision'],2)
     def test_private_brand_removed_from_all_public_fields_of_three(self):

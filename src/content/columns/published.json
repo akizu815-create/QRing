@@ -6062,7 +6062,7 @@
       "忘れ物 予防",
       "注意と記憶"
     ],
-    "status": "scheduled",
+    "status": "published",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-11-29",
     "editionDate": "2026-11-29",
@@ -6270,7 +6270,7 @@
       "プライバシー電話番号",
       "QRコード 通話"
     ],
-    "status": "scheduled",
+    "status": "published",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-11-30",
     "editionDate": "2026-11-30",
@@ -6485,7 +6485,7 @@
       "PHP 脆弱性",
       "予防的停止"
     ],
-    "status": "scheduled",
+    "status": "published",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-01",
     "editionDate": "2026-12-01",
@@ -6758,7 +6758,7 @@
       "ホテル",
       "外国人旅行者"
     ],
-    "status": "scheduled",
+    "status": "published",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-02",
     "editionDate": "2026-12-02",
@@ -6989,7 +6989,7 @@
       "個人情報漏えい",
       "流出後の対処"
     ],
-    "status": "scheduled",
+    "status": "published",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-03",
     "editionDate": "2026-12-03",
@@ -7231,7 +7231,7 @@
     "tags": [
       "犬 帰巣本能"
     ],
-    "status": "scheduled",
+    "status": "published",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-12-04",
     "editionDate": "2026-12-04",

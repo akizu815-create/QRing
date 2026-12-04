@@ -12,7 +12,8 @@ function publicationInstant(article) {
   return timestamp(article.publishedTimestamp || day + 'T00:00:00+09:00');
 }
 function eligibleState(article, previewPending = false) {
-  return !!article && (article.status === 'published' || article.status === 'scheduled' || (previewPending && article.status === 'approved' && article.publicationPending === true));
+  // Passing the scheduled time never promotes an article to published.
+  return !!article && (article.status === 'published' || (previewPending && article.status === 'approved' && article.publicationPending === true));
 }
 function selectReleased(records, now, previewPending = false) {
   if (!Number.isFinite(now)) throw new Error('Invalid publication clock');

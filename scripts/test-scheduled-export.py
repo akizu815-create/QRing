@@ -35,12 +35,14 @@ def main():
                 private=target/'public/images/columns/private-schedule-image.jpg';shutil.copy2(original,private)
                 a['image']['src']='/images/columns/private-schedule-image.jpg'
             synthetic.append(a)
-        (target/'src/content/columns/published.json').write_text(json.dumps(records+synthetic,ensure_ascii=False))
         class Handler(http.server.SimpleHTTPRequestHandler):
             def log_message(self,*args):pass
-        for stamp,synthetic_due in [('2026-12-01T07:59:59+09:00',False),('2026-12-01T08:00:00+09:00',True)]:
+        stamp='2026-12-05T09:00:00+09:00'
+        for release_requested in (False, True):
+            synthetic[0]['status']='published' if release_requested else 'scheduled'
+            (target/'src/content/columns/published.json').write_text(json.dumps(records+synthetic,ensure_ascii=False))
             selection=subprocess.run(['node','scripts/column-release-indices.cjs'],cwd=target,input=json.dumps({'records':records,'now':stamp}),text=True,capture_output=True,check=True)
-            count=len(json.loads(selection.stdout))+(2 if synthetic_due else 0)
+            count=len(json.loads(selection.stdout))+int(release_requested)
             env=dict(os.environ,COLUMN_BUILD_AT=stamp,NEXT_TELEMETRY_DISABLED='1',CF_PAGES='0',COLUMN_SOURCE_SHA='synthetic-test-only')
             # Simulated future clocks must never escape into later workflow steps.
             for key in ['GITHUB_ENV','GITHUB_OUTPUT','GITHUB_STEP_SUMMARY']:env.pop(key,None)
@@ -63,17 +65,18 @@ print(json.dumps(m.verify(r,dt.datetime.fromisoformat(sys.argv[1]),m.http_fetch(
                 if result.returncode:raise RuntimeError(result.stderr)
                 report=json.loads(result.stdout);assert report['publicArticles']==count
                 assert not (target/'out/images/columns/private-schedule-image.jpg').exists()
-                for index in [0,1]:assert (target/'out/column'/('schedule-test-'+str(index))/'index.html').exists()==synthetic_due
+                assert (target/'out/column/schedule-test-0/index.html').exists()==release_requested
+                assert not (target/'out/column/schedule-test-1/index.html').exists()
                 assert not (target/'out/column/schedule-test-2').exists()
-                hidden=[2] if synthetic_due else [0,1,2]
+                hidden=[1,2] if release_requested else [0,1,2]
                 for file in (target/'out').rglob('*'):
                     if file.is_file() and file.suffix in ['.html','.txt','.js','.json','.xml']:
                         text=file.read_text(errors='ignore')
                         for index in hidden:
                             assert 'PRIVATE_SCHEDULE_BODY_'+str(index) not in text
                             assert 'PRIVATE_SCHEDULE_SUMMARY_'+str(index) not in text
-                reports.append(dict(cutoff=stamp,**report));print(json.dumps(reports[-1]),flush=True)
+                reports.append(dict(cutoff=stamp,releaseRequested=release_requested,**report));print(json.dumps(reports[-1]),flush=True)
     output=os.environ.get('COLUMN_MATRIX_REPORT')
     if output:Path(output).write_text(json.dumps(reports,ensure_ascii=False,indent=2)+'\n')
-    print('Two real static builds + HTTP verification passed: scheduled before/exactly due, two simultaneous articles, draft hold, direct 404, no future payload/image; original registry untouched.')
+    print('Two real static builds + HTTP verification passed: overdue reservations, explicit release, draft hold, direct 404, no future payload/image; original registry untouched.')
 if __name__=='__main__':main()

@@ -43,8 +43,6 @@ function checkPacket(articles,month,existing,root=process.cwd(),requireCoverage=
   const report=monthlyInventory(articles,month);
   if(requireCoverage&&(report.articles!==report.dates||report.missingDates.length||report.duplicateDates.length||report.duplicateTimestamps.length||report.nonDefaultTimes.length))throw new Error('Missing scheduled date or duplicate/non-08:00 monthly slot: '+JSON.stringify(report));
   selectReleased([...existing,...articles],Date.parse(month+'-01T00:00:00+09:00'));
-  // Check all approvals, even for articles whose planned date is still ahead.
-  selectReleased(articles,Date.parse('9999-12-31T23:59:59Z'));
   return {...report,reviewFieldsConsistent:true};
  }finally{fs.rmSync(tmp,{recursive:true,force:true});}
 }
