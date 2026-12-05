@@ -234,7 +234,11 @@ async function openArticle(id, scroll = true) {
             policyLabel.append(document.createTextNode('名称掲載方針を、タイトル・SEO・本文・出典・内外リンク・画像内文字／ロゴ・alt・OGP・構造化データまで確認し、時事情報の事実区分と因果関係も確認しました。'));
             const policyNote = field('掲載方針の確認記録（公共性・出典区分・要判断箇所）', '', root, true);
             const representativeApproval = field('例外・出典区分が未確定の場合の代表者判断の参照先（対象記事・版）', '', root);
-            el('p', 'チェックや参照先の入力だけで例外を承認したことにはなりません。実際の代表者承認を確認できない場合は差し戻してください。', root);
+            el('p', 'チェックや参照先の入力だけで掲載可にはなりません。個別例外には対象記事・版の代表者判断が必要です。', root);
+            if (current.namingPolicy?.officialSourceReference) {
+                el('p', '12月2日の公式一次資料の恒久例外を使う場合、制作担当が用意した確認記録を使います。出典ごとに「出典ID: ID」の行を置き、発行主体、原文、機種・版等の条件、対応する主張、名称とリンクの必要性を確認してください。全件が適合した場合は「掲載判断: 適用可」の行と恒久方針の参照先を記録し、条件外・未確認なら差し戻してください。', root);
+                el('p', '恒久方針の参照先：' + current.namingPolicy.officialSourceReference, root);
+            }
             const note = field('差し戻し理由', '', root, true);
             const actions = el('div', undefined, root);
             actions.className = 'actions';

@@ -134,3 +134,84 @@ class ApprovedContextTests(unittest.TestCase):
     def test_generation_rules_include_limited_exceptions_and_image_uncertainty(self):
         for term in ('学会','公益法人','171/web171','開発史','商標','判読','企業評価'):
             self.assertIn(term,policy.GENERATION_RULES)
+
+
+class OfficialPrimarySourceTests(unittest.TestCase):
+    def setUp(self):
+        self.article = {
+            'publishedAt': '2027-01-01',
+            'contentRevision': 3,
+            'title': '緊急連絡先の設定方法',
+            'sources': [{'id': 'manual', 'href': 'https://support.apple.com/example'}],
+            'claims': [{'sourceIds': ['manual']}],
+        }
+        self.note = (
+            '出典ID: manual\n'
+            '公式発行主体、原文、対応機種、主張と掲載の必要性を確認したテスト用記録。\n'
+            '掲載判断: 適用可'
+        )
+
+    def test_scoped_reference_records_human_review_and_current_revision(self):
+        record = policy.review_record(self.article, True, self.note, policy.OFFICIAL_SOURCE_REFERENCE)
+        self.assertEqual(record['policyVersion'], policy.VERSION)
+        self.assertEqual(record['revision'], 3)
+        self.assertEqual(record['findings'][0]['kind'], 'private-source')
+        self.assertIn('not authenticated', record['authorizationNotice'])
+
+        self.article['publishedAt'] = '2026-12-31'
+        self.assertEqual(policy.scan(self.article)['policyVersion'], policy.PREVIOUS_VERSION)
+        with self.assertRaisesRegex(ValueError, 'pre-2027'):
+            policy.review_record(self.article, True, self.note, policy.OFFICIAL_SOURCE_REFERENCE)
+        legacy = policy.review_record(self.article, True, '旧版の確認', 'recorded-individual-decision')
+        self.assertEqual(legacy['policyVersion'], policy.PREVIOUS_VERSION)
+
+    def test_review_holds_unresolved_or_unsupported_sources(self):
+        for note in ('別の出典だけ確認', '出典ID: manual\n掲載判断: 保留',
+                     self.note + '\n掲載判断: 保留'):
+            with self.subTest(note=note), self.assertRaises(ValueError):
+                policy.review_record(self.article, True, note, policy.OFFICIAL_SOURCE_REFERENCE)
+        self.article['claims'] = []
+        with self.assertRaisesRegex(ValueError, 'Link every'):
+            policy.review_record(self.article, True, self.note, policy.OFFICIAL_SOURCE_REFERENCE)
+
+    def test_reference_does_not_cover_external_referrals(self):
+        self.article['relatedLinks'] = [{'href': 'https://www.apple.com/shop/', 'label': '購入する'}]
+        with self.assertRaisesRegex(ValueError, 'only covers technical citations'):
+            policy.review_record(self.article, True, self.note, policy.OFFICIAL_SOURCE_REFERENCE)
+
+
+class PromptCutoverTests(unittest.TestCase):
+    setUp = fixtures.WorkflowTests.setUp
+    tearDown = fixtures.WorkflowTests.tearDown
+
+    def test_generated_draft_uses_rules_and_version_for_its_publication_day(self):
+        for day, version in (
+            ('2026-12-31', generator.PREVIOUS_PROMPT_VERSION),
+            ('2027-01-01', generator.PROMPT_VERSION),
+        ):
+            with self.subTest(day=day):
+                if day == '2027-01-01':
+                    self.db.close()
+                    self.db = fixtures.core.connect(str(Path(self.tmp.name) / 'january.sqlite'))
+                packet = {
+                    'keyword': '防災訓練 連絡網',
+                    'sources': [{**self.article['sources'][0], 'checkedAt': day}],
+                    'evidence': [{**self.evidence[0], 'checkedAt': day}],
+                    'serviceSpecification': {'version': 'fixture-v1'},
+                }
+                captured = []
+                with fixtures.WorkflowTests.ai_env(self), patch.object(generator, 'today', return_value=day), \
+                     patch.object(fixtures.core, 'today', return_value=day):
+                    result = generator.generate(self.db, packet, 'worker', send=lambda payload: (
+                        captured.append(payload) or fixtures.WorkflowTests.response(self)
+                    ))
+                article = fixtures.core.get(self.db, result['articleId'])['article']
+                self.assertEqual(article['promptVersion'], version)
+                self.assertEqual(article['status'], 'draft')
+                self.assertFalse(article['claims'][0]['verified'])
+                prompt = captured[0]['input'][0]['content']
+                if day == '2027-01-01':
+                    self.assertIn(policy.OFFICIAL_SOURCE_RULES, prompt)
+                    self.assertIn(generator.PRODUCTION_RULES, prompt)
+                else:
+                    self.assertNotIn(policy.OFFICIAL_SOURCE_RULES, prompt)
