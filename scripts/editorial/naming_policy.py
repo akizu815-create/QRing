@@ -7,7 +7,10 @@ import re
 import unicodedata
 from urllib.parse import urlsplit
 
-VERSION = 'column-naming-policy-20261128-v2'
+PREVIOUS_VERSION = 'column-naming-policy-20261128-v2'
+VERSION = 'column-naming-policy-20270101-v3'
+APPLIES_FROM = '2027-01-01'
+OFFICIAL_SOURCE_REFERENCE = 'docs/column-editorial-policy/README.md#公開する出典と内部の事実確認'
 CHECK = 'human-third-party-names-images-and-incident-facts-v2'
 PUBLIC_FIELDS = ('title','seoTitle','metaDescription','summary','introduction','sections',
                  'sources','relatedLinks','relatedService','image','tags','openGraph','structuredData')
@@ -27,6 +30,20 @@ CONDITIONAL_HOSTS = ('nhk.or.jp','japanpost.jp','ntt-east.co.jp','ntt-west.co.jp
 INCIDENT_WORDS = ('脆弱性','サイバー攻撃','不正アクセス','情報漏えい','個人情報漏洩',
                   '個人情報漏えい','サービス停止','システム障害')
 GENERATION_RULES = '''特定の民間企業・商品・サービス・ホテル・スマートタグ・GPS機器・AI/通信/ITサービスを名指しで紹介・評価・宣伝・批判する記事は原則制作しない。主題は社会課題、生活上の疑問、科学、技術、制度、文化、心理、プライバシー等にする。国・行政・自治体・公的機関・大学・研究機関・法令・行政制度・公共サービス・公共性の高い社会インフラ、PHPやQRコード等の技術/規格名称、株式会社QRing・つながるQRは掲載可能。NHK・日本郵便・郵便局・NTT・JR・Suica等は公共性の高い事業の説明に必要な範囲だけ。一般の民間サービスを公共インフラと自己判断しない。協業先・実証先も代表者の個別承認なしに公開しない。民間企業の公式発表は内部の事実確認に利用できるが、その社名・サービス名・URLを公開出典へ自動転載しない。公的機関・大学・研究機関・公式技術文書・原著論文を優先するが、企業の公式技術文書であることだけで名称/URLの公開を許可しない。公開できる出典がない主張は意味を歪めず修正するか掲載しない。時事では脆弱性の存在/実悪用/不正アクセス/漏えい確認/漏えい可能性/調査中/予防停止/被害による停止/通常障害を厳格に区別し、公式資料にない因果関係を推測しない。企業の被害を批判や自社優位性の材料にしない。広告目的でない学会・信頼できる公益法人等の専門資料、公共インフラ（NTTの171/web171）、QRコード開発史・技術仕様に必要なデンソー/デンソーウェーブの名称・開発元一次資料、正当な商標・権利帰属表示は代表者承認済みの恒久例外。必要性・原文・非広告目的を確認し、他の商品紹介・企業評価へ拡張しない。画像の文字・マークは判読できた場合だけ他社名/ロゴと判定し、推測しない。この方針は本文だけでなくタイトル・見出し・SEO・概要・参考資料・内外リンク・画像内文字/ロゴ・alt・OGP・構造化データにも適用する。個別判断は承認せずレビューへ回す。'''
+
+OFFICIAL_SOURCE_RULES = (
+    '2026年12月2日の恒久例外：民間企業の公式一次資料は、製品・端末の仕様、操作方法、技術的な仕組みを'
+    '裏付ける具体的な主張に必要な場合だけ公開出典の候補とする。公式発行主体、原文の該当箇所、'
+    '機種・版など適用条件、主張と出典IDの対応を確認し、企業名・製品名は正確な説明に必要な範囲に限る。'
+    '購入や他社サービスへの誘導、競合の紹介、企業・製品の評価や宣伝は対象外。'
+    '内部確認用の資料は公開出典と分け、条件外・未確認の資料に依存する掲載は保留する。'
+    'AIは候補と出典IDを提示し、掲載可否は人が判断する。'
+)
+
+
+def policy_version(published_at):
+    return VERSION if published_at and published_at >= APPLIES_FROM else PREVIOUS_VERSION
+
 
 def under(host, domain):
     return host == domain or host.endswith('.'+domain)
@@ -79,7 +96,9 @@ def scan(article, related=()):
             findings.append({'kind':'company-owner-review','field':field,'value':raw[:180]})
         if any(w in raw for w in INCIDENT_WORDS):
             findings.append({'kind':'incident-facts-review','field':field,'value':raw[:180]})
-    return {'policyVersion':VERSION,'humanReviewRequired':True,'findings':findings,
+    version = policy_version(article.get('publishedAt'))
+    return {'policyVersion':version,'humanReviewRequired':True,'findings':findings,
+            **({'officialSourceReference': OFFICIAL_SOURCE_REFERENCE} if version == VERSION else {}),
             'limits':['Known-name/domain matches only; not exhaustive entity recognition',
                       'Image pixels/logos, live redirects, factual causality and public-interest necessity require human review',
                       'OGP/JSON-LD generated from article metadata and shared layout require rendered-output review']}
@@ -92,7 +111,25 @@ def review_record(article, attested, note='', representative_reference='', relat
     restricted=any(f['kind'] in ('restricted-name','private-source','company-owner-review','source-owner-review') for f in report['findings'])
     if restricted and not representative_reference.strip():
         raise ValueError('Remove restricted public names/URLs or record representative individual approval reference')
-    return {'policyVersion':VERSION,'revision':article['contentRevision'],'note':note.strip(),
+    if representative_reference.strip() == OFFICIAL_SOURCE_REFERENCE:
+        if report['policyVersion'] != VERSION:
+            raise ValueError('Use the existing review procedure for pre-2027 articles')
+        url_findings = [f for f in report['findings'] if f['kind'] in ('private-source', 'source-owner-review')]
+        if not url_findings or any(not re.fullmatch(r'sources\[\d+\]\.href', f['field']) for f in url_findings):
+            raise ValueError('The official primary-source reference only covers technical citations in sources')
+        claimed_sources = {source_id for claim in article.get('claims', []) for source_id in claim.get('sourceIds', [])}
+        note_lines = note.splitlines()
+        for finding in url_findings:
+            index = int(finding['field'].split('[')[1].split(']')[0])
+            source_id = article['sources'][index].get('id')
+            if source_id not in claimed_sources:
+                raise ValueError('Link every official primary source to a claim before review')
+            if f'出典ID: {source_id}' not in note_lines:
+                raise ValueError('Record the official primary-source decision for every cited source ID')
+        decisions = [line for line in note_lines if line.startswith('掲載判断:')]
+        if decisions != ['掲載判断: 適用可']:
+            raise ValueError('Hold publication until the reviewer confirms the official primary-source conditions')
+    return {'policyVersion':report['policyVersion'],'revision':article['contentRevision'],'note':note.strip(),
             'representativeApprovalReference':representative_reference.strip(),'findings':report['findings'],
             'authorizationNotice':'Human reviewer records the evidence reference; this is not authenticated representative approval'}
 
