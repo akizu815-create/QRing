@@ -1,0 +1,29 @@
+.header { position: relative; padding: 116px 0 28px; background: #f7f4ee; color: #1f1a14; }
+.header::after { content: ""; position: absolute; inset: auto 0 0; height: 8px; background: #efe9dd; }
+.frame { position: relative; }
+.englishRail { min-width: 0; }
+.english { margin: 0; font-family: var(--font-cormorant), var(--font-noto-serif), serif; font-size: 40px; font-weight: 300; line-height: 1.05; letter-spacing: .05em; overflow-wrap: anywhere; }
+.englishLong { font-size: 34px; letter-spacing: .02em; }
+.label { display: block; margin-bottom: 12px; font-size: 10px; line-height: 1.5; letter-spacing: .18em; }
+.japaneseRail { min-width: 0; margin-top: 14px; }
+.japanese { margin: 0; font-family: var(--font-cormorant), var(--font-noto-serif), serif; font-size: 20px; font-weight: 300; line-height: 1.65; letter-spacing: .06em; overflow-wrap: anywhere; }
+.ivory .frame { padding-bottom: 24px; }
+.ivory .frame::after { content: ""; position: absolute; left: 24px; right: 24px; bottom: 0; border-bottom: 1px solid #c4c5b7; }
+.charcoal .englishRail { display: block; width: 100%; padding: 22px 16px 24px; background: #1f1a14; color: #f7f4ee; }
+.charcoal .japaneseRail { margin-top: 18px; }
+.charcoal .japaneseRail::before { content: ""; display: block; width: 32px; margin-bottom: 12px; border-top: 1px solid #8b8e7e; }
+@media (min-width: 768px) {
+  .header { padding: 148px 0 40px; }
+  .frame { display: grid; grid-template-columns: 1.1fr 1fr; align-items: end; gap: 48px; }
+  .english { font-size: clamp(60px, 5.9vw, 84px); line-height: 1; letter-spacing: .045em; }
+  .englishLong { font-size: 60px; letter-spacing: .01em; }
+  .label { font-size: 11px; }
+  .japaneseRail { margin-top: 0; padding-bottom: 3px; }
+  .japanese { font-size: clamp(24px, 2.1vw, 30px); line-height: 1.55; letter-spacing: .08em; }
+  .ivory .frame { padding-bottom: 28px; }
+  .charcoal .frame { grid-template-columns: .95fr 1.05fr; align-items: center; gap: 56px; }
+  .charcoal .englishRail { display: block; padding: 24px 32px 28px; }
+  .charcoal .longRail { padding-left: 12px; padding-right: 12px; }
+  .charcoal .japaneseRail { margin-top: 0; }
+  .charcoal .japaneseRail::before { width: 44px; margin-bottom: 18px; }
+}
