@@ -1,3 +1,4 @@
+import { OEM_PARTNER_RELEASE, getApprovedOemPartnerRelease } from "@/content/oemPartnerRelease";
 import { articleSitemapLastModified } from "@/lib/columns/sitemapDate";
 import { columnListPath, columnPageCount } from "@/lib/columns/navigation";
 import { NEWMARKET_SUPPORT, isNewmarketSupportActive } from "@/content/newmarketSupport";
@@ -19,5 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const total = articles.filter((a) => base === "/column/" || a.primaryAudience === "municipal").length;
     return Array.from({ length: columnPageCount(total) - 1 }, (_, i) => ({ url: `${SITE_URL}${columnListPath(i + 2, base)}` }));
   });
-  return [...staticPages, ...pagination, ...articles.map((a) => ({ url: `${SITE_URL}${articlePath(a.slug)}`, lastModified: articleSitemapLastModified(a) }))];
+  const oem = getApprovedOemPartnerRelease();
+  const news = oem ? [{ url: SITE_URL + OEM_PARTNER_RELEASE.path, lastModified: oem.modifiedOn ?? oem.publishedOn }] : [];
+  return [...staticPages, ...news, ...pagination, ...articles.map((a) => ({ url: `${SITE_URL}${articlePath(a.slug)}`, lastModified: articleSitemapLastModified(a) }))];
 }

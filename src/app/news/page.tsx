@@ -1,3 +1,4 @@
+import { OEM_PARTNER_RELEASE, OEM_PARTNER_PREVIEW, getApprovedOemPartnerRelease } from "@/content/oemPartnerRelease";
 import { MIMARU_PRESS_RELEASE } from "@/content/mimaruPressRelease";
 import { Fragment } from "react";
 import { SERVICE_MAINTENANCE_NOTICE } from "@/content/serviceMaintenance";
@@ -89,6 +90,7 @@ export const metadata = pageMetadata("news");
 
 export default function NewsPage() {
   const release = MIMARU_PRESS_RELEASE;
+  const oem = getApprovedOemPartnerRelease();
   return (
     <>
       <PageStructuredData page="news" />
@@ -102,6 +104,28 @@ export default function NewsPage() {
       <section className="py-24 md:py-32">
         <div className="container-wide max-w-5xl">
           <ul>
+            {(oem || OEM_PARTNER_PREVIEW) && (
+              <li className="border-t border-ink/10 py-8 md:py-10">
+                <div className="grid gap-4 md:grid-cols-[1fr_3fr]">
+                  <div className="flex items-baseline gap-4 md:flex-col md:gap-3">
+                    {oem
+                      ? <time dateTime={oem.publishedOn} className="font-serif text-base text-ink/65">{oem.publishedOn.replaceAll("-", ".")}</time>
+                      : <span className="text-xs text-ink/65">公開前プレビュー</span>}
+                    <span className="text-xs text-ink/65">{OEM_PARTNER_RELEASE.cat}</span>
+                  </div>
+                  <div>
+                    <h2 className="font-serif text-xl leading-relaxed md:text-2xl">
+                      <Link href={OEM_PARTNER_RELEASE.path} className="hover:text-moss">{OEM_PARTNER_RELEASE.title}</Link>
+                    </h2>
+                    <p className="body-jp mt-3 text-sm md:text-base">{OEM_PARTNER_RELEASE.subtitle}</p>
+                    {oem && (
+                      <Image src={oem.image.url} alt={OEM_PARTNER_RELEASE.imageAlt} width={oem.image.width} height={oem.image.height} sizes="(min-width: 480px) 448px, 100vw" className="mt-4 h-auto w-full max-w-md" />
+                    )}
+                    <Link href={OEM_PARTNER_RELEASE.path} className="link-underline mt-5 inline-block text-sm text-moss">記事の詳細を見る →</Link>
+                  </div>
+                </div>
+              </li>
+            )}
             <li>
               <details className="group border-t border-ink/10">
                 <summary className="grid cursor-pointer list-none items-baseline gap-4 py-8 md:grid-cols-12 md:gap-10 md:py-10">
