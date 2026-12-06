@@ -88,8 +88,8 @@ export const SEO_PAGES = {
   },
   "collaboration": {
     "path": "/collaboration/",
-    "title": "企業向けコラボ・カスタム商品開発｜つながるQR｜QRing",
-    "description": "つながるQRをバッグ、キーホルダー、ペット用品などの商品に組み合わせる企業向け協業のご案内。コラボプランとカスタムプランをご紹介します。"
+    "title": "協業・事業連携｜つながるQR｜株式会社QRing",
+    "description": "「つながるQR」を活用した企業・団体との協業をご案内。介護、ペット、紛失対策、ノベルティなどの分野で、共同商品開発やOEM、販売・サービス連携、実証実験をご相談いただけます。"
   },
   "terms": {
     "path": "/terms/",
