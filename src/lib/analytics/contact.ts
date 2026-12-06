@@ -17,6 +17,9 @@ export type ContactPlacement =
   | "header"
   | "header-mobile"
   | "footer"
+  | "collaboration-hero"
+  | "collaboration-middle"
+  | "collaboration-bottom"
   | "column-municipal-cta"
   | "contact-fallback";
 
