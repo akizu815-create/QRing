@@ -88,8 +88,8 @@ export const SEO_PAGES = {
   },
   "collaboration": {
     "path": "/collaboration/",
-    "title": "協業・事業連携｜つながるQR｜株式会社QRing",
-    "description": "「つながるQR」を活用した企業・団体との協業をご案内。介護、ペット、紛失対策、ノベルティなどの分野で、共同商品開発やOEM、販売・サービス連携、実証実験をご相談いただけます。"
+    "title": "協業パートナー募集・OEM・共同商品開発｜株式会社QRing",
+    "description": "株式会社QRingでは、電話番号を知らせずに通話ができる『つながるQR』を活用したOEM・共同商品開発・販売提携・実証実験のパートナーを募集しています。"
   },
   "terms": {
     "path": "/terms/",
