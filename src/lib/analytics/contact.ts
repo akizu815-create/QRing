@@ -20,6 +20,9 @@ export type ContactPlacement =
   | "collaboration-hero"
   | "collaboration-middle"
   | "collaboration-bottom"
+  | "news-oem-partner-top"
+  | "news-oem-partner-middle"
+  | "news-oem-partner-bottom"
   | "column-municipal-cta"
   | "contact-fallback";
 

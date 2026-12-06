@@ -1,18 +1,9 @@
+import { COMPANY } from "@/content/company";
 import Image from "next/image";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import PageStructuredData from "@/components/PageStructuredData";
 import PageHeader from "@/components/PageHeader";
-
-const COMPANY = [
-  { k: "会社名", v: "株式会社QRing" },
-  { k: "代表者", v: "代表取締役 木津 愛子" },
-  { k: "設立", v: "2025年10月31日" },
-  { k: "所在地", v: "〒170-0005 東京都豊島区南大塚2丁目37番5号 RENEX Otsuka 10階" },
-  { k: "資本金", v: "1,000万円" },
-  { k: "事業内容", v: "「つながるQR」の開発・提供 / 関連サービスの企画運営" },
-  { k: "主要取引銀行", v: "三井住友銀行" },
-];
 
 const eyebrow = "eyebrow";
 
