@@ -10,7 +10,7 @@ import PageHeader from "@/components/PageHeader";
 import NewsHashTarget from "@/components/NewsHashTarget";
 
 
-type NewsImage = { url: string; alt?: string; credit?: string };
+type NewsImage = { url: string; alt?: string; credit?: string; fit?: "contain" };
 
 type NewsItem = {
   date: string;
@@ -80,6 +80,11 @@ const NEWS: NewsItem[] = [
     cat: "EVENT",
     title:
       "【出展告知】Start up JAPAN EXPO 2026に出展いたします（4/15-16 幕張メッセ）",
+    image: {
+      url: "/images/news/startup-japan-expo-2026.webp",
+      alt: "Startup JAPAN EXPO 2026。4月15日・16日、幕張メッセで開催",
+      fit: "contain",
+    },
     body: "株式会社QRingは、「日本最大級のスタートアップ展示会」に参加いたします。会場では、電話番号を非開示にしたまま音声通話が可能な『つながるQR』のデモを実施する予定です。\n\n【開催日時】2026年4月15日（水）〜16日（木）10:00〜17:00\n【会場】幕張メッセ国際展示場7・8ホール\n【小間番号】16-31\n【主催】Eight（Sansan株式会社）\n\nご来場は事前登録制となっております。下記よりお申し込みください。",
     link: {
       label: "参加申込はこちら →",
@@ -107,7 +112,7 @@ function NewsCard({ item, featured }: { item: NewsItem; featured: boolean }) {
               fill
               priority={featured}
               sizes={featured ? "(min-width: 1024px) 480px, (min-width: 768px) 49vw, 100vw" : "(min-width: 1024px) 285px, (min-width: 640px) 45vw, 33vw"}
-              className={featured ? "object-contain" : "object-cover"}
+              className={featured || image.fit === "contain" ? "object-contain" : "object-cover"}
             />
           ) : (
             <div className="absolute inset-0 grid place-items-center bg-cream">
