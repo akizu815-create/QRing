@@ -88,18 +88,10 @@ const NEWS: NewsItem[] = [
   },
 ];
 
-const thumbnailsByCategory: Record<string, NewsImage> = {
-  NEWS: { url: "/images/hero-clean.webp" },
-  MEDIA: { url: "/images/service-hero-lost-bag.webp" },
-  EVENT: { url: "/images/business-collaboration.webp" },
-  プレスリリース: { url: "/images/business-pilot-project.webp" },
-};
-
 export const metadata = pageMetadata("news");
 
 function NewsCard({ item, featured }: { item: NewsItem; featured: boolean }) {
-  const image = item.image ?? (item.images?.[0] ? { url: item.images[0] } : undefined)
-    ?? thumbnailsByCategory[item.cat] ?? thumbnailsByCategory.NEWS;
+  const image = item.image ?? (item.images?.[0] ? { url: item.images[0] } : undefined);
   const date = item.date && item.date.replaceAll(".", "-");
   const layout = featured
     ? "grid gap-5 py-7 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] md:items-center md:gap-10 md:py-10"
@@ -108,16 +100,24 @@ function NewsCard({ item, featured }: { item: NewsItem; featured: boolean }) {
     <>
       <div>
         <div className={featured ? "relative aspect-video overflow-hidden" : "relative aspect-[4/3] overflow-hidden"}>
-          <Image
-            src={image.url}
-            alt={image.alt ?? ""}
-            fill
-            priority={featured}
-            sizes={featured ? "(min-width: 1024px) 480px, (min-width: 768px) 49vw, 100vw" : "(min-width: 1024px) 285px, (min-width: 640px) 45vw, 33vw"}
-            className={featured ? "object-contain" : "object-cover"}
-          />
+          {image ? (
+            <Image
+              src={image.url}
+              alt={image.alt ?? ""}
+              fill
+              priority={featured}
+              sizes={featured ? "(min-width: 1024px) 480px, (min-width: 768px) 49vw, 100vw" : "(min-width: 1024px) 285px, (min-width: 640px) 45vw, 33vw"}
+              className={featured ? "object-contain" : "object-cover"}
+            />
+          ) : (
+            <div className="absolute inset-0 grid place-items-center bg-cream">
+              <div className="relative h-full w-2/5">
+                <Image src="/images/logo-black.svg" alt="" fill sizes="40vw" className="object-contain" />
+              </div>
+            </div>
+          )}
         </div>
-        {image.credit && <p className="mt-1 text-[10px] leading-relaxed text-ink/65">{image.credit}</p>}
+        {image?.credit && <p className="mt-1 text-[10px] leading-relaxed text-ink/65">{image.credit}</p>}
       </div>
       <div className="min-w-0">
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-ink/65">
