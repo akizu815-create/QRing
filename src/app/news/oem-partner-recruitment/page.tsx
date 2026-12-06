@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title: { absolute: release.seoTitle },
   description: release.description,
   alternates: { canonical: url },
-  robots: approved ? undefined : { index: false },
+  robots: approved && !OEM_PARTNER_PREVIEW ? undefined : { index: false },
   openGraph: {
     type: "article",
     title: release.seoTitle,

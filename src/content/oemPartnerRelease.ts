@@ -82,7 +82,7 @@ type Publication = { publishedOn: string; modifiedOn?: string };
 
 // Set the actual publication date after final approval.
 export function getApprovedOemPartnerRelease(): Publication | null {
-  return null;
+  return { publishedOn: "2026-12-07" };
 }
 
 export const OEM_PARTNER_PREVIEW = process.env.QRING_OEM_PARTNER_PREVIEW === "1" ||
