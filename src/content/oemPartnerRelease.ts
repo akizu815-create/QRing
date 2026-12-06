@@ -86,4 +86,5 @@ export function getApprovedOemPartnerRelease(): Publication | null {
   return null;
 }
 
-export const OEM_PARTNER_PREVIEW = process.env.QRING_OEM_PARTNER_PREVIEW === "1";
+export const OEM_PARTNER_PREVIEW = process.env.QRING_OEM_PARTNER_PREVIEW === "1" ||
+  (process.env.CF_PAGES === "1" && process.env.CF_PAGES_BRANCH === "news/oem-partner-recruitment");
