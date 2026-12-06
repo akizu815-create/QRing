@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import ContactLink from "@/components/ContactLink";
-import { ScanIcon, HiddenNumberIcon } from "@/components/ServiceIcons";
 import { COMPANY } from "@/content/company";
 import { PLANS, PRODUCTS } from "@/content/collaboration";
 import { OEM_PARTNER_RELEASE as release, OEM_PARTNER_IMAGE, OEM_PARTNER_MANUSCRIPT as manuscript, OEM_PARTNER_PREVIEW, getApprovedOemPartnerRelease } from "@/content/oemPartnerRelease";
@@ -102,12 +101,6 @@ const steps = [
   "合意内容に基づく共同商品開発・協業開始",
 ];
 
-const serviceSteps = [
-  { title: "QRコードをスキャン", Icon: ScanIcon },
-  { title: "発信ボタン「電話をかける」をタップ", Icon: ScanIcon },
-  { title: "お互いの電話番号を知らせずに通話", Icon: HiddenNumberIcon },
-];
-
 const productWidths = { bag: 267, keys: 264, pet: 265, clothing: 264 };
 const inlineLink = "link-underline text-deepmoss";
 
@@ -172,16 +165,14 @@ export default function OemPartnerRecruitmentPage() {
 
             <ReleaseSection id="service" title="つながるQRとは">
               <Manuscript paragraphs={manuscript.service} />
-              <ol className="grid gap-4 sm:grid-cols-3">
-                {serviceSteps.map(({ title, Icon }, index) => (
-                  <li key={title} className="border-y border-ink/10 py-4">
-                    <span className="flex items-center gap-3 font-serif text-sm text-moss">
-                      {String(index + 1).padStart(2, "0")} <span className="block size-6"><Icon /></span>
-                    </span>
-                    <h3 className="mt-3 font-serif text-lg leading-relaxed">{title}</h3>
-                  </li>
-                ))}
-              </ol>
+              <Image
+                src="/images/news/qring-usage-steps.webp"
+                alt="QRコードをスキャンし、発信ボタンをタップして、お互いの電話番号を知らせずに通話する3ステップ"
+                width={925}
+                height={415}
+                sizes="(min-width: 1024px) 896px, 100vw"
+                className="h-auto w-full"
+              />
               <h3 className="font-serif text-lg">主な特徴</h3>
               <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2">
                 {manuscript.features.map((feature) => <li key={feature} className="border-t border-ink/10 py-2 text-sm">{feature}</li>)}
@@ -275,13 +266,21 @@ export default function OemPartnerRecruitmentPage() {
             </ReleaseSection>
 
             <ReleaseSection id="outlook" title="今後の展開">
-              <Manuscript paragraphs={manuscript.outlook} />
+              <p>{manuscript.outlook[0]}</p>
+              <Image
+                src="/images/news/qring-future-uses.webp"
+                alt="活用例を示すイラスト。ペットの迷子対策、子どもの安全対策、高齢者の見守り支援、持ち物の紛失対策"
+                width={932}
+                height={223}
+                sizes="(min-width: 1024px) 896px, 100vw"
+                className="h-auto w-full"
+              />
+              <p>{manuscript.outlook[1]}</p>
             </ReleaseSection>
 
-            <ReleaseSection id="representative" title="代表コメント">
+            <ReleaseSection id="representative" title="代表メッセージ">
               <figure className="border-l border-moss/40 pl-5 md:pl-8">
                 <blockquote className="space-y-3 font-serif leading-loose"><Manuscript paragraphs={manuscript.representativeComment} /></blockquote>
-                <figcaption className="mt-4 text-sm text-ink/65">{manuscript.representativeCredit}</figcaption>
               </figure>
             </ReleaseSection>
 
