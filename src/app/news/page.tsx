@@ -1,23 +1,25 @@
 import { OEM_PARTNER_RELEASE, OEM_PARTNER_IMAGE, OEM_PARTNER_PREVIEW, getApprovedOemPartnerRelease } from "@/content/oemPartnerRelease";
 import { MIMARU_PRESS_RELEASE } from "@/content/mimaruPressRelease";
-import { Fragment } from "react";
 import { SERVICE_MAINTENANCE_NOTICE } from "@/content/serviceMaintenance";
 import Link from "next/link";
-import NewmarketSupportCopy from "@/components/NewmarketSupportCopy";
 import { NEWMARKET_SUPPORT, isNewmarketSupportActive } from "@/content/newmarketSupport";
 import { pageMetadata } from "@/lib/seo";
 import PageStructuredData from "@/components/PageStructuredData";
 import Image from "next/image";
 import PageHeader from "@/components/PageHeader";
-import Reveal from "@/components/Reveal";
 import NewsHashTarget from "@/components/NewsHashTarget";
 
+
+type NewsImage = { url: string; alt?: string; credit?: string };
 
 type NewsItem = {
   date: string;
   cat: string;
   title: string;
-  body: string;
+  body?: string;
+  path?: string;
+  subtitle?: string;
+  image?: NewsImage;
   link?: { label: string; url: string };
   images?: string[];
 };
@@ -86,129 +88,116 @@ const NEWS: NewsItem[] = [
   },
 ];
 
+const thumbnailsByCategory: Record<string, NewsImage> = {
+  NEWS: { url: "/images/hero-clean.webp" },
+  MEDIA: { url: "/images/service-hero-lost-bag.webp" },
+  EVENT: { url: "/images/business-collaboration.webp" },
+  プレスリリース: { url: "/images/business-pilot-project.webp" },
+};
+
 export const metadata = pageMetadata("news");
 
+function NewsCard({ item, featured }: { item: NewsItem; featured: boolean }) {
+  const image = item.image ?? (item.images?.[0] ? { url: item.images[0] } : undefined)
+    ?? thumbnailsByCategory[item.cat] ?? thumbnailsByCategory.NEWS;
+  const date = item.date && item.date.replaceAll(".", "-");
+  const layout = featured
+    ? "grid gap-5 py-7 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] md:items-center md:gap-10 md:py-10"
+    : "grid grid-cols-[36%_minmax(0,1fr)] items-start gap-4 py-5 sm:grid-cols-1 sm:gap-4 sm:py-6";
+  const card = (
+    <>
+      <div>
+        <div className={featured ? "relative aspect-video overflow-hidden" : "relative aspect-[4/3] overflow-hidden"}>
+          <Image
+            src={image.url}
+            alt={image.alt ?? ""}
+            fill
+            priority={featured}
+            sizes={featured ? "(min-width: 1024px) 480px, (min-width: 768px) 49vw, 100vw" : "(min-width: 1024px) 285px, (min-width: 640px) 45vw, 33vw"}
+            className={featured ? "object-contain" : "object-cover"}
+          />
+        </div>
+        {image.credit && <p className="mt-1 text-[10px] leading-relaxed text-ink/65">{image.credit}</p>}
+      </div>
+      <div className="min-w-0">
+        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-ink/65">
+          {date ? <time dateTime={date} className="font-serif text-sm">{item.date}</time> : <span className="text-xs">公開前プレビュー</span>}
+          <span className="text-[10px] tracking-[0.15em]">{item.cat}</span>
+        </div>
+        <h2 className={`mt-2 break-words font-serif leading-relaxed transition-colors group-hover:text-moss group-focus-visible:text-moss ${featured ? "text-xl md:text-3xl" : "text-base md:text-lg"}`}>{item.title}</h2>
+        {featured && item.subtitle && <p className="body-jp mt-3 text-sm md:text-base">{item.subtitle}</p>}
+        {!item.path && <span aria-hidden="true" className="mt-1 inline-block text-moss transition-transform group-open:rotate-45">+</span>}
+      </div>
+    </>
+  );
+
+  return (
+    <li className={`min-w-0 border-t border-ink/10 ${featured ? "sm:col-span-2 lg:col-span-3" : ""}`}>
+      {item.path ? (
+        <Link href={item.path} className={`group ${layout} focus-visible:outline focus-visible:outline-2 focus-visible:outline-moss`}>
+          {card}
+        </Link>
+      ) : (
+        <details id={`news-${item.date.replaceAll(".", "")}`} className="group scroll-mt-28">
+          <summary className={`cursor-pointer list-none ${layout} [&::-webkit-details-marker]:hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-moss`}>
+            {card}
+          </summary>
+          <div className="pb-6">
+            <p className="body-jp whitespace-pre-line text-sm md:text-base">{item.body}</p>
+            {item.images?.map((src, index) => (
+              <div key={src} className="relative mt-6 aspect-[4/3] max-w-lg overflow-hidden">
+                <Image src={src} alt={`${item.title} ${index + 1}`} fill sizes="(min-width: 1024px) 285px, (min-width: 640px) 45vw, 100vw" className="object-cover" />
+              </div>
+            ))}
+            {item.link && (
+              <a href={item.link.url} target="_blank" rel="noopener noreferrer" className="link-underline mt-4 inline-block text-sm text-moss">
+                {item.link.label} →
+              </a>
+            )}
+          </div>
+        </details>
+      )}
+    </li>
+  );
+}
+
 export default function NewsPage() {
-  const release = MIMARU_PRESS_RELEASE;
   const oem = getApprovedOemPartnerRelease();
+  const items: NewsItem[] = [
+    ...NEWS,
+    {
+      ...MIMARU_PRESS_RELEASE,
+      date: MIMARU_PRESS_RELEASE.publishedOn.replaceAll("-", "."),
+      image: { ...MIMARU_PRESS_RELEASE.hotelImage, credit: MIMARU_PRESS_RELEASE.photoCredit },
+    },
+  ];
+
+  if (oem || OEM_PARTNER_PREVIEW) {
+    items.push({
+      ...OEM_PARTNER_RELEASE,
+      date: oem?.publishedOn.replaceAll("-", ".") ?? "",
+      image: { ...OEM_PARTNER_IMAGE, alt: OEM_PARTNER_RELEASE.imageAlt },
+    });
+  }
+  if (isNewmarketSupportActive()) {
+    items.push({
+      ...NEWMARKET_SUPPORT,
+      date: NEWMARKET_SUPPORT.publishedOn.replaceAll("-", "."),
+      cat: "NEWS",
+    });
+  }
+  items.sort((a, b) => (b.date || "9999").localeCompare(a.date || "9999"));
+
   return (
     <>
       <PageStructuredData page="news" />
       <NewsHashTarget />
-      <PageHeader
-        eyebrow="NEWS"
-        en="NEWS & UPDATES"
-        jp="お知らせ・更新情報"
-      />
-
+      <PageHeader eyebrow="NEWS" en="NEWS & UPDATES" jp="お知らせ・更新情報" />
       <section className="py-24 md:py-32">
         <div className="container-wide max-w-5xl">
-          <ul>
-            {(oem || OEM_PARTNER_PREVIEW) && (
-              <li className="border-t border-ink/10 py-8 md:py-10">
-                <div className="grid gap-4 md:grid-cols-[1fr_3fr]">
-                  <div className="flex items-baseline gap-4 md:flex-col md:gap-3">
-                    {oem
-                      ? <time dateTime={oem.publishedOn} className="font-serif text-base text-ink/65">{oem.publishedOn.replaceAll("-", ".")}</time>
-                      : <span className="text-xs text-ink/65">公開前プレビュー</span>}
-                    <span className="text-xs text-ink/65">{OEM_PARTNER_RELEASE.cat}</span>
-                  </div>
-                  <div>
-                    <h2 className="font-serif text-xl leading-relaxed md:text-2xl">
-                      <Link href={OEM_PARTNER_RELEASE.path} className="hover:text-moss">{OEM_PARTNER_RELEASE.title}</Link>
-                    </h2>
-                    <p className="body-jp mt-3 text-sm md:text-base">{OEM_PARTNER_RELEASE.subtitle}</p>
-                    <Image src={OEM_PARTNER_IMAGE.url} alt={OEM_PARTNER_RELEASE.imageAlt} width={OEM_PARTNER_IMAGE.width} height={OEM_PARTNER_IMAGE.height} sizes="(min-width: 480px) 448px, 100vw" className="mt-4 h-auto w-full max-w-md" />
-                    <Link href={OEM_PARTNER_RELEASE.path} className="link-underline mt-5 inline-block text-sm text-moss">記事の詳細を見る →</Link>
-                  </div>
-                </div>
-              </li>
-            )}
-            <li>
-              <details className="group border-t border-ink/10">
-                <summary className="grid cursor-pointer list-none items-baseline gap-4 py-8 md:grid-cols-12 md:gap-10 md:py-10">
-                  <div className="flex items-baseline gap-4 md:col-span-3 md:flex-col md:items-start md:gap-3">
-                    <time dateTime={release.publishedOn} className="font-serif text-base text-ink/65">{release.publishedOn.replaceAll("-", ".")}</time>
-                    <span className="text-[10px] tracking-[0.3em] text-ink/65">{release.cat}</span>
-                  </div>
-                  <h2 className="font-serif text-xl leading-tight text-ink transition-colors duration-300 group-hover:text-moss md:col-span-8 md:text-2xl">{release.title}</h2>
-                  <span aria-hidden="true" className="justify-self-end font-serif text-2xl text-moss transition-transform duration-500 group-open:rotate-45">+</span>
-                </summary>
-                <div className="pb-8 md:ml-[25%]">
-                  <p className="body-jp text-sm md:text-base">{release.subtitle}</p>
-                  <figure className="mt-6 max-w-md">
-                    <Image src={release.hotelImage.url} alt={release.hotelImage.alt} width={release.hotelImage.width} height={release.hotelImage.height} className="h-auto w-full" />
-                    <figcaption className="mt-2 text-xs text-ink/65">{release.photoCredit}</figcaption>
-                  </figure>
-                  <Link href={release.path} className="link-underline mt-6 inline-block text-sm text-moss">記事の詳細を見る →</Link>
-                </div>
-              </details>
-            </li>
-            {NEWS.map((n, i) => (
-              <Fragment key={n.title}>
-                <Reveal as="li" delay={i * 60}>
-                  <details id={`news-${n.date.replaceAll(".", "")}`} className="group scroll-mt-28 border-t border-ink/10 last:border-b">
-                    <summary className="grid md:grid-cols-12 gap-4 md:gap-10 py-8 md:py-10 cursor-pointer list-none items-baseline">
-                      <div className="md:col-span-3 flex md:flex-col gap-4 md:gap-3 items-baseline md:items-start">
-                        <p className="font-serif text-base text-ink/65">{n.date}</p>
-                        <span className="text-[10px] tracking-[0.3em] uppercase text-ink/65">
-                          {n.cat}
-                        </span>
-                      </div>
-                      <div className="md:col-span-8 flex items-baseline gap-4">
-                        <h2 className="font-serif text-xl md:text-2xl leading-tight text-ink group-hover:text-moss transition-colors duration-300">
-                          {n.title}
-                        </h2>
-                      </div>
-                      <div className="md:col-span-1 flex justify-end items-center">
-                        <span className="font-serif text-2xl text-moss transition-transform duration-500 group-open:rotate-45">
-                          +
-                        </span>
-                      </div>
-                    </summary>
-                    <div className="md:col-span-9 md:ml-[25%] pb-8 pr-6 md:pr-10">
-                      <p className="body-jp text-sm md:text-base whitespace-pre-line">{n.body}</p>
-                      {n.images && n.images.length > 0 && (
-                        <div className="mt-6 flex flex-col gap-4">
-                          {n.images.map((src, idx) => (
-                            <div key={idx} className="relative aspect-[4/3] max-w-lg overflow-hidden">
-                              <Image
-                                src={src}
-                                alt={`${n.title} ${idx + 1}`}
-                                fill
-                                sizes="(min-width: 768px) 512px, 100vw"
-                                className="object-cover"
-                              />
-                            </div>
-                          ))}
-                        </div>
-                      )}
-                      {n.link && (
-                        <a
-                          href={n.link.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="mt-4 inline-block text-sm text-moss link-underline"
-                        >
-                          {n.link.label} →
-                        </a>
-                      )}
-                    </div>
-                  </details>
-                </Reveal>
-                {i === 0 && isNewmarketSupportActive() && (
-                  <li>
-                    <details className="group border-t border-ink/10">
-                      <summary className="grid cursor-pointer list-none items-baseline gap-4 py-8 md:grid-cols-12 md:gap-10 md:py-10">
-                        <div className="flex items-baseline gap-4 md:col-span-3 md:flex-col md:items-start md:gap-3"><time dateTime={NEWMARKET_SUPPORT.publishedOn} className="font-serif text-base text-ink/65">{NEWMARKET_SUPPORT.publishedOn.replaceAll("-", ".")}</time><span className="text-[10px] uppercase tracking-[0.3em] text-ink/65">NEWS</span></div>
-                        <h2 className="font-serif text-xl leading-tight text-ink transition-colors duration-300 group-hover:text-moss md:col-span-8 md:text-2xl">{NEWMARKET_SUPPORT.title}</h2>
-                        <div className="flex justify-end md:col-span-1"><span className="font-serif text-2xl text-moss transition-transform duration-500 group-open:rotate-45" aria-hidden="true">+</span></div>
-                      </summary>
-                      <div className="pb-8 pr-6 md:ml-[25%] md:pr-10"><NewmarketSupportCopy /><Link href={NEWMARKET_SUPPORT.path} className="link-underline mt-6 inline-block text-sm text-moss">記事の詳細を見る →</Link></div>
-                    </details>
-                  </li>
-                )}
-              </Fragment>
+          <ul className="grid border-b border-ink/10 sm:grid-cols-2 sm:gap-x-7 lg:grid-cols-3">
+            {items.map((item, index) => (
+              <NewsCard key={item.path ?? item.title} item={item} featured={index === 0} />
             ))}
           </ul>
         </div>
