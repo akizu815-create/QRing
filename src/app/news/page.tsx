@@ -1,4 +1,4 @@
-import { OEM_PARTNER_RELEASE, OEM_PARTNER_PREVIEW, getApprovedOemPartnerRelease } from "@/content/oemPartnerRelease";
+import { OEM_PARTNER_RELEASE, OEM_PARTNER_IMAGE, OEM_PARTNER_PREVIEW, getApprovedOemPartnerRelease } from "@/content/oemPartnerRelease";
 import { MIMARU_PRESS_RELEASE } from "@/content/mimaruPressRelease";
 import { Fragment } from "react";
 import { SERVICE_MAINTENANCE_NOTICE } from "@/content/serviceMaintenance";
@@ -118,9 +118,7 @@ export default function NewsPage() {
                       <Link href={OEM_PARTNER_RELEASE.path} className="hover:text-moss">{OEM_PARTNER_RELEASE.title}</Link>
                     </h2>
                     <p className="body-jp mt-3 text-sm md:text-base">{OEM_PARTNER_RELEASE.subtitle}</p>
-                    {oem && (
-                      <Image src={oem.image.url} alt={OEM_PARTNER_RELEASE.imageAlt} width={oem.image.width} height={oem.image.height} sizes="(min-width: 480px) 448px, 100vw" className="mt-4 h-auto w-full max-w-md" />
-                    )}
+                    <Image src={OEM_PARTNER_IMAGE.url} alt={OEM_PARTNER_RELEASE.imageAlt} width={OEM_PARTNER_IMAGE.width} height={OEM_PARTNER_IMAGE.height} sizes="(min-width: 480px) 448px, 100vw" className="mt-4 h-auto w-full max-w-md" />
                     <Link href={OEM_PARTNER_RELEASE.path} className="link-underline mt-5 inline-block text-sm text-moss">記事の詳細を見る →</Link>
                   </div>
                 </div>

@@ -7,14 +7,13 @@ import ContactLink from "@/components/ContactLink";
 import { ScanIcon, HiddenNumberIcon } from "@/components/ServiceIcons";
 import { COMPANY } from "@/content/company";
 import { PLANS, PRODUCTS } from "@/content/collaboration";
-import { OEM_PARTNER_RELEASE as release, OEM_PARTNER_PREVIEW, getApprovedOemPartnerRelease } from "@/content/oemPartnerRelease";
-import { SERVICE_DEFINITION } from "@/content/serviceDefinition";
+import { OEM_PARTNER_RELEASE as release, OEM_PARTNER_IMAGE, OEM_PARTNER_MANUSCRIPT as manuscript, OEM_PARTNER_PREVIEW, getApprovedOemPartnerRelease } from "@/content/oemPartnerRelease";
 import type { ContactPlacement } from "@/lib/analytics/contact";
 import { SITE_URL } from "@/lib/seo";
 
 const url = SITE_URL + release.path;
 const approved = getApprovedOemPartnerRelease();
-const image = approved?.image;
+const image = OEM_PARTNER_IMAGE;
 const breadcrumbs = [
   { name: "HOME", path: "/" },
   { name: "NEWS", path: "/news/" },
@@ -36,13 +35,13 @@ export const metadata: Metadata = {
     section: release.cat,
     publishedTime: approved?.publishedOn,
     modifiedTime: approved?.modifiedOn ?? approved?.publishedOn,
-    images: image && [{ ...image, alt: release.imageAlt, url: SITE_URL + image.url }],
+    images: [{ ...image, alt: release.imageAlt, url: SITE_URL + image.url }],
   },
   twitter: {
     card: "summary_large_image",
     title: release.seoTitle,
     description: release.description,
-    images: image && [{ url: SITE_URL + image.url, alt: release.imageAlt }],
+    images: [{ url: SITE_URL + image.url, alt: release.imageAlt }],
   },
 };
 
@@ -63,8 +62,8 @@ const structuredData = approved && {
       headline: release.title, alternativeHeadline: release.subtitle,
       description: release.description,
       image: {
-        "@type": "ImageObject", url: SITE_URL + approved.image.url,
-        width: approved.image.width, height: approved.image.height,
+        "@type": "ImageObject", url: SITE_URL + image.url,
+        width: image.width, height: image.height,
       },
       datePublished: approved.publishedOn,
       dateModified: approved.modifiedOn ?? approved.publishedOn,
@@ -129,10 +128,8 @@ function ContactButton({ placement }: { placement: Extract<ContactPlacement, `ne
   );
 }
 
-function Manuscript({ paragraphs }: { paragraphs?: readonly string[] }) {
-  return paragraphs
-    ? paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)
-    : <p className="text-sm text-ink/65">確定原稿の差し込み待ち</p>;
+function Manuscript({ paragraphs }: { paragraphs: readonly string[] }) {
+  return paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>);
 }
 
 export default function OemPartnerRecruitmentPage() {
@@ -160,25 +157,21 @@ export default function OemPartnerRecruitmentPage() {
             </p>
             <h1 className="mt-6 font-serif text-[clamp(26px,3.5vw,44px)] font-light leading-[1.7]">{release.title}</h1>
             <p className="body-jp mt-4 text-base md:text-lg">{release.subtitle}</p>
-            {image ? (
-              <figure className="mt-8">
-                <Image src={image.url} alt={release.imageAlt} width={image.width} height={image.height} priority className="aspect-video w-full object-contain" />
-                <figcaption className="mt-2 text-xs text-ink/65">商品イメージ</figcaption>
-              </figure>
-            ) : (
-              <div className="mt-8 flex aspect-video items-center justify-center bg-cream text-sm text-ink/65">承認済みメイン画像の差し込み待ち</div>
-            )}
-            <div className="body-jp mt-8 space-y-4"><Manuscript paragraphs={approved?.introduction} /></div>
+            <figure className="mt-8">
+              <Image src={image.url} alt={release.imageAlt} width={image.width} height={image.height} priority className="aspect-video w-full object-contain" />
+              <figcaption className="mt-2 text-xs text-ink/65">商品イメージ</figcaption>
+            </figure>
+            <div className="body-jp mt-8 space-y-4"><Manuscript paragraphs={manuscript.introduction} /></div>
             <div className="mt-6"><ContactButton placement="news-oem-partner-top" /></div>
           </header>
 
           <div className="space-y-12 md:space-y-16">
             <ReleaseSection id="background" title="パートナー募集の背景">
-              <Manuscript paragraphs={approved?.background} />
+              <Manuscript paragraphs={manuscript.background} />
             </ReleaseSection>
 
             <ReleaseSection id="service" title="つながるQRとは">
-              <p>{SERVICE_DEFINITION} 登録者・発見者ともに専用アプリは不要です。</p>
+              <Manuscript paragraphs={manuscript.service} />
               <ol className="grid gap-4 sm:grid-cols-3">
                 {serviceSteps.map(({ title, Icon }, index) => (
                   <li key={title} className="border-y border-ink/10 py-4">
@@ -189,23 +182,29 @@ export default function OemPartnerRecruitmentPage() {
                   </li>
                 ))}
               </ol>
+              <h3 className="font-serif text-lg">主な特徴</h3>
+              <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2">
+                {manuscript.features.map((feature) => <li key={feature} className="border-t border-ink/10 py-2 text-sm">{feature}</li>)}
+              </ul>
               <p><Link href="/service/" className={inlineLink}>つながるQRのサービス紹介</Link></p>
             </ReleaseSection>
 
             <ReleaseSection id="products" title="想定する共同商品開発">
               <div className="grid gap-x-8 gap-y-8 sm:grid-cols-2">
-                {PRODUCTS.map((product) => (
+                {PRODUCTS.map((product, index) => (
                   <div key={product.image} className="min-w-0">
                     <figure>
                       <Image src={`/images/collaboration/${product.image}.webp`} alt={product.alt} width={productWidths[product.image]} height={119} sizes="(min-width: 1024px) 460px, (min-width: 640px) 46vw, 100vw" className="h-auto w-full" />
                       <figcaption className="mt-1 text-xs text-ink/65">商品イメージ</figcaption>
                     </figure>
                     <h3 className="mt-3 font-serif text-lg">{product.image === "clothing" ? "衣類・介護・福祉用品" : product.title}</h3>
-                    <p className="mt-2 text-sm">{product.description}</p>
+                    <p className="mt-2 text-sm">{manuscript.products[index]}</p>
                   </div>
                 ))}
               </div>
-              <p>販促品や記念品、キャラクターグッズなどのノベルティ・オリジナルグッズへの活用もご相談いただけます。</p>
+              <h3 className="font-serif text-lg">ノベルティ・オリジナルグッズ</h3>
+              <p>{manuscript.novelty}</p>
+              <p>{manuscript.productNote}</p>
             </ReleaseSection>
 
             <ReleaseSection id="audiences" title="募集対象">
@@ -220,10 +219,14 @@ export default function OemPartnerRecruitmentPage() {
                   ))}
                 </tbody>
               </table>
+              <p>{manuscript.audienceNote}</p>
             </ReleaseSection>
 
             <ReleaseSection id="partnership" title="想定する協業内容">
-              {approved ? <Manuscript paragraphs={approved.partnership} /> : <p>共同企画、OEM、試作品の検討、テスト販売、法人顧客への共同提案、販売提携をご相談いただけます。</p>}
+              <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2">
+                {manuscript.partnershipItems.map((item) => <li key={item} className="border-t border-ink/10 py-2 text-sm">{item}</li>)}
+              </ul>
+              <Manuscript paragraphs={manuscript.partnership} />
               <div className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
                 <div className="border-t border-ink/10 pt-4">
                   <h3 className="font-serif text-lg">協業パートナー</h3>
@@ -241,14 +244,14 @@ export default function OemPartnerRecruitmentPage() {
 
             <ReleaseSection id="plans" title="協業プラン">
               <div className="grid gap-6 sm:grid-cols-2">
-                {PLANS.map((plan) => (
+                {PLANS.map((plan, index) => (
                   <div key={plan.title} className="border-y border-ink/10 py-5">
                     <h3 className="font-serif text-xl text-deepmoss">{plan.title}</h3>
-                    <p className="mt-3">{plan.description}</p>
+                    <p className="mt-3">{manuscript.plans[index]}</p>
                   </div>
                 ))}
               </div>
-              <p>製造数量、費用、納期、役割分担などは個別にご相談のうえ決定します。</p>
+              <Manuscript paragraphs={manuscript.conditions} />
             </ReleaseSection>
 
             <ReleaseSection id="process" title="協業までの流れ">
@@ -272,13 +275,13 @@ export default function OemPartnerRecruitmentPage() {
             </ReleaseSection>
 
             <ReleaseSection id="outlook" title="今後の展開">
-              <Manuscript paragraphs={approved?.outlook} />
+              <Manuscript paragraphs={manuscript.outlook} />
             </ReleaseSection>
 
             <ReleaseSection id="representative" title="代表コメント">
               <figure className="border-l border-moss/40 pl-5 md:pl-8">
-                <blockquote className="space-y-3 font-serif leading-loose"><Manuscript paragraphs={approved?.representativeComment} /></blockquote>
-                {approved && <figcaption className="mt-4 text-sm text-ink/65">{COMPANY[1].v}</figcaption>}
+                <blockquote className="space-y-3 font-serif leading-loose"><Manuscript paragraphs={manuscript.representativeComment} /></blockquote>
+                <figcaption className="mt-4 text-sm text-ink/65">{manuscript.representativeCredit}</figcaption>
               </figure>
             </ReleaseSection>
 
@@ -286,7 +289,7 @@ export default function OemPartnerRecruitmentPage() {
               <dl>
                 {COMPANY.filter(({ k }) => k !== "資本金" && k !== "主要取引銀行").map(({ k, v }) => (
                   <div key={k} className="grid grid-cols-[5rem_minmax(0,1fr)] gap-3 border-b border-ink/10 py-3">
-                    <dt className="font-medium">{k}</dt><dd>{v}</dd>
+                    <dt className="font-medium">{k}</dt><dd>{k === "事業内容" ? manuscript.business : v}</dd>
                   </div>
                 ))}
                 <div className="grid grid-cols-[5rem_minmax(0,1fr)] gap-3 border-b border-ink/10 py-3">
@@ -295,9 +298,11 @@ export default function OemPartnerRecruitmentPage() {
               </dl>
             </ReleaseSection>
 
-            <ReleaseSection id="contact" title="お問い合わせ">
+            <ReleaseSection id="contact" title="本件に関するお問い合わせ">
+              <p>{manuscript.contact}</p>
               <p><Link href="/collaboration/" className={inlineLink}>企業向けCOLLABORATIONページを見る</Link></p>
               <ContactButton placement="news-oem-partner-bottom" />
+              <p className="text-xs text-ink/65">{manuscript.imageNote}</p>
             </ReleaseSection>
           </div>
           <Link href="/news/" className="link-underline mt-12 inline-block text-sm text-moss">お知らせ一覧へ戻る →</Link>

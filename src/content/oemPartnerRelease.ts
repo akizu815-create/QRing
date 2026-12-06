@@ -8,19 +8,81 @@ export const OEM_PARTNER_RELEASE = {
   description: "株式会社QRingでは、つながるQRを活用したOEM・共同商品開発パートナーを募集しています。ノベルティ、雑貨、ペット用品、革小物などの企画・製造・販売事業者との協業をご相談いただけます。",
 } as const;
 
-type ApprovedRelease = {
-  publishedOn: string;
-  modifiedOn?: string;
-  image: { url: string; width: number; height: number };
-  introduction: readonly string[];
-  background: readonly string[];
-  partnership: readonly string[];
-  outlook: readonly string[];
-  representativeComment: readonly string[];
-};
+export const OEM_PARTNER_MANUSCRIPT = {
+  "introduction": [
+    "株式会社QRingは、プライバシー電話番号を活用した通話サービス「つながるQR」を組み込んだ商品の企画・開発・販売に向け、OEM・共同商品開発パートナーの募集を開始いたします。",
+    "ノベルティ、雑貨、服飾小物、ペット用品、介護・福祉用品など、さまざまな分野の企業の皆様とともに、デザイン性と実用性を兼ね備えた新たな商品価値の創出を目指します。"
+  ],
+  "background": [
+    "私たちの日常生活には、バッグや鍵、衣類、ペット用品など、さまざまな身近な商品があります。",
+    "大切な持ち物を紛失したとき、ペットが迷子になったとき、外出先で家族への連絡が必要になったとき。身近な商品が、人と人をつなぐきっかけになる可能性があります。",
+    "一方、商品を企画・製造・販売する企業にとっても、既存商品の付加価値向上や差別化、新たな商品カテゴリーの開拓は、重要な事業課題の一つです。",
+    "株式会社QRingでは、企業の皆様が持つ企画力・製造技術・販売網と「つながるQR」を組み合わせることで、社会課題の解決と新たな商品価値の創出を目指します。"
+  ],
+  "service": [
+    "「つながるQR」は、商品などに付けられたQRコードをスマートフォンでスキャンし、発信ボタンをタップすることで、お互いの電話番号を知らせずに通話ができるサービスです。",
+    "プライバシー電話番号を利用するため、商品に個人の電話番号を記載する必要がなく、登録者・発見者ともに専用アプリは不要です。"
+  ],
+  "features": [
+    "お互いの電話番号を知らせずに通話が可能",
+    "登録者・発見者ともに専用アプリ不要",
+    "スキャンして発信ボタンをタップするシンプルな操作",
+    "さまざまな商品形態や素材への展開",
+    "商品のデザインやブランドの世界観に合わせた企画"
+  ],
+  "products": [
+    "バッグチャームや荷物タグなどにQRコードを組み込み、紛失時の連絡手段として活用する商品。",
+    "鍵や日常的に持ち歩く用品に取り付け、発見者と持ち主をつなぐ商品。",
+    "首輪や迷子札などに、発見者から飼い主へ連絡できる仕組みを組み込んだ商品。",
+    "衣類や日常生活用品に、外出時の見守りや家族への連絡に役立つ機能を付加した商品。"
+  ],
+  "novelty": "企業ロゴやオリジナルデザインを活用し、実用的な連絡機能を備えた販促品や記念品。",
+  "productNote": "これらは活用例であり、商品形態や用途に応じた新たなアイデアについてもご相談いただけます。",
+  "audienceNote": "既存商品の付加価値向上や新規事業、新商品の企画をご検討されている企業からのご相談も歓迎いたします。",
+  "partnershipItems": [
+    "既存商品への「つながるQR」の機能付加",
+    "オリジナル商品の共同企画・開発",
+    "OEM商品の企画・製造",
+    "試作品の製作・テスト販売の検討",
+    "法人顧客への共同提案",
+    "販売提携・販路開拓"
+  ],
+  "partnership": [
+    "協業パートナーの皆様が持つ商品企画力、製造技術、販売網と、株式会社QRingが提供する通話サービスの仕組みを組み合わせ、双方の強みを活かした事業展開を目指します。"
+  ],
+  "plans": [
+    "「つながるQR」の基本仕様を活用し、商品形態・ロゴ・カラー・デザインなどを企画するプランです。",
+    "企業の用途やご要望に応じて、仕組みや機能を個別に設計するプランです。"
+  ],
+  "conditions": [
+    "対応範囲、製造数量、費用、納期、販売方法、役割分担などは、個別にご相談のうえ決定いたします。",
+    "商品アイデアや試作品の検討段階からのご相談も歓迎いたします。"
+  ],
+  "outlook": [
+    "株式会社QRingでは、共同商品開発や販売提携を通じて、「つながるQR」をさまざまな日常生活用品へ展開していくことを目指しています。",
+    "ペット、子ども、高齢者、持ち物の紛失対策など、幅広い生活場面において、人と人をつなぐ新たな選択肢を提供できるよう、企業・団体の皆様との連携を進めてまいります。"
+  ],
+  "representativeComment": [
+    "「誰一人取り残されない社会」の実現に向けて、私たちは、日常生活の中に自然に溶け込む、人と人をつなぐ仕組みを広げたいと考えています。",
+    "身近な商品に新しい機能を付加することで、その商品が、誰かの困りごとを解決するきっかけになるかもしれません。",
+    "さまざまな企業の皆様が持つ技術やアイデアと「つながるQR」を組み合わせ、ともに新たな価値を生み出していきたいと考えております。"
+  ],
+  "representativeCredit": "株式会社QRing 代表取締役",
+  "business": "プライバシー電話番号を活用した通話サービス「つながるQR」の提供",
+  "contact": "OEM・共同商品開発・販売提携にご関心をお持ちの企業様は、以下よりお問い合わせください。",
+  "imageNote": "※掲載画像は商品イメージであり、実際の販売商品を示すものではありません。"
+} as const;
 
-// Set only after final approval, with the actual publication date and verified image.
-export function getApprovedOemPartnerRelease(): ApprovedRelease | null {
+export const OEM_PARTNER_IMAGE = {
+  url: "/images/news/oem-partner-recruitment.webp",
+  width: 1671,
+  height: 941,
+} as const;
+
+type Publication = { publishedOn: string; modifiedOn?: string };
+
+// Set the actual publication date after final approval.
+export function getApprovedOemPartnerRelease(): Publication | null {
   return null;
 }
 
