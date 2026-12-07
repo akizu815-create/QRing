@@ -1,5 +1,6 @@
 import { COMPANY } from "@/content/company";
 import Image from "next/image";
+import { OFFICIAL_NOTE, OFFICIAL_NOTE_ANNOUNCEMENT } from "@/content/officialNote";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import PageStructuredData from "@/components/PageStructuredData";
@@ -48,6 +49,13 @@ export default function AboutPage() {
             <p>人を動かすのは、一人ひとりの中にある優しさや思いやりだと考えています。</p>
             <p>私たちは、その気持ちが自然に届く仕組みをつくり、人と人とのつながりを大切に育ててまいります。</p>
             <div className="pt-3 text-right text-sm leading-loose"><p>株式会社QRing</p><p>代表取締役 木津 愛子</p></div>
+            <div className="space-y-3 border-t border-ink/10 pt-6">
+              <h3 className="font-serif text-lg text-ink md:text-xl">暮らしに、ちょっといいこと。</h3>
+              <p>{OFFICIAL_NOTE_ANNOUNCEMENT.body}</p>
+              <a href={OFFICIAL_NOTE.url} target="_blank" rel="noopener noreferrer" className="link-underline inline-block text-sm text-moss">
+                {OFFICIAL_NOTE.label}を読む →
+              </a>
+            </div>
           </div>
         </div>
       </section>
