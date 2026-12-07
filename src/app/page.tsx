@@ -1,4 +1,5 @@
 import { MIMARU_PRESS_RELEASE } from "@/content/mimaruPressRelease";
+import { OFFICIAL_NOTE_ANNOUNCEMENT } from "@/content/officialNote";
 import { CONSUMER_SERVICE } from "@/config/consumerService";
 import { SERVICE_DEFINITION } from "@/content/serviceDefinition";
 import { SERVICE_MAINTENANCE_NOTICE } from "@/content/serviceMaintenance";
@@ -44,6 +45,10 @@ export const metadata = pageMetadata("home");
 
 export default function Home() {
   const newsItems = [
+    {
+      ...OFFICIAL_NOTE_ANNOUNCEMENT,
+      href: `/news/#news-${OFFICIAL_NOTE_ANNOUNCEMENT.date.replaceAll(".", "")}`,
+    },
     {
       date: MIMARU_PRESS_RELEASE.publishedOn.replaceAll("-", "."),
       cat: MIMARU_PRESS_RELEASE.cat,

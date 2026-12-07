@@ -1,3 +1,4 @@
+import { OFFICIAL_NOTE_ANNOUNCEMENT } from "@/content/officialNote";
 import { OEM_PARTNER_RELEASE, OEM_PARTNER_IMAGE, OEM_PARTNER_PREVIEW, getApprovedOemPartnerRelease } from "@/content/oemPartnerRelease";
 import { MIMARU_PRESS_RELEASE } from "@/content/mimaruPressRelease";
 import { SERVICE_MAINTENANCE_NOTICE } from "@/content/serviceMaintenance";
@@ -25,6 +26,7 @@ type NewsItem = {
 };
 
 const NEWS: NewsItem[] = [
+  OFFICIAL_NOTE_ANNOUNCEMENT,
   SERVICE_MAINTENANCE_NOTICE,
   {
     date: "2026.09.26",

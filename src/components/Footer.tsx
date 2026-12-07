@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState, type ReactNode } from "react";
+import { OFFICIAL_NOTE } from "@/content/officialNote";
 import ContactLink from "@/components/ContactLink";
 import { CONTACT_URL } from "@/lib/analytics/contact";
 
@@ -30,6 +31,7 @@ const SITE_LINKS = [
   ] },
   { en: "INFORMATION", children: [
     { label: "お知らせ", href: "/news/" },
+    { label: OFFICIAL_NOTE.label, href: OFFICIAL_NOTE.url },
     { label: "よくあるご質問", href: "/faq/" },
   ] },
   { en: "FOR BUSINESS", children: [
