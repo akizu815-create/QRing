@@ -26,7 +26,10 @@ type NewsItem = {
 };
 
 const NEWS: NewsItem[] = [
-  OFFICIAL_NOTE_ANNOUNCEMENT,
+  {
+    ...OFFICIAL_NOTE_ANNOUNCEMENT,
+    image: { url: "/images/news/official-note.webp", alt: "note", fit: "contain" },
+  },
   SERVICE_MAINTENANCE_NOTICE,
   {
     date: "2026.09.26",
