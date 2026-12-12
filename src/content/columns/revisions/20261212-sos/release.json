@@ -1,0 +1,421 @@
+{
+  "slug": "smartphone-emergency-sos",
+  "baseRevision": 4,
+  "baseSourceFile": "src/content/columns/approved/smartphone-emergency-sos-improvement-reviewed.md",
+  "baseSha256": "2d54180c0b93faed087e9392c0e66ced61ccd3ce797b533f687181d0d594d2cc",
+  "baseRecordSha256": "b83a493b51de934623904cbf1dd0d1ed5bd236205500bd9c67c73a48eff38001",
+  "sourceVerification": {
+    "date": "2026-12-12",
+    "providedBy": "ユーザーが共有した公式資料確認結果",
+    "apple": "公式ページ取得",
+    "google": "検索経由の公式資料取得"
+  },
+  "changes": {
+    "seoTitle": {
+      "before": "スマホの緊急SOS機能とは？緊急連絡の基本と事前に確認したいこと",
+      "after": "スマホの緊急SOS機能とは？iPhone・Androidの設定と注意点"
+    },
+    "metaDescription": {
+      "before": "スマートフォンの緊急SOS機能の基本と事前準備を解説。機種やOSで異なる操作・通知条件の確認、110・119への緊急通報、誤発信時の対応を紹介します。",
+      "after": "スマートフォンの緊急SOS機能をご存じですか？iPhone・Androidでの基本的な仕組みや事前設定、緊急連絡先の登録、誤操作への注意点を解説します。"
+    },
+    "tags": {
+      "before": [
+        "スマホ 緊急SOS",
+        "緊急通報 事前準備"
+      ],
+      "after": [
+        "iPhone 緊急SOS",
+        "Android 緊急情報"
+      ]
+    },
+    "updatedAt": {
+      "before": "2026-12-02",
+      "after": "2026-12-12"
+    },
+    "reviewedAt": {
+      "before": "2026-12-02",
+      "after": "2026-12-12"
+    },
+    "contentRevision": {
+      "before": 4,
+      "after": 5
+    },
+    "approvalRevision": {
+      "before": 4,
+      "after": 5
+    },
+    "approvalRecord": {
+      "before": {
+        "sourceFile": "src/content/columns/approved/smartphone-emergency-sos-improvement-reviewed.md",
+        "sha256": "2d54180c0b93faed087e9392c0e66ced61ccd3ce797b533f687181d0d594d2cc",
+        "receivedOn": "2026-11-16",
+        "approvedOn": "2026-11-23",
+        "revisionHistory": [
+          {
+            "revision": 2,
+            "change": "Apple/Googleの設定と機種差、家族通知と公的通報の違いを具体化。試験通報禁止と衛星機能の条件を明確化。",
+            "approvalEvidence": "ユーザー提供「2026年11月公式コラム 全記事品質改善・SEO／AEO最適化指示書」による改訂作業の承認。Draft PRでの確認まで。本番公開・マージの承認を含まない。"
+          },
+          {
+            "revision": 3,
+            "change": "端末固有の見出し・操作手順を、発信条件と公的通報／家族通知の違いに置換。機種差・練習通報禁止を維持し、誤発信時の公的案内を補足。SEO・タグも整合。",
+            "approvalEvidence": "代表者の2026年11月28日「PR #187監査結果の確定判断」による必要最小限の改訂・別Draft PR作成の指示。mainへのマージ・本番公開・画像や予約変更の承認は含まない。"
+          },
+          {
+            "revision": 4,
+            "change": "節「使う前に確認しておきたいこと」に登録方法の一文を追加し、Apple・Googleの公式資料を出典に追加。",
+            "approvalEvidence": "代表取締役が2026-12-02に短縮案・出典区分の例外（仕様・操作・仕組みの裏付けに必要な公式一次資料は掲載可）・最終プレビューと変更差分を確認し、反映を承認。"
+          }
+        ]
+      },
+      "after": {
+        "sourceFile": "src/content/columns/approved/smartphone-emergency-sos-restoration-reviewed.md",
+        "sha256": "5abc2d7942483312dabc7fe4d3e88d476b5a0e53b3b787085da4ace1d892f1ed",
+        "receivedOn": "2026-11-16",
+        "approvedOn": "2026-11-23",
+        "revisionHistory": [
+          {
+            "revision": 2,
+            "change": "Apple/Googleの設定と機種差、家族通知と公的通報の違いを具体化。試験通報禁止と衛星機能の条件を明確化。",
+            "approvalEvidence": "ユーザー提供「2026年11月公式コラム 全記事品質改善・SEO／AEO最適化指示書」による改訂作業の承認。Draft PRでの確認まで。本番公開・マージの承認を含まない。"
+          },
+          {
+            "revision": 3,
+            "change": "端末固有の見出し・操作手順を、発信条件と公的通報／家族通知の違いに置換。機種差・練習通報禁止を維持し、誤発信時の公的案内を補足。SEO・タグも整合。",
+            "approvalEvidence": "代表者の2026年11月28日「PR #187監査結果の確定判断」による必要最小限の改訂・別Draft PR作成の指示。mainへのマージ・本番公開・画像や予約変更の承認は含まない。"
+          },
+          {
+            "revision": 4,
+            "change": "節「使う前に確認しておきたいこと」に登録方法の一文を追加し、Apple・Googleの公式資料を出典に追加。",
+            "approvalEvidence": "代表取締役が2026-12-02に短縮案・出典区分の例外（仕様・操作・仕組みの裏付けに必要な公式一次資料は掲載可）・最終プレビューと変更差分を確認し、反映を承認。"
+          },
+          {
+            "revision": 5,
+            "change": "第2版のSEO・タグ・端末別操作を復元。現行公式資料で確認された発信方式と連絡先登録を反映し、12月2日の追記と誤発信防止策を維持。",
+            "approvalEvidence": "2026-12-12のユーザー提供の現行公式資料照合結果（Appleは公式ページ、Googleは検索経由の公式資料）と、照合に問題がない場合の既承認の公開指示。",
+            "approvedOn": "2026-12-12"
+          }
+        ]
+      }
+    },
+    "sources": {
+      "before": [
+        {
+          "id": "fdma",
+          "label": "消防庁｜スマートフォンから自動で発信する機能について",
+          "href": "https://www.fdma.go.jp/mission/enrichment/kyukyumusen_kinkyutuhou/post1.html",
+          "checkedAt": "2026-11-28"
+        },
+        {
+          "id": "police",
+          "label": "長野県警察｜110番通報への誤発信と機種ごとの確認",
+          "href": "https://www.pref.nagano.lg.jp/police/oshirase/oshirase/sireika-gohassin.html",
+          "checkedAt": "2026-11-28"
+        },
+        {
+          "id": "apple-medical-id",
+          "label": "Apple｜iPhoneのヘルスケアアプリでメディカルIDを設定する",
+          "href": "https://support.apple.com/ja-jp/105072",
+          "checkedAt": "2026-12-02"
+        },
+        {
+          "id": "google-android-emergency",
+          "label": "Google｜Androidスマートフォンを使用して緊急時に助けを求める",
+          "href": "https://support.google.com/android/answer/9319337?hl=ja",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "after": [
+        {
+          "id": "sos-news",
+          "label": "Apple｜日本での衛星経由の緊急SOS提供開始と緊急通報の基本操作",
+          "href": "https://www.apple.com/jp/newsroom/2024/07/emergency-sos-via-satellite-available-today/",
+          "checkedAt": "2026-11-23"
+        },
+        {
+          "id": "apple-safety",
+          "label": "Apple｜Apple デバイスの安心機能",
+          "href": "https://support.apple.com/ja-jp/safety-features",
+          "checkedAt": "2026-11-23"
+        },
+        {
+          "id": "review-4",
+          "label": "Apple｜SOSを使ってiPhoneで緊急通報サービスに連絡する（機種・OSを確認）",
+          "href": "https://support.apple.com/guide/iphone/contact-emergency-services-iph3c99374c/ios",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "fdma",
+          "label": "消防庁｜スマートフォンから自動で発信する機能について",
+          "href": "https://www.fdma.go.jp/mission/enrichment/kyukyumusen_kinkyutuhou/post1.html",
+          "checkedAt": "2026-11-28"
+        },
+        {
+          "id": "police",
+          "label": "長野県警察｜110番通報への誤発信と機種ごとの確認",
+          "href": "https://www.pref.nagano.lg.jp/police/oshirase/oshirase/sireika-gohassin.html",
+          "checkedAt": "2026-11-28"
+        },
+        {
+          "id": "apple-medical-id",
+          "label": "Apple｜iPhoneのヘルスケアアプリでメディカルIDを設定する",
+          "href": "https://support.apple.com/ja-jp/105072",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "google-android-emergency",
+          "label": "Google｜Androidスマートフォンを使用して緊急時に助けを求める",
+          "href": "https://support.google.com/android/answer/9319337?hl=ja",
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    "sections": {
+      "before": [
+        {
+          "id": "section-1",
+          "title": "緊急SOS機能とは？",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "緊急SOSは、スマートフォンから緊急通報につなげるための機能です。機種によっては、特定のボタン操作で緊急通報を開始できるほか、登録した緊急連絡先に通知できる仕組みもあります。"
+            },
+            {
+              "type": "paragraph",
+              "text": "ただし、対応する機能や操作方法は、機種やOSのバージョン、地域によって異なります。"
+            },
+            {
+              "type": "link",
+              "href": "/column/disaster-family-contact/",
+              "label": "災害時、家族と連絡が取れなかったら？安否確認の方法と事前の備え",
+              "prefix": "関連する内容として「",
+              "suffix": "」も参考になります。"
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "自分の端末で、発信の条件を確認する",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "電源ボタン等の操作で、緊急通報につなげられる機種があります。ただし、ボタンの種類、押し方、確認画面の有無、キャンセル方法は端末や設定で異なります。一つの操作を全機種で使える手順として覚えず、自分の機種・OSの説明書や設定の案内で確かめましょう。"
+            },
+            {
+              "type": "paragraph",
+              "text": "衛星経由などの追加機能にも、対応機種・地域・利用環境の条件があります。どの端末でも同じ方法で通報できると考えないことが大切です。"
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "家族への連絡と、公的な緊急通報を分ける",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "家族などの緊急連絡先への通知・情報共有と、110・119などへの公的な緊急通報は、同じ機能ではありません。自分の端末で、それぞれの機能があるか、誰に何が送られるか、利用条件や設定を確認してください。"
+            },
+            {
+              "type": "paragraph",
+              "text": "事件・事故で警察の緊急対応が必要なときは110番、火災・救急・救助では119番が公的な通報先です。家族に通知したから公的な通報も済んだとは限りません。機種によって画面の名称や操作方法も違うため、一般の連絡サービスを代わりにしないでください。"
+            }
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "使う前に確認しておきたいこと",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "緊急時に慌てないためには、事前の確認が重要です。まず、自分のスマートフォンで緊急SOSの起動方法を確認します。次に、緊急連絡先が正しく登録されているか、通知や位置情報共有がどのような条件で行われるかを確認しましょう。iPhoneでは『ヘルスケア』アプリのメディカルIDから、Androidでは対応機種の緊急情報に関する設定から、緊急連絡先を登録できます。"
+            },
+            {
+              "type": "paragraph",
+              "text": "なお、操作の練習として実際に緊急通報を発信することは避けてください。"
+            },
+            {
+              "type": "paragraph",
+              "text": "確認は設定画面や公式ヘルプで行い、110・119へ試しに発信しないでください。命や身体に危険があるときは公的な緊急通報を優先し、一般の連絡サービスを代わりに使おうとしないことが大切です。"
+            },
+            {
+              "type": "paragraph",
+              "text": "誤って110・119につながった場合は、そのまま切らずに誤発信であることを伝えます。警察や消防から折り返しがあった場合も、状況を説明してください。"
+            }
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "スマートフォンだけに頼らない",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "災害や事故の状況によっては、スマートフォンの電池が切れたり、通信が使えなかったりする場合があります。家族の連絡先を紙に控えるなど、複数の備えを持っておくと安心です。"
+            }
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "通報せずに設定と条件を確認する",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "緊急SOS機能は、必要になってから調べるのではなく、普段のうちに確認しておきたい機能です。一度、自分のスマートフォンの設定を開いてみませんか。"
+            }
+          ]
+        }
+      ],
+      "after": [
+        {
+          "id": "section-1",
+          "title": "緊急SOS機能とは？",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "緊急SOSは、スマートフォンから緊急通報につなげるための機能です。機種によっては、特定のボタン操作で緊急通報を開始できるほか、登録した緊急連絡先に通知できる仕組みもあります。"
+            },
+            {
+              "type": "paragraph",
+              "text": "ただし、対応する機能や操作方法は、機種やOSのバージョン、地域によって異なります。"
+            },
+            {
+              "type": "link",
+              "href": "/column/disaster-family-contact/",
+              "label": "災害時、家族と連絡が取れなかったら？安否確認の方法と事前の備え",
+              "prefix": "関連する内容として「",
+              "suffix": "」も参考になります。"
+            }
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "iPhoneではどう使う？",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "事前確認は設定画面や公式ヘルプで行い、発信につながるボタン操作は試さないでください。"
+            },
+            {
+              "type": "paragraph",
+              "text": "iPhoneには、緊急SOSの設定があります。対応機種では、サイドボタンといずれか一方の音量ボタンを同時に長押しすると、緊急通報の操作に進めます。長押しを続けると、設定によってはカウントダウン後に自動で発信します。具体的な手順は機種や設定によって異なるため、Appleの公式サポートで確認してください。"
+            },
+            {
+              "type": "paragraph",
+              "text": "また、ヘルスケアアプリなどで緊急連絡先を登録できる場合があります。"
+            },
+            {
+              "type": "list",
+              "items": [
+                "「設定」の「緊急SOS」で、サイドボタンと音量ボタンの操作、設定を有効にした場合にサイドボタンをすばやく5回押す操作など、端末で有効な発信方法を確認する。",
+                "「ヘルスケア」のメディカルIDで緊急連絡先を確認する。家族への通知と110・119等への緊急通報は別の機能です。"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "ボタン操作後の発信条件やキャンセル方法は設定・機種で異なります。衛星経由の緊急SOSも、対応機種・地域・利用条件があり、すべてのiPhoneで常時使えるわけではありません。"
+            }
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Androidにも緊急SOSはある？",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Androidにも、緊急SOSや緊急情報に関する機能があります。ただし、メーカーや機種によって、設定画面の名称や操作方法が異なります。「設定」から緊急SOSや安全に関する項目を探し、利用できる機能を確認しておきましょう。"
+            },
+            {
+              "type": "paragraph",
+              "text": "Googleの案内では、Android 12以降の対応端末で「設定」から「安全性と緊急情報」→「緊急SOS」を確認できます。電源ボタンをすばやく5回以上押した後の動作は設定によって異なり、確認操作をして開始する方式と、カウントダウン後に自動で開始する方式があります。緊急連絡先への共有を含め、使える機能は機種や設定によって異なるため、自分の端末の説明を確認してください。"
+            }
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "使う前に確認しておきたいこと",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "緊急時に慌てないためには、事前の確認が重要です。まず、自分のスマートフォンで緊急SOSの起動方法を確認します。次に、緊急連絡先が正しく登録されているか、通知や位置情報共有がどのような条件で行われるかを確認しましょう。iPhoneでは『ヘルスケア』アプリのメディカルIDから、Androidでは対応機種の緊急情報サービスアプリから、緊急連絡先を登録できます。"
+            },
+            {
+              "type": "paragraph",
+              "text": "事件・事故で警察の緊急対応が必要なときは110番、火災・救急・救助では119番が公的な通報先です。家族に通知したから公的な通報も済んだとは限りません。機種によって画面の名称や操作方法も違うため、一般の連絡サービスを代わりにしないでください。"
+            },
+            {
+              "type": "paragraph",
+              "text": "なお、操作の練習として実際に緊急通報を発信することは避けてください。"
+            },
+            {
+              "type": "paragraph",
+              "text": "確認は設定画面や公式ヘルプで行い、110・119へ試しに発信しないでください。命や身体に危険があるときは公的な緊急通報を優先し、一般の連絡サービスを代わりに使おうとしないことが大切です。"
+            },
+            {
+              "type": "paragraph",
+              "text": "誤って110・119につながった場合は、そのまま切らずに誤発信であることを伝えます。警察や消防から折り返しがあった場合も、状況を説明してください。"
+            }
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "スマートフォンだけに頼らない",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "災害や事故の状況によっては、スマートフォンの電池が切れたり、通信が使えなかったりする場合があります。家族の連絡先を紙に控えるなど、複数の備えを持っておくと安心です。"
+            }
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "通報せずに設定と条件を確認する",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "緊急SOS機能は、必要になってから調べるのではなく、普段のうちに確認しておきたい機能です。一度、自分のスマートフォンの設定を開いてみませんか。"
+            }
+          ]
+        }
+      ]
+    },
+    "claims": {
+      "before": [
+        {
+          "text": "緊急通報機能の操作・条件は端末ごとに異なり、自動発信した際に誤発信なら切らずに伝える。",
+          "sourceIds": [
+            "fdma",
+            "police"
+          ],
+          "verified": true
+        }
+      ],
+      "after": [
+        {
+          "text": "iPhoneでは、対応機種や設定に応じてボタン操作で緊急通報でき、メディカルIDで緊急連絡先を登録できる。衛星経由の緊急SOSには対応機種・地域・利用条件がある。",
+          "sourceIds": [
+            "sos-news",
+            "apple-safety",
+            "review-4",
+            "apple-medical-id"
+          ],
+          "verified": true
+        },
+        {
+          "text": "Androidでは対応端末で緊急SOSや緊急連絡先を設定でき、発信や情報共有の条件は端末・設定によって異なる。",
+          "sourceIds": [
+            "google-android-emergency"
+          ],
+          "verified": true
+        },
+        {
+          "text": "緊急通報機能の操作・条件は端末ごとに異なり、自動発信した際に誤発信なら切らずに伝える。",
+          "sourceIds": [
+            "fdma",
+            "police"
+          ],
+          "verified": true
+        }
+      ]
+    }
+  }
+}

@@ -15,6 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 REVISION_DIR = ROOT / 'src/content/columns/revisions/20261128'
 MANIFEST = json.loads((REVISION_DIR / 'manifest.json').read_text())
 REVISIONS = {r['slug']: r for r in MANIFEST['articles']}
+SOS_RESTORATION = json.loads((REVISION_DIR.parent / '20261212-sos/release.json').read_text())
+SOS_RESTORATIONS = {SOS_RESTORATION['slug']: SOS_RESTORATION}
 
 
 def reviewed_expected(slug, expected, *, full=False):
@@ -26,7 +28,8 @@ def reviewed_expected(slug, expected, *, full=False):
         if key in expected or full:
             assert expected.get(key) == change['before'], f'{slug}: historical {key} changed before amendment'
             result[key] = copy.deepcopy(change['after'])
-    return improvement_expected(slug, amended_expected(slug, result, full), full=full)
+    result = improvement_expected(slug, amended_expected(slug, result, full), full=full)
+    return improvement_expected(slug, result, full=full, amendments=SOS_RESTORATIONS)
 
 
 def manuscript_text(a):
@@ -51,6 +54,13 @@ def manuscript_text(a):
 
 
 def verify_revision(a):
+    if a['slug'] == SOS_RESTORATION['slug'] and a['contentRevision'] == SOS_RESTORATION['baseRevision'] + 1:
+        return verify_improvement(
+            a, verify_revision, manuscript_text, amendments=SOS_RESTORATIONS,
+            allowed={'sections', 'sources', 'claims', 'seoTitle', 'metaDescription', 'tags',
+                     'contentRevision', 'approvalRevision', 'approvalRecord', 'updatedAt', 'reviewedAt'},
+            date='2026-12-12', manuscript_suffix='restoration-reviewed',
+        )
     improvement = IMPROVEMENT_AMENDMENTS.get(a['slug'])
     if improvement and a['contentRevision'] == improvement['baseRevision'] + 1:
         return verify_improvement(a, verify_revision, manuscript_text)
