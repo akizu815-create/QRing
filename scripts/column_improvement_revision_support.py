@@ -18,9 +18,9 @@ ALLOWED = {'sections', 'sources', 'contentRevision', 'approvalRevision',
 DATE = '2026-12-02'
 
 
-def improvement_expected(slug, expected, *, full=False):
+def improvement_expected(slug, expected, *, full=False, amendments=AMENDMENTS):
     result = copy.deepcopy(expected)
-    amendment = AMENDMENTS.get(slug)
+    amendment = amendments.get(slug)
     if amendment:
         for key, change in amendment['changes'].items():
             if key in expected or full:
@@ -29,9 +29,10 @@ def improvement_expected(slug, expected, *, full=False):
     return result
 
 
-def verify_improvement(article, verify_prior, manuscript_text):
-    r = AMENDMENTS[article['slug']]
-    assert set(r['changes']).issubset(ALLOWED), 'Improvement amendment must not change image/date/schedule/identity'
+def verify_improvement(article, verify_prior, manuscript_text, *, amendments=AMENDMENTS,
+                       allowed=ALLOWED, date=DATE, manuscript_suffix='improvement-reviewed'):
+    r = amendments[article['slug']]
+    assert set(r['changes']).issubset(allowed), 'Improvement amendment must not change image/date/schedule/identity'
     assert article['contentRevision'] == r['baseRevision'] + 1
     prior = copy.deepcopy(article)
     for key, change in r['changes'].items():
@@ -43,9 +44,9 @@ def verify_improvement(article, verify_prior, manuscript_text):
     assert hashlib.sha256((ROOT / r['baseSourceFile']).read_bytes()).hexdigest() == r['baseSha256']
     verify_prior(prior)
     receipt = article['approvalRecord']
-    assert receipt['sourceFile'] == 'src/content/columns/approved/' + article['slug'] + '-improvement-reviewed.md'
+    assert receipt['sourceFile'] == 'src/content/columns/approved/' + article['slug'] + '-' + manuscript_suffix + '.md'
     path = ROOT / receipt['sourceFile']
     assert path.read_text() == manuscript_text(article)
     assert hashlib.sha256(path.read_bytes()).hexdigest() == receipt['sha256']
     assert article['approvalRevision'] == article['contentRevision']
-    assert article['updatedAt'] == DATE and article['reviewedAt'] == DATE
+    assert article['updatedAt'] == date and article['reviewedAt'] == date
