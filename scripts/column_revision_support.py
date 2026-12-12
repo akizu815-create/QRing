@@ -20,6 +20,11 @@ RESTORATIONS = {
     for directory in ('20261212-sos', '20261212-photo-location')
     for record in [json.loads((REVISION_DIR.parent / directory / 'release.json').read_text())]
 }
+COLUMN_SEO_REVISIONS = {
+    record['slug']: record for record in json.loads(
+        (REVISION_DIR.parent / '20261212-column-seo/manifest.json').read_text()
+    )['articles']
+}
 
 
 def reviewed_expected(slug, expected, *, full=False):
@@ -32,7 +37,8 @@ def reviewed_expected(slug, expected, *, full=False):
             assert expected.get(key) == change['before'], f'{slug}: historical {key} changed before amendment'
             result[key] = copy.deepcopy(change['after'])
     result = improvement_expected(slug, amended_expected(slug, result, full), full=full)
-    return improvement_expected(slug, result, full=full, amendments=RESTORATIONS)
+    result = improvement_expected(slug, result, full=full, amendments=RESTORATIONS)
+    return improvement_expected(slug, result, full=full, amendments=COLUMN_SEO_REVISIONS)
 
 
 def manuscript_text(a):
@@ -57,6 +63,14 @@ def manuscript_text(a):
 
 
 def verify_revision(a):
+    seo_revision = COLUMN_SEO_REVISIONS.get(a['slug'])
+    if seo_revision and a['contentRevision'] == seo_revision['baseRevision'] + 1:
+        return verify_improvement(
+            a, verify_revision, manuscript_text, amendments=COLUMN_SEO_REVISIONS,
+            allowed={'seoTitle', 'introduction', 'sections', 'sources', 'claims',
+                     'contentRevision', 'approvalRevision', 'approvalRecord', 'updatedAt', 'reviewedAt'},
+            date='2026-12-12', manuscript_suffix='seo-reviewed',
+        )
     restoration = RESTORATIONS.get(a['slug'])
     if restoration and a['contentRevision'] == restoration['baseRevision'] + 1:
         allowed = {'sections', 'sources', 'claims', 'contentRevision', 'approvalRevision',
