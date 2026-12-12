@@ -1,0 +1,37 @@
+{
+  "slug": "smartphone-emergency-sos",
+  "baseCommit": "86a0af30dce7106dced849b0a8724c32db7f63c0",
+  "restoreFromCommit": "cc29eeebe6e9c1096b1bfb40bc2aa3c318df6968",
+  "baseRevision": 4,
+  "contentRevision": 5,
+  "status": "awaiting-publication-approval",
+  "authorization": "2026-12-12の代表者指示で、この記事のiPhone・Androidの名称掲載と復元案の作成を許可。公開は承認待ち。",
+  "baseRecordSha256": "b83a493b51de934623904cbf1dd0d1ed5bd236205500bd9c67c73a48eff38001",
+  "draftRecordSha256": "10666f91470d119b9f63e67831a95be4ee315343506805cadfe4e960219ecc6f",
+  "priorApprovalRecord": {
+    "sourceFile": "src/content/columns/approved/smartphone-emergency-sos-improvement-reviewed.md",
+    "sha256": "2d54180c0b93faed087e9392c0e66ced61ccd3ce797b533f687181d0d594d2cc",
+    "receivedOn": "2026-11-16",
+    "approvedOn": "2026-11-23",
+    "revisionHistory": [
+      {
+        "revision": 2,
+        "change": "Apple/Googleの設定と機種差、家族通知と公的通報の違いを具体化。試験通報禁止と衛星機能の条件を明確化。",
+        "approvalEvidence": "ユーザー提供「2026年11月公式コラム 全記事品質改善・SEO／AEO最適化指示書」による改訂作業の承認。Draft PRでの確認まで。本番公開・マージの承認を含まない。"
+      },
+      {
+        "revision": 3,
+        "change": "端末固有の見出し・操作手順を、発信条件と公的通報／家族通知の違いに置換。機種差・練習通報禁止を維持し、誤発信時の公的案内を補足。SEO・タグも整合。",
+        "approvalEvidence": "代表者の2026年11月28日「PR #187監査結果の確定判断」による必要最小限の改訂・別Draft PR作成の指示。mainへのマージ・本番公開・画像や予約変更の承認は含まない。"
+      },
+      {
+        "revision": 4,
+        "change": "節「使う前に確認しておきたいこと」に登録方法の一文を追加し、Apple・Googleの公式資料を出典に追加。",
+        "approvalEvidence": "代表取締役が2026-12-02に短縮案・出典区分の例外（仕様・操作・仕組みの裏付けに必要な公式一次資料は掲載可）・最終プレビューと変更差分を確認し、反映を承認。"
+      }
+    ]
+  },
+  "manuscriptFile": "src/content/columns/revisions/20261212-sos/smartphone-emergency-sos-draft.md",
+  "manuscriptSha256": "d4ab735f404c29e91c8a7ced44ffc222f737e95c6a19b99324fcc06752291b48",
+  "registryApplied": false
+}
