@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'scripts'))
-from column_revision_support import SOS_RESTORATION, verify_revision
+from column_revision_support import RESTORATIONS, verify_revision
 from column_naming_revision_support import AMENDMENTS
 
 # Approved brand exceptions (representative decision, 2026-12-02; see
@@ -71,10 +71,11 @@ class NamingAmendmentTests(unittest.TestCase):
     def test_private_brand_removed_from_all_public_fields_of_three(self):
         for a in self.records:
             if a['slug'] not in AMENDMENTS:continue
-            if a['slug'] == SOS_RESTORATION['slug'] and a['contentRevision'] == SOS_RESTORATION['baseRevision'] + 1:
+            restoration = RESTORATIONS.get(a['slug'])
+            if restoration and a['contentRevision'] == restoration['baseRevision'] + 1:
                 # Match the exact approved restoration before auditing the historical naming amendment.
                 verify_revision(a)
-                a = {**a, **{key: change['before'] for key, change in SOS_RESTORATION['changes'].items()}}
+                a = {**a, **{key: change['before'] for key, change in restoration['changes'].items()}}
             fields={k:a.get(k) for k in ('title','seoTitle','metaDescription','summary','tags','sections','sources','image','relatedLinks')}
             fields=_strip_approved_brand_exceptions(a['slug'],fields)
             text=json.dumps(fields,ensure_ascii=False)

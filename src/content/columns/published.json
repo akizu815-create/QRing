@@ -2500,16 +2500,16 @@
     "editionDate": "2026-11-12",
     "publishedTimestamp": "2026-11-12T05:52:51+09:00",
     "publicationPending": false,
-    "updatedAt": "2026-11-28",
-    "reviewedAt": "2026-11-28",
+    "updatedAt": "2026-12-12",
+    "reviewedAt": "2026-12-12",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 3,
-    "approvalRevision": 3,
+    "contentRevision": 4,
+    "approvalRevision": 4,
     "contentFormat": "approved-manuscript",
     "approvalRecord": {
-      "sourceFile": "src/content/columns/approved/photo-location-privacy-policy-reviewed.md",
-      "sha256": "480e9bb110fc0478fe68d8c116016b48b742a642069ca71fdd214865b156bc34",
+      "sourceFile": "src/content/columns/approved/photo-location-privacy-restoration-reviewed.md",
+      "sha256": "22a920e8d98ad62a5bd587b51a48df8b50925f0e17d014947b6d7bc674938aae",
       "receivedOn": "2026-11-07",
       "revisionHistory": [
         {
@@ -2521,6 +2521,12 @@
           "revision": 3,
           "change": "端末別・企業別の操作一覧を、撮影時の記録／既存写真／共有時の確認に置換。Exifを説明し、共通手順を作らず機種・OS・アプリ差を明記。",
           "approvalEvidence": "代表者の2026年11月28日「PR #187監査結果の確定判断」による必要最小限の改訂・別Draft PR作成の指示。mainへのマージ・本番公開・画像や予約変更の承認は含まない。"
+        },
+        {
+          "revision": 4,
+          "change": "第2版のiPhone・Android・Google フォトの具体的説明を復元し、第3版のExif説明と注意事項を維持。Google フォトでカメラが自動記録した撮影場所を編集・削除できないことを明記。",
+          "approvalEvidence": "2026-12-12の代表者承認と、ユーザーが共有したApple・Google公式資料の確認結果。",
+          "approvedOn": "2026-12-12"
         }
       ]
     },
@@ -2547,6 +2553,24 @@
         "label": "IPA｜情報セキュリティ10大脅威 用語と仕組み（写真の位置情報）",
         "href": "https://www.ipa.go.jp/security/10threats/ps6vr7000000auzz-att/yougoyashikumi_2022.pdf",
         "checkedAt": "2026-11-28"
+      },
+      {
+        "id": "apple-location",
+        "label": "Apple｜「写真」の位置情報を管理する",
+        "href": "https://support.apple.com/ja-jp/guide/personal-safety/ips0d7a5df82/web",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "id": "google-photos-sharing",
+        "label": "Google フォト ヘルプ｜写真の撮影場所の共有を管理する",
+        "href": "https://support.google.com/photos/answer/9921876?hl=ja",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "id": "google-photos-location",
+        "label": "Google フォト ヘルプ｜写真の撮影場所の情報を確認、編集する",
+        "href": "https://support.google.com/photos/answer/6153599?co=GENIE.Platform%3DDesktop&hl=ja",
+        "checkedAt": "2026-12-12"
       }
     ],
     "sections": [
@@ -2588,6 +2612,14 @@
               "これから撮影する写真：カメラが位置情報を記録するかを確認します。設定画面や名称は機種・OS・カメラアプリによって異なります。",
               "すでにある写真：位置情報が含まれているか、取り除く方法があるかを端末の案内で確認します。撮影設定の変更だけで過去の情報が消えるとは考えないようにします。",
               "写真の共有：共有先や送信方法によってExifの扱いは異なります。機能の有無や操作は利用環境の案内で確認し、共通の操作手順があると決めつけないようにします。"
+            ]
+          },
+          {
+            "type": "list",
+            "items": [
+              "iPhone：これから撮る写真への記録を止めるには「設定」→「プライバシーとセキュリティ」→「位置情報サービス」→「カメラ」でアクセスを許可しない設定にします。既存の写真は「写真」アプリで開き、写真の情報から位置情報を調整・削除できます。共有するコピーに場所を含めたくないときは、共有画面の「オプション」で「位置情報」をオフにします。表示名はOSによって異なります。",
+              "Android：カメラアプリの位置情報・撮影場所の記録設定を確認します。メーカーごとに場所や名称が異なるため、端末の公式案内を参照してください。",
+              "Google フォト：自分で追加した撮影場所や Google フォトが推定した撮影場所は編集・削除できます。カメラが自動で記録した撮影場所は、Google フォトでは編集・削除できません。共有する場合は、共有先で撮影場所が表示されるかも確認してください。"
             ]
           }
         ]
@@ -2632,6 +2664,21 @@
         "text": "写真にはExif等のメタデータとして撮影日時・機器・設定・位置情報が付く場合がある。共有時の扱いはサービス側の仕組みで異なる。",
         "sourceIds": [
           "source-1"
+        ],
+        "verified": true
+      },
+      {
+        "text": "iPhoneではカメラへの位置情報アクセスを止め、既存の写真や共有するコピーの位置情報を管理できる。",
+        "sourceIds": [
+          "apple-location"
+        ],
+        "verified": true
+      },
+      {
+        "text": "Google フォトでは手動追加・推定の撮影場所を編集または削除できるが、カメラが自動記録した撮影場所は編集・削除できない。",
+        "sourceIds": [
+          "google-photos-location",
+          "google-photos-sharing"
         ],
         "verified": true
       }
