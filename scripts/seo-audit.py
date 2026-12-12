@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urljoin, unquote
 from xml.etree import ElementTree as ET
 
-ROUTES = ['', 'about', 'service', 'price', 'news', 'news/mimaru-asakusa-station-poc', 'faq', 'municipalities', 'collaboration', 'terms', 'privacy', 'law', 'use-cases/elderly', 'use-cases/pets', 'use-cases/belongings', 'column', 'column/elderly-monitoring', 'column/lost-item-preparation']
+ROUTES = ['', 'about', 'service', 'price', 'news', 'faq', 'municipalities', 'collaboration', 'terms', 'privacy', 'law', 'use-cases/elderly', 'use-cases/pets', 'use-cases/belongings', 'column', 'column/elderly-monitoring', 'column/lost-item-preparation']
 BASE = 'https://www.qring.jp'
 CONTACT_URL = 'https://axb.qring.jp/contact'
 
@@ -110,6 +110,8 @@ def validate_sitemap_lastmods(pages, lastmods):
             continue
         nodes = [node for schema in page['structuredData'] for node in schema.get('@graph', [schema])]
         articles = [node for node in nodes if node.get('@type') == 'Article']
+        if lastmods[url] is not None and not articles:
+            articles = [node for node in nodes if node.get('@type') == 'NewsArticle']
         expected = (articles[0].get('dateModified') or articles[0].get('datePublished')) if len(articles) == 1 else None
         if lastmods[url] != expected:
             errors.append(route + ': lastmod must match recorded Article publication/update date, not build/review time')
@@ -117,13 +119,15 @@ def validate_sitemap_lastmods(pages, lastmods):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('--out', default='out'); ap.add_argument('--json', required=True); ap.add_argument('--check', action='store_true'); args = ap.parse_args()
-    article = Path(args.out) / 'news/newmarket-support/index.html'
-    if article.is_file() and 'data-newmarket-article' in article.read_text(): ROUTES.append('news/newmarket-support')
-    for file in sorted((Path(args.out) / 'column').rglob('index.html')):
-        route = str(file.parent.relative_to(Path(args.out)))
-        page = Page(file.read_text())
-        if route not in ROUTES and page.canonicals == [BASE + '/' + route + '/'] and not any('noindex' in value for value in page.robots):
-            ROUTES.append(route)
+    root = Path(args.out)
+    for section in ('news', 'column'):
+        for file in sorted((root / section).rglob('index.html')):
+            route = file.parent.relative_to(root).as_posix()
+            if route in ROUTES:
+                continue
+            page = Page(file.read_text())
+            if page.canonicals == [BASE + '/' + route + '/'] and not any('noindex' in value.lower() for value in page.robots):
+                ROUTES.append(route)
     result = audit(Path(args.out)); Path(args.json).write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
     errors = []
     if args.check:
