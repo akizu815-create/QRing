@@ -2728,22 +2728,28 @@
     "editionDate": "2026-11-13",
     "publishedTimestamp": "2026-11-13T07:46:47+09:00",
     "publicationPending": false,
-    "updatedAt": "2026-11-28",
-    "reviewedAt": "2026-11-28",
+    "updatedAt": "2026-12-18",
+    "reviewedAt": "2026-12-18",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 2,
-    "approvalRevision": 2,
+    "contentRevision": 3,
+    "approvalRevision": 3,
     "contentFormat": "approved-manuscript",
     "approvalRecord": {
-      "sourceFile": "src/content/columns/approved/unidentified-elderly-reviewed.md",
-      "sha256": "1990310bbbdf8f45d11c6ef965fc96b7646ace7a04a24022e3a276bf49676ae5",
+      "sourceFile": "src/content/columns/approved/unidentified-elderly-links-reviewed.md",
+      "sha256": "cb16e9aeb39970252db2c1f09b0a005892db6827afb76f4f18478d1769a7d94a",
       "receivedOn": "2026-11-07",
       "revisionHistory": [
         {
           "revision": 2,
           "change": "更新時点が混在する自治体別人数の羅列を削減。届出統計と保護後の身元不明を区別する読み方・家族の具体的行動へ置換。",
           "approvalEvidence": "ユーザー提供「2026年11月公式コラム 全記事品質改善・SEO／AEO最適化指示書」による改訂作業の承認。Draft PRでの確認まで。本番公開・マージの承認を含まない。"
+        },
+        {
+          "revision": 3,
+          "change": "家族向けの本文リンクを追加し、記事末の自治体向けリンクのラベルを明確化。",
+          "approvalEvidence": "QRing-Vault記録済みの EL-1218-02 について、依頼者が実装と本番公開の代表者承認済みを確認。",
+          "approvedOn": "2026-12-18"
         }
       ]
     },
@@ -2760,7 +2766,7 @@
     "relatedLinks": [
       {
         "href": "/municipalities/",
-        "label": "つながるQRの関連サービスを見る"
+        "label": "自治体向けの見守り・連絡支援を見る"
       }
     ],
     "manuscriptReferences": true,
@@ -2887,6 +2893,13 @@
           {
             "type": "paragraph",
             "text": "本人が連絡先を説明できない場合に備え、持ち物に連絡手段を用意しておく方法があります。ただし、氏名・住所・電話番号を誰でも見られる形で表示することには、プライバシー上の懸念があります。株式会社QRingの「つながるQR」は、QRコードをスキャンした方が、画面の「電話をかける」をタップすると、互いの本来の電話番号を相手に表示せずに通話できるサービスです。本人の持ち物から家族や登録先へ連絡するための補助的な手段として活用が考えられます。ただし、GPSによる位置追跡や身元の公的な証明を行うものではありません。"
+          },
+          {
+            "type": "link",
+            "href": "/use-cases/elderly/",
+            "label": "高齢者の見守りにQRコードを活用する方法",
+            "prefix": "ご家族での外出時の備えについては、",
+            "suffix": "をご覧ください。"
           }
         ]
       },
@@ -8013,12 +8026,12 @@
     "editionDate": "2026-12-08",
     "publishedTimestamp": "2026-12-08T00:00:00+09:00",
     "publicationPending": false,
-    "updatedAt": null,
-    "reviewedAt": "2026-11-29",
+    "updatedAt": "2026-12-18",
+    "reviewedAt": "2026-12-18",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 2,
-    "approvalRevision": 2,
+    "contentRevision": 3,
+    "approvalRevision": 3,
     "relatedArticleIds": [
       "elderly-monitoring",
       "loneliness-and-social-isolation"
@@ -8092,6 +8105,13 @@
           {
             "type": "paragraph",
             "text": "家族の備えを考えるときも、統計だけで「危ない暮らし」と決めつけず、本人が何に困っているか、頼れる相手がいるかを聞くことが出発点です。人数を知ることは社会全体を考える入口であり、その人の生活を知ることとは、役割が違うのです。"
+          },
+          {
+            "type": "link",
+            "href": "/column/elderly-monitoring/",
+            "label": "離れて暮らす親の見守り方法",
+            "prefix": "離れて暮らすご家族との連絡方法については、",
+            "suffix": "も参考にしてください。"
           }
         ]
       }
@@ -8150,8 +8170,8 @@
       "alt": "自宅で一人分の朝食をテーブルに運ぶ高齢男性"
     },
     "approvalRecord": {
-      "sourceFile": "docs/columns-december-2026/manuscripts/08-older-adults-living-alone-statistics.md",
-      "sha256": "71df9c39f9568c1a92141b0d6f8519fadddadcc7217cd9037ab4218ab11ac095",
+      "sourceFile": "src/content/columns/approved/older-adults-living-alone-statistics-links-reviewed.md",
+      "sha256": "d6bd61e9b02a297edf01c962d32d10525fa28b9b9c5d32e2396a87944647ed95",
       "approvedOn": "2026-11-29",
       "receivedRevision": 2,
       "revisionHistory": [
@@ -8160,6 +8180,12 @@
           "change": "既存の本文・SEO・画像・日時・関連記事の最終候補を一括承認。",
           "approvalEvidence": "本会話の代表者指示「PR #187・#188・#189の最終検証結果を確認し、承認します」「12月1日〜31日の毎日08:00 JSTの公開予約を確定してください」。12/21の装飾を現状承認、12/22の添付差替とそのメタデータ更新を明示許可。",
           "approvedOn": "2026-11-29"
+        },
+        {
+          "revision": 3,
+          "change": "見守りコラムへの関連記事リンクを本文の関連段落の直後に移動。",
+          "approvalEvidence": "QRing-Vault記録済みの EL-1218-03 について、依頼者が実装と本番公開の代表者承認済みを確認。",
+          "approvedOn": "2026-12-18"
         }
       ]
     }

@@ -26,6 +26,12 @@ COLUMN_SEO_REVISIONS = {
     )['articles']
 }
 
+ELDERLY_LINK_REVISIONS = {
+    record['slug']: record for record in json.loads(
+        (REVISION_DIR.parent / '20261218-elderly-links/manifest.json').read_text()
+    )['articles']
+}
+
 
 def reviewed_expected(slug, expected, *, full=False):
     result = copy.deepcopy(expected)
@@ -38,7 +44,8 @@ def reviewed_expected(slug, expected, *, full=False):
             result[key] = copy.deepcopy(change['after'])
     result = improvement_expected(slug, amended_expected(slug, result, full), full=full)
     result = improvement_expected(slug, result, full=full, amendments=RESTORATIONS)
-    return improvement_expected(slug, result, full=full, amendments=COLUMN_SEO_REVISIONS)
+    result = improvement_expected(slug, result, full=full, amendments=COLUMN_SEO_REVISIONS)
+    return improvement_expected(slug, result, full=full, amendments=ELDERLY_LINK_REVISIONS)
 
 
 def manuscript_text(a):
@@ -63,6 +70,14 @@ def manuscript_text(a):
 
 
 def verify_revision(a):
+    link_revision = ELDERLY_LINK_REVISIONS.get(a['slug'])
+    if link_revision and a['contentRevision'] == link_revision['baseRevision'] + 1:
+        return verify_improvement(
+            a, verify_prior_link_revision, manuscript_text, amendments=ELDERLY_LINK_REVISIONS,
+            allowed={'sections', 'relatedLinks', 'contentRevision', 'approvalRevision',
+                     'approvalRecord', 'updatedAt', 'reviewedAt'},
+            date='2026-12-18', manuscript_suffix='links-reviewed',
+        )
     seo_revision = COLUMN_SEO_REVISIONS.get(a['slug'])
     if seo_revision and a['contentRevision'] == seo_revision['baseRevision'] + 1:
         return verify_improvement(
@@ -107,6 +122,15 @@ def verify_revision(a):
     assert a['reviewedAt'] == '2026-11-28'
 
 
+def verify_prior_link_revision(article):
+    if article['slug'] in REVISIONS:
+        verify_revision(article)
+        return
+    receipt = article['approvalRecord']
+    assert article['approvalRevision'] == article['contentRevision']
+    assert hashlib.sha256((ROOT / receipt['sourceFile']).read_bytes()).hexdigest() == receipt['sha256']
+
+
 def verify_archived_transition(active, draft):
     """A historical held snapshot must not permanently forbid an approved release.
 
@@ -137,6 +161,9 @@ def main():
         if active is not None: verify_archived_transition(active, draft)
     assert {a['slug'] for a in reviewed_public + drafts} == set(REVISIONS)
     for a in reviewed_public + drafts: verify_revision(a)
+    for a in public:
+        if a['slug'] in ELDERLY_LINK_REVISIONS and a['slug'] not in REVISIONS:
+            verify_revision(a)
     print('November revision receipts, exact manuscript text, protected history/images and archived draft transitions: passed (30 reviewed records).')
 
 
