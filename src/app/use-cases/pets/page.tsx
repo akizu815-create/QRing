@@ -57,6 +57,38 @@ export default function PetsPage() {
         </div>
       </section>
 
+      <section className="bg-ivory py-14 md:py-20" aria-labelledby="pet-identification-heading">
+        <div className="container-narrow">
+          <h2 id="pet-identification-heading" className="font-serif text-[clamp(26px,3vw,40px)] font-light leading-[1.6]">迷子札が、飼い主につながる手がかりに。</h2>
+          <div className="mt-6 border-y border-sand py-5">
+            <p className="text-sm text-ink/75">全国の自治体による所有者不明の犬・猫の引取り数（令和6年度）</p>
+            <p className="mt-2 text-4xl font-light tabular-nums text-moss md:text-5xl">28,872<span className="ml-1 text-base">頭</span></p>
+            <p className="mt-2 text-sm text-ink/75">犬 15,184頭 ／ 猫 13,688匹</p>
+            <p className="mt-3 text-xs leading-7 text-ink/75">対象期間：2024年4月1日〜2025年3月31日。野良猫等も含まれ、全国の迷子ペットの発生総数ではありません。</p>
+            <p className="mt-1 text-xs leading-7 text-ink/75">出典：<a href="https://www.env.go.jp/nature/dobutsu/aigo/2_data/statistics/dog-cat.html" className="underline underline-offset-4 text-moss">環境省「犬・猫の引取り及び処分の状況」</a></p>
+          </div>
+          <h3 className="mt-9 font-serif text-xl font-light leading-relaxed md:text-2xl">震災時の保護犬、装着物別の<span className="inline-block">飼い主判明率</span></h3>
+          <p className="body-jp mt-3 text-sm text-ink/75">東日本大震災時、10県市の動物救護施設に飼い主不明で保護され、自治体が装着物を把握していた犬の調査です。</p>
+          <dl className="mt-5 grid gap-4 md:grid-cols-2">
+            <div className="min-w-0 border border-sand bg-cream/40 p-5 md:p-6">
+              <dt className="text-sm font-medium leading-7 text-ink">迷子札・鑑札・<span className="inline-block">狂犬病予防注射済票あり</span></dt>
+              <dd className="mt-2 text-4xl font-light tabular-nums text-moss md:text-5xl">100%</dd>
+              <dd className="mt-3 h-2 w-full bg-sand" aria-hidden="true"><span className="block h-full w-full bg-moss"></span></dd>
+              <dd className="mt-3 text-sm leading-7 text-ink/75">85頭中85頭（迷子札4頭、鑑札・注射済票81頭）</dd>
+            </div>
+            <div className="min-w-0 border border-sand p-5 md:p-6">
+              <dt className="text-sm font-medium leading-7 text-ink">首輪のみ（迷子札なし）</dt>
+              <dd className="mt-2 text-4xl font-light tabular-nums text-ink md:text-5xl">14%</dd>
+              <dd className="mt-3 h-2 w-full bg-sand" aria-hidden="true"><span className="block h-full w-[14%] bg-ink/50"></span></dd>
+              <dd className="mt-3 text-sm leading-7 text-ink/75">604頭中85頭</dd>
+            </div>
+          </dl>
+          <p className="mt-4 text-xs leading-7 text-ink/75">迷子札単独は4頭の小規模な調査です。これは震災時の飼い主判明率であり、一般的な再会率やつながるQRの効果を示すものではありません。</p>
+          <p className="mt-1 text-xs leading-7 text-ink/75">出典：<a href="https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h2508c/01.pdf#page=26" className="underline underline-offset-4 text-moss">環境省「東日本大震災における被災動物対応記録集」26ページ・表39</a>（<a href="https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h2508c.html" className="underline underline-offset-4 text-moss">2022年7月12日訂正版</a>）</p>
+          <p className="body-jp mt-6 max-w-3xl text-sm text-ink/75 md:text-base">首輪に、飼い主へ連絡できる手段を備えておくことが大切です。つながるQRなら、発見した方がQRコードをスキャンし、プライバシー電話番号を通じて飼い主に電話をかけられます。</p>
+        </div>
+      </section>
+
       <section className="py-16 md:py-24" aria-labelledby="solution-heading">
         <div className="container-wide">
           <p className={eyebrowClass}>SOLUTION</p>
