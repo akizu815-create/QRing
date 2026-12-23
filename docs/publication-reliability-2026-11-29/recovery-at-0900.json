@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-11-29 00:00:13 UTC",
+  "checks": [
+    {
+      "status": "queued",
+      "total": 0,
+      "publisher": []
+    },
+    {
+      "status": "in_progress",
+      "total": 0,
+      "publisher": []
+    },
+    {
+      "status": "waiting",
+      "total": 0,
+      "publisher": []
+    },
+    {
+      "status": "pending",
+      "total": 0,
+      "publisher": []
+    },
+    {
+      "status": "requested",
+      "total": 0,
+      "publisher": []
+    }
+  ],
+  "manualDispatch": {
+    "attemptedAtJst": "2026-11-29T09:00 (minute precision; exact seconds not recorded)",
+    "workflow": "deploy.yml",
+    "ref": "main",
+    "inputs": {
+      "force_rebuild": false
+    },
+    "result": "Post https://api.github.com/repos/akizu815-create/QRing/actions/workflows/deploy.yml/dispatches: Forbidden",
+    "runCreated": false
+  },
+  "directSiteProbe": {
+    "result": "CONNECT tunnel failed, response 403; HTTP 000",
+    "realSiteHttpStatus": "unobserved"
+  },
+  "searchSiteObservation": {
+    "listingPublicArticles": 28,
+    "detail": "tool inaccessible; do not infer HTTP 404",
+    "sitemap": "tool inaccessible",
+    "futureArticle": "tool inaccessible; do not infer HTTP 404"
+  },
+  "userSelectedMethod": "workflow_dispatch after connection grant; do not rerun plan",
+  "permanentConfigurationChanges": false
+}

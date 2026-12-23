@@ -1,0 +1,1774 @@
+{
+  "checkedAtUtc": "2026-11-28 23:47:08 UTC",
+  "source": "GitHub REST actions/runs, first page 100; separately check all active statuses before dispatch",
+  "runs": [
+    {
+      "id": 46202511607,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "a502e642644a6a96f81665266a953b27f0708e0b",
+      "created": "2026-11-28T23:37:42Z",
+      "started": "2026-11-28T23:37:42Z",
+      "updated": "2026-11-28T23:39:43Z"
+    },
+    {
+      "id": 46202389263,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "35314ad34a52305468ff2cb631737a90636598ec",
+      "created": "2026-11-28T23:36:08Z",
+      "started": "2026-11-28T23:36:08Z",
+      "updated": "2026-11-28T23:38:02Z"
+    },
+    {
+      "id": 46199071039,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "a8d11a29232790fc662f5ee8ac7cf3e4a3cb876c",
+      "created": "2026-11-28T22:55:44Z",
+      "started": "2026-11-28T22:55:44Z",
+      "updated": "2026-11-28T22:57:16Z"
+    },
+    {
+      "id": 46198974089,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "bb3ac5337eda9395be6f876d83a533fdb7313f56",
+      "created": "2026-11-28T22:54:31Z",
+      "started": "2026-11-28T22:54:31Z",
+      "updated": "2026-11-28T22:56:17Z"
+    },
+    {
+      "id": 46190476135,
+      "name": "Column publication watchdog",
+      "path": ".github/workflows/publication-watchdog.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "662337682c8680280d192faa2c72a0e97bba10d0",
+      "created": "2026-11-28T21:13:26Z",
+      "started": "2026-11-28T21:13:26Z",
+      "updated": "2026-11-28T21:13:42Z"
+    },
+    {
+      "id": 46188693064,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "662337682c8680280d192faa2c72a0e97bba10d0",
+      "created": "2026-11-28T20:52:58Z",
+      "started": "2026-11-28T20:52:58Z",
+      "updated": "2026-11-28T20:53:17Z"
+    },
+    {
+      "id": 46151714604,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "33fee2053241139c76e497e3f18c112b12da4756",
+      "created": "2026-11-28T13:51:46Z",
+      "started": "2026-11-28T13:51:46Z",
+      "updated": "2026-11-28T13:53:27Z"
+    },
+    {
+      "id": 46151444505,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "6a4e074b148295f129031491b6a94928eefbc53d",
+      "created": "2026-11-28T13:48:31Z",
+      "started": "2026-11-28T13:48:31Z",
+      "updated": "2026-11-28T13:50:36Z"
+    },
+    {
+      "id": 46146851603,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "662337682c8680280d192faa2c72a0e97bba10d0",
+      "created": "2026-11-28T12:53:05Z",
+      "started": "2026-11-28T13:09:11Z",
+      "updated": "2026-11-28T13:09:27Z"
+    },
+    {
+      "id": 46146603206,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "e5a3247cfe72ba8332fd0b6d970827f9db746a2a",
+      "created": "2026-11-28T12:50:03Z",
+      "started": "2026-11-28T12:50:03Z",
+      "updated": "2026-11-28T12:52:05Z"
+    },
+    {
+      "id": 46146388250,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "901ecf77200a16cf3391e4673a49f12de8264f84",
+      "created": "2026-11-28T12:47:24Z",
+      "started": "2026-11-28T12:47:24Z",
+      "updated": "2026-11-28T12:48:58Z"
+    },
+    {
+      "id": 46145898665,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "95d80de417f1f810878cb5f3416ced1644ee960e",
+      "created": "2026-11-28T12:41:14Z",
+      "started": "2026-11-28T12:41:14Z",
+      "updated": "2026-11-28T12:43:14Z"
+    },
+    {
+      "id": 46145854717,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "d9e07c9c149fdcfa426fa08b1193dba3cae91ccf",
+      "created": "2026-11-28T12:40:42Z",
+      "started": "2026-11-28T12:40:42Z",
+      "updated": "2026-11-28T12:42:23Z"
+    },
+    {
+      "id": 46145664912,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "4d5234ad9773891125bdbaec6f5c10698f8a65e8",
+      "created": "2026-11-28T12:38:24Z",
+      "started": "2026-11-28T12:38:24Z",
+      "updated": "2026-11-28T12:38:49Z"
+    },
+    {
+      "id": 46145110038,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "67c803df5c27710b153cad1c01b126bb6b0b55f5",
+      "created": "2026-11-28T12:31:44Z",
+      "started": "2026-11-28T12:31:44Z",
+      "updated": "2026-11-28T12:33:42Z"
+    },
+    {
+      "id": 46144872541,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "53f944761a5b8248c6c86cff8c919b1f703440b8",
+      "created": "2026-11-28T12:29:01Z",
+      "started": "2026-11-28T12:29:01Z",
+      "updated": "2026-11-28T12:30:58Z"
+    },
+    {
+      "id": 46124103467,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "564b20ea2f9e0cdcb8b494b8500dcd00a45b20ba",
+      "created": "2026-11-28T08:04:36Z",
+      "started": "2026-11-28T08:04:36Z",
+      "updated": "2026-11-28T08:06:54Z"
+    },
+    {
+      "id": 46121256491,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "387b82733e510b2bf990f9e2987fbaec1e12929d",
+      "created": "2026-11-28T07:26:57Z",
+      "started": "2026-11-28T07:26:57Z",
+      "updated": "2026-11-28T07:28:10Z"
+    },
+    {
+      "id": 46120115279,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "fe6bfd249d853a296f4b10cbc7895197a17ed2aa",
+      "created": "2026-11-28T07:12:24Z",
+      "started": "2026-11-28T07:12:24Z",
+      "updated": "2026-11-28T07:13:32Z"
+    },
+    {
+      "id": 46108814002,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "cfe1298eda1317112796fe301178410c8c5462aa",
+      "created": "2026-11-28T04:42:50Z",
+      "started": "2026-11-28T04:42:50Z",
+      "updated": "2026-11-28T04:44:11Z"
+    },
+    {
+      "id": 46106932543,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "cfe1298eda1317112796fe301178410c8c5462aa",
+      "created": "2026-11-28T04:18:39Z",
+      "started": "2026-11-28T04:18:39Z",
+      "updated": "2026-11-28T04:20:07Z"
+    },
+    {
+      "id": 46060969443,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "cfe1298eda1317112796fe301178410c8c5462aa",
+      "created": "2026-11-27T20:03:28Z",
+      "started": "2026-11-27T20:03:28Z",
+      "updated": "2026-11-27T20:04:44Z"
+    },
+    {
+      "id": 45942953740,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "e3b6b8913050d64fd55a0ed195b5f403997f09c4",
+      "created": "2026-11-27T04:57:56Z",
+      "started": "2026-11-27T04:57:56Z",
+      "updated": "2026-11-27T04:59:18Z"
+    },
+    {
+      "id": 45940803813,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "e3b6b8913050d64fd55a0ed195b5f403997f09c4",
+      "created": "2026-11-27T04:35:09Z",
+      "started": "2026-11-27T04:35:09Z",
+      "updated": "2026-11-27T04:36:18Z"
+    },
+    {
+      "id": 45931526951,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "e3b6b8913050d64fd55a0ed195b5f403997f09c4",
+      "created": "2026-11-27T02:59:35Z",
+      "started": "2026-11-27T02:59:35Z",
+      "updated": "2026-11-27T03:00:58Z"
+    },
+    {
+      "id": 45758512823,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "3f090b145a0ef84fb271c3ee0828b5d22f22f727",
+      "created": "2026-11-26T04:58:08Z",
+      "started": "2026-11-26T04:58:08Z",
+      "updated": "2026-11-26T04:59:30Z"
+    },
+    {
+      "id": 45755522123,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "3f090b145a0ef84fb271c3ee0828b5d22f22f727",
+      "created": "2026-11-26T04:29:26Z",
+      "started": "2026-11-26T04:29:26Z",
+      "updated": "2026-11-26T04:30:53Z"
+    },
+    {
+      "id": 45661149131,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "3f090b145a0ef84fb271c3ee0828b5d22f22f727",
+      "created": "2026-11-25T17:06:23Z",
+      "started": "2026-11-25T17:06:23Z",
+      "updated": "2026-11-25T17:07:57Z"
+    },
+    {
+      "id": 45578517716,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "2941576c27fe6a8740251351493127696107b806",
+      "created": "2026-11-25T08:41:36Z",
+      "started": "2026-11-25T08:41:36Z",
+      "updated": "2026-11-25T08:42:56Z"
+    },
+    {
+      "id": 45577306581,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "c46cb9cb37b5973e4dd4614d457fdb4c5033d625",
+      "created": "2026-11-25T08:33:20Z",
+      "started": "2026-11-25T08:33:20Z",
+      "updated": "2026-11-25T08:34:43Z"
+    },
+    {
+      "id": 45576425664,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "f104c3819fafa26f3c803487097aeba0616a13d2",
+      "created": "2026-11-25T08:27:27Z",
+      "started": "2026-11-25T08:27:27Z",
+      "updated": "2026-11-25T08:28:07Z"
+    },
+    {
+      "id": 45553322635,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "eda3eaa788e5b2a15dd0fa17ac2b126132215caa",
+      "created": "2026-11-25T05:24:09Z",
+      "started": "2026-11-25T05:24:09Z",
+      "updated": "2026-11-25T05:24:40Z"
+    },
+    {
+      "id": 45550925843,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "eda3eaa788e5b2a15dd0fa17ac2b126132215caa",
+      "created": "2026-11-25T05:03:28Z",
+      "started": "2026-11-25T05:03:28Z",
+      "updated": "2026-11-25T05:04:03Z"
+    },
+    {
+      "id": 45446807015,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "eda3eaa788e5b2a15dd0fa17ac2b126132215caa",
+      "created": "2026-11-24T17:16:55Z",
+      "started": "2026-11-24T17:16:55Z",
+      "updated": "2026-11-24T17:17:30Z"
+    },
+    {
+      "id": 45444842190,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "06bd1748c2b4c0c4cce288aed9d455317b1eebc1",
+      "created": "2026-11-24T17:06:33Z",
+      "started": "2026-11-24T17:06:33Z",
+      "updated": "2026-11-24T17:07:49Z"
+    },
+    {
+      "id": 45439698723,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "da980acada16f1bcf90a6ed5d38ed31ff8ed4340",
+      "created": "2026-11-24T16:39:37Z",
+      "started": "2026-11-24T16:39:37Z",
+      "updated": "2026-11-24T16:40:59Z"
+    },
+    {
+      "id": 45438519798,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "8516de8891426855c4b0f3b2c89dd076368cb14b",
+      "created": "2026-11-24T16:33:30Z",
+      "started": "2026-11-24T16:33:30Z",
+      "updated": "2026-11-24T16:34:06Z"
+    },
+    {
+      "id": 45436637430,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "7845bb730907c03abbfd65ba5ae1e337357fb0b2",
+      "created": "2026-11-24T16:23:52Z",
+      "started": "2026-11-24T16:23:52Z",
+      "updated": "2026-11-24T16:25:33Z"
+    },
+    {
+      "id": 45433751631,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "f7b72135ce5fbee79b5b2fa74d204e25905b2e45",
+      "created": "2026-11-24T16:09:08Z",
+      "started": "2026-11-24T16:09:08Z",
+      "updated": "2026-11-24T16:10:34Z"
+    },
+    {
+      "id": 45430872990,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "150097f24ef471489002542d06a849d8e9515f99",
+      "created": "2026-11-24T15:54:22Z",
+      "started": "2026-11-24T15:54:22Z",
+      "updated": "2026-11-24T15:55:50Z"
+    },
+    {
+      "id": 45428784354,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "ed9302399680e16ff8883508651547f0e0ed107a",
+      "created": "2026-11-24T15:43:21Z",
+      "started": "2026-11-24T15:43:21Z",
+      "updated": "2026-11-24T15:44:33Z"
+    },
+    {
+      "id": 45355828589,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "f18305e3385dfe9b65028ff8ba352bc059cc0e8b",
+      "created": "2026-11-24T08:24:25Z",
+      "started": "2026-11-24T08:24:25Z",
+      "updated": "2026-11-24T08:25:37Z"
+    },
+    {
+      "id": 45355192215,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "ad0670cb19b8d1775974afc0c242ad6503a13b32",
+      "created": "2026-11-24T08:20:02Z",
+      "started": "2026-11-24T08:20:02Z",
+      "updated": "2026-11-24T08:21:20Z"
+    },
+    {
+      "id": 45352792736,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "a393f3505414c6efddc18e0a36c2ceb69433cf0e",
+      "created": "2026-11-24T08:03:14Z",
+      "started": "2026-11-24T08:03:14Z",
+      "updated": "2026-11-24T08:04:53Z"
+    },
+    {
+      "id": 45344952214,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "8b3dbfc1041d95c0d00cc631f4215470b540eae5",
+      "created": "2026-11-24T07:02:45Z",
+      "started": "2026-11-24T07:02:45Z",
+      "updated": "2026-11-24T07:05:48Z"
+    },
+    {
+      "id": 45344925597,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "638ffd79b60e050ca307290c514ac9e2ccb91c64",
+      "created": "2026-11-24T07:02:32Z",
+      "started": "2026-11-24T07:02:32Z",
+      "updated": "2026-11-24T07:04:04Z"
+    },
+    {
+      "id": 45344102978,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "ef38c7ddfa3eee2ac4ec744b65b4020ee32d6500",
+      "created": "2026-11-24T06:55:50Z",
+      "started": "2026-11-24T06:55:50Z",
+      "updated": "2026-11-24T06:57:23Z"
+    },
+    {
+      "id": 45340762607,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "ef38c7ddfa3eee2ac4ec744b65b4020ee32d6500",
+      "created": "2026-11-24T06:28:54Z",
+      "started": "2026-11-24T06:28:54Z",
+      "updated": "2026-11-24T06:30:39Z"
+    },
+    {
+      "id": 45339601449,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "84982bb22d6f08534ebcfd6c318f162109d464a6",
+      "created": "2026-11-24T06:19:31Z",
+      "started": "2026-11-24T06:19:31Z",
+      "updated": "2026-11-24T06:20:45Z"
+    },
+    {
+      "id": 45338167149,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "8dd1bb0d1e5269316f6c56f91560de5d9642b7c1",
+      "created": "2026-11-24T06:07:58Z",
+      "started": "2026-11-24T06:07:58Z",
+      "updated": "2026-11-24T06:09:16Z"
+    },
+    {
+      "id": 45309859492,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "ef38c7ddfa3eee2ac4ec744b65b4020ee32d6500",
+      "created": "2026-11-24T02:05:55Z",
+      "started": "2026-11-24T02:05:55Z",
+      "updated": "2026-11-24T02:07:38Z"
+    },
+    {
+      "id": 45309161828,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "260f35245aef617e707a9c32470a80583c251169",
+      "created": "2026-11-24T02:00:22Z",
+      "started": "2026-11-24T02:00:22Z",
+      "updated": "2026-11-24T02:01:38Z"
+    },
+    {
+      "id": 45308618755,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "54404e66a4ecba7e0591ca7003118642ddd874bc",
+      "created": "2026-11-24T01:55:41Z",
+      "started": "2026-11-24T01:55:41Z",
+      "updated": "2026-11-24T01:58:26Z"
+    },
+    {
+      "id": 45308579400,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "head": "2cef8fe414779bed715018504d6f6582add0b8cf",
+      "created": "2026-11-24T01:55:21Z",
+      "started": "2026-11-24T01:55:21Z",
+      "updated": "2026-11-24T01:55:43Z"
+    },
+    {
+      "id": 45308552082,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "09a17cd8f9ad4085024473854dc4ff71d436876a",
+      "created": "2026-11-24T01:55:08Z",
+      "started": "2026-11-24T01:55:08Z",
+      "updated": "2026-11-24T01:56:33Z"
+    },
+    {
+      "id": 45308083717,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "c512e5ebb19c8212a99a7f3ab73930c6f9d5fe35",
+      "created": "2026-11-24T01:51:11Z",
+      "started": "2026-11-24T01:51:11Z",
+      "updated": "2026-11-24T01:52:22Z"
+    },
+    {
+      "id": 45304954625,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "abe8a8498df579c28f523b2074387c758d3dacfe",
+      "created": "2026-11-24T01:25:37Z",
+      "started": "2026-11-24T01:25:37Z",
+      "updated": "2026-11-24T01:28:18Z"
+    },
+    {
+      "id": 45304923972,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "head": "d03ab68eae3ce8da6aaef41ab9c99492300a0af1",
+      "created": "2026-11-24T01:25:22Z",
+      "started": "2026-11-24T01:25:22Z",
+      "updated": "2026-11-24T01:25:38Z"
+    },
+    {
+      "id": 45304891943,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "7ed2f141b22e4fdc29c5d9c48477bc84213faf91",
+      "created": "2026-11-24T01:25:08Z",
+      "started": "2026-11-24T01:25:08Z",
+      "updated": "2026-11-24T01:26:30Z"
+    },
+    {
+      "id": 45302675585,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "77d8e2dbafd45565b4cba406a709515ac981bb19",
+      "created": "2026-11-24T01:07:54Z",
+      "started": "2026-11-24T01:07:54Z",
+      "updated": "2026-11-24T01:09:02Z"
+    },
+    {
+      "id": 45299289266,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "6051e94274fa40a8588f60da2f48d219f8b0554b",
+      "created": "2026-11-24T00:42:07Z",
+      "started": "2026-11-24T00:42:07Z",
+      "updated": "2026-11-24T00:43:18Z"
+    },
+    {
+      "id": 45296435983,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "965a78e5e148cca7718aa8560ec56381db28aa94",
+      "created": "2026-11-24T00:21:02Z",
+      "started": "2026-11-24T00:21:02Z",
+      "updated": "2026-11-24T00:27:01Z"
+    },
+    {
+      "id": 45225245064,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "dd735a0143f573800765559626e2908997ff46d6",
+      "created": "2026-11-23T17:13:15Z",
+      "started": "2026-11-23T17:13:15Z",
+      "updated": "2026-11-23T17:14:32Z"
+    },
+    {
+      "id": 45210798390,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "db34e538e57a3bacd3cd6ff34132511410c67512",
+      "created": "2026-11-23T15:56:17Z",
+      "started": "2026-11-23T15:56:17Z",
+      "updated": "2026-11-23T15:57:38Z"
+    },
+    {
+      "id": 45183316386,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "1574a82ff10d4b1a16e1ce4254f336e922247d82",
+      "created": "2026-11-23T13:22:43Z",
+      "started": "2026-11-23T13:22:43Z",
+      "updated": "2026-11-23T13:24:08Z"
+    },
+    {
+      "id": 45171201896,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "605c15c47371271ad19127600783e00132739111",
+      "created": "2026-11-23T12:06:45Z",
+      "started": "2026-11-23T12:06:45Z",
+      "updated": "2026-11-23T12:08:01Z"
+    },
+    {
+      "id": 45150761997,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "f706e184c51d49d985726f53bfd11463d0bfeb0e",
+      "created": "2026-11-23T09:51:17Z",
+      "started": "2026-11-23T09:51:17Z",
+      "updated": "2026-11-23T09:52:43Z"
+    },
+    {
+      "id": 45148626635,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "5240b9d8ddcb9037377370d77afb895853a30fb9",
+      "created": "2026-11-23T09:36:48Z",
+      "started": "2026-11-23T09:36:48Z",
+      "updated": "2026-11-23T09:37:54Z"
+    },
+    {
+      "id": 45146692047,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "1f0b851d3a767adb9e90b0de01bd6ecdac1af8ad",
+      "created": "2026-11-23T09:24:11Z",
+      "started": "2026-11-23T09:24:11Z",
+      "updated": "2026-11-23T09:25:39Z"
+    },
+    {
+      "id": 45141670677,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "ed25be9833e07a66380a19a2aca0bd6d86579448",
+      "created": "2026-11-23T08:49:00Z",
+      "started": "2026-11-23T08:49:00Z",
+      "updated": "2026-11-23T08:50:36Z"
+    },
+    {
+      "id": 45133661871,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "7aa5c3390c30f9fe0f0a4140c8162b2e84048457",
+      "created": "2026-11-23T07:47:26Z",
+      "started": "2026-11-23T07:47:26Z",
+      "updated": "2026-11-23T07:48:44Z"
+    },
+    {
+      "id": 45107498508,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "a07d6748f723059200a3db0d1ab13e57104bb9f2",
+      "created": "2026-11-23T03:41:51Z",
+      "started": "2026-11-23T03:41:51Z",
+      "updated": "2026-11-23T03:43:16Z"
+    },
+    {
+      "id": 45104534221,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "a07d6748f723059200a3db0d1ab13e57104bb9f2",
+      "created": "2026-11-23T03:11:53Z",
+      "started": "2026-11-23T03:11:53Z",
+      "updated": "2026-11-23T03:13:09Z"
+    },
+    {
+      "id": 45088107608,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "a07d6748f723059200a3db0d1ab13e57104bb9f2",
+      "created": "2026-11-23T00:19:39Z",
+      "started": "2026-11-23T00:19:39Z",
+      "updated": "2026-11-23T00:20:55Z"
+    },
+    {
+      "id": 44990021004,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "398eaf6fefb1620e38b344744482f0662c9cb50d",
+      "created": "2026-11-22T05:34:53Z",
+      "started": "2026-11-22T05:34:53Z",
+      "updated": "2026-11-22T05:36:15Z"
+    },
+    {
+      "id": 44978885364,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "b46f5d3ef6c7536152966b2835ec5f508f4ec7ac",
+      "created": "2026-11-22T03:03:48Z",
+      "started": "2026-11-22T03:03:48Z",
+      "updated": "2026-11-22T03:05:09Z"
+    },
+    {
+      "id": 44977206009,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "b46f5d3ef6c7536152966b2835ec5f508f4ec7ac",
+      "created": "2026-11-22T02:40:51Z",
+      "started": "2026-11-22T02:40:51Z",
+      "updated": "2026-11-22T02:42:07Z"
+    },
+    {
+      "id": 44972868976,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "b46f5d3ef6c7536152966b2835ec5f508f4ec7ac",
+      "created": "2026-11-22T01:44:36Z",
+      "started": "2026-11-22T01:44:36Z",
+      "updated": "2026-11-22T01:45:51Z"
+    },
+    {
+      "id": 44863568655,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "ffeff8f17ee28559e4e8258e171ec29a3da6dc36",
+      "created": "2026-11-21T03:55:55Z",
+      "started": "2026-11-21T03:55:55Z",
+      "updated": "2026-11-21T03:57:03Z"
+    },
+    {
+      "id": 44861609727,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "ffeff8f17ee28559e4e8258e171ec29a3da6dc36",
+      "created": "2026-11-21T03:32:00Z",
+      "started": "2026-11-21T03:32:00Z",
+      "updated": "2026-11-21T03:33:21Z"
+    },
+    {
+      "id": 44785703899,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "ffeff8f17ee28559e4e8258e171ec29a3da6dc36",
+      "created": "2026-11-20T17:41:30Z",
+      "started": "2026-11-20T17:41:30Z",
+      "updated": "2026-11-20T17:42:47Z"
+    },
+    {
+      "id": 44785298428,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "7edca220c70244f3ebc47c002fc91453f25e2693",
+      "created": "2026-11-20T17:38:56Z",
+      "started": "2026-11-20T17:38:56Z",
+      "updated": "2026-11-20T17:40:18Z"
+    },
+    {
+      "id": 44785047975,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "f1194c1f7003053350afaf8bba29ccf7de110629",
+      "created": "2026-11-20T17:37:21Z",
+      "started": "2026-11-20T17:37:21Z",
+      "updated": "2026-11-20T17:38:20Z"
+    },
+    {
+      "id": 44671133995,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "4aefccec400cbf70a0058ff6c59c96164e7eb171",
+      "created": "2026-11-20T03:57:13Z",
+      "started": "2026-11-20T03:57:13Z",
+      "updated": "2026-11-20T03:58:26Z"
+    },
+    {
+      "id": 44669857942,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "4aefccec400cbf70a0058ff6c59c96164e7eb171",
+      "created": "2026-11-20T03:45:25Z",
+      "started": "2026-11-20T03:45:25Z",
+      "updated": "2026-11-20T03:46:59Z"
+    },
+    {
+      "id": 44597433718,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "4aefccec400cbf70a0058ff6c59c96164e7eb171",
+      "created": "2026-11-19T19:21:18Z",
+      "started": "2026-11-19T19:21:18Z",
+      "updated": "2026-11-19T19:22:43Z"
+    },
+    {
+      "id": 44456187414,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "d87cb898169c401c6c337e219784a73c53e85ca5",
+      "created": "2026-11-19T04:08:00Z",
+      "started": "2026-11-19T04:08:00Z",
+      "updated": "2026-11-19T04:09:11Z"
+    },
+    {
+      "id": 44454389915,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "d87cb898169c401c6c337e219784a73c53e85ca5",
+      "created": "2026-11-19T03:52:03Z",
+      "started": "2026-11-19T03:52:03Z",
+      "updated": "2026-11-19T03:53:27Z"
+    },
+    {
+      "id": 44429187465,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "d81a5b6f49585e320b491be5cb5c48fa6c50f30b",
+      "created": "2026-11-19T00:27:49Z",
+      "started": "2026-11-19T00:27:49Z",
+      "updated": "2026-11-19T00:29:01Z"
+    },
+    {
+      "id": 44428320806,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "159abc785c25d8a2bcd97ba87715b4df3a9cfbda",
+      "created": "2026-11-19T00:21:19Z",
+      "started": "2026-11-19T00:21:19Z",
+      "updated": "2026-11-19T00:22:13Z"
+    },
+    {
+      "id": 44426393958,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "d87cb898169c401c6c337e219784a73c53e85ca5",
+      "created": "2026-11-19T00:07:10Z",
+      "started": "2026-11-19T00:07:10Z",
+      "updated": "2026-11-19T00:08:23Z"
+    },
+    {
+      "id": 44421853862,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "788bfda7bdaee970c5450b6fc8e4938f3cb405b7",
+      "created": "2026-11-18T23:34:09Z",
+      "started": "2026-11-18T23:34:09Z",
+      "updated": "2026-11-18T23:35:14Z"
+    },
+    {
+      "id": 44420969771,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "5f6060bcb79b973a3b1c60b060d7fa65847c2813",
+      "created": "2026-11-18T23:27:56Z",
+      "started": "2026-11-18T23:27:56Z",
+      "updated": "2026-11-18T23:29:02Z"
+    },
+    {
+      "id": 44420870820,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "f999a0b08a927e1964ec7f64de38bf443dd0eb0f",
+      "created": "2026-11-18T23:27:13Z",
+      "started": "2026-11-18T23:27:13Z",
+      "updated": "2026-11-18T23:28:29Z"
+    },
+    {
+      "id": 44235897637,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "13cb1640bb75754d9b8e31efc93612c6e4f6daef",
+      "created": "2026-11-18T04:14:06Z",
+      "started": "2026-11-18T04:14:06Z",
+      "updated": "2026-11-18T04:15:28Z"
+    },
+    {
+      "id": 44233606346,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "13cb1640bb75754d9b8e31efc93612c6e4f6daef",
+      "created": "2026-11-18T03:54:10Z",
+      "started": "2026-11-18T03:54:10Z",
+      "updated": "2026-11-18T03:55:23Z"
+    },
+    {
+      "id": 44119754071,
+      "name": "Private editorial checks",
+      "path": ".github/workflows/editorial-checks.yml",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "07245b7bb97a303a6062d84f68ac02fe6f43e51f",
+      "created": "2026-11-17T15:54:54Z",
+      "started": "2026-11-17T15:54:54Z",
+      "updated": "2026-11-17T15:55:50Z"
+    },
+    {
+      "id": 44119622203,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "13cb1640bb75754d9b8e31efc93612c6e4f6daef",
+      "created": "2026-11-17T15:54:12Z",
+      "started": "2026-11-17T15:54:12Z",
+      "updated": "2026-11-17T15:55:30Z"
+    },
+    {
+      "id": 44021383963,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "2b0b9501e737a62706aa8581c0591094adf6674d",
+      "created": "2026-11-17T05:03:30Z",
+      "started": "2026-11-17T05:03:30Z",
+      "updated": "2026-11-17T05:04:52Z"
+    },
+    {
+      "id": 44019753886,
+      "name": "Deploy to GitHub Pages",
+      "path": ".github/workflows/deploy.yml",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "2b0b9501e737a62706aa8581c0591094adf6674d",
+      "created": "2026-11-17T04:48:55Z",
+      "started": "2026-11-17T04:48:55Z",
+      "updated": "2026-11-17T04:50:12Z"
+    }
+  ],
+  "priorRunJobs": [
+    {
+      "run": 46188693064,
+      "jobs": [
+        {
+          "id": 141114306040,
+          "name": "plan",
+          "start": "2026-11-28T20:53:06Z",
+          "end": "2026-11-28T20:53:16Z",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-11-28T20:53:07Z",
+              "completed_at": "2026-11-28T20:53:07Z"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-11-28T20:53:07Z",
+              "completed_at": "2026-11-28T20:53:10Z"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-11-28T20:53:10Z",
+              "completed_at": "2026-11-28T20:53:10Z"
+            },
+            {
+              "name": "Respect the real publication clock",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-11-28T20:53:10Z",
+              "completed_at": "2026-11-28T20:53:10Z"
+            },
+            {
+              "name": "Reconcile due articles with the live content",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-11-28T20:53:10Z",
+              "completed_at": "2026-11-28T20:53:13Z"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9,
+              "started_at": "2026-11-28T20:53:13Z",
+              "completed_at": "2026-11-28T20:53:13Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10,
+              "started_at": "2026-11-28T20:53:13Z",
+              "completed_at": "2026-11-28T20:53:13Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11,
+              "started_at": "2026-11-28T20:53:13Z",
+              "completed_at": "2026-11-28T20:53:13Z"
+            }
+          ]
+        },
+        {
+          "id": 141114383475,
+          "name": "deploy",
+          "start": "2026-11-28T20:53:16Z",
+          "end": "2026-11-28T20:53:16Z",
+          "conclusion": "skipped",
+          "steps": []
+        },
+        {
+          "id": 141114383601,
+          "name": "publication-status",
+          "start": "2026-11-28T20:53:16Z",
+          "end": "2026-11-28T20:53:16Z",
+          "conclusion": "skipped",
+          "steps": []
+        },
+        {
+          "id": 141114383944,
+          "name": "build",
+          "start": "2026-11-28T20:53:16Z",
+          "end": "2026-11-28T20:53:16Z",
+          "conclusion": "skipped",
+          "steps": []
+        }
+      ]
+    },
+    {
+      "run": 46146851603,
+      "jobs": [
+        {
+          "id": 140984674227,
+          "name": "plan",
+          "start": "2026-11-28T12:53:08Z",
+          "end": "2026-11-28T12:53:18Z",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-11-28T12:53:09Z",
+              "completed_at": "2026-11-28T12:53:10Z"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-11-28T12:53:10Z",
+              "completed_at": "2026-11-28T12:53:12Z"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-11-28T12:53:12Z",
+              "completed_at": "2026-11-28T12:53:15Z"
+            },
+            {
+              "name": "Respect the real publication clock",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-11-28T12:53:15Z",
+              "completed_at": "2026-11-28T12:53:15Z"
+            },
+            {
+              "name": "Reconcile due articles with the live content",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-11-28T12:53:15Z",
+              "completed_at": "2026-11-28T12:53:16Z"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9,
+              "started_at": "2026-11-28T12:53:16Z",
+              "completed_at": "2026-11-28T12:53:16Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10,
+              "started_at": "2026-11-28T12:53:16Z",
+              "completed_at": "2026-11-28T12:53:16Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11,
+              "started_at": "2026-11-28T12:53:16Z",
+              "completed_at": "2026-11-28T12:53:16Z"
+            }
+          ]
+        },
+        {
+          "id": 140984726747,
+          "name": "build",
+          "start": "2026-11-28T12:53:20Z",
+          "end": "2026-11-28T12:54:08Z",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-11-28T12:53:21Z",
+              "completed_at": "2026-11-28T12:53:23Z"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-11-28T12:53:23Z",
+              "completed_at": "2026-11-28T12:53:28Z"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-11-28T12:53:28Z",
+              "completed_at": "2026-11-28T12:53:34Z"
+            },
+            {
+              "name": "Run npm ci",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-11-28T12:53:34Z",
+              "completed_at": "2026-11-28T12:53:41Z"
+            },
+            {
+              "name": "Run npm run test:columns",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-11-28T12:53:41Z",
+              "completed_at": "2026-11-28T12:53:42Z"
+            },
+            {
+              "name": "Run npm run test:scheduled-columns",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-11-28T12:53:42Z",
+              "completed_at": "2026-11-28T12:53:43Z"
+            },
+            {
+              "name": "Run python3 -m unittest discover -s tests/publication -v",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-11-28T12:53:43Z",
+              "completed_at": "2026-11-28T12:53:45Z"
+            },
+            {
+              "name": "Build with a fixed real cutoff and publication snapshot",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8,
+              "started_at": "2026-11-28T12:53:45Z",
+              "completed_at": "2026-11-28T12:54:02Z"
+            },
+            {
+              "name": "Run npm run check:column-export",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9,
+              "started_at": "2026-11-28T12:54:02Z",
+              "completed_at": "2026-11-28T12:54:03Z"
+            },
+            {
+              "name": "Run npm run check:column-navigation",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10,
+              "started_at": "2026-11-28T12:54:03Z",
+              "completed_at": "2026-11-28T12:54:03Z"
+            },
+            {
+              "name": "Run actions/upload-pages-artifact@v3",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11,
+              "started_at": "2026-11-28T12:54:03Z",
+              "completed_at": "2026-11-28T12:54:06Z"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 21,
+              "started_at": "2026-11-28T12:54:06Z",
+              "completed_at": "2026-11-28T12:54:06Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 22,
+              "started_at": "2026-11-28T12:54:06Z",
+              "completed_at": "2026-11-28T12:54:06Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 23,
+              "started_at": "2026-11-28T12:54:06Z",
+              "completed_at": "2026-11-28T12:54:06Z"
+            }
+          ]
+        },
+        {
+          "id": 140984929321,
+          "name": "deploy",
+          "start": "2026-11-28T12:54:12Z",
+          "end": "2026-11-28T12:54:31Z",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-11-28T12:54:13Z",
+              "completed_at": "2026-11-28T12:54:15Z"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-11-28T12:54:15Z",
+              "completed_at": "2026-11-28T12:54:18Z"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-11-28T12:54:18Z",
+              "completed_at": "2026-11-28T12:54:18Z"
+            },
+            {
+              "name": "Refuse to overwrite newer main with a stale build",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-11-28T12:54:18Z",
+              "completed_at": "2026-11-28T12:54:19Z"
+            },
+            {
+              "name": "Run actions/deploy-pages@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-11-28T12:54:19Z",
+              "completed_at": "2026-11-28T12:54:26Z"
+            },
+            {
+              "name": "Verify the live due articles and exclude future articles",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-11-28T12:54:26Z",
+              "completed_at": "2026-11-28T12:54:28Z"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11,
+              "started_at": "2026-11-28T12:54:28Z",
+              "completed_at": "2026-11-28T12:54:29Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 12,
+              "started_at": "2026-11-28T12:54:29Z",
+              "completed_at": "2026-11-28T12:54:29Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 13,
+              "started_at": "2026-11-28T12:54:29Z",
+              "completed_at": "2026-11-28T12:54:29Z"
+            }
+          ]
+        },
+        {
+          "id": 140985026974,
+          "name": "publication-status",
+          "start": "2026-11-28T12:54:34Z",
+          "end": "2026-11-28T12:54:38Z",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-11-28T12:54:35Z",
+              "completed_at": "2026-11-28T12:54:35Z"
+            },
+            {
+              "name": "Record verified no-op or successful publication; fail on errors",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-11-28T12:54:36Z",
+              "completed_at": "2026-11-28T12:54:36Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-11-28T12:54:36Z",
+              "completed_at": "2026-11-28T12:54:36Z"
+            }
+          ]
+        },
+        {
+          "id": 140988700771,
+          "name": "plan",
+          "start": "2026-11-28T13:09:15Z",
+          "end": "2026-11-28T13:09:26Z",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-11-28T13:09:16Z",
+              "completed_at": "2026-11-28T13:09:17Z"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-11-28T13:09:17Z",
+              "completed_at": "2026-11-28T13:09:20Z"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-11-28T13:09:20Z",
+              "completed_at": "2026-11-28T13:09:20Z"
+            },
+            {
+              "name": "Respect the real publication clock",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-11-28T13:09:20Z",
+              "completed_at": "2026-11-28T13:09:20Z"
+            },
+            {
+              "name": "Reconcile due articles with the live content",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-11-28T13:09:20Z",
+              "completed_at": "2026-11-28T13:09:23Z"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9,
+              "started_at": "2026-11-28T13:09:23Z",
+              "completed_at": "2026-11-28T13:09:23Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10,
+              "started_at": "2026-11-28T13:09:23Z",
+              "completed_at": "2026-11-28T13:09:23Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11,
+              "started_at": "2026-11-28T13:09:23Z",
+              "completed_at": "2026-11-28T13:09:23Z"
+            }
+          ]
+        },
+        {
+          "id": 140988760209,
+          "name": "build",
+          "start": "2026-11-28T13:09:27Z",
+          "end": "2026-11-28T13:09:26Z",
+          "conclusion": "skipped",
+          "steps": []
+        },
+        {
+          "id": 140988760792,
+          "name": "deploy",
+          "start": "2026-11-28T13:09:27Z",
+          "end": "2026-11-28T13:09:26Z",
+          "conclusion": "skipped",
+          "steps": []
+        },
+        {
+          "id": 140988760841,
+          "name": "publication-status",
+          "start": "2026-11-28T13:09:27Z",
+          "end": "2026-11-28T13:09:26Z",
+          "conclusion": "skipped",
+          "steps": []
+        }
+      ]
+    },
+    {
+      "run": 46190476135,
+      "jobs": [
+        {
+          "id": 141119868074,
+          "name": "heartbeat",
+          "start": "2026-11-28T21:13:29Z",
+          "end": "2026-11-28T21:13:42Z",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-11-28T21:13:30Z",
+              "completed_at": "2026-11-28T21:13:32Z"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-11-28T21:13:32Z",
+              "completed_at": "2026-11-28T21:13:36Z"
+            },
+            {
+              "name": "Run actions/github-script@v7",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-11-28T21:13:36Z",
+              "completed_at": "2026-11-28T21:13:39Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-11-28T21:13:39Z",
+              "completed_at": "2026-11-28T21:13:39Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-11-28T21:13:39Z",
+              "completed_at": "2026-11-28T21:13:39Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
