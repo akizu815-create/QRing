@@ -44,9 +44,12 @@ export function validateArticle(value: unknown): asserts value is Article {
   const sourceIds = new Set<string>();
   for (const s of a.sources) {
     requireValue(text(s.id) && !sourceIds.has(s.id) && text(s.label) && /^https:\/\//.test(s.href) && dateIsValid(s.checkedAt), `${a.slug}: source`);
+    requireValue(s.kind === undefined || (s.kind === "service-information" && /^https:\/\/www\.qring\.jp\/use-cases\//.test(s.href)), `${a.slug}: source kind`);
     sourceIds.add(s.id);
   }
   requireValue(Array.isArray(a.claims) && a.claims.every((c) => text(c.text) && typeof c.verified === "boolean" && Array.isArray(c.sourceIds) && c.sourceIds.length > 0 && c.sourceIds.every((id) => sourceIds.has(id))), `${a.slug}: claim sources`);
+  const serviceSourceIds = new Set(a.sources.filter(s => s.kind === "service-information").map(s => s.id));
+  requireValue(a.claims.every(c => !c.sourceIds.some(id => serviceSourceIds.has(id)) || c.sourceIds.every(id => serviceSourceIds.has(id))), `${a.slug}: mixed service and general claim`);
   requireValue(Array.isArray(a.validationResults) && a.validationResults.every((r) => text(r.check) && typeof r.passed === "boolean"), `${a.slug}: checks`);
   requireValue(Array.isArray(a.sections) && a.sections.length > 0, `${a.slug}: sections`);
   const ids = new Set(["article-toc", "article-sources", "article-related", "article-next"]);

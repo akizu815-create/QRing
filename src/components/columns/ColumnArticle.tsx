@@ -58,7 +58,7 @@ export default function ColumnArticle({ article: a, related }: { article: Articl
       </div>
       {a.contentFormat !== "approved-manuscript" && <section className="bg-cream py-14 md:py-20" aria-labelledby="article-sources"><div className="container-narrow">
         <h2 id="article-sources" className="font-serif text-2xl font-light">参考にした公式情報</h2>
-        <ul className="mt-6 space-y-4 text-sm leading-7 text-moss">{a.sources.map((s) => <li key={s.id}><a href={s.href} className="underline underline-offset-4 hover:text-ink">{s.label}</a><span className="mt-1 block text-xs text-ink/65">確認日：<time dateTime={s.checkedAt}>{formatDate(s.checkedAt)}</time></span></li>)}</ul>
+        <ul className="mt-6 space-y-4 text-sm leading-7 text-moss">{a.sources.filter(s => s.kind !== "service-information").map((s) => <li key={s.id}><a href={s.href} className="underline underline-offset-4 hover:text-ink">{s.label}</a><span className="mt-1 block text-xs text-ink/65">確認日：<time dateTime={s.checkedAt}>{formatDate(s.checkedAt)}</time></span></li>)}</ul>
         <p className="mt-6 text-xs leading-7 text-ink/65">最新の条件は各サービスの公式案内をご確認ください。</p>
       </div></section>}
       {a.contentFormat === "approved-manuscript" && a.relatedService && <section className="container-narrow border-t border-ink/15 py-10" data-approved-related-service>
@@ -66,7 +66,7 @@ export default function ColumnArticle({ article: a, related }: { article: Articl
         <p className="mt-5 text-sm leading-7">{serviceLink(a.relatedService.href, a.relatedService.label, "related-service")}</p>
         {!a.manuscriptReferences && <p className="mt-3 break-all text-sm leading-7">{serviceLink(a.relatedService.href, SITE_URL + a.relatedService.href, "related-service-url", "underline underline-offset-4 text-moss")}</p>}
       </section>}
-      {a.manuscriptReferences && <section className="container-narrow border-t border-ink/15 py-10" aria-labelledby="article-sources"><h2 id="article-sources" className="font-serif text-2xl font-light">参考資料</h2><ul className="mt-6 space-y-4 text-sm leading-7 text-moss">{a.sources.map((source) => <li key={source.id}><a className="underline underline-offset-4" href={source.href}>{source.label}</a></li>)}</ul></section>}
+      {a.manuscriptReferences && <section className="container-narrow border-t border-ink/15 py-10" aria-labelledby="article-sources"><h2 id="article-sources" className="font-serif text-2xl font-light">参考資料</h2><ul className="mt-6 space-y-4 text-sm leading-7 text-moss">{a.sources.filter(s => s.kind !== "service-information").map((source) => <li key={source.id}><a className="underline underline-offset-4" href={source.href}>{source.label}</a></li>)}</ul></section>}
     </article>
     {additionalCta && <aside className="container-narrow border-t border-ink/15 py-8" aria-label="関連するサービス" data-column-service-cta>
       <ColumnServiceLink href={additionalCta.href} slug={a.slug} category={a.category} placement="article-end" kind={additionalCta.kind} className="link-underline inline-flex min-h-12 items-center py-2 text-sm leading-7 text-moss">{additionalCta.label}</ColumnServiceLink>

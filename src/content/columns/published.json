@@ -12048,5 +12048,5691 @@
         }
       ]
     }
+  },
+  {
+    "id": "pet-new-year-escape-prevention",
+    "slug": "pet-new-year-escape-prevention",
+    "title": "年末年始の犬・猫の脱走対策｜帰省や来客の前に確認したいこと",
+    "summary": "帰省や来客の多い時期は、犬や猫の居場所を確認してから玄関や車のドアを開ける習慣を、家族全員で共有しておきましょう。いつもの住まいでも、普段とは異なる人の出入りがあると戸締まりの手順が変わります。",
+    "seoTitle": "年末年始の犬・猫の脱走対策｜帰省や来客の前に確認したいこと",
+    "metaDescription": "帰省や来客で生活環境が変わる年末年始。玄関・車のドア、首輪、連絡先の準備を家族で確認し、犬や猫の脱走と迷子に備える方法を紹介します。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "帰省・来客がある犬猫の飼い主",
+    "tags": [
+      "犬 猫 帰省 脱走対策"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-01",
+    "editionDate": "2027-01-01",
+    "publishedTimestamp": "2027-01-01T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "lost-dog-preparation",
+      "pets-fear-loud-noises"
+    ],
+    "relatedService": null,
+    "relatedLinks": [
+      {
+        "href": "/use-cases/pets/",
+        "label": "犬・猫の迷子対策ページ"
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "label": "環境省｜迷子にさせないために",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/how.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S8",
+        "label": "株式会社QRing｜つながるQR 犬・猫の迷子対策",
+        "href": "https://www.qring.jp/use-cases/pets/",
+        "checkedAt": "2026-12-25",
+        "kind": "service-information"
+      },
+      {
+        "id": "S25",
+        "label": "環境省｜家庭動物等の飼養及び保管に関する基準",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/2_data/laws/nt_r02_21_1.pdf",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "いつもと違う環境では、誰が扉を開けるかも変わる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "荷物を運び込むとき、玄関を長く開けたままにすることがあります。普段は開けない窓を換気のために開けることもあるでしょう。飼い主だけが気をつけていても、家族や訪問者がペットの行動を知らなければ、思わぬ隙間が生まれます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "たとえば来客がある日は、玄関を開ける前にペットが落ち着いて過ごせる部屋にいることを確認します。移動先に到着したら、荷物を降ろす前に安全にペットを落ち着かせる場所を決めておくと、慌てずに対応できます。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "帰省・旅行の前に確認すること",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "首輪やハーネス、リードに緩みや傷みがないか。",
+              "移動に使うキャリーの扉や留め具が確実に閉じるか。",
+              "迷子札などの身元表示と、マイクロチップの登録情報が現在のものか。",
+              "近影と特徴を確認できる写真を家族が持っているか。",
+              "もし迷子になった場合、滞在先の自治体や警察へ相談できるか。"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "環境省も、屋内外の戸締まりや首輪・リードの点検、身元表示を日頃から行うことを案内しています。慣れた家だから大丈夫、短時間だから大丈夫と決めつけないことが大切です。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "家族で「開ける前のひと声」を決める",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "お子さんや高齢のご家族が一緒に過ごす場合にも、長い注意事項より分かりやすい約束が役立ちます。「玄関を開ける前に犬や猫の居場所を確認する」「車のドアは犬・猫をキャリー等で安全に確保してから開ける」といった具体的な手順にすると、何をするかが明確です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "慣れない場所では、ペットが落ち着ける空間を用意して、無理に人の輪の中へ連れ出さないようにしましょう。音や人の動きに対する反応にも個体差があります。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "帰省先でいつもの対策ができないとき",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "実家には普段と同じキャリーや柵がないこともあります。到着してから玄関の構造を考えるのではなく、事前に家族へ写真などで出入口の様子を聞いておきましょう。ペットが安全に過ごせる部屋を先に決め、滞在中に誰が世話を担当するかを確認すると、家族が交代で出入りする場合にも対応しやすくなります。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "脱走を防ぐ備えと、発見後の備え",
+        "blocks": [
+          {
+            "type": "link",
+            "href": "/use-cases/pets/",
+            "label": "犬・猫の迷子対策ページ",
+            "prefix": "どれだけ注意していても、不測の事態は起こり得ます。迷子札やマイクロチップは脱走を防ぐ道具ではありませんが、発見された後に身元確認や連絡につなげる手段になります。電話番号を見せずに連絡する方法については、",
+            "suffix": "もご覧ください。一般向けサービスは正式リリース準備中です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "新しい年を安心して過ごすために、特別な道具を増やす前に、今ある備えを一つずつ見直してみませんか。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "季節・予防",
+    "primaryKeyword": "犬 猫 帰省 脱走対策",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "戸締まりと首輪・リードの点検、身元表示が迷子対策として案内されている",
+        "sourceIds": [
+          "S1",
+          "S25"
+        ],
+        "verified": true
+      },
+      {
+        "text": "つながるQRの一般向けは正式リリース準備中",
+        "sourceIds": [
+          "S8"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/pet-new-year-escape-prevention.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "玄関の室内扉の向こうにいる犬と猫を確認する家族"
+    }
+  },
+  {
+    "id": "found-lost-dog",
+    "slug": "found-lost-dog",
+    "title": "迷子犬を見つけたらどうする？安全な連絡先と迷子札の確認方法",
+    "summary": "迷子と思われる犬を見つけたら、自分や犬、周囲の安全を優先し、無理に追いかけず、見つけた地域の警察と自治体の動物愛護窓口に相談しましょう。安全に確認できる場合には、首輪や迷子札の情報も連絡の手がかりになります。",
+    "seoTitle": "迷子犬を見つけたらどうする？安全な連絡先と迷子札の確認方法",
+    "metaDescription": "迷子と思われる犬を見つけた際、安全を確保して警察や自治体の動物愛護窓口に相談する流れと、鑑札・迷子札・SNSの注意点を紹介します。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "迷子と思われる犬を見かけた発見者",
+    "tags": [
+      "迷子犬 見つけたら"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-02",
+    "editionDate": "2027-01-02",
+    "publishedTimestamp": "2027-01-02T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "lost-dog-preparation",
+      "dog-microchip"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S2",
+        "label": "環境省｜迷子にさせてしまったら",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/if.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S3",
+        "label": "長野県｜ペットを保護した方へ",
+        "href": "https://www.pref.nagano.lg.jp/shokusei/kurashi/aigo/aigo/maigodoubutsu.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S1",
+        "label": "環境省｜迷子にさせないために",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/how.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S10",
+        "label": "警視庁｜QRコードを利用する時の注意点",
+        "href": "https://www.keishicho.metro.tokyo.lg.jp/kurashi/cyber/notes/qrcord.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S4",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録について",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S24",
+        "label": "厚生労働省｜犬の鑑札、注射済票について",
+        "href": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/rabies_vaccination-tag.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S7",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録に関するQ&A",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip_qa.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "最初にすることは、犬を捕まえることではありません",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "犬が道路脇にいたり、怖がっていたりすると、近づくことで犬が車道へ走り出す可能性があります。人に慣れているように見えても、普段の性格や体調は分かりません。追いかけたり、無理に触れたりしないでください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "安全な場所から、見かけた時刻、場所、毛色、大きさ、首輪の有無、移動していた方向などを確認します。写真を撮る場合も、撮影に夢中になって周囲の安全を損なわないようにしましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "どこへ連絡すればよい？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "長野県はペットを保護した場合、管轄の保健所と警察署への相談を案内しています。地域によって担当部署や受け入れ方法が異なるため、見つけた場所を管轄する保健所・動物愛護センターなどと警察に確認してください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "連絡時には、確認できた特徴だけでなく、現在も犬がその場所にいるか、安全に保護できているか、交通への危険がないかを伝えます。保護方法が分からない場合は、担当者の指示を受けましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "首輪に鑑札や迷子札が付いていたら",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "鑑札や狂犬病予防注射済票の表示は、関係機関が飼い主を確認する手がかりになります。安全に確認できた情報を窓口へ伝えましょう。犬が嫌がる場合は、首輪を外して確認しようとしないでください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "QRコードが付いているときも、安全にスキャンできる場合に限ります。表示された画面が個人情報の入力や不審な支払いを求める場合は、操作を続けず、公的窓口に相談します。マイクロチップは専用機器で識別番号を確認するものなので、外見だけでは有無を判断できません。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "SNSで知らせるときに注意したいこと",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "犬の特徴や発見場所の情報は、飼い主を探すきっかけになり得ます。ただし、迷子札に記載された電話番号や住所、鑑札番号をそのまま投稿する必要はありません。本当に飼い主かどうかは、写真の印象だけで断定せず、関係機関と相談してください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "犬を見かけた情報は、正確さが重要です。日時と場所を曖昧にせず、不確かな情報にはその旨を添え、解決した場合には投稿を更新しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "連絡した後に犬が移動してしまった場合",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "連絡した後に犬が移動した場合には、新しく確認できた時刻と場所を窓口へ伝えましょう。最後の位置を伝えることと、犬の後を追って確保することは別です。自分や周囲の安全を損なってまで追跡する必要はありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-6",
+        "title": "発見者が連絡できる身元表示を",
+        "blocks": [
+          {
+            "type": "link",
+            "href": "/column/lost-dog-preparation/",
+            "label": "愛犬が迷子になったときの探し方と事前の備え",
+            "prefix": "自身も犬と暮らしている方は、迷子札や登録情報が今の連絡先につながるか、一度確かめてみてください。飼い主側の対応は",
+            "suffix": "でも紹介しています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "見つけた人が無理をせず、適切な窓口につなげることが、迷子犬の安全を守る第一歩です。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "発見者・緊急対応",
+    "primaryKeyword": "迷子犬 見つけたら",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "管轄保健所と警察への相談が案内されている。具体的な捕獲は指示しない",
+        "sourceIds": [
+          "S3",
+          "S2"
+        ],
+        "verified": true
+      },
+      {
+        "text": "鑑札等が身元の手がかりとなり、不審なQR誘導には注意する",
+        "sourceIds": [
+          "S1",
+          "S10",
+          "S24"
+        ],
+        "verified": true
+      },
+      {
+        "text": "マイクロチップの識別番号は専用機器で読み取る",
+        "sourceIds": [
+          "S4",
+          "S7"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/found-lost-dog.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "迷子と思われる犬を離れた場所から見守り電話で相談する女性"
+    }
+  },
+  {
+    "id": "pet-id-tag-guide",
+    "slug": "pet-id-tag-guide",
+    "title": "犬・猫の迷子札の選び方｜電話番号を書かない方法とQRコード・GPSの違い",
+    "summary": "犬や猫の迷子札を選ぶときは、発見者が飼い主へ連絡できるか、ペットが安全に身につけられるかを確認しましょう。電話番号を直接記載する方法もあれば、QRコードを使って連絡する方法もあります。",
+    "seoTitle": "犬・猫の迷子札の選び方｜電話番号を書かない方法とQRコード・GPSの違い",
+    "metaDescription": "犬や猫の迷子札の選び方を、装着の安全性、読みやすさ、連絡先の公開範囲から解説。GPS・マイクロチップとの役割の違いも整理します。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "迷子札の購入を検討する犬猫の飼い主",
+    "tags": [
+      "犬 猫 迷子札 選び方"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-03",
+    "editionDate": "2027-01-03",
+    "publishedTimestamp": "2027-01-03T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "dog-microchip",
+      "lost-dog-preparation"
+    ],
+    "relatedService": null,
+    "relatedLinks": [
+      {
+        "href": "/use-cases/pets/",
+        "label": "犬・猫の迷子対策ページ"
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "label": "環境省｜迷子にさせないために",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/how.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S4",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録について",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S5",
+        "label": "環境省｜猫の飼い主のみなさんへ（p.4）",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h2609/pdf/04.pdf#page=1",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S8",
+        "label": "株式会社QRing｜つながるQR 犬・猫の迷子対策",
+        "href": "https://www.qring.jp/use-cases/pets/",
+        "checkedAt": "2026-12-25",
+        "kind": "service-information"
+      },
+      {
+        "id": "S11",
+        "label": "GPS.gov｜GPS",
+        "href": "https://www.gps.gov/gps",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S41",
+        "label": "e-Gov法令検索｜動物の愛護及び管理に関する法律（第7条、第39条の5・6）",
+        "href": "https://laws.e-gov.go.jp/law/348AC1000000105?occasion_date=20261124",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S7",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録に関するQ&A",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip_qa.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "迷子札・GPS・マイクロチップは同じもの？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "迷子札は、発見した人が飼い主へ連絡するための手がかりです。一方、GPS機器は衛星信号を用いた測位に役立ち、マイクロチップは専用リーダーで識別番号を読み取るためのものです。遠隔で位置を共有できるかは機器・通信条件によって異なります。"
+          },
+          {
+            "type": "table",
+            "caption": "迷子札・GPS・マイクロチップは同じもの？",
+            "headers": [
+              "手段",
+              "主な役割",
+              "確認しておきたいこと"
+            ],
+            "rows": [
+              [
+                "電話番号などを記載する迷子札",
+                "発見者が記載情報を確認する",
+                "文字の大きさ、公開する情報"
+              ],
+              [
+                "QRコード迷子札",
+                "スキャン後の画面から連絡する",
+                "通信、表示内容、操作の分かりやすさ"
+              ],
+              [
+                "GPS端末",
+                "条件に応じて端末の位置を確認する",
+                "電池、通信環境、装着の負担"
+              ],
+              [
+                "マイクロチップ",
+                "専用機器で識別番号を読み取り照合する",
+                "登録先と登録情報の最新性"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "環境省は、脱落しやすい身元表示器具とマイクロチップなどを併用することをすすめています。機能が異なるものなので、一つを選べばほかの備えが不要になるわけではありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "電話番号を迷子札に書きたくない場合",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "番号を直接記載すれば、発見者はその番号に連絡できます。ただし、散歩中などに電話番号が人目に触れることが気になる方もいるでしょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "QRコードを使うタイプでは、表面に電話番号を印刷せずに済むことがあります。ただし、スキャン後に番号が見える仕組みも考えられます。表面だけでなく、画面を開いた後の公開範囲まで確認することが大切です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "つながるQRは、登録済みQRコードを発見者がスキャンして発信すると、プライバシー電話番号を介して登録先へつながる仕組みです。双方の本来の番号は相手に表示されません。発見者の操作と登録先の応答が必要で、GPS追跡は行いません。一般向けは正式リリース準備中です。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "購入前に確かめたい5項目",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "身元表示だと気づきやすく、文字やQRコードが見えるか。",
+              "ペットの体格、首輪の幅、装着位置に合い、普段の動きを妨げないか。",
+              "汚れ、傷、留め具の緩みを点検しやすいか。",
+              "引越しや電話番号変更時に、連絡先を変更できるか。",
+              "発見者が連絡するところまで、家族で実際に確認できるか。"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "特に猫は、何かに引っかかった際の安全性も重要です。室内飼いでも脱走の可能性があるため、猫の生活環境を踏まえ、外れる仕組みのある首輪などを検討します。脱落に備え、ほかの個体識別手段も確認しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "見やすさと軽さの両立を考える",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "小さなペット向けの製品は、装着する面積も限られます。文字を多く入れる方法では読みやすさが、厚みのある札では着け心地が気になることがあります。実際の寸法や装着方法を確認し、使う場面に合う優先順位を決めましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "迷子札は暮らしの中で続けられるものを",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "かわいらしいデザインだけでなく、毎日無理なく身につけられるかも大切です。購入後の点検と連絡情報の更新まで含めて選んでみてください。"
+          },
+          {
+            "type": "link",
+            "href": "/use-cases/pets/",
+            "label": "犬・猫の迷子対策ページ",
+            "suffix": "では、電話番号を公開しない仕組みと、ペット向け商品のアンケートをご案内しています。動物愛護管理法第7条第6項は所有者明示の努力義務を定めています。つながるQRは、法令に基づく所有者明示やマイクロチップ関連の手続き等を代替するものではありません。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "比較・購入検討",
+    "primaryKeyword": "犬 猫 迷子札 選び方",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "身元表示・専用機器による個体識別・GPSの位置確認は役割が異なる",
+        "sourceIds": [
+          "S1",
+          "S4",
+          "S11",
+          "S7"
+        ],
+        "verified": true
+      },
+      {
+        "text": "猫の首輪は引っかかり時の安全性を考える",
+        "sourceIds": [
+          "S5"
+        ],
+        "verified": true
+      },
+      {
+        "text": "つながるQRは事前登録・スキャン・発信・応答で番号非公開通話を支える。一般向け準備中",
+        "sourceIds": [
+          "S8"
+        ],
+        "verified": true
+      },
+      {
+        "text": "所有者明示は法令上の努力義務",
+        "sourceIds": [
+          "S41"
+        ],
+        "verified": true
+      },
+      {
+        "text": "つながるQRは法令上の手続き・義務を代替しない",
+        "sourceIds": [
+          "S8"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/pet-id-tag-guide.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "犬と猫の前に並んだ首輪、ハーネスと複数の形の迷子札"
+    }
+  },
+  {
+    "id": "child-lost-shopping-parent-response",
+    "slug": "child-lost-shopping-parent-response",
+    "title": "買い物中に子どもが迷子になったら？保護者が最初に伝えること",
+    "summary": "買い物中に子どもの姿が見えなくなったら、すぐに近くの施設スタッフや案内所に知らせましょう。行方が分からない場合は、すぐ110番し、最後に見た場所や服装などを伝えることが大切です。",
+    "seoTitle": "買い物中に子どもが迷子になったら？保護者が最初に伝えること",
+    "metaDescription": "買い物中に子どもの姿が見えなくなったら、すぐに近くの施設スタッフや案内所に知らせましょう。行方が分からない場合は、すぐ110番し、最後に見た場所や服装などを伝えることが大切です。",
+    "category": "family-care",
+    "primaryAudience": "personal",
+    "audienceDescription": "商業施設で子どもと離れてしまった保護者",
+    "tags": [
+      "子ども 迷子 商業施設 対応"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-04",
+    "editionDate": "2027-01-04",
+    "publishedTimestamp": "2027-01-04T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "children-lost-in-crowds",
+      "children-belongings-name-privacy"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S35",
+        "label": "警視庁｜行方不明者相談のご案内",
+        "href": "https://www.keishicho.metro.tokyo.lg.jp/sodan/madoguchi/missing/info.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S40",
+        "label": "大阪府警察｜質問 子どもが家に帰ってこない",
+        "href": "https://www.police.pref.osaka.lg.jp/seikatsu/hikoboshi/14/1/18598.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "まずは周囲のスタッフに知らせる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "目を離したのはほんの一瞬だったとしても、あちこち歩き回ると、子どもが元の場所に戻ったときにもすれ違ってしまうおそれがあります。自分だけで探し続けず、近くのスタッフに子どもの姿が見えなくなったことを伝えてください。施設の対応方法はそれぞれ異なります。館内の案内に従い、所在が確認できない場合は、警察への連絡も並行して行いましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "伝える情報は、分かるものから",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "最後に姿を見た場所と時刻、年齢、身長のおおよその目安、服や靴の色、持っていた物を整理します。できる範囲で最近の写真も用意してください。名前だけでは特徴が伝わりません。「青い上着を着ていた」など、遠くからでも分かりやすい情報を最初に伝えるとよいでしょう。覚えていない情報を無理に推測する必要はありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "警察への連絡を先延ばしにしない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "大阪府警察は、子どもの行方が分からない場合、犯罪に巻き込まれる可能性もあるため、速やかな110番と警察署への届出を案内しています。一定時間待たなければ連絡できないという考え方はしないでください。施設の放送だけで解決するとは限りません。危険が疑われるときや所在が確認できないときは、すぐ警察に伝えましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "家族が複数いるときの役割",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "一緒に来ていた大人がいるなら、施設の指示を受ける人と連絡を受ける人など、役割を明確にします。子どもの個人情報や写真を不特定多数に配る前に、警察や施設と相談しましょう。連絡先は担当者に必要な範囲で伝え、SNSで全てを公開する必要はありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "見つかった後に振り返る",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "再会できたら、まず子どもの安全と体調を確かめ、協力してもらった施設や警察にも知らせます。落ち着いてから、次の外出ではどこにいるスタッフに助けを求めるか一緒に確認しましょう。叱ることより、次に困ったときに安心して声を出すことができる関係をつくることが大切です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "事前の備えとして、入店時に案内所やスタッフがいる場所を親子で確認します。ただし小さな子どもに一人で建物内を移動して待ち合わせ場所へ向かうよう求めるのではなく、その場の安全を優先し、近くのスタッフに助けを求めるという約束を年齢に合わせて話しておきましょう。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "保護者・初動",
+    "primaryKeyword": "子ども 迷子 商業施設 対応",
+    "topicClusterId": "january-2027-family-care",
+    "claims": [
+      {
+        "text": "子どもの所在が分からない場合、速やかな110番と警察への届出が案内されている",
+        "sourceIds": [
+          "S35",
+          "S40"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/child-lost-shopping-parent-response.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "商業施設の案内所で子どもの特徴を伝える保護者"
+    }
+  },
+  {
+    "id": "pet-microchip-registration-certificate",
+    "slug": "pet-microchip-registration-certificate",
+    "title": "犬・猫のマイクロチップ登録証明書とは？紛失したときと情報変更の確認",
+    "summary": "犬や猫のマイクロチップに関する書類には、装着したことを示す「装着証明書」と、登録が済んだことを示す「登録証明書」があります。書類を紛失したときや登録内容を変更したいときは、どちらの証明書が必要なのかを確かめてから手続きしましょう。",
+    "seoTitle": "犬・猫のマイクロチップ登録証明書とは？紛失したときと情報変更の確認",
+    "metaDescription": "マイクロチップの装着証明書と登録証明書の違いを解説。書類をなくしたときの確認先や、譲渡・住所変更時に必要な情報を整理します。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "マイクロチップの書類を確認したい飼い主",
+    "tags": [
+      "犬 マイクロチップ 登録証明書 紛失"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-05",
+    "editionDate": "2027-01-05",
+    "publishedTimestamp": "2027-01-05T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "dog-microchip",
+      "lost-dog-preparation"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S4",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録について",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S7",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録に関するQ&A",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip_qa.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S41",
+        "label": "e-Gov法令検索｜動物の愛護及び管理に関する法律（第7条、第39条の5・6）",
+        "href": "https://laws.e-gov.go.jp/law/348AC1000000105?occasion_date=20261124",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "二つの証明書の役割",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "環境省の犬と猫のマイクロチップ情報登録制度では、獣医師がマイクロチップを装着した際の証明書と、指定登録機関への登録が完了した後に発行される証明書は異なります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "装着証明書は、新たにマイクロチップを装着した犬や猫の登録申請などで使用します。一方、登録証明書は飼い主の変更登録や、氏名、住所、電話番号など登録事項の変更をするときに必要になる書類です。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "装着証明書をなくしてしまったら",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "環境省の飼い主向けQ&Aでは、当初マイクロチップを装着した獣医師への再発行依頼が案内されています。装着した獣医師が分からない場合は、別の獣医師に装着の確認を頼み、読み取った識別番号を記載した書面を取得する方法が示されています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "マイクロチップは外見から確認するものではなく、専用機器によって番号を読み取ります。手元に書類がないことだけで、装着されていないと判断しないようにしましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "登録証明書をなくした場合",
+        "blocks": [
+          {
+            "type": "link",
+            "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip.html",
+            "label": "環境省のマイクロチップ登録制度案内",
+            "prefix": "登録証明書については、",
+            "suffix": "から指定登録機関の再交付の方法を確認してください。オンラインで申請した場合には電子データで保管していることもあります。まず、手元の書類や保存先を確認しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "国のマイクロチップ情報登録制度と民間登録団体の登録事業は別です。どこに登録しているかによって必要な確認先が変わるため、以前の書類に記載の登録先を確認することが重要です。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "引越しや譲渡後にも確認する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "すでに自分の情報で登録しており、住所や電話番号が変わった場合は、変更の日から30日以内に指定登録機関へ登録事項の変更を届け出ます。国の制度で登録済みの犬・猫を登録証明書とともに譲り受けた場合は、原則として取得の日から30日以内（それより前に譲渡する場合は譲渡日まで）に変更登録を受ける必要があります。変更登録が済むと以前の登録証明書は無効となり、新たな証明書が発行されます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "登録証明書や識別番号に関わる情報は大切に保管し、必要のない相手に公開しないようにしましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "譲渡の際に受け取った書類はどこに保管する？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "環境省のQ&Aでは、オンライン申請で取得した登録証明書のPDFを印刷したり、新しい飼い主へ電子データを渡したりすることが案内されています。紙と電子のいずれの場合も、旧所有者の情報が含まれることがあるため、必要な相手だけに渡しましょう。手続き完了後は新しい証明書を安全に保管してください。"
+          }
+        ]
+      },
+      {
+        "id": "section-6",
+        "title": "迷子になった場合に備えて",
+        "blocks": [
+          {
+            "type": "link",
+            "href": "/column/dog-microchip/",
+            "label": "犬のマイクロチップって何？",
+            "prefix": "マイクロチップの仕組みと装着制度は",
+            "suffix": "で紹介しています。識別番号と現在の情報が照合できることが重要です。書類がそろっているか確認する機会に、首輪や迷子札の情報も併せて見直してみてください。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "制度・証明書紛失と手続き",
+    "primaryKeyword": "犬 マイクロチップ 登録証明書 紛失",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "装着証明書の紛失時は装着獣医師等に相談し、登録証明書の再交付は指定登録機関を確認する",
+        "sourceIds": [
+          "S7"
+        ],
+        "verified": true
+      },
+      {
+        "text": "国の登録と民間登録、変更登録と登録事項変更は区別する",
+        "sourceIds": [
+          "S4",
+          "S7"
+        ],
+        "verified": true
+      },
+      {
+        "text": "国の制度の変更登録・登録事項変更には原則30日の期限がある。取得後30日より前に譲渡する場合は譲渡日まで",
+        "sourceIds": [
+          "S41",
+          "S7"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/pet-microchip-registration-certificate.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "犬と猫のそばで2枚の書類を確認する飼い主（イメージ）"
+    }
+  },
+  {
+    "id": "elderly-parent-unreachable-plan",
+    "slug": "elderly-parent-unreachable-plan",
+    "title": "離れて暮らす親と連絡が取れないとき｜家族で決めておきたい確認の順序",
+    "summary": "離れて暮らす親から返事がないときのために、普段から連絡しやすい時間、次に確認する人、緊急時に相談する先を家族で決めておきましょう。単に連絡が取れないだけなのか、安全上の心配があるのかを分けて考えることが重要です。",
+    "seoTitle": "離れて暮らす親と連絡が取れないとき｜家族で決めておきたい確認の順序",
+    "metaDescription": "離れて暮らす高齢の親から返事がない場合に備え、普段の連絡、近くの家族や支援者、緊急時の相談先を事前に整理する方法を紹介します。",
+    "category": "elderly-dementia",
+    "primaryAudience": "personal",
+    "audienceDescription": "離れて暮らす親が心配な家族",
+    "tags": [
+      "高齢の親 連絡が取れない 対応"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-06",
+    "editionDate": "2027-01-06",
+    "publishedTimestamp": "2027-01-06T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "elderly-monitoring",
+      "community-support-center-consultation"
+    ],
+    "relatedService": null,
+    "relatedLinks": [
+      {
+        "href": "/use-cases/elderly/",
+        "label": "高齢者の外出時の見守り"
+      }
+    ],
+    "sources": [
+      {
+        "id": "S12",
+        "label": "厚生労働省｜認知症の人の日常生活・社会生活における意思決定支援ガイドライン（第2版、p.8）",
+        "href": "https://www.mhlw.go.jp/content/12300000/001484891.pdf#page=10",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S13",
+        "label": "警察庁｜ご意見・ご要望等",
+        "href": "https://www.npa.go.jp/goiken_notes.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S14",
+        "label": "総務省消防庁｜119番緊急通報",
+        "href": "https://www.fdma.go.jp/mission/enrichment/kyukyumusen_kinkyutuhou/119.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S27",
+        "label": "厚生労働省｜地域包括ケアシステム",
+        "href": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S26",
+        "label": "株式会社QRing｜高齢者の外出時の見守り",
+        "href": "https://www.qring.jp/use-cases/elderly/",
+        "checkedAt": "2026-12-25",
+        "kind": "service-information"
+      },
+      {
+        "id": "S35",
+        "label": "警視庁｜行方不明者相談のご案内",
+        "href": "https://www.keishicho.metro.tokyo.lg.jp/sodan/madoguchi/missing/info.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "いつもと同じ状況かを確かめる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "外出中、入浴中、スマートフォンの充電切れなど、返事ができない理由はいくつも考えられます。普段の生活リズムや、その日の外出予定が分かっていれば、何を確認すべきか判断しやすくなります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一方で、突然連絡が途絶えた、外出先から帰っていない、体調や事故の心配があるといった場合は、単に返事を待つことにこだわらず、行方不明が疑われる場合は速やかに110番または警察署へ、急病や事故など救急車が必要な場合は119番へ連絡してください。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "平常時の確認手順を話し合う",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "家族で話し合うときは、「何回電話するか」だけではなく、次のような確認先を整理しておくと役立ちます。"
+          },
+          {
+            "type": "list",
+            "items": [
+              "本人が連絡を取りやすい時間・方法。",
+              "近くに住み、本人の同意を得て訪問できる家族や知人。",
+              "日頃利用する介護サービスや支援機関の連絡先。",
+              "住んでいる地域の地域包括支援センターなど、平常時に相談できる窓口。",
+              "緊急時に伝える住所や本人の特徴、最近の状況。"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "本人が希望しない情報の共有や、無断で位置を監視することは避け、誰にどの情報を伝えてよいかも確認しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "電話に出られないことと、家族へ連絡できないこと",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "本人に電話をかけても応答がないときに使う手段と、外出先で困っている本人を見つけた人が家族へ連絡する手段は、目的が異なります。"
+          },
+          {
+            "type": "link",
+            "href": "/use-cases/elderly/",
+            "label": "高齢者の外出時の見守り",
+            "prefix": "位置確認の機器や見守りセンサーにもそれぞれ条件があります。緊急時に誰が通知を確認し、どのように対応するかまで決めておくことが必要です。人からの連絡に備える方法については",
+            "suffix": "も参考にしてください。つながるQRは自動的な異変の検知や位置追跡を行うものではなく、発見者の操作と登録先の応答が必要です。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "近くに家族がいない場合は",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "家族全員が遠方に暮らしている場合には、本人と相談しながら日頃関わっている地域の支援者や相談窓口を確認してみましょう。いつ連絡してよいか、何を伝えてよいか、訪問のお願いが可能かといったことは、相手や本人の事情によって変わります。事前に相談できる関係を作ることと、緊急時に救助を依頼することは別です。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "平常時から相談できる相手を持つ",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "地域包括支援センターは市町村が設置する高齢者の総合相談などの窓口です。連絡不通の緊急対応を一律に引き受ける機関ではないため、普段のうちに利用できる相談や見守りの仕組みを確認しましょう。"
+          },
+          {
+            "type": "link",
+            "href": "/column/elderly-monitoring/",
+            "label": "離れて暮らす親の見守り方法",
+            "prefix": "大切なのは、親の暮らしを管理することではなく、本人が望む暮らしを続けながら、必要なときに助けを得られる状態にしておくことです。",
+            "suffix": "もご覧ください。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "安否確認・事前計画",
+    "primaryKeyword": "高齢の親 連絡が取れない 対応",
+    "topicClusterId": "january-2027-elderly-dementia",
+    "claims": [
+      {
+        "text": "本人の意思を尊重し、地域包括支援センターは総合相談等を担う",
+        "sourceIds": [
+          "S12",
+          "S27"
+        ],
+        "verified": true
+      },
+      {
+        "text": "安全上の心配は警察・救急へ状況に応じて相談する",
+        "sourceIds": [
+          "S13",
+          "S14",
+          "S35"
+        ],
+        "verified": true
+      },
+      {
+        "text": "つながるQRは発見後の連絡手段",
+        "sourceIds": [
+          "S26"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/elderly-parent-unreachable-plan.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "窓辺で電話をしながら家族への連絡手順のメモを確認する女性"
+    }
+  },
+  {
+    "id": "indoor-cat-escape-proof-home",
+    "slug": "indoor-cat-escape-proof-home",
+    "title": "室内飼いの猫が脱走しないために｜玄関・窓・ベランダの見直し",
+    "summary": "室内飼いの猫の脱走を防ぐには、玄関や窓を開けるときに猫が外へ出られない状態にすることと、戸締まりを家族全員の習慣にすることが大切です。完全室内飼いだから身元表示が不要、とは限りません。",
+    "seoTitle": "室内飼いの猫が脱走しないために｜玄関・窓・ベランダの見直し",
+    "metaDescription": "室内で暮らす猫にも起こり得る脱走。玄関、窓、ベランダ、来客時の行動を見直し、身元表示と併せて家庭でできる対策を整理します。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "室内飼いの猫の飼い主",
+    "tags": [
+      "猫 脱走防止 玄関 窓"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-07",
+    "editionDate": "2027-01-07",
+    "publishedTimestamp": "2027-01-07T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "cats-small-hiding-spaces",
+      "lost-dog-preparation"
+    ],
+    "relatedService": null,
+    "relatedLinks": [
+      {
+        "href": "/use-cases/pets/",
+        "label": "犬・猫の迷子対策ページ"
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "label": "環境省｜迷子にさせないために",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/how.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S5",
+        "label": "環境省｜猫の飼い主のみなさんへ（p.4）",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h2609/pdf/04.pdf#page=1",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S25",
+        "label": "環境省｜家庭動物等の飼養及び保管に関する基準",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/2_data/laws/nt_r02_21_1.pdf",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "玄関は、人の動きを起点に考える",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "宅配を受け取る、ゴミを出す、朝に家を出る。どれも普段の生活の一部ですが、その間に猫が玄関へ近づくことがあります。飼い主が荷物を持っているときは、足元まで注意を向けるのが難しい場合もあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "玄関を開ける前に猫の居場所を確認し、安全な室内の区画にいる状態にしましょう。来客にも扉の開閉について伝えておくと、家族以外の人が出入りするときの備えになります。出入口対策用品を検討する場合は、住まいの構造に適合し、挟み込みや転倒の危険がないものを選びます。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "窓とベランダは閉じているつもりでも確認",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "換気の際、窓だけでなく網戸の状態も見ておきましょう。網戸は猫の脱走を確実に防ぐものではありません。劣化や外れがないか確認し、猫が外に出られない状態で換気しましょう。猫が窓辺を好む家庭では、普段どの場所に乗るのかを観察し、安全にくつろげる場所を室内に用意してみてください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ベランダへ出る習慣がない猫でも、扉が開いた場面で外へ向かう可能性はあります。高層階などでは転落の危険もあるため、直接出られないよう管理することが重要です。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "家族が同じ手順を守れるか",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "対策が複雑すぎると、忙しい日に省略されることがあります。「玄関前で猫を確認する」「窓を閉めたら施錠まで確認する」など、短く具体的な決まりを作ると続けやすくなります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "引越しや工事、家電の搬入など、家の出入口が長く開く日は、猫を安全な別室で過ごさせるなど、普段とは別の手順を考えておきましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "賃貸住宅で大がかりな対策が難しいとき",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "住まいによっては出入口の構造を変えられないことがあります。その場合は、扉を開ける人と猫の居場所を確認する人を分ける、来客から先に連絡をもらうなど、既存の室内扉を活用できる生活上の工夫から始められます。安全用品を取り付けるなら、住居の管理ルールにも沿って選びましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "室内飼いでも身元表示を見直す",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "環境省の適正飼養の案内では、室内で暮らす猫にも身元表示を行うことが勧められています。首輪を使用する場合は引っかかったときの安全性を考慮し、マイクロチップなど脱落しにくい識別手段と併用することも検討してください。"
+          },
+          {
+            "type": "link",
+            "href": "/use-cases/pets/",
+            "label": "犬・猫の迷子対策ページ",
+            "prefix": "身元表示は脱走防止策そのものではありません。",
+            "suffix": "も参考に、外へ出ないための工夫と、発見されてから家族につながる備えを、別々に整えておきましょう。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "猫の脱走予防",
+    "primaryKeyword": "猫 脱走防止 玄関 窓",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "室内飼いでも戸締まりと身元表示が勧められる",
+        "sourceIds": [
+          "S1",
+          "S5",
+          "S25"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/indoor-cat-escape-proof-home.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "室内飼いの猫のそばで窓の戸締まりを点検する女性"
+    }
+  },
+  {
+    "id": "dementia-sos-network-preregistration",
+    "slug": "dementia-sos-network-preregistration",
+    "title": "認知症の家族の行方不明に備える｜自治体のSOSネットワーク事前登録とは",
+    "summary": "認知症のある家族が外出先で道に迷うことに備え、自治体のSOSネットワーク事前登録を確認しておく方法があります。本人の希望を尊重し、利用できる制度や情報共有範囲を自治体に相談しましょう。",
+    "seoTitle": "認知症の家族の行方不明に備える｜自治体のSOSネットワーク事前登録とは",
+    "metaDescription": "認知症のある家族が外出先で道に迷うことに備え、自治体のSOSネットワーク事前登録を確認しておく方法があります。本人の希望を尊重し、利用できる制度や情報共有範囲を自治体に相談しましょう。",
+    "category": "elderly-dementia",
+    "primaryAudience": "personal",
+    "audienceDescription": "認知症の家族と暮らす人・離れて暮らす家族",
+    "tags": [
+      "認知症 SOSネットワーク 事前登録"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-08",
+    "editionDate": "2027-01-08",
+    "publishedTimestamp": "2027-01-08T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "unidentified-elderly",
+      "community-support-center-consultation",
+      "monitoring-and-surveillance"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S32",
+        "label": "泉大津市｜高齢者等見守りSOSネットワーク事業",
+        "href": "https://www.city.izumiotsu.lg.jp/lifestage/koreisha/koureisya/1317010293756.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S12",
+        "label": "厚生労働省｜認知症の人の日常生活・社会生活における意思決定支援ガイドライン（第2版、p.8）",
+        "href": "https://www.mhlw.go.jp/content/12300000/001484891.pdf#page=10",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S35",
+        "label": "警視庁｜行方不明者相談のご案内",
+        "href": "https://www.keishicho.metro.tokyo.lg.jp/sodan/madoguchi/missing/info.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S27",
+        "label": "厚生労働省｜地域包括ケアシステム",
+        "href": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "SOSネットワークは何のための仕組み？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "たとえば泉大津市では、認知症高齢者等の名前や特徴、写真などを本人や家族の同意を得てあらかじめ登録し、行方が分からなくなったときに関係機関へ情報を知らせる事業を設けています。事前に必要な情報を準備できる点が特徴です。ただし、名称・対象者・協力機関・登録方法は地域によって異なり、制度があることや発見を保証するものではありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "相談する前に確認しておきたいこと",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "住民票のある自治体の高齢者福祉担当や地域包括支援センターに、対象者、申請方法、必要な写真や書類、情報の共有先を尋ねてください。連絡する家族が遠方に住む場合は、緊急時に誰が自治体や警察とやり取りするかも相談しておくと安心です。制度の名称に「見守り」とあっても、日常の位置を自動で把握する機能とは限りません。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "本人の希望と情報共有の範囲",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "写真や健康状態に関する情報は、本人にとって大切な個人情報です。本人が希望している外出や暮らし方について先に話し合い、制度に登録する理由を分かりやすく説明しましょう。平常時に共有する相手と、緊急時に共有する相手が違う場合もあります。申請書を一緒に読み、同意範囲や変更の方法を窓口に確認します。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "一度登録して終わりにしない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "住所や家族の連絡先が変わったとき、写真が古くなったときには、登録先へ変更手続きを確認します。家族で保管する書類にも更新日を記録しておくと、何を確認したか分かりやすくなります。登録先の連絡方法や休日・夜間の対応についても、自治体ごとの案内を確認しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "実際に行方不明になった場合",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "事前登録をしていても、警察への届出に代わるものではありません。行方が分からないときは、速やかに110番または警察署へ連絡し、自治体の制度を利用していることも伝えてください。外出を一律に制限するのではなく、本人の生活を尊重しながら、地域の支援につながれる備えを整えていきましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "登録しないという選択も含めて本人と話し合い、登録の有無だけで安心できるかどうかを判断しないことも大切です。例えば普段の散歩の予定や、本人が使いやすい連絡手段について話すなど、制度と日常生活の両方から考えることができます。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "制度・事前準備",
+    "primaryKeyword": "認知症 SOSネットワーク 事前登録",
+    "topicClusterId": "january-2027-elderly-dementia",
+    "claims": [
+      {
+        "text": "泉大津市には本人・家族の同意を得た情報の事前登録と緊急時の情報発信を行う事業がある",
+        "sourceIds": [
+          "S32"
+        ],
+        "verified": true
+      },
+      {
+        "text": "認知症の人の意思決定支援では本人の意思を尊重する",
+        "sourceIds": [
+          "S12"
+        ],
+        "verified": true
+      },
+      {
+        "text": "行方不明時は速やかに警察へ連絡する",
+        "sourceIds": [
+          "S35"
+        ],
+        "verified": true
+      },
+      {
+        "text": "地域包括支援センターは高齢者の総合相談を担う",
+        "sourceIds": [
+          "S27"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/dementia-sos-network-preregistration.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "高齢の本人と家族が自治体の相談窓口で見守り制度について話す様子"
+    }
+  },
+  {
+    "id": "lost-pet-photo-poster",
+    "slug": "lost-pet-photo-poster",
+    "title": "迷子の犬・猫を探す写真とチラシ｜何を載せると伝わりやすい？",
+    "summary": "迷子になった犬や猫を探す写真やチラシには、最近撮った全身写真、見分けるための特徴、いなくなった日時と場所、連絡方法を整理して載せると、見た人が状況を把握しやすくなります。公的窓口への届け出と併せて活用しましょう。",
+    "seoTitle": "迷子の犬・猫を探す写真とチラシ｜何を載せると伝わりやすい？",
+    "metaDescription": "犬や猫が迷子になったときに使う写真と捜索チラシ。全身・特徴・日時・場所の伝え方、連絡先や背景の個人情報への注意まで紹介します。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "捜索用の写真・チラシを準備する飼い主",
+    "tags": [
+      "迷子犬 迷子猫 チラシ 写真"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-09",
+    "editionDate": "2027-01-09",
+    "publishedTimestamp": "2027-01-09T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "lost-dog-preparation",
+      "photo-location-privacy"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S2",
+        "label": "環境省｜迷子にさせてしまったら",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/if.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S42",
+        "label": "東京都｜こたエール事例相談：写真から住所が特定される可能性",
+        "href": "https://www.tokyoapp.metro.tokyo.lg.jp/faq?id=2257",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S43",
+        "label": "情報処理推進機構（IPA）｜情報セキュリティ10大脅威 知っておきたい用語や仕組み（2022年5月、p.9 写真の位置情報）",
+        "href": "https://www.ipa.go.jp/security/10threats/ps6vr7000000auzz-att/yougoyashikumi_2022.pdf#page=9",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "かわいい写真より、見分けられる写真",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "普段撮る写真は、寝顔や顔のアップなどが多いかもしれません。迷子の捜索に使う場合は、顔と全身、左右の毛色や柄が分かる写真が役立ちます。同じ種類や毛色の動物はたくさんいるため、ほかの動物と区別できる情報も確認します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "最近の体格や毛の長さが分かる写真を定期的に保存しておくと、以前の姿だけで探す状況を避けられます。写真は加工しすぎず、実際の色や特徴が伝わるものを選びましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "チラシに載せる情報を分ける",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "チラシに載せる情報を分ける",
+            "headers": [
+              "項目",
+              "書き方の例"
+            ],
+            "rows": [
+              [
+                "写真",
+                "正面と全身など、特徴が分かる画像"
+              ],
+              [
+                "日時・場所",
+                "最後に確認した日と地域、目印"
+              ],
+              [
+                "特徴",
+                "毛色、柄、体格、性別、首輪の色など"
+              ],
+              [
+                "お願い",
+                "無理に追いかけず、安全な範囲で目撃情報を連絡してもらう"
+              ],
+              [
+                "連絡方法",
+                "飼い主が実際に応答できる連絡手段"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "場所については、分かる事実と推測を混ぜず、最後に目撃された地点なのか、いなくなった地点なのかを区別します。チラシで見つけた方に捕獲を求めるのではなく、相談や情報提供をお願いする形にしましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "個人情報の公開範囲を考える",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "写真の背景に表札や住所、車のナンバーなどが写っていないかも確認してください。SNSで共有するときは、写真の位置情報についても、使用するサービスや端末の設定を確認しておくと安心です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "連絡先を載せる必要がある一方で、公開範囲の広い投稿は不特定多数の人から見られ得ます。電話番号や具体的な住所の扱いは家族で相談し、安全な方法を選びましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "投稿やチラシを更新する方法も決める",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "複数の人が写真を共有したり、別々のチラシを作ったりすると、古い目撃情報が残ることがあります。最初に作成した情報に更新日を入れ、連絡を受ける担当者を決めておくと、どの情報が新しいか分かりやすくなります。場所や時刻を追記する際は、未確認の目撃情報であることも明示しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "発見後は情報を更新する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "環境省は、迷子になった地域の関係機関への連絡と、ポスターなどを用いた捜索を案内しています。自治体や警察などへの相談を、チラシの作成だけで代替しないようにします。"
+          },
+          {
+            "type": "paragraph",
+            "text": "無事に見つかった場合は、投稿や掲示を更新し、協力してくださった方にも分かるようにしましょう。普段から写真を数枚選んでおくだけでも、もしものときの準備になります。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "捜索情報作成",
+    "primaryKeyword": "迷子犬 迷子猫 チラシ 写真",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "関係機関への連絡とチラシ等の捜索を組み合わせる",
+        "sourceIds": [
+          "S2"
+        ],
+        "verified": true
+      },
+      {
+        "text": "写真の背景や設定から位置情報が知られる場合がある",
+        "sourceIds": [
+          "S42",
+          "S43"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/lost-pet-photo-poster.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "迷子になったペットを探すため複数の写真を整理する女性"
+    }
+  },
+  {
+    "id": "missing-indoor-cat-first-response",
+    "slug": "missing-indoor-cat-first-response",
+    "title": "室内飼いの猫がいなくなったら？まず確認したい場所と連絡先",
+    "summary": "室内飼いの猫が見当たらないときは、まず家の中の安全な範囲と玄関・窓などの出入口を確認し、屋外へ出た可能性がある場合には、速やかに地域の動物愛護窓口や警察に相談しましょう。いつもの場所にいないことだけで、すぐに屋外へ出たと断定する必要はありません。",
+    "seoTitle": "室内飼いの猫がいなくなったら？まず確認したい場所と連絡先",
+    "metaDescription": "室内飼いの猫が見当たらない場合の確認手順。家の中と出入口、最近の写真、公的窓口への相談と、安全な情報共有について紹介します。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "猫が家で見当たらない飼い主",
+    "tags": [
+      "室内飼い 猫 いなくなった"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-10",
+    "editionDate": "2027-01-10",
+    "publishedTimestamp": "2027-01-10T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "lost-pet-photo-poster",
+      "cats-small-hiding-spaces",
+      "lost-dog-preparation"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S1",
+        "label": "環境省｜迷子にさせないために",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/how.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S2",
+        "label": "環境省｜迷子にさせてしまったら",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/if.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S5",
+        "label": "環境省｜猫の飼い主のみなさんへ（p.4）",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h2609/pdf/04.pdf#page=1",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S4",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録について",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S7",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録に関するQ&A",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip_qa.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "家の中を確認する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "猫には、普段とは異なる場所で静かに過ごしていることがあります。収納や家具の周辺、別の部屋など、閉めてしまった場所がないか確認します。家具を無理に動かしたり、危険な場所へ入り込んだりしないようにしてください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "家族にも最後に猫を見た時間と、来客や荷物の搬入、窓の開閉があったかを聞きます。屋内にいるのか、屋外へ出た可能性があるのか、分かる事実を整理しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "屋外へ出た可能性がある場合",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "逃げた場所や最後に確認した時刻、毛色や柄、首輪の有無などをまとめ、自治体の動物愛護窓口や警察、地域の動物病院などに相談します。見かけた場所から大きく移動していないとは限らないため、距離や時間を決めつけないことが大切です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "近隣に情報提供をお願いする場合は、他人の敷地に無断で入らず、夜間や交通のある場所などでの無理な捜索も避けてください。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "写真と記録を使って探す",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "猫の顔や全身、毛の柄が分かる最近の写真を用意し、特徴を整理して伝えます。目撃情報を受け取ったときには、日時と場所、確認した人の情報を分け、似た猫を見ただけなのか、実際に保護されたのかを確認しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "迷子札やマイクロチップの有無も窓口へ伝えます。マイクロチップがあれば位置を示すわけではないため、登録情報を照合できる状態にしておくことが重要です。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "家の中にいたことが分かったら",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "猫が収納や別の部屋にいた場合でも、どこへ入り込んでいたかを振り返ると、次の確認に役立ちます。開いた収納扉や入り込める家具の隙間など、安全に改善できるものを家族で確認しましょう。見つけたことに安心して無理に引っ張ったり追い立てたりせず、猫の様子に合わせて落ち着いて対応します。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "見つかった後に確認したいこと",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "無事に帰宅したら、再び同じ出入口から飛び出さないよう、原因になった可能性のある場所や家族の動きを見直しましょう。けがや体調の異変がある場合には、動物病院へ相談してください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "猫の居場所が分からない時間は、飼い主にとって不安なものです。室内を確認すること、外へ出た可能性があれば適切な相談先へ連絡すること、そして写真や情報を整理すること。それぞれを慌てず進めるために、平常時から準備しておきましょう。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "飼い主・猫の捜索初動",
+    "primaryKeyword": "室内飼い 猫 いなくなった",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "室内猫も逸走の可能性があり、屋外へ出た場合は地域の関係機関へ相談する",
+        "sourceIds": [
+          "S1",
+          "S2",
+          "S5"
+        ],
+        "verified": true
+      },
+      {
+        "text": "マイクロチップは識別番号を読み取り登録情報を照合する仕組みで、位置追跡ではない",
+        "sourceIds": [
+          "S4",
+          "S7"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/missing-indoor-cat-first-response.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "家の中で見当たらなくなった猫を探し居場所を確認する飼い主"
+    }
+  },
+  {
+    "id": "phone-lost-family-contact-backup",
+    "slug": "phone-lost-family-contact-backup",
+    "title": "スマートフォンをなくしたら家族に連絡できる？連絡先を別に備える方法",
+    "summary": "スマートフォンを紛失したときにも家族に連絡できるよう、必要な連絡先をスマートフォンとは別の場所に備えておきましょう。端末に番号や地図、予定などを集約していると、端末を開けないだけで必要な情報にアクセスできなくなることがあります。",
+    "seoTitle": "スマートフォンをなくしたら家族に連絡できる？連絡先を別に備える方法",
+    "metaDescription": "スマートフォンが手元にないときでも家族と連絡を取れるよう、必要な番号の控え方、共有場所、紛失時の相談先を事前に整理する方法を紹介します。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "スマホに連絡先をまとめている生活者",
+    "tags": [
+      "スマホ 紛失 家族 連絡"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-11",
+    "editionDate": "2027-01-11",
+    "publishedTimestamp": "2027-01-11T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "lost-item-preparation",
+      "disaster-family-contact"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S16",
+        "label": "警察庁｜落とし物の届出・検索",
+        "href": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/ishitsu-todokedekensaku.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "いざというとき、思い出せる電話番号は？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "家族や友人の電話番号を、スマートフォンの連絡先一覧から選ぶことは日常的になりました。その一方で、番号そのものを覚えていない方もいるでしょう。普段の操作に慣れていることと、端末がなくても連絡できることは違います。"
+          },
+          {
+            "type": "paragraph",
+            "text": "まず、緊急時に連絡する必要性の高い相手を、家族などの本人の了解を得て数人に絞ります。すべての連絡先を紙で持ち歩く必要はありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "端末とは別の場所に、必要最小限の情報を",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "自宅には、家族の連絡先や必要な相談先を整理した控えを保管し、家族が必要なときに確認できるようにします。外出時の予備の連絡手段を考える場合は、持ち歩いても差し支えない情報だけに絞り、紛失したときに他人に見られる可能性も考慮してください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "暗証番号やログインパスワード、本人確認に使う秘密情報などは、連絡先と一緒に書いて持ち歩かないようにしましょう。連絡に必要な情報と、本人だけが管理すべき情報を分けることが大切です。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "家族と連絡できない場合も想定しておく",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "スマートフォンをなくしたら、公衆電話など、その場で利用できる連絡手段を探すことも考えられます。また、家族と普段から「連絡が取れないときにはどこで待ち合わせるか」「急ぎの連絡は誰にするか」を共有しておくと、スマートフォンを使えない場面にも備えられます。"
+          },
+          {
+            "type": "link",
+            "href": "/column/disaster-family-contact/",
+            "label": "災害時の家族との連絡方法",
+            "prefix": "災害時には通信の混雑なども起こり得ます。",
+            "suffix": "も参考にしてください。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "連絡先を控えるときの見直し日",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "一度作った連絡メモでも、家族の番号が変わったり、利用していた相談先が変わったりすると古くなります。家族と連絡先を確認する機会を設け、更新した日を控えに記録するのも一つの方法です。外出用の控えには連絡に必要な最小限の情報を残し、自宅保管用とは分けて考えましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "紛失そのものへの対応も忘れずに",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "警察庁は、落とし物の届出・検索のための案内を公開しています。端末をなくした場所が分かる場合は、施設や交通機関の窓口、警察などへ確認し、必要に応じて通信契約先や利用サービスの公式案内に従って端末・アカウントの保護措置を検討しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "大切な連絡先は、端末の便利な機能だけに頼らず、必要なときに確認できる別の経路を持っておくと安心です。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "紛失時の連絡準備",
+    "primaryKeyword": "スマホ 紛失 家族 連絡",
+    "topicClusterId": "january-2027-privacy-life",
+    "claims": [
+      {
+        "text": "警察庁の遺失届・検索の案内を利用できる",
+        "sourceIds": [
+          "S16"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/phone-lost-family-contact-backup.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "スマートフォン以外にも連絡先を控えておく女性"
+    }
+  },
+  {
+    "id": "found-lost-child-safe-help",
+    "slug": "found-lost-child-safe-help",
+    "title": "迷子の子どもを見かけたら？安全に助けを求めるための声かけ",
+    "summary": "迷子かもしれない子どもを見かけたら、周囲の安全を確かめ、近くの施設スタッフや警察に協力を求めましょう。危険がある場合はすぐ110番、救急が必要なら119番です。",
+    "seoTitle": "迷子の子どもを見かけたら？安全に助けを求めるための声かけ",
+    "metaDescription": "迷子かもしれない子どもを見かけたら、周囲の安全を確かめ、近くの施設スタッフや警察に協力を求めましょう。危険がある場合はすぐ110番、救急が必要なら119番です。",
+    "category": "family-care",
+    "primaryAudience": "personal",
+    "audienceDescription": "外出先で一人で困っている子どもを見かけた人",
+    "tags": [
+      "迷子の子ども 見つけたら"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-12",
+    "editionDate": "2027-01-12",
+    "publishedTimestamp": "2027-01-12T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "children-lost-in-crowds",
+      "children-belongings-name-privacy",
+      "why-we-help-strangers"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S38",
+        "label": "警視庁｜こんなときこそ110番",
+        "href": "https://www.keishicho.metro.tokyo.lg.jp/jiken_jiko/110/110_110.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S14",
+        "label": "総務省消防庁｜119番緊急通報",
+        "href": "https://www.fdma.go.jp/mission/enrichment/kyukyumusen_kinkyutuhou/119.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S36",
+        "label": "警察庁｜子ども110番の家",
+        "href": "https://www.npa.go.jp/safetylife/seianki62/pdf/kodomo110-1.pdf#page=2",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "いきなり連れ出すのではなく、安全を確認する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "子どもが泣いていたり、周囲を見回していたりしても、保護者がすぐ近くにいる場合があります。道路や階段など危険な場所にいないか確かめ、落ち着いた声で「困っていますか」「おうちの人は近くにいますか」と尋ねるなど、子どもの負担にならない関わり方を考えましょう。無理に手を引いたり、人目のない場所へ移したりしないことが大切です。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "一人で判断せず、周囲の協力を求める",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "商業施設や駅の中なら、近くのスタッフに事情を伝え、館内の手順に従いましょう。屋外で保護者が確認できない場合は警察に相談します。緊急性がある、危険にさらされているなどの場合は直ちに110番し、けがや急病で救急車が必要な場合には119番を利用してください。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "子どもにたくさん質問しない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "不安な子どもが年齢や住所をうまく説明できるとは限りません。矢継ぎ早に質問をしたり、大声を出したりせず、スタッフや警察が必要な情報を確認できるようにしましょう。子ども自身が持ち物に連絡先を備えている場合でも、確認は必要な範囲にとどめ、関係者の指示に従うことをおすすめします。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "写真や名前をSNSで広く知らせる前に",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "善意から手がかりを募集したくなることもありますが、子どもの顔、名前、学校、現在いる場所などを不特定多数に公開することには慎重さが必要です。まず施設スタッフや警察に情報を伝えましょう。また、保護者を名乗る人が現れた場合も、自分だけで判断せず、施設や警察の確認手順に従って引き継ぎます。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "地域の協力につなげる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "警察庁の子ども110番の家は、危険を感じて助けを求めた子どもを保護し、警察などへ連絡する地域の活動です。迷子の対応を全て担う制度ではありませんが、大人が協力して安全を守る仕組みを知っておくことは役立ちます。迷子を見かけたときも、自分だけで何とかしようとせず、適切な人へつなぐことを意識しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "周囲に別の人がいれば、スタッフに連絡する人と、その場で子どもの様子を見守る人に分かれて協力できる場合があります。危険を感じる状況で自分だけで対応する必要はありません。どこで何が起きているか、警察に正確に伝えることを優先してください。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "発見者・初動",
+    "primaryKeyword": "迷子の子ども 見つけたら",
+    "topicClusterId": "january-2027-family-care",
+    "claims": [
+      {
+        "text": "事件・事故で緊急対応が必要な場合は110番を利用する",
+        "sourceIds": [
+          "S38"
+        ],
+        "verified": true
+      },
+      {
+        "text": "消防・救急が必要な場合は119番を利用する",
+        "sourceIds": [
+          "S14"
+        ],
+        "verified": true
+      },
+      {
+        "text": "子ども110番の家は危険から助けを求めた子どもの保護と警察等への連絡を行う活動であり、迷子全般を扱う制度ではない",
+        "sourceIds": [
+          "S36"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/found-lost-child-safe-help.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "施設スタッフに協力を求める通行人と迷子と思われる子ども"
+    }
+  },
+  {
+    "id": "qr-code-print-size-margin",
+    "slug": "qr-code-print-size-margin",
+    "title": "QRコードを小さく印刷するとき、何に注意する？大きさと余白の関係",
+    "summary": "QRコードを小さく印刷する場合は、コードの外寸だけでなく、セルの大きさ、周囲の余白、印刷と読み取り機器の性能を考える必要があります。どの用途でも何ミリメートルあれば必ず読める、という一律の答えはありません。",
+    "seoTitle": "QRコードを小さく印刷するとき、何に注意する？大きさと余白の関係",
+    "metaDescription": "QRコードを小さなシールやタグに印刷するときの考え方。セルの大きさ、情報量、余白、実際のスキャン確認が必要な理由を解説します。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "小さなタグやシールにQRを印刷する人",
+    "tags": [
+      "QRコード 印刷 サイズ 余白"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-13",
+    "editionDate": "2027-01-13",
+    "publishedTimestamp": "2027-01-13T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "qr-code-scan-mechanism",
+      "qr-error-correction"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S18",
+        "label": "デンソーウェーブ｜QRコードを生成する",
+        "href": "https://www.qrcode.com/howto/generate.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S19",
+        "label": "デンソーウェーブ｜コード領域を確定するためのポイント",
+        "href": "https://www.qrcode.com/howto/code.html/index.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S29",
+        "label": "デンソーウェーブ｜QRコードの印刷について（FAQ）",
+        "href": "https://www.qrcode.com/faq.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "コードの大きさを決めるもの",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "QRコードは小さな明暗のセルで構成されています。格納する情報量などによって必要なセル数が変わり、さらにセル一つの印刷サイズによってコード全体の寸法が決まります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "開発元のデンソーウェーブの技術資料では、印字機器と読み取り機器の性能を考慮し、可能な範囲でセルを十分な大きさにすることをすすめています。外寸だけを同じにして情報を増やすと、セルが細かくなる場合があります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "余白は、印刷面の一部として考える",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "一般的なQRコードの周囲には、正しく領域を認識するために、上下左右それぞれ4セル分以上の余白が必要と案内されています。コードの模様だけを印刷面いっぱいに配置すればよいわけではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "例えば、仮にコード本体が一辺21セルで、1セルを0.5ミリメートルとする場合、本体は10.5ミリメートルです。周囲に両側合計8セル分の余白を含めれば、必要な一辺は14.5ミリメートルになります。これは寸法の計算例であって、実際に読み取れることを保証するものではありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "小さなタグへの加工で確認すること",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "模様の輪郭がつぶれたり、セルが歪んだりしていないか。",
+              "周囲の余白に文字や装飾が入り込んでいないか。",
+              "印刷面の曲がり、透明なカバー、光の反射などがスキャンを妨げないか。",
+              "使用予定の複数の端末で、異なる距離や照明でも確認できるか。"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "平らな紙へ印刷したときに読めても、別の素材や形状に加工した後は状態が変わる場合があります。量産を検討するなら、加工後の現物で検証しておきましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "試作品を確認するときに残す記録",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "複数のサイズや素材を試すときは、コードの内容をそろえたうえで寸法、印刷・加工方法、使用端末、照明条件、読み取り結果を記録します。成功した事例だけでなく、読みにくかった条件も残せば、次の試作で比較できます。特定の試作品を読み取れたことは、すべての端末・屋外環境での品質保証にはなりません。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "読み取れることと、使えることは別",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "QRコードが読み取れたとしても、表示される内容が正しいか、案内されたページにアクセスできるか、利用者が必要な操作に進めるかは、別に確認する必要があります。"
+          },
+          {
+            "type": "link",
+            "href": "/column/qr-code-scan-mechanism/",
+            "label": "QRコードのスキャンの仕組み",
+            "suffix": "も参考に、デザインだけでなく、印刷から実際の利用までの一連の過程を考えてみてください。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "QR技術・印刷実務",
+    "primaryKeyword": "QRコード 印刷 サイズ 余白",
+    "topicClusterId": "january-2027-privacy-life",
+    "claims": [
+      {
+        "text": "一般的なQRコードはセルサイズ・バージョンと4セル以上の余白を考慮する",
+        "sourceIds": [
+          "S18",
+          "S19",
+          "S29"
+        ],
+        "verified": true
+      },
+      {
+        "text": "21セル・0.5mmセルと計8セル余白の例は14.5mm。印刷・読取の保証ではない",
+        "sourceIds": [
+          "S19",
+          "S29"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/qr-code-print-size-margin.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "印刷用紙に並べた大きさの異なる二次元コード風の模様と定規（イメージ）"
+    }
+  },
+  {
+    "id": "pet-qr-id-tag-test",
+    "slug": "pet-qr-id-tag-test",
+    "title": "QRコード迷子札が読み取れるか確かめる方法｜購入後・装着後の点検",
+    "summary": "QRコード迷子札は、身につけた状態でスキャンできるか、表示された画面から意図した連絡方法へ進めるかを確かめておきましょう。QRコードの模様が見えるだけでは、発見者が飼い主へ連絡できることまでは分かりません。",
+    "seoTitle": "QRコード迷子札が読み取れるか確かめる方法｜購入後・装着後の点検",
+    "metaDescription": "QRコード迷子札の見つけやすさ、スキャン先、連絡方法を家族で確認するチェックポイント。通信、汚れ、登録情報の変更にも注意しましょう。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "QR迷子札を選んだ後に確認したい飼い主",
+    "tags": [
+      "QRコード 迷子札 読み取り 確認"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-14",
+    "editionDate": "2027-01-14",
+    "publishedTimestamp": "2027-01-14T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "pet-id-tag-guide",
+      "qr-code-print-size-margin",
+      "qr-code-scan-mechanism"
+    ],
+    "relatedService": null,
+    "relatedLinks": [
+      {
+        "href": "/use-cases/pets/",
+        "label": "犬・猫の迷子対策ページ"
+      }
+    ],
+    "sources": [
+      {
+        "id": "S8",
+        "label": "株式会社QRing｜つながるQR 犬・猫の迷子対策",
+        "href": "https://www.qring.jp/use-cases/pets/",
+        "checkedAt": "2026-12-25",
+        "kind": "service-information"
+      },
+      {
+        "id": "S10",
+        "label": "警視庁｜QRコードを利用する時の注意点",
+        "href": "https://www.keishicho.metro.tokyo.lg.jp/kurashi/cyber/notes/qrcord.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S18",
+        "label": "デンソーウェーブ｜QRコードを生成する",
+        "href": "https://www.qrcode.com/howto/generate.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "発見した人の立場で見直す",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "飼い主は迷子札の場所や目的を知っています。しかし、初めて見つけた人は、そのタグが飾りなのか連絡に使えるものなのか、すぐには分からない場合があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "装着した位置で見つけやすいか、文字や案内がある場合には意味が伝わるか、一度家族に確認してもらいましょう。犬や猫が嫌がるときに無理に触れたり、タグを動かしたりしない前提で考えることも大切です。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "スキャンから連絡までを確認する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "新しい迷子札を使うときには、QRコードが読み取れることだけでなく、表示先と連絡方法を確認しておきます。"
+          },
+          {
+            "type": "list",
+            "items": [
+              "スキャンできるか。汚れや傷、反射などで読みにくくないか。",
+              "表示先が意図したページであり、ペットの情報などが正しいか。",
+              "発見者が迷わず連絡方法を理解できるか。",
+              "どの個人情報が画面に表示されるか。",
+              "連絡を受ける人が、必要な場面で対応できるか。"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "サービスにテスト機能がある場合は、説明を確認して利用しましょう。通常の発信操作で料金が発生する場合もあるため、事前に利用条件を確認することが必要です。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "装着した後も定期的な点検を",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "新しいときは読み取れたタグでも、使い続ける間に傷や汚れが付くことがあります。装着部分が外れたり、スキャンの向きが分かりにくくなったりすることもあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "スマートフォンのカメラや利用環境にも違いがあります。飼い主一人の端末で確認した結果を、すべての端末で常に使える保証とは考えないようにしましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "家族以外の人にも分かるか確かめる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "自分では操作方法を知っているため、迷わず画面を開けてしまうことがあります。家族や知人に協力してもらう場合は、操作の説明を先にしすぎず、連絡先を確認する目的と操作が伝わるかを見てもらいましょう。実際の通常通話でテストする場合は、課金や個人情報の扱いも事前に確認します。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "連絡先を守る仕組みも確認する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "つながるQRでは、発見者が登録済みQRコードをスキャンし、発信をタップすると、プライバシー電話番号を介して登録先と通話できます。双方の本来の番号は相手に表示されません。利用には発見者の操作と登録先の応答が必要です。"
+          },
+          {
+            "type": "link",
+            "href": "/use-cases/pets/",
+            "label": "犬・猫の迷子対策ページ",
+            "suffix": "で仕組みをご案内しています。一般向けは正式リリース準備中です。位置追跡や脱走防止の代わりではないことも踏まえ、身元表示と連絡手段を一緒に点検してみてください。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "購入後・動作確認",
+    "primaryKeyword": "QRコード 迷子札 読み取り 確認",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "鮮明で規格に沿ったQR表示・印刷読取性能の確認が必要",
+        "sourceIds": [
+          "S18"
+        ],
+        "verified": true
+      },
+      {
+        "text": "不審なQR誘導には注意する",
+        "sourceIds": [
+          "S10"
+        ],
+        "verified": true
+      },
+      {
+        "text": "つながるQRはスキャン・発信・応答を要する番号非公開の連絡方法",
+        "sourceIds": [
+          "S8"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/pet-qr-id-tag-test.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "犬の首輪に付けた迷子札にスマートフォンを向ける飼い主（イメージ）"
+    }
+  },
+  {
+    "id": "senior-emergency-medical-information-kit",
+    "slug": "senior-emergency-medical-information-kit",
+    "title": "高齢の家族の救急医療情報キットとは？自宅に備える連絡先と情報",
+    "summary": "自宅での緊急時に備え、かかりつけ医や緊急連絡先などを整理しておく救急医療情報キットを配布する自治体があります。対象や保管方法を確認し、本人と一緒に最新情報を準備しましょう。",
+    "seoTitle": "高齢の家族の救急医療情報キットとは？自宅に備える連絡先と情報",
+    "metaDescription": "自宅での緊急時に備え、かかりつけ医や緊急連絡先などを整理しておく救急医療情報キットを配布する自治体があります。対象や保管方法を確認し、本人と一緒に最新情報を準備しましょう。",
+    "category": "elderly-dementia",
+    "primaryAudience": "personal",
+    "audienceDescription": "独居または高齢世帯の本人・家族",
+    "tags": [
+      "高齢者 救急医療情報キット"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-15",
+    "editionDate": "2027-01-15",
+    "publishedTimestamp": "2027-01-15T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "emergency-family-contact-away",
+      "winter-accidents-older-adults",
+      "community-support-center-consultation"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S34",
+        "label": "江東区｜高齢者あんしん情報キット配布事業",
+        "href": "https://www.city.koto.lg.jp/211102/fukushi/koresha/mimamori/61538.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S14",
+        "label": "総務省消防庁｜119番緊急通報",
+        "href": "https://www.fdma.go.jp/mission/enrichment/kyukyumusen_kinkyutuhou/119.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "自宅で本人が説明できない場合への備え",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "急な体調の変化で、いつも利用している医療機関や家族の連絡先を本人が説明できない場合があります。家族が遠方に住んでいれば、すぐに資料を持って駆けつけられないこともあるでしょう。日頃から必要な情報が整理されていれば、本人や家族が説明する際の手がかりになります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "自治体による取り組みの例",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "江東区では、かかりつけ医や服薬内容、緊急連絡先などを記した情報を専用の容器に入れ、冷蔵庫のドアポケットに保管する高齢者あんしん情報キットの配布事業があります。救急隊が状況に応じて活用するもので、必ず使われることを保証するものではありません。これは江東区の例で、全国で同じ容器・対象者・置き場所が決められているわけではありません。お住まいの自治体の高齢者福祉担当へ利用の可否を確認してください。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "何を用意するか、本人と相談する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "自治体指定の用紙がある場合は、その項目に沿って記入します。医療機関名、服薬情報、緊急連絡先などは古い資料から推測せず、実際の書類や本人の話を確認して記入しましょう。薬の変更があれば、薬の情報も見直します。家族が代わりに書く場合も、本人の意思を尊重し、必要以上に個人情報を載せないようにします。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "家族の連絡先が変わったら更新",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "電話番号が変わっていないか、緊急時に連絡を受ける人が決まっているかを確認します。更新した日付を書いておくと、いつの情報か分かりやすくなります。自治体から受け取ったキットの場合は、指定された保管方法や表示方法に従ってください。自作のメモを置いた場合にも、それが救急隊に必ず発見されるとは限りません。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "緊急時は情報整理より救助を優先する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "キットは緊急時に情報を伝えるための補助であり、医療判断や救助そのものの代わりになるものではありません。救急車が必要なときは119番に連絡し、指令員の案内に従ってください。普段から本人と家族で、何をどこに保管し、誰に連絡してほしいかを話し合っておくとよいでしょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "情報を整理するときには、家族が電話を受けても本人の状況をすぐ説明できないことがある点も考えましょう。本人の了承を得て、家族自身が必要な情報を確認する方法を決めておくことも選択肢です。保管した情報を第三者にむやみに見せない工夫も忘れずに行いましょう。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "制度・自宅の連絡準備",
+    "primaryKeyword": "高齢者 救急医療情報キット",
+    "topicClusterId": "january-2027-elderly-dementia",
+    "claims": [
+      {
+        "text": "江東区ではかかりつけ医・服薬内容・緊急連絡先等を容器に入れ自宅冷蔵庫ドアポケットに置く事業がある",
+        "sourceIds": [
+          "S34"
+        ],
+        "verified": true
+      },
+      {
+        "text": "緊急に消防・救急が必要な際は119番を利用する",
+        "sourceIds": [
+          "S14"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/senior-emergency-medical-information-kit.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "自宅の台所で緊急連絡先の書類と保管容器を確認する家族"
+    }
+  },
+  {
+    "id": "pet-disaster-kit-checklist",
+    "slug": "pet-disaster-kit-checklist",
+    "title": "ペットの防災グッズ、何から用意する？避難に備えた持ち物リスト",
+    "summary": "ペットの防災グッズは、避難先で過ごすための水、食料、必要な薬や衛生用品、安全に移動するためのキャリーなどから準備しましょう。飼い主自身と家族の安全確保を最優先とし、ペットごとの生活に合わせて用意します。",
+    "seoTitle": "ペットの防災グッズ、何から用意する？避難に備えた持ち物リスト",
+    "metaDescription": "犬や猫の防災用品について、食事、水、常備薬、キャリー、衛生用品、身元表示、連絡メモを日頃から準備する方法を紹介します。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "ペットの防災用品を用意する飼い主",
+    "tags": [
+      "ペット 防災グッズ リスト"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-16",
+    "editionDate": "2027-01-16",
+    "publishedTimestamp": "2027-01-16T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "pets-earthquake-prediction",
+      "disaster-family-contact"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S9",
+        "label": "環境省｜ペットの災害対策",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/1_law/disaster.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S21",
+        "label": "環境省｜人とペットの災害対策ガイドライン〈一般飼い主編〉",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h3009a.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "いつも使う用品を思い出してみる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "災害時には、普段と同じ食事や生活環境をすぐに確保できるとは限りません。環境省は、十分な水・食料や常備薬等の準備、避難所や避難ルートの確認などをすすめています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "何を持つべきか迷う場合は、普段の食事、排せつ、移動、健康管理を順番に思い浮かべてみてください。避難のための持ち物と自宅に備蓄する用品を分けて考えると、量や持ち運び方も整理しやすくなります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "ペットのために確認する持ち物",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "ペットのために確認する持ち物",
+            "headers": [
+              "目的",
+              "例"
+            ],
+            "rows": [
+              [
+                "食事・水分",
+                "いつものフード、水、食器"
+              ],
+              [
+                "健康管理",
+                "必要な常備薬、診療に関する記録"
+              ],
+              [
+                "安全な移動",
+                "犬のリードやハーネス、猫等のキャリー"
+              ],
+              [
+                "衛生管理",
+                "ペットシーツ、排せつ物を処理する用品"
+              ],
+              [
+                "身元確認",
+                "最近の写真、身元表示、登録情報の控え"
+              ],
+              [
+                "連絡",
+                "かかりつけ動物病院、家族、避難先の連絡先"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "常備薬が必要なペットの準備量や保管方法は獣医師に相談しましょう。必要な物品や量は、動物の種類、健康状態、避難方法、地域の状況によって変わります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "道具をそろえた後も確認したいこと",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "キャリーに慣れていないと、災害時に急に入ることが難しくなる場合があります。普段から落ち着いて過ごせる場所として慣らしておくなど、日常生活の中で準備を進めてみましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "フード等には期限があります。定期的に点検し、いつもの生活で使いながら補充する方法を選ぶこともできます。使い方が分からない用品を増やすだけでなく、家族全員が置き場所と持ち出す方法を知っておくことが重要です。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "何を持ち出せるか実際に確認",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "用意した物品が多くても、ペットを連れて安全に移動できるとは限りません。持ち出し方法と重さ、置き場所を家族で確かめ、必要な用品を取り出せるようにします。避難時に無理に全部を持とうとせず、避難指示や周囲の安全を優先してください。家庭内の備蓄と持ち出す用品を区別することも重要です。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "避難先と連絡先は事前に確認する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "指定避難所のペット受け入れ条件、適切な避難経路、ほかに利用できる預け先などを、地域の公式情報で確かめておきましょう。同行避難ができる場合でも、その場の指示やルールに従います。"
+          },
+          {
+            "type": "paragraph",
+            "text": "防災用品はしまったままではなく、暮らしに合わせて少しずつ更新していくものです。ペットの写真と身元表示情報も、定期的な点検項目に含めておくと安心です。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "防災用品の準備",
+    "primaryKeyword": "ペット 防災グッズ リスト",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "飼い主自身の安全を前提に食料・水・薬・移動用品・避難先等を備える",
+        "sourceIds": [
+          "S9",
+          "S21"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/pet-disaster-kit-checklist.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "犬と猫のための水やフード、キャリーなどの避難用品"
+    }
+  },
+  {
+    "id": "pet-evacuation-together",
+    "slug": "pet-evacuation-together",
+    "title": "ペットとの同行避難とは？避難所で一緒に過ごせるとは限らない理由",
+    "summary": "ペットとの「同行避難」とは、飼い主がペットとともに安全な場所へ移動する避難行動を指します。避難先で必ず飼い主とペットが同じ居室で過ごせる、という意味ではありません。地域の受け入れルールを平常時に確認しておきましょう。",
+    "seoTitle": "ペットとの同行避難とは？避難所で一緒に過ごせるとは限らない理由",
+    "metaDescription": "ペットとの同行避難の意味と、避難所で同じ空間にいられるとは限らないことを解説。自治体の受け入れ条件や事前準備を確認しましょう。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "避難先を事前に確認したい飼い主",
+    "tags": [
+      "ペット 同行避難 同伴避難 違い"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-17",
+    "editionDate": "2027-01-17",
+    "publishedTimestamp": "2027-01-17T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "pet-disaster-kit-checklist",
+      "pets-earthquake-prediction",
+      "disaster-family-contact"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S9",
+        "label": "環境省｜ペットの災害対策",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/1_law/disaster.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S21",
+        "label": "環境省｜人とペットの災害対策ガイドライン〈一般飼い主編〉",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h3009a.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S22",
+        "label": "環境省｜ガイドラインの主な改訂ポイント（p.1）",
+        "href": "https://www.env.go.jp/content/900511449.pdf",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "同じ場所に避難することと、同じ部屋で過ごすこと",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "環境省の災害対策ガイドラインは、人の安全確保を前提として、ペットとの同行避難に備えることを案内しています。避難所では、動物が苦手な方やアレルギーのある方など、さまざまな事情の人が一緒に生活するため、受け入れの場所や方法にルールが設けられる場合があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "「同行避難可能」という表示だけで、ペットと同室で暮らせると判断しないようにしましょう。自治体によって呼び方や運用が異なる場合もあります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "平常時に自治体へ確認したいこと",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "指定避難所で犬や猫の同行避難を受け入れるか。",
+              "ペットが過ごす場所や、キャリー・ケージ等の条件。",
+              "飼い主が用意する必要がある水、食料、衛生用品など。",
+              "避難所の開設状況や受け入れ条件を確認できる情報源。",
+              "指定避難所以外の避難先や預け先を検討できるか。"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "避難所の開設や受け入れは災害の種類や被災状況にも左右されるため、事前確認と発災時の自治体からの案内を併せて確認してください。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "ペットが過ごせるよう普段から備える",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "慣れない場所で周囲に人や動物がいると、ペットにとって負担になる可能性があります。環境省の一般飼い主向けガイドラインでは、キャリー等に普段から慣らすことや、日頃の健康管理、身元表示、避難用品の準備が案内されています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "いつも使うキャリーやケージの状態を確認しておくこと、必要な物品をすぐに取り出せるようにしておくことなども、日々の備えになります。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "避難所以外の選択肢を確認する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "家族や知人宅など、災害の状況に応じた避難先を家族で相談しておくことも考えられます。ただし、避難先の安全や受け入れが確保されていることが前提です。避難所のペット受け入れが難しい場合、どこへ相談できるのか、平常時に自治体の案内を確認しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "まず人とペットの安全を",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "災害が発生した際には、家族と自身の安全確保を優先し、危険な状況で無理に自宅へ戻らないようにしてください。ペットと離れてしまった場合には、自治体の動物担当部署などへ相談しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "避難先が一つとは限りません。家族の状況や住んでいる地域に合わせて選択肢を確認し、ペットも人も安心して過ごせる備えを考えておきたいものです。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "防災制度・避難先",
+    "primaryKeyword": "ペット 同行避難 同伴避難 違い",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "同行避難はペットと移動する行動であり避難先で同居することを意味しない",
+        "sourceIds": [
+          "S9",
+          "S21",
+          "S22"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/pet-evacuation-together.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "犬と猫を連れ避難所の受け入れ場所の案内を受ける女性"
+    }
+  },
+  {
+    "id": "missing-pet-shelter-search",
+    "slug": "missing-pet-shelter-search",
+    "title": "犬・猫が保護されていないか調べるには？自治体の収容動物情報の探し方",
+    "summary": "犬や猫が迷子になったときは、迷子になった地域を管轄する保健所・動物愛護センターなどに連絡し、収容動物情報を確認しましょう。警察や動物病院などにも相談し、ウェブサイトの検索だけで見つからないと判断しないことが大切です。",
+    "seoTitle": "犬・猫が保護されていないか調べるには？自治体の収容動物情報の探し方",
+    "metaDescription": "迷子になった犬や猫が保護されていないか調べる際の、環境省の自治体案内、地域の動物愛護窓口、警察への連絡と検索時の注意点を紹介します。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "保護情報を照会したい飼い主",
+    "tags": [
+      "迷子犬 猫 保健所 収容情報 検索"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-18",
+    "editionDate": "2027-01-18",
+    "publishedTimestamp": "2027-01-18T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "found-lost-dog",
+      "lost-dog-preparation",
+      "dog-microchip"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S2",
+        "label": "環境省｜迷子にさせてしまったら",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/if.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S20",
+        "label": "環境省｜収容動物の情報を掲載している自治体リンク先一覧",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/link.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "自治体の案内をどこから探す？",
+        "blocks": [
+          {
+            "type": "link",
+            "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/link.html",
+            "label": "収容動物の情報を掲載する自治体へのリンク一覧",
+            "prefix": "環境省の収容動物検索情報サイトには、",
+            "suffix": "があります。迷子になった地域の都道府県や市など、該当する自治体の公式ページを確認する入口として利用できます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "住んでいる場所と、ペットがいなくなった場所が異なる場合には注意が必要です。旅行先で迷子になった場合などは、その地域の管轄を確認しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "似た犬・猫が掲載されていたら",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "掲載される情報は、自治体によって表示内容や更新の頻度が異なる場合があります。写真の毛色や柄、首輪の特徴、保護された日付や場所を見比べて、気になる情報があれば掲載元の公式窓口に問い合わせましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "写真だけで飼い主のペットだと断定せず、職員の案内に沿って確認します。本人確認や引取りの方法などは、窓口ごとの手順に従ってください。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "連絡するときに準備するとよい情報",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "いなくなった日時と場所、最後に見た状況。",
+              "動物の種類、性別、毛色や体格、見分けるための特徴。",
+              "最近の全身と顔の写真。",
+              "首輪・迷子札・鑑札等の有無。",
+              "マイクロチップの装着・登録状況と、飼い主の連絡先。"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "不明な項目を推測して伝えるより、分かるものと分からないものを整理するほうが確認しやすくなります。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "問い合わせ先を記録する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "複数の窓口へ相談するときは、連絡した日時と相談内容、次に確認することをメモしておきましょう。家族で分担する場合も、誰がどの窓口と連絡を取っているか共有すれば、同じ問い合わせを繰り返すことを減らせます。新たな目撃情報は日時・場所を記録し、必要に応じて関係機関へ追加で伝えてください。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "最新の掲載情報だけに頼らない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "保護された動物がすぐに一覧へ反映されるとは限りません。掲載されていない場合も、関係機関への連絡や相談を続けましょう。他の地域へ移動した可能性がある場合には、窓口に相談し、追加で確認すべき地域について助言を受けてください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "迷子になった後に慌てないためにも、環境省のリンク一覧や、住んでいる地域の動物愛護窓口を事前に確認することができます。"
+          },
+          {
+            "type": "link",
+            "href": "/column/dog-microchip/",
+            "label": "犬のマイクロチップって何？",
+            "prefix": "身元を確認するための手がかりを日頃から残しておくことは、発見された場合にも役立ちます。マイクロチップについては",
+            "suffix": "でご紹介しています。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "自治体の情報検索・相談",
+    "primaryKeyword": "迷子犬 猫 保健所 収容情報 検索",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "迷子となった地域の窓口に連絡。環境省は自治体の収容動物情報へのリンクを公開",
+        "sourceIds": [
+          "S2",
+          "S20"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/missing-pet-shelter-search.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "自治体の収容動物情報と愛犬の写真を照合する飼い主"
+    }
+  },
+  {
+    "id": "older-person-lost-approach",
+    "slug": "older-person-lost-approach",
+    "title": "道に迷っている高齢の方を見かけたら？安心してもらう声かけと連絡先",
+    "summary": "道に迷っているように見える高齢の方を見かけたら、周囲の安全を確認し、本人の意思を尊重しながら落ち着いて声をかけましょう。無理に行き先を決めたり移動させたりせず、必要なときには警察や救急など適切な窓口へ相談します。",
+    "seoTitle": "道に迷っている高齢の方を見かけたら？安心してもらう声かけと連絡先",
+    "metaDescription": "道に迷っているように見える高齢の方に接する際の配慮。本人の意思と安全を尊重し、必要に応じて警察など適切な窓口に連絡する考え方です。",
+    "category": "elderly-dementia",
+    "primaryAudience": "personal",
+    "audienceDescription": "外で困っている高齢の人を見かけた人",
+    "tags": [
+      "高齢者 道に迷っている 声かけ"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-19",
+    "editionDate": "2027-01-19",
+    "publishedTimestamp": "2027-01-19T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "unidentified-elderly",
+      "monitoring-and-surveillance"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S12",
+        "label": "厚生労働省｜認知症の人の日常生活・社会生活における意思決定支援ガイドライン（第2版、p.8）",
+        "href": "https://www.mhlw.go.jp/content/12300000/001484891.pdf#page=10",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S23",
+        "label": "東京都｜認知症高齢者等の行方不明・身元不明について",
+        "href": "https://www.ninchishounavi.metro.tokyo.lg.jp/torikumi/yukuefumei/",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S13",
+        "label": "警察庁｜ご意見・ご要望等",
+        "href": "https://www.npa.go.jp/goiken_notes.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S14",
+        "label": "総務省消防庁｜119番緊急通報",
+        "href": "https://www.fdma.go.jp/mission/enrichment/kyukyumusen_kinkyutuhou/119.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S38",
+        "label": "警視庁｜こんなときこそ110番",
+        "href": "https://www.keishicho.metro.tokyo.lg.jp/jiken_jiko/110/110_110.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "まず、困っているかを尋ねる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "立ち止まって周囲を見ている方が、必ずしも道に迷っているとは限りません。待ち合わせをしていたり、休憩していたりすることもあります。見た目だけで認知症などを判断しないようにしましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "助けが必要そうな場合には「何かお困りですか」「お手伝いできることはありますか」など、ご本人が答えやすい言葉を選びます。大きな声で一方的に話しかけたり、何度も急かしたりしないことも大切です。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "本人の話を聞く",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "厚生労働省の意思決定支援ガイドラインは、認知症の方の意思を尊重し、本人が意思を表明できるよう支援する考え方を示しています。身元や行き先がはっきりしない場面でも、本人の希望や話をできる範囲で聞いてみましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "個人情報をほかの人に聞こえる形で尋ねたり、写真をSNSへ投稿したりする必要はありません。連絡先の確認が難しい場合は、適切な機関への相談を優先してください。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "どこに相談する？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "東京都の案内では、身元不明の認知症のある方について、警察へ連絡するよう示しています。自治体の事情により相談先や支援の体制は異なります。本人が帰宅先を思い出せないなど、安全に移動できるか心配なときは、警察へ状況を相談しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "身元が分からない場合は警察へ連絡してください。けが、意識の異変など救急対応が必要な場合には119番で救急を求め、指令員の案内に従ってください。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "本人が助けを望まない場合は",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "声をかけても助けを望んでいないことがあります。明らかな危険がない場合には、その意思を尊重し、無理に質問を続けないようにしましょう。一方で事故などの危険が迫っている場合には、自分も危険に近づかず、必要な公的窓口に状況を伝えてください。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "地域でできる見守りは、人との関わりから",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "本人の身につけた連絡手段があり、安全に確認できる場合には、本人の意思を確かめながら家族などへつなぐことも考えられます。ただし、連絡がつくだけで緊急時の対応がすべて終わるわけではありません。"
+          },
+          {
+            "type": "link",
+            "href": "/column/unidentified-elderly/",
+            "label": "身元不明の高齢者を探す方法",
+            "suffix": "では、警察や自治体による支援についても紹介しています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "知らない人に声をかけることには戸惑いもあるでしょう。本人の尊厳と自分の安全を大切にしながら、必要な支援先につなげることが、地域の見守りの一つになります。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "発見者・地域の支援",
+    "primaryKeyword": "高齢者 道に迷っている 声かけ",
+    "topicClusterId": "january-2027-elderly-dementia",
+    "claims": [
+      {
+        "text": "本人の意思に配慮する。東京都は身元不明の認知症のある方の相談先として警察を案内",
+        "sourceIds": [
+          "S12",
+          "S23"
+        ],
+        "verified": true
+      },
+      {
+        "text": "警察・119は状況に応じて利用する公的窓口",
+        "sourceIds": [
+          "S13",
+          "S14",
+          "S38"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/older-person-lost-approach.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "屋外で困っている高齢の方に穏やかに声をかける女性"
+    }
+  },
+  {
+    "id": "dog-license-vaccine-tag-idtag",
+    "slug": "dog-license-vaccine-tag-idtag",
+    "title": "犬の鑑札と注射済票、迷子札はどう違う？身元表示の役割を整理",
+    "summary": "犬の鑑札や狂犬病予防注射済票は、公的な登録や予防注射に関わる識別票です。迷子札は、発見後の飼い主への連絡を助ける身元表示として使われます。役割が異なるため、迷子札を付けたことだけで必要な法令上の手続きが完了するわけではありません。",
+    "seoTitle": "犬の鑑札と注射済票、迷子札はどう違う？身元表示の役割を整理",
+    "metaDescription": "犬の鑑札、狂犬病予防注射済票、迷子札、マイクロチップの違いを整理。自治体への確認が必要な制度と、発見後につながる連絡手段を区別します。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "犬の登録と身元表示を確認する飼い主",
+    "tags": [
+      "犬 鑑札 注射済票 迷子札 違い"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-20",
+    "editionDate": "2027-01-20",
+    "publishedTimestamp": "2027-01-20T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "pet-microchip-registration-certificate",
+      "dog-microchip",
+      "lost-dog-preparation"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S1",
+        "label": "環境省｜迷子にさせないために",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/how.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S4",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録について",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S7",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録に関するQ&A",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip_qa.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S24",
+        "label": "厚生労働省｜犬の鑑札、注射済票について",
+        "href": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/rabies_vaccination-tag.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "鑑札と注射済票の役割",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "狂犬病予防法に基づき、犬の飼い主には登録、原則として毎年の狂犬病予防注射、鑑札と注射済票の装着の義務があります。鑑札は登録、注射済票は予防注射を受けたことを示す標識です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "鑑札や注射済票の番号により、関係機関が登録された飼い主を確認する手がかりを得られる場合があります。発見した人が直接電話番号を知るために記載されたものではありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "迷子札との違いを整理",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "迷子札との違いを整理",
+            "headers": [
+              "種類",
+              "主な役割"
+            ],
+            "rows": [
+              [
+                "鑑札",
+                "犬の登録に関する識別"
+              ],
+              [
+                "注射済票",
+                "予防注射に関する識別"
+              ],
+              [
+                "迷子札",
+                "発見した人が飼い主への連絡手段などを確認する"
+              ],
+              [
+                "マイクロチップ",
+                "専用機器で識別番号を読み取って、登録情報と照合する"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "マイクロチップについては、国の登録制度と自治体の犬の登録を連携させる狂犬病予防法の特例があります。適用条件があるため、犬の登録や鑑札などについては、住んでいる自治体の案内を確認してください。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "なぜ複数の身元表示を考えるの？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "迷子札は、発見者からの連絡のきっかけになる一方、首輪とともに脱落する可能性もあります。識別番号や登録情報を使う方法とは、連絡までに必要となる機器や手順も違います。"
+          },
+          {
+            "type": "paragraph",
+            "text": "環境省は、脱落しやすい身元表示器具とマイクロチップ等の併用をすすめています。一つの手段にすべての役割を求めるのではなく、法律に基づく手続きと、発見された後に連絡を受ける備えを区別して整理しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "犬の登録方法が自治体によって異なることはある？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "特例の条件を満たす犬では、マイクロチップが鑑札とみなされます。ただし、予防注射や注射済票の装着の義務がなくなるわけではありません。転居した際などは、新しい自治体が特例を利用しているかも含め、鑑札や注射済票の扱いを公式案内で確認し、以前の地域と同じだと決めつけないようにしてください。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "登録内容と形状も確認",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "引越しや飼い主の変更などがあった場合は、自治体への登録内容とマイクロチップの登録先を確認します。装具については、犬が安全に身につけられること、破損していないことを日頃から点検します。"
+          },
+          {
+            "type": "link",
+            "href": "/column/dog-microchip/",
+            "label": "犬のマイクロチップって何？",
+            "suffix": "も参考にしながら、犬に必要な制度上の手続きと迷子に備えるための手段を、改めて確認してみてください。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "制度・身元表示の役割",
+    "primaryKeyword": "犬 鑑札 注射済票 迷子札 違い",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "鑑札と注射済票は登録・注射に関する識別票、特例制度がある",
+        "sourceIds": [
+          "S24",
+          "S4",
+          "S7"
+        ],
+        "verified": true
+      },
+      {
+        "text": "迷子札等の身元表示とマイクロチップには異なる役割がある",
+        "sourceIds": [
+          "S1",
+          "S4"
+        ],
+        "verified": true
+      },
+      {
+        "text": "鑑札（特例ではマイクロチップ）・注射済票の装着、原則毎年の予防注射は義務",
+        "sourceIds": [
+          "S24",
+          "S4"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/dog-license-vaccine-tag-idtag.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "犬と飼い主の前に首輪と3種類の識別票が並ぶイメージ"
+    }
+  },
+  {
+    "id": "found-cat-owner-contact",
+    "slug": "found-cat-owner-contact",
+    "title": "迷子かもしれない猫を見つけたら？飼い猫かどうかと相談先の考え方",
+    "summary": "屋外で猫を見かけても、飼い猫が迷子になっているのか、地域にいる猫なのか、見た目だけで判断できない場合があります。危険な状況でないかを安全な範囲で確認し、必要に応じて地域の動物愛護窓口や警察へ相談しましょう。",
+    "seoTitle": "迷子かもしれない猫を見つけたら？飼い猫かどうかと相談先の考え方",
+    "metaDescription": "屋外で猫を見かけたとき、飼い主がいるかを見た目だけで決めつけず、安全に状況を確認して自治体や警察へ相談する際のポイントを紹介します。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "外で迷子と思われる猫を見かけた人",
+    "tags": [
+      "迷子猫 見つけたら"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-21",
+    "editionDate": "2027-01-21",
+    "publishedTimestamp": "2027-01-21T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "missing-pet-shelter-search",
+      "cats-small-hiding-spaces",
+      "dog-microchip"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S3",
+        "label": "長野県｜ペットを保護した方へ",
+        "href": "https://www.pref.nagano.lg.jp/shokusei/kurashi/aigo/aigo/maigodoubutsu.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S5",
+        "label": "環境省｜猫の飼い主のみなさんへ（p.4）",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h2609/pdf/04.pdf#page=1",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S2",
+        "label": "環境省｜迷子にさせてしまったら",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/if.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S4",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録について",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S7",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録に関するQ&A",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip_qa.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "首輪がない猫は飼い主がいない？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "首輪がないことだけで飼い主がいないと判断することはできません。首輪は外れることがあり、室内で生活する猫が屋外へ出てしまった場合も考えられます。反対に、首輪をしているからといって、必ず迷子であるとは限りません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "そのため、見かけた地域や猫の状態、首輪等の有無、安全な場所にいるかといった情報を整理し、分かる事実をもとに相談してください。けがなどが疑われる場合は、動物愛護窓口や動物病院等に状況を伝え、対応を確認しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "無理に捕まえようとしない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "猫が人に慣れているように見えても、突然近づけば逃げたり、防御のために反応したりすることがあります。交通のある場所や他人の敷地では、自分と周囲の安全にも注意します。個人で捕獲しようとする前に、関係機関への相談を優先しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "保護した場合の届出や受け入れについては地域によって異なるため、自治体と警察に確認してください。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "伝える情報は具体的に、決めつけずに",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "目撃した時刻、場所、毛色と柄、体格、首輪の有無など、確認できた情報を伝えます。写真を共有する場合も、民家の住所や通行人の顔など、不要な個人情報が含まれないように配慮しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "似た猫の写真を見た人から問い合わせがあった場合にも、写真だけで飼い主と断定せず、関係機関と相談して確認してください。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "首輪を見つけても番号が読めない場合",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "猫が人に近づかず、首輪や札の情報を確認できないこともあります。無理に確認せず、分かる範囲の特徴や写真を窓口に伝えてください。時間をおいて別の場所で見かけた場合は、同じ猫かどうか確実でないことも伝えると、情報を整理しやすくなります。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "マイクロチップや迷子札が役立つ場面",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "迷子札は飼い主への連絡の手がかりになり、マイクロチップは専用機器で番号を読み取ることで個体を識別するために使われます。マイクロチップは外から見ただけで有無を確認することはできません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "環境省は室内飼いの猫にも身元表示を行うことを勧めています。猫が屋外にいるからといって状況を決めつけず、必要なときに安全に相談できることが、人と動物の双方にとって大切です。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "発見者・猫",
+    "primaryKeyword": "迷子猫 見つけたら",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "室内飼いの猫にも所有明示が案内される。首輪が外れる場合がある",
+        "sourceIds": [
+          "S5"
+        ],
+        "verified": true
+      },
+      {
+        "text": "保護した場合は地域の警察と動物愛護窓口へ相談",
+        "sourceIds": [
+          "S3",
+          "S2"
+        ],
+        "verified": true
+      },
+      {
+        "text": "マイクロチップの識別番号は専用機器で読み取る",
+        "sourceIds": [
+          "S4",
+          "S7"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/found-cat-owner-contact.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "歩道で猫を離れた位置から見守り電話をする女性"
+    }
+  },
+  {
+    "id": "child-school-route-help-points",
+    "slug": "child-school-route-help-points",
+    "title": "子ども110番の家とは？登下校中に助けを求められる場所を親子で確認",
+    "summary": "子ども110番の家は、身の危険を感じた子どもが助けを求められる地域の協力先です。通学路を親子で歩き、実際に助けを求められる場所と、困ったときの行動を一緒に確認しましょう。",
+    "seoTitle": "子ども110番の家とは？登下校中に助けを求められる場所を親子で確認",
+    "metaDescription": "子ども110番の家は、身の危険を感じた子どもが助けを求められる地域の協力先です。通学路を親子で歩き、実際に助けを求められる場所と、困ったときの行動を一緒に確認しましょう。",
+    "category": "family-care",
+    "primaryAudience": "personal",
+    "audienceDescription": "登下校する小学生と保護者",
+    "tags": [
+      "子ども110番の家 登下校"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-22",
+    "editionDate": "2027-01-22",
+    "publishedTimestamp": "2027-01-22T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "children-belongings-name-privacy",
+      "school-contact-list-privacy",
+      "community-connections-daily-life"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S36",
+        "label": "警察庁｜子ども110番の家",
+        "href": "https://www.npa.go.jp/safetylife/seianki62/pdf/kodomo110-1.pdf#page=2",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S37",
+        "label": "こども家庭庁｜登下校の安全Q＆A",
+        "href": "https://www.cfa.go.jp/policies/child-safety/bouhan/Q%EF%BC%86A",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "地域の大人につながるための仕組み",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "登下校の途中、子どもが怖い思いをしたとき、家や学校まで戻らなくても周囲の大人に助けを求められる場所を知っていると行動を考えやすくなります。警察庁が案内する子ども110番の家は、危険を感じて助けを求める子どもを保護し、警察や学校、家庭などへ連絡する地域の協力活動です。サービス内容や表示、協力先は地域で確認する必要があります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "通学路を親子で歩いてみる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "こども家庭庁は、子どもが一人で歩く区間や、危険を感じた際に助けを求められる場所を家庭で確認することを勧めています。地図上の距離だけでなく、子どもの目線で周りを見ながら歩いてみましょう。普段通る道でも、時間帯によって開いている施設や人通りが違うことがあります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "困ったことを言葉にする練習",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "親子で、困ったときにどんなふうに相談すればよいかを話してみます。「助けてください」「怖いことがありました」と伝えるだけでも、話し始めるきっかけになります。長い説明を暗記させるより、まず信頼できる大人に知らせることを確認しましょう。協力先が不在だった場合に、別の安全な場所へ助けを求められることも伝えておきます。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "家庭と学校の連絡も見直す",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "通学途中の困りごとを家庭で聞いたときは、必要に応じて学校や警察へ情報を共有します。家族の連絡先を持たせる場合も、誰に見られてよい情報かを考え、住所や電話番号を不必要に公開しないよう工夫しましょう。子ども自身が安心して説明できる方法を選ぶことが大切です。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "子どものせいにしない備え",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "どれだけ親子で確認していても、子どもが怖い場面ですぐ言葉を出せるとは限りません。地域の仕組みも含めて複数の相談先を知り、困ったことがあれば話してよいと伝え続けましょう。通学路を見直す機会は、危険を伝えるだけでなく、日頃の地域との関わりを考える時間にもなります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "例えば、通学路の協力先を見つけたら、そこがどのようなときに助けを求める場所なのか、学校の案内や自治体の資料で確認します。日常的に立ち寄ってよい場所という意味ではありません。家庭で確認した内容は、進級や通学路の変更時に見直すとよいでしょう。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "地域の安全・事前準備",
+    "primaryKeyword": "子ども110番の家 登下校",
+    "topicClusterId": "january-2027-family-care",
+    "claims": [
+      {
+        "text": "子ども110番の家は危険を感じて逃れてきた子どもを保護し警察等へ連絡する地域の活動",
+        "sourceIds": [
+          "S36"
+        ],
+        "verified": true
+      },
+      {
+        "text": "こども家庭庁は一人区間や助けを求める場所を親子で確認することを案内",
+        "sourceIds": [
+          "S37"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/child-school-route-help-points.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "通学路を一緒に歩いて助けを求められる場所を確認する親子"
+    }
+  },
+  {
+    "id": "elderly-family-care-role-sharing",
+    "slug": "elderly-family-care-role-sharing",
+    "title": "親の介護を家族で分担するには？連絡窓口と役割の決め方",
+    "summary": "親の介護を一人で抱え込まないために、本人の希望を中心に、家族ができる仕事と専門職に相談する仕事を整理しましょう。日常の連絡窓口と緊急時の連絡担当を分けて決める方法もあります。",
+    "seoTitle": "親の介護を家族で分担するには？連絡窓口と役割の決め方",
+    "metaDescription": "親の介護を一人で抱え込まないために、本人の希望を中心に、家族ができる仕事と専門職に相談する仕事を整理しましょう。日常の連絡窓口と緊急時の連絡担当を分けて決める方法もあります。",
+    "category": "elderly-dementia",
+    "primaryAudience": "personal",
+    "audienceDescription": "親の介護や見守りを兄弟姉妹などで担う家族",
+    "tags": [
+      "親 介護 家族 役割分担"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-23",
+    "editionDate": "2027-01-23",
+    "publishedTimestamp": "2027-01-23T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "community-support-center-consultation",
+      "elderly-monitoring",
+      "monitoring-and-surveillance"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S33",
+        "label": "厚生労働省｜介護休業",
+        "href": "https://www.mhlw.go.jp/seisakunitsuite/bunya/koyou_roudou/koyoukintou/ryouritsu/kaigo/leave/index.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S27",
+        "label": "厚生労働省｜地域包括ケアシステム",
+        "href": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "家族の誰かに任せきりになっていない？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "親の近くに住んでいる人に通院や電話対応が集中することがあります。一方で遠方に住む家族も、情報を整理したり、相談先を調べたり、本人と定期的に話したりすることはできるかもしれません。距離や仕事の都合によってできることが違うため、全員で同じ仕事を分けるより、具体的にできることを出し合ってみましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "まず本人の望む暮らしを聞く",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "介護の役割を決める前に、本人が続けたい日課や、自分で行いたいこと、家族に手伝ってほしいことを話し合います。本人を抜きに生活を決めないようにしましょう。家族が善意で手伝うことでも、本人にとって必要とは限りません。状況が変わったときには、本人と相談して見直す余地を残します。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "日々の連絡と緊急時の連絡を分ける",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "普段の予定を確認する人、福祉の相談先とやり取りする人、緊急時に最初に連絡を受ける人を整理します。主担当が仕事中などで対応できない時間帯があるなら、代わりに対応できる人も話し合ってください。家族で共有するメモには担当だけでなく、更新日も記載します。医療や介護の情報は必要な人に限定し、外部に公開する資料とは分けます。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "家族以外の相談先を持つ",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "厚生労働省は仕事と介護の両立を考える際、地域包括支援センターやケアマネジャー等への相談、介護サービスの手配、家族での分担を案内しています。家族だけでは対応が難しいことは専門職へ相談し、利用できる制度を確認しましょう。仕事との両立が必要なら勤め先の制度も確認します。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "無理なく続けられるか定期的に確認する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "決めた担当者がいつまでも同じ状況とは限りません。遠方の家族の帰省や生活の変化などの節目に、負担の偏りが生じていないかを確かめます。誰かができなくなったときに責めるのではなく、次の方法を一緒に考えられる体制を目指しましょう。本人も家族も、無理を重ねずに生活を続けるための話し合いです。"
+          },
+          {
+            "type": "paragraph",
+            "text": "家族で予定を共有する際には、本人の生活の細かな様子すべてを記録する必要はありません。何のために情報を共有するのかを明確にし、連絡の重複を減らすという目的に沿って、共有する項目や頻度を決めることをおすすめします。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "介護準備・家族連携",
+    "primaryKeyword": "親 介護 家族 役割分担",
+    "topicClusterId": "january-2027-elderly-dementia",
+    "claims": [
+      {
+        "text": "厚生労働省は介護休業の活用ポイントに専門職への相談や家族での介護分担を挙げている",
+        "sourceIds": [
+          "S33"
+        ],
+        "verified": true
+      },
+      {
+        "text": "地域包括支援センターは高齢者の総合相談等を担う",
+        "sourceIds": [
+          "S27"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/elderly-family-care-role-sharing.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "高齢の本人と家族が食卓で介護の役割を話し合う様子"
+    }
+  },
+  {
+    "id": "new-pet-identification-checklist",
+    "slug": "new-pet-identification-checklist",
+    "title": "犬・猫を迎えたら最初に確認したい身元表示と登録のこと",
+    "summary": "犬や猫を新しい家族として迎えたときは、安全に暮らせる環境づくりと併せて、所有者の登録情報や身元表示を確認しましょう。マイクロチップが装着されている場合は、国の制度への登録状況を確認し、必要な登録や変更登録を行いましょう。",
+    "seoTitle": "犬・猫を迎えたら最初に確認したい身元表示と登録のこと",
+    "metaDescription": "新しく犬や猫を家族に迎える際、マイクロチップの登録先、犬の自治体登録、迷子札、写真、脱走予防を確認するチェックリストです。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "犬猫を新しく迎えた飼い主",
+    "tags": [
+      "犬 猫 迎えたら 迷子札 登録"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-24",
+    "editionDate": "2027-01-24",
+    "publishedTimestamp": "2027-01-24T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "pet-microchip-registration-certificate",
+      "dog-microchip",
+      "lost-dog-preparation"
+    ],
+    "relatedService": null,
+    "relatedLinks": [
+      {
+        "href": "/use-cases/pets/",
+        "label": "犬・猫の迷子対策ページ"
+      }
+    ],
+    "sources": [
+      {
+        "id": "S4",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録について",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S7",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録に関するQ&A",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip_qa.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S25",
+        "label": "環境省｜家庭動物等の飼養及び保管に関する基準",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/2_data/laws/nt_r02_21_1.pdf",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S1",
+        "label": "環境省｜迷子にさせないために",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/how.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S24",
+        "label": "厚生労働省｜犬の鑑札、注射済票について",
+        "href": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/rabies_vaccination-tag.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S41",
+        "label": "e-Gov法令検索｜動物の愛護及び管理に関する法律（第7条、第39条の5・6）",
+        "href": "https://laws.e-gov.go.jp/law/348AC1000000105?occasion_date=20261124",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "迎えた日から始める環境づくり",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "初めての住まいでは、犬や猫が環境に慣れるまで時間がかかることがあります。安全に落ち着ける場所を用意し、玄関や窓、庭などの出入口を確認します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "家族の誰が世話をするか、扉を開けるときに何を確認するか、散歩や外出時に誰が装具を確認するかを話し合っておきましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "マイクロチップの登録情報を確かめる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "環境省は、2022年6月1日からの制度で、ブリーダーやペットショップ等で販売される犬や猫へのマイクロチップ装着が義務化されたこと、購入した飼い主が自身の情報へ変更登録する必要があることを案内しています。"
+          },
+          {
+            "type": "paragraph",
+            "text": "販売業者以外の一般の飼い主には装着の努力義務があり、新たに装着した場合の登録は義務です。国の制度で登録済みの犬・猫を登録証明書とともに譲り受けた場合は原則取得から30日以内に変更登録が必要です（それより前に譲渡する場合は譲渡日まで）。国の制度と民間登録は別なので、書類を確認し、指定登録機関や獣医師へ相談しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "犬の場合には、自治体の登録や狂犬病予防注射などに関する手続きも必要です。マイクロチップ制度と犬の登録を連携させる特例の適用は、住んでいる自治体の案内で確認しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "身元表示のためにできる準備",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "最近の全身写真と顔、毛色や柄が分かる写真を保存する。",
+              "連絡先や登録証明書を確認し、必要な手続きを行う。",
+              "首輪やハーネスを使う場合、体格や生活環境に合うか確認する。",
+              "迷子札などの表面や、スキャン後に表示される情報を確かめる。",
+              "迷子になった場合に相談する地域の関係機関を確認する。"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "首輪や迷子札とマイクロチップでは、発見した後に確認できる情報や必要な機器が異なります。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "書類がそろっていない場合は",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "譲渡や購入時にどの書類が渡されたか分からない場合は、譲渡元や登録先、獣医師に確認して、必要な手順を整理します。書類がないことだけで登録の有無を決めつけず、誰の名義で登録されているかなど、公式案内で確認できる項目から進めましょう。記録は安全な場所に保管してください。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "新しい暮らしに合った備えを",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "犬や猫の適正な飼養には、将来にわたって健康と安全を守ることも含まれます。迎えた時点の準備だけで終わらず、成長や引越しなどで暮らしが変わるたびに見直すことが大切です。"
+          },
+          {
+            "type": "link",
+            "href": "/use-cases/pets/",
+            "label": "犬・猫の迷子対策ページ",
+            "suffix": "も参考にしてみてください。大切な家族とこれから長く暮らすための、小さな備えから始めましょう。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "迎え入れ・初期準備",
+    "primaryKeyword": "犬 猫 迎えたら 迷子札 登録",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "国の制度で登録済み犬猫の譲受け・購入と登録手続き、犬登録の特例",
+        "sourceIds": [
+          "S4",
+          "S7",
+          "S24"
+        ],
+        "verified": true
+      },
+      {
+        "text": "人と動物の共生・終生飼養と身元表示の考え方",
+        "sourceIds": [
+          "S25",
+          "S1"
+        ],
+        "verified": true
+      },
+      {
+        "text": "一般飼い主の装着は努力義務、新たな装着後の登録は義務。登録済み犬猫の取得後の変更登録は原則30日以内",
+        "sourceIds": [
+          "S7",
+          "S41"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/new-pet-identification-checklist.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "犬と猫のそばで引継ぎ書類を確認する飼い主"
+    }
+  },
+  {
+    "id": "umbrella-mixup-prevention",
+    "slug": "umbrella-mixup-prevention",
+    "title": "傘の取り違えを防ぐには？目印のつけ方と、もしなくしたときの備え",
+    "summary": "傘の取り違えを防ぐには、自分の傘だとひと目で分かる目印を付け、傘立てに置くときにどこへ置いたか確認する習慣を持つことが役立ちます。ほかの人にも区別できる工夫を考えると、誤って持っていかれる事態にも備えられます。",
+    "seoTitle": "傘の取り違えを防ぐには？目印のつけ方と、もしなくしたときの備え",
+    "metaDescription": "似た傘の取り違えを減らすため、見分けやすい目印や置き場所の覚え方を紹介。なくしたときの相談先と個人情報の扱いも考えます。",
+    "category": "lost-items",
+    "primaryAudience": "personal",
+    "audienceDescription": "傘の取り違えに備えたい人",
+    "tags": [
+      "傘 取り違え 防止 目印"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-25",
+    "editionDate": "2027-01-25",
+    "publishedTimestamp": "2027-01-25T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "lost-item-preparation",
+      "why-we-misplace-things"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S16",
+        "label": "警察庁｜落とし物の届出・検索",
+        "href": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/ishitsu-todokedekensaku.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "似た傘を見分けるのが難しい理由",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "透明な傘や同じ色の折り畳み傘は、離れて見ると区別しにくいものです。店や職場の傘立てには、普段見慣れた自分の傘と似たものが並んでいることもあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "傘を選ぶ前に、どの場所に置いたか思い出し、持ち手や特徴を確認するようにしましょう。見た目がそっくりでも、似ているという理由だけで自分の傘と決めつけないことが大切です。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "目印は分かりやすく、負担なく",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "持ち手の色、ストラップ、小さな目印など、閉じた状態でも認識しやすいものを考えてみてください。装着物が外れてしまったり、使いにくくなったりしないよう、日常的に点検できることも重要です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "名前や電話番号などを記載すると、見つけた方から連絡を受けられる可能性があります。一方、公共の傘立てなどに置く際は、情報がほかの人から見えることも考慮してください。必要な情報だけを使うなど、公開したくない情報とのバランスを考えましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "なくしたと気づいたら",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "最後に使った場所、置いた場所、傘の特徴を整理してみましょう。飲食店や施設に置いた場合は、その施設の窓口への問い合わせが役立つことがあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "警察庁では、落とし物の届出や検索の案内を公開しています。該当する都道府県警察の情報を確認し、必要な届出を行いましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "公共の場所で他人の傘と気づいたら",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "自宅に帰ってから、自分の傘ではないと気づく場合もあります。その際は、当初置いていた施設に状況を相談し、必要な対応を確認してください。似た傘が置いてあるという理由だけで、別の傘と勝手に交換することは避けましょう。自分の傘の目印を分かりやすくしておくことは、こうした間違いに気づく助けにもなります。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "買い替える前に、次のための仕組みを",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "新しい傘を買った際に、目印を最初から付けておくこともできます。折り畳み傘の場合は、使い終わったらバッグの決めた場所へ戻したり、入店時に傘をどこへ置いたか確認したりする習慣を考えてみましょう。"
+          },
+          {
+            "type": "link",
+            "href": "/column/lost-item-preparation/",
+            "label": "鍵や財布をなくさないための対策",
+            "prefix": "傘の取り違えには、忘れないための工夫と、ほかの人が間違えないための工夫の両方が必要です。",
+            "suffix": "にも、日常の持ち物を見直すヒントをまとめています。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "日常の紛失防止",
+    "primaryKeyword": "傘 取り違え 防止 目印",
+    "topicClusterId": "january-2027-lost-items",
+    "claims": [
+      {
+        "text": "落とし物の届出・検索窓口が案内されている",
+        "sourceIds": [
+          "S16"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/umbrella-mixup-prevention.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "傘立てに並ぶ似た傘を目印で見分ける人"
+    }
+  },
+  {
+    "id": "pet-id-tag-personal-info",
+    "slug": "pet-id-tag-personal-info",
+    "title": "迷子札には何を書く？ペットの名前・連絡先と個人情報の考え方",
+    "summary": "迷子札に載せる情報を考えるときは、発見者が身元表示だと気づき、飼い主へ連絡できることを重視しましょう。ペットの名前だけで連絡先が分からない場合もあれば、公開する個人情報を増やしすぎると不安が生じる場合もあります。",
+    "seoTitle": "迷子札には何を書く？ペットの名前・連絡先と個人情報の考え方",
+    "metaDescription": "迷子札に載せる情報を、ペットの判別、発見者への案内、飼い主への連絡に分けて整理。住所や電話番号の公開範囲も考えます。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "迷子札の記載内容に悩む飼い主",
+    "tags": [
+      "迷子札 何を書く 電話番号"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-26",
+    "editionDate": "2027-01-26",
+    "publishedTimestamp": "2027-01-26T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "pet-id-tag-guide",
+      "pet-qr-id-tag-test",
+      "phone-number-personal-information"
+    ],
+    "relatedService": null,
+    "relatedLinks": [
+      {
+        "href": "/use-cases/pets/",
+        "label": "犬・猫の迷子対策ページ"
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "label": "環境省｜迷子にさせないために",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/how.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S8",
+        "label": "株式会社QRing｜つながるQR 犬・猫の迷子対策",
+        "href": "https://www.qring.jp/use-cases/pets/",
+        "checkedAt": "2026-12-25",
+        "kind": "service-information"
+      },
+      {
+        "id": "S10",
+        "label": "警視庁｜QRコードを利用する時の注意点",
+        "href": "https://www.keishicho.metro.tokyo.lg.jp/kurashi/cyber/notes/qrcord.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S41",
+        "label": "e-Gov法令検索｜動物の愛護及び管理に関する法律（第7条、第39条の5・6）",
+        "href": "https://laws.e-gov.go.jp/law/348AC1000000105?occasion_date=20261124",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S24",
+        "label": "厚生労働省｜犬の鑑札、注射済票について",
+        "href": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/rabies_vaccination-tag.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S4",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録について",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "ペットの名前と連絡先は役割が違う",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "ペットの名前は、動物を見分ける手がかりになることがあります。しかし、同じ名前の犬や猫もいるので、名前だけで飼い主を特定することはできません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "また、電話番号を表面に書く方法には、発見者がその番号を見て連絡できる利点があります。一方、散歩や外出時にも情報が見える可能性があることを理解しておく必要があります。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "記載する目的から選ぶ",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "記載する目的から選ぶ",
+            "headers": [
+              "目的",
+              "考えられる情報"
+            ],
+            "rows": [
+              [
+                "何のための札か伝える",
+                "迷子時の連絡用であることが分かる案内"
+              ],
+              [
+                "ペットを見分ける",
+                "名前など必要な情報"
+              ],
+              [
+                "飼い主につなぐ",
+                "現在利用している連絡先、連絡方法を示すQRコード等"
+              ],
+              [
+                "公的な身元確認",
+                "鑑札等の表示やマイクロチップの登録情報（登録証明書は手元で管理）"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "大切なのは、表面に載せられる情報をすべて入れることではなく、発見した人に何をしてほしいのかが伝わることです。小さな札に文字を詰め込みすぎると見分けにくくなる場合もあります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "QRコードなら番号を見せなくてよい？",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "QRコードを取り入れる方法では、表面に電話番号を直接載せずに連絡手段を示すこともできます。ただし、表示先に番号や住所が記載されている場合、そのページを見た人は内容を確認できます。スキャン後の画面まで含めて公開範囲を確認しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "つながるQRでは、発見者が登録済みQRコードをスキャンし、発信をタップすると、プライバシー電話番号で登録先につながります。双方の本来の番号は相手に表示されません。一般向けは正式リリース準備中で、発見者の操作と登録先の応答が必要です。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "文字数を絞るときの考え方",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "名前や連絡方法など、発見者が確認する必要のある情報と、身元を確認するために飼い主が手元で管理する情報を分けてみましょう。例えば登録証明書の内容まで小さな迷子札の面に詰め込む必要はありません。必要な身元表示や法令上の手続きを確認したうえで、発見者に伝える案内を分かりやすくします。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "身元表示は法令や安全性も考えて",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "動物愛護管理法第7条第6項では、所有者を明らかにするための措置を講じる努力義務が定められています。犬の鑑札・注射済票の装着やマイクロチップの登録等には別の法令上の条件があります。つながるQRはこれらを代替するものではありません。"
+          },
+          {
+            "type": "link",
+            "href": "/use-cases/pets/",
+            "label": "犬・猫の迷子対策ページ",
+            "suffix": "では、番号を公開しない連絡手段についても紹介しています。迷子札を選ぶ際には、記載した情報が今の生活に合っているか、変更したときに更新できるかまで確かめてみてください。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "記載内容・プライバシー",
+    "primaryKeyword": "迷子札 何を書く 電話番号",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "所有者明示は動物愛護管理法上の努力義務",
+        "sourceIds": [
+          "S1",
+          "S41"
+        ],
+        "verified": true
+      },
+      {
+        "text": "QRコード先の安全確認が必要",
+        "sourceIds": [
+          "S10"
+        ],
+        "verified": true
+      },
+      {
+        "text": "つながるQRは番号非公開で発見者操作と登録先の応答が必要",
+        "sourceIds": [
+          "S8"
+        ],
+        "verified": true
+      },
+      {
+        "text": "犬の鑑札・注射済票とマイクロチップ登録には別途法令上の条件がある",
+        "sourceIds": [
+          "S24",
+          "S4"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/pet-id-tag-personal-info.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "犬のそばで迷子札を確認する飼い主"
+    }
+  },
+  {
+    "id": "emergency-call-describe-location",
+    "slug": "emergency-call-describe-location",
+    "title": "外出先で住所が分からないとき｜電話で現在地を伝える方法",
+    "summary": "外出先で住所が分からないときは、近くの建物名や交差点、駅の出口、施設の階数など、相手が場所を特定しやすい情報を伝えましょう。緊急時は住所を調べ終えるまで待たず、110番や119番の案内に従います。",
+    "seoTitle": "外出先で住所が分からないとき｜電話で現在地を伝える方法",
+    "metaDescription": "外出先で住所が分からないときは、近くの建物名や交差点、駅の出口、施設の階数など、相手が場所を特定しやすい情報を伝えましょう。緊急時は住所を調べ終えるまで待たず、110番や119番の案内に従います。",
+    "category": "privacy-life",
+    "primaryAudience": "personal",
+    "audienceDescription": "外出先で家族や緊急窓口と連絡する人",
+    "tags": [
+      "電話 現在地 伝え方 住所 わからない"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-27",
+    "editionDate": "2027-01-27",
+    "publishedTimestamp": "2027-01-27T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "smartphone-emergency-sos",
+      "disaster-family-contact",
+      "emergency-family-contact-away"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S38",
+        "label": "警視庁｜こんなときこそ110番",
+        "href": "https://www.keishicho.metro.tokyo.lg.jp/jiken_jiko/110/110_110.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S39",
+        "label": "さいたま市｜119番のかけ方",
+        "href": "https://www.city.saitama.lg.jp/001/011/014/003/p094130.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "相手にも同じ景色が見えるとは限りません",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "いつも利用する駅の近くでも、電話の相手はどの出口やどの道路にいるか分からないかもしれません。「駅の前」と伝えただけでは複数の候補が残ります。まず、自分が分かっている範囲の地名を伝え、次に建物や標識などを確認すると、説明の順序を整理できます。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "目印と位置関係を組み合わせる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "建物の正式名称、交差点名、駅の出口、バス停、施設の階数など、見えている情報を落ち着いて確認します。「駅の北口を出た広場」「建物の入口付近」のように、目印と自分がいる場所の関係も伝えましょう。同じ名前の店舗が近くに複数ある場合には、別の目印があると説明しやすくなります。安全でない場所へ情報を探しに移動する必要はありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "緊急通報では、指令員の質問に答える",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "警視庁の110番案内には、住所や目標となる店舗・建物、階数などの質問が示されています。さいたま市の119番案内では、住所が分からないときに建物や公園、交差点などを目標として伝える方法を案内しています。事件事故で急ぎの警察対応が必要なら110番、消防や救急が必要なら119番です。まず自身の安全を確保し、住所を調べてからと連絡を遅らせず、聞かれたことに分かる範囲で答えてください。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "地図の情報と実際の場所を照らし合わせる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "端末に地図を表示できるときも、画面上の位置だけでなく、実際にいる建物の階や入口などを確認しましょう。通話中に操作が難しいなら、相手にその旨を伝えて指示に従う方法もあります。家族や知人に場所を共有する際は、必要な相手だけに伝え、不特定多数に公開する必要はありません。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "日頃の外出でも使える伝え方",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "家族と待ち合わせるときに、場所の名前だけでなく、自分が見ている目印も伝える習慣をつくってみてください。電波や電池などの条件で端末情報を利用できないこともあるため、周囲の表示を読むことも一つの備えになります。正確に分からないことは分からないと伝え、無理に住所や方向を推測しないことも大切です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "例えば電話口で「今は建物の二階にいます」と伝えた場合でも、入口がいくつもある施設なら、どちらの入口に近いかという情報が役立つことがあります。屋外の道路名だけでは分からない状況もあるため、相手からの確認を受けながら補足しましょう。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "暮らし・連絡実用",
+    "primaryKeyword": "電話 現在地 伝え方 住所 わからない",
+    "topicClusterId": "january-2027-privacy-life",
+    "claims": [
+      {
+        "text": "110番通報では住所や目標となる建物・階数などを尋ねる",
+        "sourceIds": [
+          "S38"
+        ],
+        "verified": true
+      },
+      {
+        "text": "さいたま市の119番案内では住所が不明なら近くの目標物を伝えるよう案内",
+        "sourceIds": [
+          "S39"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/emergency-call-describe-location.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "街角で近くの建物や交差点を確認しながら電話をする人"
+    }
+  },
+  {
+    "id": "pet-found-call-owner-check",
+    "slug": "pet-found-call-owner-check",
+    "title": "迷子の犬・猫が見つかったと連絡が来たら？確認したい情報と注意点",
+    "summary": "迷子の犬や猫について「見つかった」という連絡を受けたら、まず目撃情報なのか、実際に保護されているのかを確認しましょう。場所、時刻、動物の特徴、関係機関への連絡状況などを整理し、安全に引取りへ進める方法を相談します。",
+    "seoTitle": "迷子の犬・猫が見つかったと連絡が来たら？確認したい情報と注意点",
+    "metaDescription": "迷子のペットに関する連絡を受けた際、目撃と保護の違い、場所や特徴、相談先を確認し、安全な引取りにつなげるための考え方を紹介します。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "目撃・保護の連絡を受けた飼い主",
+    "tags": [
+      "迷子犬 見つかった 連絡 確認"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-28",
+    "editionDate": "2027-01-28",
+    "publishedTimestamp": "2027-01-28T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "found-lost-dog",
+      "missing-pet-shelter-search",
+      "lost-dog-preparation"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S2",
+        "label": "環境省｜迷子にさせてしまったら",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/if.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S3",
+        "label": "長野県｜ペットを保護した方へ",
+        "href": "https://www.pref.nagano.lg.jp/shokusei/kurashi/aigo/aigo/maigodoubutsu.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S13",
+        "label": "警察庁｜ご意見・ご要望等",
+        "href": "https://www.npa.go.jp/goiken_notes.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S10",
+        "label": "警視庁｜QRコードを利用する時の注意点",
+        "href": "https://www.keishicho.metro.tokyo.lg.jp/kurashi/cyber/notes/qrcord.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "「見かけた」と「保護した」は違う",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "「このあたりで似た犬を見た」「猫を保護している」といった連絡では、確認する内容が異なります。目撃しただけの場合には、見た時刻や場所、動物が移動していた状況を聞きます。保護されている場合には、どこでどのような状態で保護され、自治体や警察に相談しているかを確認しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "写真がある場合は、最近の写真と毛色や柄、体格を見比べます。似ているという理由だけで同じ動物と断定しないようにします。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "連絡の際に確認したい項目",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "最後に見た日時と場所。",
+              "現在の状況（目撃、保護、関係機関の収容など）。",
+              "動物の種類、毛色、特徴、首輪など。",
+              "関係機関への連絡の有無と、その窓口。",
+              "引取りについて相談すべき方法。"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "発見者には無理に捕まえてもらったり、危険な場所に留まってもらったりしないよう伝えます。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "不審な要求があった場合",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "一刻も早くペットに会いたい気持ちが大きいと、落ち着いて判断することが難しくなるかもしれません。個人情報や不審な支払いを求められるなど不安を感じた場合は、無理に応じず、警察などの公的窓口へ相談してください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "引取りの場所や方法についても安全を優先し、関係機関に届け出がある場合は、その指示や確認手順に従いましょう。正式な返還手続きが必要であれば、自治体等の案内に従います。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "引取りの前に確認すること",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "保護した先が自治体の施設などの場合は、持参が必要な写真や登録情報、確認の方法、受付時間などを施設へ尋ねましょう。相手と直接会う場合にも、状況に不安があれば警察等に相談して、安全を優先します。正しい手続きを確認することと、早く会いたい気持ちの両方を大切にしましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "無事に帰宅した後も",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "動物にけがや体調の異変が見られる場合には、獣医師に相談しましょう。また、迷子になったことを届け出た窓口や、捜索に協力してくれた方への連絡、SNS等の投稿の更新も忘れないようにします。"
+          },
+          {
+            "type": "link",
+            "href": "/column/lost-dog-preparation/",
+            "label": "愛犬が迷子になったときの対応",
+            "prefix": "迷子札やマイクロチップなど、今回どのような情報が確認の助けになったかを振り返り、次の備えに役立ててください。",
+            "suffix": "も参考にできます。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "飼い主・発見連絡後対応",
+    "primaryKeyword": "迷子犬 見つかった 連絡 確認",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "迷子時は関係機関へ連絡し、保護時は地域の窓口・警察と相談",
+        "sourceIds": [
+          "S2",
+          "S3"
+        ],
+        "verified": true
+      },
+      {
+        "text": "不審な要求では警察等の適切な相談先へ",
+        "sourceIds": [
+          "S13",
+          "S10"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/pet-found-call-owner-check.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "ペットの写真と地図を見ながら電話を受ける飼い主"
+    }
+  },
+  {
+    "id": "older-adult-emergency-contact-privacy",
+    "slug": "older-adult-emergency-contact-privacy",
+    "title": "高齢の家族が緊急連絡先を持ち歩くとき｜本人の意思と個人情報への配慮",
+    "summary": "高齢の家族が外出時に緊急連絡先を持ち歩く場合は、本人が持つことに納得しているか、必要なときに気づいてもらえるか、不要な情報を公開しすぎていないかを一緒に確認しましょう。",
+    "seoTitle": "高齢の家族が緊急連絡先を持ち歩くとき｜本人の意思と個人情報への配慮",
+    "metaDescription": "高齢の家族が外出時に持つ連絡先について、本人の同意、必要な情報、見つけやすさ、更新方法を整理し、見守りとプライバシーの両立を考えます。",
+    "category": "elderly-dementia",
+    "primaryAudience": "personal",
+    "audienceDescription": "高齢の家族と外出時の備えを考える人",
+    "tags": [
+      "高齢者 緊急連絡先 持ち歩く"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-29",
+    "editionDate": "2027-01-29",
+    "publishedTimestamp": "2027-01-29T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 4,
+    "approvalRevision": 4,
+    "relatedArticleIds": [
+      "elderly-monitoring",
+      "monitoring-and-surveillance"
+    ],
+    "relatedService": null,
+    "relatedLinks": [
+      {
+        "href": "/use-cases/elderly/",
+        "label": "高齢者の外出時の見守り"
+      }
+    ],
+    "sources": [
+      {
+        "id": "S12",
+        "label": "厚生労働省｜認知症の人の日常生活・社会生活における意思決定支援ガイドライン（第2版、p.8）",
+        "href": "https://www.mhlw.go.jp/content/12300000/001484891.pdf#page=10",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S26",
+        "label": "株式会社QRing｜高齢者の外出時の見守り",
+        "href": "https://www.qring.jp/use-cases/elderly/",
+        "checkedAt": "2026-12-25",
+        "kind": "service-information"
+      },
+      {
+        "id": "S14",
+        "label": "総務省消防庁｜119番緊急通報",
+        "href": "https://www.fdma.go.jp/mission/enrichment/kyukyumusen_kinkyutuhou/119.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "本人と話し合って選ぶ",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "家族は安心したいと思っていても、本人にはいつもどおり自由に外出したい気持ちがあるかもしれません。どの情報なら持ち歩いてもよいか、どこに入れておきたいか、ご本人と話し合います。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本人の意思決定を支える考え方は、厚生労働省の認知症に関する意思決定支援ガイドラインでも重視されています。本人の同意なく連絡先の公開範囲を広げたり、監視を前提とした方法に変えたりしないよう配慮しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "連絡先は、必要な情報と見せる範囲を分ける",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "緊急時に誰へ連絡するかを示すカードには、本人と家族が合意した情報を記載します。外から見える場所に住所や電話番号を表示する方法と、本人が持ち歩くカードの中に記載する方法では、情報を見られる範囲が違います。"
+          },
+          {
+            "type": "paragraph",
+            "text": "医療上の情報が必要な場合は、ご本人と医療・介護関係者に相談して、記載内容や提示の方法を考えましょう。通常の家族への連絡と、救急時の医療情報の確認は別です。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "見つけた人が連絡する方法も考える",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "持っているだけでは、困っている本人を見つけた方がその情報に気づかない場合があります。本人が普段持ち歩く物、どのような案内なら分かりやすいかを話し合っておくことが役立ちます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "つながるQRは、登録済みのQRコードを発見者がスキャンし、発信をタップすることで、プライバシー電話番号を介して登録先へ通話できる仕組みです。双方の番号は相手に公開されません。ただし自動的に異変を検知したり位置を追跡したりするものではなく、発見者の操作と登録先の応答が必要です。一般向けは正式リリース準備中です。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "本人が選びやすい持ち歩き方を考える",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "カード、タグ、持ち物への表示などは、本人の習慣や使う物によって向く形が異なります。いつも携帯する物が変わる場合には、本人と一緒にどの方法が続けやすいか考えてみましょう。連絡先を持つことが外出の条件になり、本人の行動の自由を必要以上に制限しないように配慮します。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "定期的に確認する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "電話番号を変更したとき、よく使うバッグが変わったとき、本人の希望が変わったときなどに、連絡先の内容と持ち歩き方を再確認します。緊急時には警察や救急など、状況に応じた公的窓口への相談を優先してください。"
+          },
+          {
+            "type": "link",
+            "href": "/use-cases/elderly/",
+            "label": "高齢者の外出時の見守り",
+            "suffix": "も参考に、本人の自由とプライバシーを大切にできる備えを考えましょう。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "外出時の連絡手段・プライバシー",
+    "primaryKeyword": "高齢者 緊急連絡先 持ち歩く",
+    "topicClusterId": "january-2027-elderly-dementia",
+    "claims": [
+      {
+        "text": "本人の意思・同意に配慮する",
+        "sourceIds": [
+          "S12"
+        ],
+        "verified": true
+      },
+      {
+        "text": "つながるQRの高齢者用途は番号非公開の発見後連絡で位置追跡・自動検知ではない",
+        "sourceIds": [
+          "S26"
+        ],
+        "verified": true
+      },
+      {
+        "text": "救急が必要な場面は公的緊急窓口",
+        "sourceIds": [
+          "S14"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/older-adult-emergency-contact-privacy.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "高齢の母親と家族が外出時に持つ連絡先を相談する場面"
+    }
+  },
+  {
+    "id": "lost-property-inquiry-details",
+    "slug": "lost-property-inquiry-details",
+    "title": "落とし物を問い合わせるとき、何を伝える？場所・時刻・特徴の整理",
+    "summary": "落とし物を問い合わせるときは、何を、いつ、どこでなくした可能性があるか、見分けるための特徴は何かを整理して伝えましょう。施設や交通機関、警察などでは、それぞれの案内に沿って届け出や確認を進めます。",
+    "seoTitle": "落とし物を問い合わせるとき、何を伝える？場所・時刻・特徴の整理",
+    "metaDescription": "施設や交通機関、警察へ落とし物を問い合わせる前に整理したい、最後に使った場所、時刻、見分ける特徴、個人情報について紹介します。",
+    "category": "lost-items",
+    "primaryAudience": "personal",
+    "audienceDescription": "落とし物を問い合わせる人",
+    "tags": [
+      "落とし物 問い合わせ 何を伝える"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-30",
+    "editionDate": "2027-01-30",
+    "publishedTimestamp": "2027-01-30T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "lost-wallet",
+      "lost-property-retention"
+    ],
+    "relatedService": null,
+    "relatedLinks": [],
+    "sources": [
+      {
+        "id": "S16",
+        "label": "警察庁｜落とし物の届出・検索",
+        "href": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/ishitsu-todokedekensaku.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "まず、最後に使った状況を整理する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "持ち物が見当たらなくなったとき、最初に気づいた場所と、実際になくした場所は同じとは限りません。最後に使ったことが確かな場面を思い出し、その後に移動した場所を順に確認してみましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "日時についても、「最後に見た時刻」と「紛失に気づいた時刻」を混同しないようにします。正確な時刻が分からなければ、分かる範囲と不明な点を伝えればよいでしょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "問い合わせで整理したい情報",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "問い合わせで整理したい情報",
+            "headers": [
+              "項目",
+              "例"
+            ],
+            "rows": [
+              [
+                "持ち物の種類",
+                "財布、鍵、傘、バッグなど"
+              ],
+              [
+                "見分ける特徴",
+                "色、大きさ、形、付いていた目印"
+              ],
+              [
+                "時間",
+                "最後に確認した日と時刻、気づいた時間"
+              ],
+              [
+                "場所",
+                "施設名、交通機関、移動経路など"
+              ],
+              [
+                "連絡先",
+                "問い合わせの回答を受ける方法"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "一般的な色や種類だけでなく、ほかの物と区別できる特徴を思い出すと、確認する側も整理しやすくなります。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "なくした場所によって相談先を選ぶ",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "店舗や商業施設などで置き忘れた可能性がある場合には、まず施設の窓口の案内を確認します。移動中に紛失した可能性があれば利用した交通機関の問い合わせ先を確認しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "警察庁は落とし物の届出と検索の入口を公開しています。オンラインでの届出の可否や受理にかかる時間などは地域・状況によって違うため、公式案内に従い、急ぎの場合は最寄りの警察署や交番に直接届け出ましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "見つかった可能性のある品物が複数あったら",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "窓口で似た品物が複数確認された場合は、追加で見分けられる特徴を伝え、窓口の本人確認や返還手順に沿って判断します。中に入っていた物など、外見以外の情報を伝える必要がある場合も考えられますが、暗証番号など連絡先の確認に不要な秘密情報まで公開しないようにしましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "個人情報は必要な範囲に",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "持ち物の特徴を伝えるために、SNSなど誰でも見られる場所へ本人確認書類の画像やカード番号、暗証番号などを公開する必要はありません。財布やスマートフォンなど重要な物をなくしたときは、利用停止やアカウント保護などの対応も、関係する発行元やサービスの公式案内で確認しましょう。"
+          },
+          {
+            "type": "link",
+            "href": "/column/lost-property-retention/",
+            "label": "忘れ物の保管期間",
+            "prefix": "問い合わせ内容をメモしておくと、次の窓口へ説明する際にも役立ちます。",
+            "suffix": "についても紹介しています。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "紛失後・問い合わせ準備",
+    "primaryKeyword": "落とし物 問い合わせ 何を伝える",
+    "topicClusterId": "january-2027-lost-items",
+    "claims": [
+      {
+        "text": "落とし物の届出と検索、オンライン対応の地域差が案内されている",
+        "sourceIds": [
+          "S16"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/lost-property-inquiry-details.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "落とし物の問い合わせ前に時刻や特徴を整理する女性"
+    }
+  },
+  {
+    "id": "pet-monthly-id-prevention-routine",
+    "slug": "pet-monthly-id-prevention-routine",
+    "title": "犬・猫の迷子対策を月に一度見直す｜身元表示と連絡先の点検習慣",
+    "summary": "犬や猫の迷子対策は、迷子札を一度付けたり、マイクロチップを一度登録したりして終わるものではありません。月に一度など、家庭で続けやすい時期を決めて、装具や連絡先、写真、家族の対応方法を見直してみましょう。",
+    "seoTitle": "犬・猫の迷子対策を月に一度見直す｜身元表示と連絡先の点検習慣",
+    "metaDescription": "迷子対策を続けるため、月ごとの首輪・迷子札、写真、登録情報、家族の連絡先の確認習慣を提案。防災と日々の脱走予防にもつなげます。",
+    "category": "pets",
+    "primaryAudience": "personal",
+    "audienceDescription": "迷子対策を定期的に見直す飼い主",
+    "tags": [
+      "犬 猫 迷子対策 点検 チェックリスト"
+    ],
+    "status": "scheduled",
+    "publicationOrigin": "editorial",
+    "publishedAt": "2027-01-31",
+    "editionDate": "2027-01-31",
+    "publishedTimestamp": "2027-01-31T00:00:00.000+09:00",
+    "publicationPending": false,
+    "updatedAt": null,
+    "reviewedAt": "2026-12-25",
+    "nextReviewAt": null,
+    "serviceSpecificationVersion": "2026-10-27",
+    "contentRevision": 3,
+    "approvalRevision": 3,
+    "relatedArticleIds": [
+      "pet-id-tag-guide",
+      "pet-qr-id-tag-test",
+      "pet-disaster-kit-checklist"
+    ],
+    "relatedService": null,
+    "relatedLinks": [
+      {
+        "href": "/use-cases/pets/",
+        "label": "犬・猫の迷子対策ページ"
+      }
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "label": "環境省｜迷子にさせないために",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/shuyo/how.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S4",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録について",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S9",
+        "label": "環境省｜ペットの災害対策",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/1_law/disaster.html",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S8",
+        "label": "株式会社QRing｜つながるQR 犬・猫の迷子対策",
+        "href": "https://www.qring.jp/use-cases/pets/",
+        "checkedAt": "2026-12-25",
+        "kind": "service-information"
+      },
+      {
+        "id": "S41",
+        "label": "e-Gov法令検索｜動物の愛護及び管理に関する法律（第7条、第39条の5・6）",
+        "href": "https://laws.e-gov.go.jp/law/348AC1000000105?occasion_date=20261124",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "S7",
+        "label": "環境省｜犬と猫のマイクロチップ情報登録に関するQ&A",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip_qa.html",
+        "checkedAt": "2026-12-25"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "毎日の確認と、定期的な確認を分ける",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "散歩に行く前の首輪やリードの点検、玄関や窓の戸締まりは、日々の生活の中で確認したいことです。一方、登録情報や写真の整理については、毎日見る必要がなくても、暮らしが変わったときに確認することが重要になります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "月に一度の点検は、法令上定められた頻度ではなく、家庭で確認を忘れにくくするための一つの提案です。装具に異常を見つけた場合などは、予定日を待たず対応しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "月の点検項目を作る",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "月の点検項目を作る",
+            "headers": [
+              "確認するもの",
+              "見直すこと"
+            ],
+            "rows": [
+              [
+                "首輪・ハーネス・リード",
+                "緩み、傷、留め具の状態"
+              ],
+              [
+                "迷子札",
+                "脱落、汚れ、表示内容"
+              ],
+              [
+                "マイクロチップ",
+                "登録先と変更が必要な情報"
+              ],
+              [
+                "写真",
+                "最近の全身と特徴が分かる画像"
+              ],
+              [
+                "家族の連絡先",
+                "連絡先、相談先、誰が対応するか"
+              ],
+              [
+                "防災用品",
+                "キャリーなどの状態と避難準備"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "すべてを一度に完璧にしようとせず、まずは手元で確認できるものから始めてください。"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "変化があったらその都度更新する",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "引越し、家族の電話番号変更、ペットの成長、住まいの工事や来客などがあると、以前の確認内容が合わなくなる場合があります。登録先や装具の情報を更新し、家族に共有しましょう。国のマイクロチップ登録事項に変更が生じた場合の届出期限は変更日から30日以内です。月次点検を待たずに手続きしてください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "QRコード付きの迷子札の場合には、読み取れること、目的のページが開くこと、必要な連絡方法を確認できることを分けて考えます。"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "見直した日を残しておく",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "点検項目を毎回ゼロから考えないため、前回いつ確認したか、何が変わったかを小さなメモに残しておく方法もあります。家族のうち一人だけが情報を知っていると、担当者が変わった際に確認しにくくなるため、必要な人が安全に確認できる場所を選びましょう。日々の対策に無理があれば、暮らしに合わせて見直します。"
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "ペットと暮らす方の声を",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "環境省は、日頃の戸締まりや装具の点検、身元表示を迷子対策として案内しています。脱走しないための備えと、発見された後に連絡を受ける備えを組み合わせていきましょう。"
+          },
+          {
+            "type": "link",
+            "href": "/use-cases/pets/",
+            "label": "犬・猫の迷子対策ページ",
+            "prefix": "株式会社QRingでは、電話番号を公開せずに声でつながるペット向けの連絡手段を準備しています。",
+            "suffix": "から、商品づくりのための既存アンケートをご覧いただけます。一般向けは正式リリース準備中です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "大切な家族と安心して毎日を過ごすために、無理なく続けられる小さな習慣を作ってみませんか。"
+          }
+        ]
+      }
+    ],
+    "cta": "none",
+    "searchIntent": "維持管理・行動促進",
+    "primaryKeyword": "犬 猫 迷子対策 点検 チェックリスト",
+    "topicClusterId": "january-2027-pets",
+    "claims": [
+      {
+        "text": "戸締まりと装具点検・身元表示、災害時の備えの案内",
+        "sourceIds": [
+          "S1",
+          "S4",
+          "S9"
+        ],
+        "verified": true
+      },
+      {
+        "text": "つながるQRは一般向け準備中、既存ペットアンケートあり",
+        "sourceIds": [
+          "S8"
+        ],
+        "verified": true
+      },
+      {
+        "text": "国の登録事項変更は変更の日から30日以内",
+        "sourceIds": [
+          "S41",
+          "S7"
+        ],
+        "verified": true
+      }
+    ],
+    "validationResults": [
+      {
+        "check": "source-claims-reviewed-with-stated-limits",
+        "passed": true
+      },
+      {
+        "check": "representative-final-review",
+        "passed": true
+      },
+      {
+        "check": "illustration-received-and-reviewed",
+        "passed": true
+      },
+      {
+        "check": "publication-approval",
+        "passed": true
+      }
+    ],
+    "generationRunId": null,
+    "promptVersion": null,
+    "image": {
+      "src": "/images/columns/pet-monthly-id-prevention-routine.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "月に一度ペットの首輪や身元表示、写真と連絡先を確認する家族"
+    }
   }
 ]

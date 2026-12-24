@@ -15,7 +15,7 @@ function monthlyInventory(articles,month) {
   duplicateDates:duplicates(articles.map(a=>a.publishedAt)),
   missingTimestamps:articles.filter(a=>!a.publishedTimestamp).map(a=>a.slug),
   duplicateTimestamps:duplicates(timestamps),
-  nonDefaultTimes:articles.filter(a=>a.publishedTimestamp!==a.publishedAt+'T08:00:00+09:00').map(a=>a.slug)};
+  nonDefaultTimes:articles.filter(a=>Date.parse(a.publishedTimestamp)!==Date.parse(a.publishedAt+'T00:00:00+09:00')).map(a=>a.slug)};
 }
 function checkPacket(articles,month,existing,root=process.cwd(),requireCoverage=true) {
  if(!/^\d{4}-(0[1-9]|1[0-2])$/.test(month))throw new Error('Use --month YYYY-MM');
@@ -41,7 +41,7 @@ function checkPacket(articles,month,existing,root=process.cwd(),requireCoverage=
    if(a.approvalRecord){const raw=fs.readFileSync(path.join(root,a.approvalRecord.sourceFile));if(crypto.createHash('sha256').update(raw).digest('hex')!==a.approvalRecord.sha256)throw new Error('Manuscript receipt mismatch: '+a.slug);}
   }
   const report=monthlyInventory(articles,month);
-  if(requireCoverage&&(report.articles!==report.dates||report.missingDates.length||report.duplicateDates.length||report.duplicateTimestamps.length||report.nonDefaultTimes.length))throw new Error('Missing scheduled date or duplicate/non-08:00 monthly slot: '+JSON.stringify(report));
+  if(requireCoverage&&(report.articles!==report.dates||report.missingDates.length||report.duplicateDates.length||report.duplicateTimestamps.length||report.nonDefaultTimes.length))throw new Error('Missing scheduled date or duplicate/non-midnight monthly slot: '+JSON.stringify(report));
   selectReleased([...existing,...articles],Date.parse(month+'-01T00:00:00+09:00'));
   // Check all approvals, even for articles whose planned date is still ahead.
   selectReleased(articles,Date.parse('9999-12-31T23:59:59Z'));

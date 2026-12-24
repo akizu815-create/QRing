@@ -39,7 +39,7 @@ export type Article = {
   serviceSpecificationVersion: string; contentRevision: number; approvalRevision: number | null;
   relatedLinks?: { href: string; label: string }[];
   relatedArticleIds: string[]; relatedService: { href: string; label: string } | null;
-  sources: { id: string; label: string; href: string; checkedAt: string }[];
+  sources: { id: string; label: string; href: string; checkedAt: string; kind?: "service-information" }[];
   sections: { id: string; title: string; blocks: Block[] }[];
   cta: "none" | "contextual" | "municipal";
   searchIntent: string; primaryKeyword: string; topicClusterId: string;
