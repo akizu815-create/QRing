@@ -17,7 +17,13 @@ fs.copyFileSync('src/lib/columns/releasePolicy.js', path.join(tmp, 'releasePolic
   // Preserve publication history and image data; reviewed prose is checked against its revision receipt.
   const protectedKeys = ["id", "slug", "image", "editionDate", "publishedAt", "publishedTimestamp", "status", "publicationPending"];
   const protectedRecords = records.slice(0,7).map(a => Object.fromEntries(protectedKeys.filter(k => k in a).map(k => [k,a[k]])));
-  assert.equal(crypto.createHash('sha256').update(JSON.stringify(protectedRecords)).digest('hex'), '95d7d270d07ab93358fb1a50baec2c3ff8057e2369e3f75f2d9f0c8f81b385e3', 'Publication history and images must remain unchanged');
+  // Preserve both the original snapshot and the separately approved 12/25 image crop.
+  const crop = JSON.parse(fs.readFileSync('src/content/columns/revisions/20261225-column-image-crop/manifest.json','utf8')).articles.find(a => a.slug === 'elderly-monitoring-contact-system');
+  const currentCrop = protectedRecords.find(a => a.slug === crop.slug);
+  assert.deepEqual(currentCrop.image, crop.changes.image.after, 'Approved crop must remain unchanged');
+  const historicalProtected = protectedRecords.map(a => a.slug === crop.slug ? {...a, image: crop.changes.image.before} : a);
+  assert.equal(crypto.createHash('sha256').update(JSON.stringify(historicalProtected)).digest('hex'), '95d7d270d07ab93358fb1a50baec2c3ff8057e2369e3f75f2d9f0c8f81b385e3', 'Original publication history and images must remain unchanged');
+  assert.equal(crypto.createHash('sha256').update(JSON.stringify(protectedRecords)).digest('hex'), 'd0905f2fcb633ba902d7656364b2404ccec857fdc682c537d8e4c1de0250868d', 'Published snapshot after separately approved image crop must remain unchanged');
   require('node:child_process').execFileSync('python3', ['scripts/column_revision_support.py'], {stdio:'inherit'});
   const batch = records.filter(a=>a.publishedTimestamp?.match(/^2026-11-(?:0[89]|1[0-5])T/));
   assert.equal(batch.length,8);

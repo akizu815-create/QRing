@@ -47,6 +47,13 @@ IMAGE_CROP_REVISIONS = {
 }
 
 
+SEO_RECOVERY_REVISIONS = {
+    record['slug']: record for record in json.loads(
+        (REVISION_DIR.parent / '20261225-seo-recovery/manifest.json').read_text()
+    )['articles']
+}
+
+
 def reviewed_expected(slug, expected, *, full=False):
     result = copy.deepcopy(expected)
     revision = REVISIONS.get(slug)
@@ -61,7 +68,8 @@ def reviewed_expected(slug, expected, *, full=False):
     result = improvement_expected(slug, result, full=full, amendments=COLUMN_SEO_REVISIONS)
     result = improvement_expected(slug, result, full=full, amendments=ELDERLY_LINK_REVISIONS)
     result = improvement_expected(slug, result, full=full, amendments=WALLET_INTENT_REVISIONS)
-    return improvement_expected(slug, result, full=full, amendments=IMAGE_CROP_REVISIONS)
+    result = improvement_expected(slug, result, full=full, amendments=IMAGE_CROP_REVISIONS)
+    return improvement_expected(slug, result, full=full, amendments=SEO_RECOVERY_REVISIONS)
 
 
 def manuscript_text(a):
@@ -86,6 +94,14 @@ def manuscript_text(a):
 
 
 def verify_revision(a):
+    recovery = SEO_RECOVERY_REVISIONS.get(a['slug'])
+    if recovery and a['contentRevision'] == recovery['baseRevision'] + 1:
+        return verify_improvement(
+            a, verify_revision, manuscript_text, amendments=SEO_RECOVERY_REVISIONS,
+            allowed={'seoTitle', 'introduction', 'sections', 'sources', 'relatedLinks',
+                     'contentRevision', 'approvalRevision', 'approvalRecord', 'updatedAt', 'reviewedAt'},
+            date='2026-12-25', manuscript_suffix='recovery-reviewed',
+        )
     image_revision = IMAGE_CROP_REVISIONS.get(a['slug'])
     if image_revision and a['contentRevision'] == image_revision['baseRevision'] + 1:
         for field in ('before', 'after'):
