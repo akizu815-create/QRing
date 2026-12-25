@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-25",
+  "authorization": "代表承認：画像寸法統一",
+  "articles": [
+    {
+      "slug": "elderly-monitoring-contact-system",
+      "baseRevision": 3,
+      "baseSourceFile": "src/content/columns/approved/elderly-monitoring-contact-system-reviewed.md",
+      "baseSha256": "3d445df11b24535ff7e066ba4ed18d67b3b6293ef4b1a1a8e0d28a3b973718b0",
+      "baseRecordSha256": "02d392c44d94fd3b449ed307163712e0ec3c0ef0a40e9d8bcae76873babe5bfc",
+      "changes": {
+        "updatedAt": {
+          "before": "2026-11-28",
+          "after": "2026-12-25"
+        },
+        "reviewedAt": {
+          "before": "2026-11-28",
+          "after": "2026-12-25"
+        },
+        "contentRevision": {
+          "before": 3,
+          "after": 4
+        },
+        "approvalRevision": {
+          "before": 3,
+          "after": 4
+        },
+        "image": {
+          "before": {
+            "src": "/images/columns/elderly-monitoring-contact-system.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "QRコードを付けたバッグを持つ高齢女性と、スマートフォンで連絡する女性のイラスト"
+          },
+          "after": {
+            "src": "/images/columns/elderly-monitoring-contact-system-16x9.jpg",
+            "width": 1280,
+            "height": 720,
+            "alt": "QRコード付きのバッグを肩に掛け、緑の多い道を歩く高齢女性の水彩イラスト"
+          }
+        },
+        "approvalRecord": {
+          "before": {
+            "receivedOn": "2026-11-28",
+            "sourceFile": "src/content/columns/approved/elderly-monitoring-contact-system-reviewed.md",
+            "revisionHistory": [
+              {
+                "revision": 3,
+                "change": "「補完」の反復を運用比較・不応答対応・評価指標案に置換。数値は実績ではなく提案と明記し、相談CTAを維持。",
+                "approvalEvidence": "ユーザー提供「2026年11月公式コラム 全記事品質改善・SEO／AEO最適化指示書」による改訂作業の承認。Draft PRでの確認まで。本番公開・マージの承認を含まない。"
+              }
+            ],
+            "sha256": "3d445df11b24535ff7e066ba4ed18d67b3b6293ef4b1a1a8e0d28a3b973718b0"
+          },
+          "after": {
+            "receivedOn": "2026-11-28",
+            "sourceFile": "src/content/columns/approved/elderly-monitoring-contact-system-reviewed.md",
+            "revisionHistory": [
+              {
+                "revision": 3,
+                "change": "「補完」の反復を運用比較・不応答対応・評価指標案に置換。数値は実績ではなく提案と明記し、相談CTAを維持。",
+                "approvalEvidence": "ユーザー提供「2026年11月公式コラム 全記事品質改善・SEO／AEO最適化指示書」による改訂作業の承認。Draft PRでの確認まで。本番公開・マージの承認を含まない。"
+              },
+              {
+                "revision": 4,
+                "change": "画像の16:9統一（1280×720）、画像内容に合わせた代替テキスト。本文・SEO・公開日は維持。",
+                "approvalEvidence": "2026-12-25代表取締役が該当画像のトリミングと本番反映を指示。"
+              }
+            ],
+            "sha256": "3d445df11b24535ff7e066ba4ed18d67b3b6293ef4b1a1a8e0d28a3b973718b0"
+          }
+        }
+      },
+      "imageSha256": {
+        "before": "18da91058679d4a92709ecb585aa20830582b0ed073d8ee83a4a5ecc15cfc0bf",
+        "after": "7b5ba83a9e6f244cd8eb0af2714819a2f7e73225277d01d0761452ddcf64987c"
+      }
+    }
+  ]
+}

@@ -40,6 +40,13 @@ WALLET_INTENT_REVISIONS = {
 }
 
 
+IMAGE_CROP_REVISIONS = {
+    record['slug']: record for record in json.loads(
+        (REVISION_DIR.parent / '20261225-column-image-crop/manifest.json').read_text()
+    )['articles']
+}
+
+
 def reviewed_expected(slug, expected, *, full=False):
     result = copy.deepcopy(expected)
     revision = REVISIONS.get(slug)
@@ -53,7 +60,8 @@ def reviewed_expected(slug, expected, *, full=False):
     result = improvement_expected(slug, result, full=full, amendments=RESTORATIONS)
     result = improvement_expected(slug, result, full=full, amendments=COLUMN_SEO_REVISIONS)
     result = improvement_expected(slug, result, full=full, amendments=ELDERLY_LINK_REVISIONS)
-    return improvement_expected(slug, result, full=full, amendments=WALLET_INTENT_REVISIONS)
+    result = improvement_expected(slug, result, full=full, amendments=WALLET_INTENT_REVISIONS)
+    return improvement_expected(slug, result, full=full, amendments=IMAGE_CROP_REVISIONS)
 
 
 def manuscript_text(a):
@@ -78,6 +86,16 @@ def manuscript_text(a):
 
 
 def verify_revision(a):
+    image_revision = IMAGE_CROP_REVISIONS.get(a['slug'])
+    if image_revision and a['contentRevision'] == image_revision['baseRevision'] + 1:
+        for field in ('before', 'after'):
+            image = image_revision['changes']['image'][field]
+            assert hashlib.sha256((ROOT / ('public' + image['src'])).read_bytes()).hexdigest() == image_revision['imageSha256'][field]
+        return verify_improvement(
+            a, verify_revision, manuscript_text, amendments=IMAGE_CROP_REVISIONS,
+            allowed={'image', 'contentRevision', 'approvalRevision', 'approvalRecord', 'updatedAt', 'reviewedAt'},
+            date='2026-12-25', manuscript_suffix='reviewed',
+        )
     wallet_revision = WALLET_INTENT_REVISIONS.get(a['slug'])
     if wallet_revision and a['contentRevision'] == wallet_revision['baseRevision'] + 1:
         return verify_improvement(

@@ -529,12 +529,12 @@
     "status": "published",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-11-06",
-    "updatedAt": "2026-11-28",
-    "reviewedAt": "2026-11-28",
+    "updatedAt": "2026-12-25",
+    "reviewedAt": "2026-12-25",
     "nextReviewAt": "2027-02-06",
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 3,
-    "approvalRevision": 3,
+    "contentRevision": 4,
+    "approvalRevision": 4,
     "relatedArticleIds": [
       "elderly-monitoring"
     ],
@@ -668,10 +668,10 @@
       "発見した方が家族や支援者の連絡先を知らない場合でも、円滑に連絡できる方法があれば、地域の見守りを支える新たな選択肢になります。"
     ],
     "image": {
-      "src": "/images/columns/elderly-monitoring-contact-system.jpg",
+      "src": "/images/columns/elderly-monitoring-contact-system-16x9.jpg",
       "width": 1280,
-      "height": 853,
-      "alt": "QRコードを付けたバッグを持つ高齢女性と、スマートフォンで連絡する女性のイラスト"
+      "height": 720,
+      "alt": "QRコード付きのバッグを肩に掛け、緑の多い道を歩く高齢女性の水彩イラスト"
     },
     "publishedTimestamp": "2026-11-06T09:33:41+09:00",
     "relatedLinks": [
@@ -689,6 +689,11 @@
           "revision": 3,
           "change": "「補完」の反復を運用比較・不応答対応・評価指標案に置換。数値は実績ではなく提案と明記し、相談CTAを維持。",
           "approvalEvidence": "ユーザー提供「2026年11月公式コラム 全記事品質改善・SEO／AEO最適化指示書」による改訂作業の承認。Draft PRでの確認まで。本番公開・マージの承認を含まない。"
+        },
+        {
+          "revision": 4,
+          "change": "画像の16:9統一（1280×720）、画像内容に合わせた代替テキスト。本文・SEO・公開日は維持。",
+          "approvalEvidence": "2026-12-25代表取締役が該当画像のトリミングと本番反映を指示。"
         }
       ],
       "sha256": "3d445df11b24535ff7e066ba4ed18d67b3b6293ef4b1a1a8e0d28a3b973718b0"
