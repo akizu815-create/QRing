@@ -1680,14 +1680,14 @@
   {
     "id": "care-levels",
     "slug": "care-levels",
-    "title": "要支援？要介護？いったい何が違うの？",
-    "summary": "「母は要支援2になったらしい」「父は要介護1から2に変わったんだって」",
+    "title": "要支援と要介護の違いは？要支援1・2と要介護1〜5の認定区分",
+    "summary": "要支援と要介護は、介護保険で必要な支援・介護の程度を示す認定区分です。要支援は1・2、要介護は1〜5に分かれます。病気の重さだけで決まるものではなく、市区町村が調査や審査を経て認定します。各区分の違いと申請方法を解説します。",
     "introduction": [
       "そんな話を聞いても、介護に関わったことがなければ、何が違うのか分からないですよね。",
       "そもそも要支援と要介護って何？ 数字が大きくなるとどうなるの？",
       "今回は、介護保険の基本を分かりやすく解説します。"
     ],
-    "seoTitle": "要支援？要介護？いったい何が違うの？",
+    "seoTitle": "要支援と要介護の違いは？要支援1・2と要介護1〜5の認定区分",
     "metaDescription": "要支援と要介護は何が違うのでしょうか。要支援1・2、要介護1〜5の区分、利用できる支援やサービス、認定までの流れと相談先を分かりやすく解説します。",
     "category": "family-care",
     "primaryAudience": "personal",
@@ -1698,22 +1698,28 @@
     "editionDate": "2026-11-08",
     "publishedTimestamp": "2026-11-08T08:00:00+09:00",
     "publicationPending": false,
-    "updatedAt": "2026-11-28",
-    "reviewedAt": "2026-11-28",
+    "updatedAt": "2026-12-25",
+    "reviewedAt": "2026-12-25",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 2,
-    "approvalRevision": 2,
+    "contentRevision": 3,
+    "approvalRevision": 3,
     "contentFormat": "approved-manuscript",
     "approvalRecord": {
-      "sourceFile": "src/content/columns/approved/care-levels-reviewed.md",
-      "sha256": "f46cb98b7e412505d277c996d2b6a6125e94fb76307c6b2fa5c12e0e330dfcff",
+      "sourceFile": "src/content/columns/approved/care-levels-eight-recovery-reviewed.md",
+      "sha256": "b0a4a03b6ee6cc20dc4d5f7dad61a3dbd4678a2db6a3f20a7a484ad86bcabcdd",
       "receivedOn": "2026-11-07",
       "revisionHistory": [
         {
           "revision": 2,
           "change": "7区分の表を自己判定に使わない説明を追加。認定の手順を申請前後の行動に整理し、30日の例外を明記。採用済みdescription維持。",
           "approvalEvidence": "ユーザー提供「2026年11月公式コラム 全記事品質改善・SEO／AEO最適化指示書」による改訂作業の承認。Draft PRでの確認まで。本番公開・マージの承認を含まない。"
+        },
+        {
+          "revision": 3,
+          "change": "優先・再改善：承認済み回復案の検索意図・具体的手順改善",
+          "approvalEvidence": "2026-12-25 木津がVaultの優先3記事の改訂原稿を明示承認し、実装・テスト・PR・マージ・本番公開確認を指示。",
+          "approvedOn": "2026-12-25"
         }
       ]
     },
@@ -1755,7 +1761,7 @@
     "sections": [
       {
         "id": "section-1",
-        "title": "そもそも「要支援」「要介護」って何？",
+        "title": "要支援と要介護の違いは？",
         "blocks": [
           {
             "type": "paragraph",
@@ -1893,9 +1899,11 @@
           {
             "type": "list",
             "items": [
-              "申請時：保険証など必要書類、主治医、窓口や代行申請の方法を確認する。",
-              "調査前：普段の生活で困ることや介助の内容を、具体例として整理する。",
-              "結果後：区分だけで判断せず、地域包括支援センターやケアマネジャーと利用する支援を相談する。"
+              "1. 市区町村の窓口で申請：必要書類、主治医、代行申請の方法を確認する。",
+              "2. 認定調査：日常生活で困ることや介助内容を具体的に伝える。",
+              "3. 主治医意見書と一次判定：調査結果などをもとに介護の必要度を評価する。",
+              "4. 介護認定審査会の審査・判定：一次判定などをもとに審査し、市区町村が認定する。",
+              "5. 認定結果を受け取る：地域包括支援センターやケアマネジャーに必要な支援を相談する。"
             ]
           },
           {
@@ -4625,12 +4633,12 @@
   {
     "id": "elderly-fall-prevention",
     "slug": "elderly-fall-prevention",
-    "title": "高齢者が転倒しやすいのはなぜ？家の中でできる予防対策",
-    "summary": "高齢者の転倒には、筋力やバランス能力の変化だけでなく、床の段差、照明、体調や薬など複数の要因が関わります。年齢だけの問題として片付けず、住環境と身体の状態を合わせて確認する必要があります。",
+    "title": "高齢者が転びやすい原因と転倒予防｜自宅でできる対策",
+    "summary": "高齢者が転びやすくなる原因には、筋力やバランス能力の変化、床の段差、照明、体調や薬などがあります。床の物やコードを片づけ、夜間の通路を照らし、必要に応じて手すりを相談するなど、住環境と身体の両面から対策しましょう。",
     "introduction": [
       "「何もないところでつまずく」「以前より歩くのが不安そう」。こうした変化に気づいたら、声をかけるだけでなく家の中も見直してみてください。"
     ],
-    "seoTitle": "高齢者が転倒しやすい原因とは？家庭でできる転倒予防を解説",
+    "seoTitle": "高齢者が転びやすい原因と転倒予防｜自宅でできる対策",
     "metaDescription": "高齢者はなぜ転倒しやすくなるのでしょうか？筋力やバランス能力の変化、家の中の危険な場所、転倒を防ぐための生活習慣を紹介します。",
     "category": "family-care",
     "primaryAudience": "personal",
@@ -4644,16 +4652,16 @@
     "editionDate": "2026-11-22",
     "publishedTimestamp": "2026-11-22T08:00:00+09:00",
     "publicationPending": false,
-    "updatedAt": "2026-11-28",
-    "reviewedAt": "2026-11-28",
+    "updatedAt": "2026-12-25",
+    "reviewedAt": "2026-12-25",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 2,
-    "approvalRevision": 2,
+    "contentRevision": 3,
+    "approvalRevision": 3,
     "contentFormat": "approved-manuscript",
     "approvalRecord": {
-      "sourceFile": "src/content/columns/approved/elderly-fall-prevention-reviewed.md",
-      "sha256": "2855e70ca5c47e8034eb71bfa80cac2c1daec5724ad9e63a85a4fa88a756056b",
+      "sourceFile": "src/content/columns/approved/elderly-fall-prevention-eight-recovery-reviewed.md",
+      "sha256": "d0afab980cbf72eaacd98f97460038d68622db32f2851c5c7ed1845615c4ddce",
       "receivedOn": "2026-11-16",
       "approvedOn": "2026-11-22",
       "revisionHistory": [
@@ -4661,6 +4669,12 @@
           "revision": 2,
           "change": "消費者庁の環境・身体要因に沿う確認表と、運動・服薬・転倒後対応の注意を補足。QRの検知・救急保証を否定。",
           "approvalEvidence": "ユーザー提供「2026年11月公式コラム 全記事品質改善・SEO／AEO最適化指示書」による改訂作業の承認。Draft PRでの確認まで。本番公開・マージの承認を含まない。"
+        },
+        {
+          "revision": 3,
+          "change": "優先・部分整理／再改善：承認済み回復案の検索意図・具体的手順改善",
+          "approvalEvidence": "2026-12-25 木津がVaultの優先3記事の改訂原稿を明示承認し、実装・テスト・PR・マージ・本番公開確認を指示。",
+          "approvedOn": "2026-12-25"
         }
       ]
     },
@@ -4690,6 +4704,12 @@
         "label": "国立長寿医療研究センター｜高齢者のための転倒防止セルフチェック",
         "href": "https://www.ncgg.go.jp/hospital/tento/",
         "checkedAt": "2026-11-16"
+      },
+      {
+        "id": "recovery-home",
+        "label": "国民生活センター｜住環境の改善と筋力アップで家庭内転倒事故防止",
+        "href": "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen542.html",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sections": [
@@ -4716,25 +4736,20 @@
       },
       {
         "id": "section-2",
-        "title": "実は家の中にも危険がある",
+        "title": "自宅でできる転倒予防のチェックリスト",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "家の中は慣れた場所ですが、転倒につながる要因が隠れていることがあります。例えば、次のような場所です。"
+            "text": "自宅では、毎日通る場所から転倒につながる要因を確認します。"
           },
           {
             "type": "list",
             "items": [
-              "玄関や廊下の小さな段差",
-              "めくれたカーペットや敷物",
-              "電気コードが通る床",
-              "濡れた浴室",
-              "夜間の暗い通路"
+              "玄関・廊下：段差を確認し、床の物や電気コードを片づける。めくれた敷物も見直す。",
+              "夜間のトイレ：足元が見える照明を用意し、通路を整理する。",
+              "浴室：濡れた床で滑らないよう注意し、必要に応じて手すりを相談する。",
+              "足元・身体：かかとが合う靴を選び、立ち上がりや歩行に不安があれば専門職に手すりや補助具を相談する。"
             ]
-          },
-          {
-            "type": "paragraph",
-            "text": "特に夜間、トイレへ行く際には注意が必要です。足元を照らす照明や、通路の整理など、環境を見直してみましょう。"
           },
           {
             "type": "link",
@@ -4742,14 +4757,6 @@
             "label": "「見守り」と「監視」は何が違う？家族の安心と本人の自由を考える",
             "prefix": "関連する内容として「",
             "suffix": "」も参考になります。"
-          },
-          {
-            "type": "list",
-            "items": [
-              "動線：床のコードや物、めくれた敷物を片づける。夜間のトイレまでの照明も確認する。",
-              "足元：濡れた床や段差に気づけるか、かかとの合う靴を履いているか確認する。",
-              "身体：立ち上がりや歩行が不安なときは、手すりや補助具を専門職に相談する。"
-            ]
           }
         ]
       },
@@ -5776,13 +5783,13 @@
   {
     "id": "qr-code-scan-mechanism",
     "slug": "qr-code-scan-mechanism",
-    "title": "QRコードをスキャンすると、何が起きているの？仕組みをやさしく解説",
-    "summary": "QRコードをスキャンすると、スマートフォンが模様に記録された文字列やURLなどを取り出します。コード自体が通信しているのではなく、取り出したURLを端末が開くことでウェブサイトにアクセスします。",
+    "title": "QRコードのスキャンとは？読み取り方・仕組みと安全な使い方",
+    "summary": "QRコードのスキャンとは、スマートフォンなどでコードの模様を読み取り、記録された文字列やURLを取り出すことです。カメラをかざす方法と、表示されたリンクを開く際の注意点を紹介します。",
     "introduction": [
       "あの四角い模様に何が入っているのか。スキャンの流れを知ると、便利さだけでなく、リンク先を確認する理由も見えてきます。"
     ],
-    "seoTitle": "QRコードをスキャンするとどうなる？仕組みと安全な使い方を解説",
-    "metaDescription": "QRコードをスキャンするとスマートフォンの中で何が起こるのでしょうか？コードに入っている情報、URLを開く仕組み、安全に利用するための注意点を解説します。",
+    "seoTitle": "QRコードのスキャンとは？読み取り方・仕組みと安全な使い方",
+    "metaDescription": "QRコードをスキャンするとはどういう意味？iPhone・Google Pixelでの読み取り方、URLが開く仕組み、知らないQRコードを安全に扱うための注意点を解説します。",
     "category": "privacy-life",
     "primaryAudience": "personal",
     "tags": [
@@ -5795,16 +5802,16 @@
     "editionDate": "2026-11-27",
     "publishedTimestamp": "2026-11-27T08:00:00+09:00",
     "publicationPending": false,
-    "updatedAt": "2026-11-28",
-    "reviewedAt": "2026-11-28",
+    "updatedAt": "2026-12-25",
+    "reviewedAt": "2026-12-25",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 2,
-    "approvalRevision": 2,
+    "contentRevision": 3,
+    "approvalRevision": 3,
     "contentFormat": "approved-manuscript",
     "approvalRecord": {
-      "sourceFile": "src/content/columns/approved/qr-code-scan-mechanism-reviewed.md",
-      "sha256": "c3b00bc465569fb78e3b7d6c8350e7564b65426352de1900a511c3a8adaaa91b",
+      "sourceFile": "src/content/columns/approved/qr-code-scan-mechanism-eight-recovery-reviewed.md",
+      "sha256": "94cc183aea7ff64f2eb157adb9fbaf7e95187d0cf737d51319a7457040a8ebc4",
       "receivedOn": "2026-11-16",
       "approvedOn": "2026-11-27",
       "revisionHistory": [
@@ -5812,6 +5819,12 @@
           "revision": 2,
           "change": "URL・電話番号・サービス接続の比較を追加。読み取りと発信を区別し、27日は技術、20日は発明史に役割分担。",
           "approvalEvidence": "ユーザー提供「2026年11月公式コラム 全記事品質改善・SEO／AEO最適化指示書」による改訂作業の承認。Draft PRでの確認まで。本番公開・マージの承認を含まない。"
+        },
+        {
+          "revision": 3,
+          "change": "優先・再改善：承認済み回復案の検索意図・具体的手順改善",
+          "approvalEvidence": "2026-12-25 木津がVaultの優先3記事の改訂原稿を明示承認し、実装・テスト・PR・マージ・本番公開確認を指示。",
+          "approvedOn": "2026-12-25"
         }
       ]
     },
@@ -5843,16 +5856,44 @@
         "label": "株式会社QRing｜つながるQR サービス紹介",
         "href": "https://www.qring.jp/service/",
         "checkedAt": "2026-11-16"
+      },
+      {
+        "id": "recovery-apple",
+        "label": "Apple｜iPhoneやiPadでQRコードをスキャンする",
+        "href": "https://support.apple.com/ja-jp/102680",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "recovery-pixel",
+        "label": "Google｜Google PixelでQRコードをスキャンする",
+        "href": "https://support.google.com/pixelcamera/answer/16561572?hl=ja-JP",
+        "checkedAt": "2026-12-25"
       }
     ],
     "sections": [
       {
         "id": "section-1",
-        "title": "QRコードは情報を記録した模様",
+        "title": "QRコードのスキャンとは？",
         "blocks": [
           {
             "type": "paragraph",
             "text": "QRコードは、白と黒の小さな四角を組み合わせた二次元コードです。四角の配置によって、文字列やURLなどの情報を表しています。スマートフォンでスキャンすると、端末がコードの位置や向きを認識し、記録された情報を取り出します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "iPhoneとGoogle Pixelでは、対応する標準カメラでQRコードを読み取れます。"
+          },
+          {
+            "type": "list",
+            "items": [
+              "iPhone：カメラを開き、画面内にQRコード全体を収め、表示されたリンクを確認してタップします。",
+              "Google Pixel：カメラを開き、QRコードを画面に収め、表示された候補を確認します。反応しない場合はカメラのスキャン候補の設定を確認します。",
+              "その他のAndroid端末：標準カメラのQR読み取り機能の有無や操作は機種によって異なります。メーカーの案内を確認してください。"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "リンクを開く前に、表示された行き先や内容に不審な点がないか確認します。"
           },
           {
             "type": "link",

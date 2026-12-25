@@ -54,6 +54,13 @@ SEO_RECOVERY_REVISIONS = {
 }
 
 
+EIGHT_COLUMN_RECOVERY_REVISIONS = {
+    record['slug']: record for record in json.loads(
+        (REVISION_DIR.parent / '20261225-eight-column-recovery/manifest.json').read_text()
+    )['articles']
+}
+
+
 def reviewed_expected(slug, expected, *, full=False):
     result = copy.deepcopy(expected)
     revision = REVISIONS.get(slug)
@@ -69,7 +76,8 @@ def reviewed_expected(slug, expected, *, full=False):
     result = improvement_expected(slug, result, full=full, amendments=ELDERLY_LINK_REVISIONS)
     result = improvement_expected(slug, result, full=full, amendments=WALLET_INTENT_REVISIONS)
     result = improvement_expected(slug, result, full=full, amendments=IMAGE_CROP_REVISIONS)
-    return improvement_expected(slug, result, full=full, amendments=SEO_RECOVERY_REVISIONS)
+    result = improvement_expected(slug, result, full=full, amendments=SEO_RECOVERY_REVISIONS)
+    return improvement_expected(slug, result, full=full, amendments=EIGHT_COLUMN_RECOVERY_REVISIONS)
 
 
 def manuscript_text(a):
@@ -94,6 +102,14 @@ def manuscript_text(a):
 
 
 def verify_revision(a):
+    eight_recovery = EIGHT_COLUMN_RECOVERY_REVISIONS.get(a['slug'])
+    if eight_recovery and a['contentRevision'] == eight_recovery['baseRevision'] + 1:
+        return verify_improvement(
+            a, verify_revision, manuscript_text, amendments=EIGHT_COLUMN_RECOVERY_REVISIONS,
+            allowed={'title', 'seoTitle', 'summary', 'metaDescription', 'sections', 'sources',
+                     'contentRevision', 'approvalRevision', 'approvalRecord', 'updatedAt', 'reviewedAt'},
+            date='2026-12-25', manuscript_suffix='eight-recovery-reviewed',
+        )
     recovery = SEO_RECOVERY_REVISIONS.get(a['slug'])
     if recovery and a['contentRevision'] == recovery['baseRevision'] + 1:
         return verify_improvement(
