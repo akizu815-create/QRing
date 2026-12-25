@@ -33,6 +33,13 @@ ELDERLY_LINK_REVISIONS = {
 }
 
 
+WALLET_INTENT_REVISIONS = {
+    record['slug']: record for record in json.loads(
+        (REVISION_DIR.parent / '20261225-wallet-intent/manifest.json').read_text()
+    )['articles']
+}
+
+
 def reviewed_expected(slug, expected, *, full=False):
     result = copy.deepcopy(expected)
     revision = REVISIONS.get(slug)
@@ -45,7 +52,8 @@ def reviewed_expected(slug, expected, *, full=False):
     result = improvement_expected(slug, amended_expected(slug, result, full), full=full)
     result = improvement_expected(slug, result, full=full, amendments=RESTORATIONS)
     result = improvement_expected(slug, result, full=full, amendments=COLUMN_SEO_REVISIONS)
-    return improvement_expected(slug, result, full=full, amendments=ELDERLY_LINK_REVISIONS)
+    result = improvement_expected(slug, result, full=full, amendments=ELDERLY_LINK_REVISIONS)
+    return improvement_expected(slug, result, full=full, amendments=WALLET_INTENT_REVISIONS)
 
 
 def manuscript_text(a):
@@ -70,6 +78,12 @@ def manuscript_text(a):
 
 
 def verify_revision(a):
+    wallet_revision = WALLET_INTENT_REVISIONS.get(a['slug'])
+    if wallet_revision and a['contentRevision'] == wallet_revision['baseRevision'] + 1:
+        return verify_improvement(
+            a, verify_revision, manuscript_text, amendments=WALLET_INTENT_REVISIONS,
+            date='2026-12-25', manuscript_suffix='intent-reviewed',
+        )
     link_revision = ELDERLY_LINK_REVISIONS.get(a['slug'])
     if link_revision and a['contentRevision'] == link_revision['baseRevision'] + 1:
         return verify_improvement(
