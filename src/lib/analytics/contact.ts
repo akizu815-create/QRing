@@ -24,6 +24,9 @@ export type ContactPlacement =
   | "news-oem-partner-middle"
   | "news-oem-partner-bottom"
   | "column-municipal-cta"
+  | "home-consultation-materials"
+  | "home-consultation-use"
+  | "home-consultation-partnership"
   | "contact-fallback";
 
 export function trackContactClick(placement: ContactPlacement): void {
