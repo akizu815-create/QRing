@@ -4,7 +4,7 @@
     "slug": "elderly-monitoring",
     "title": "離れて暮らす親の見守り、何から始める？",
     "summary": "離れて暮らす親が年齢を重ねるにつれて、「最近、元気にしているかな」「一人で暮らしていて大丈夫かな」と気になることが増えるかもしれません。",
-    "seoTitle": "離れて暮らす高齢の親の見守り・安否確認方法とは？",
+    "seoTitle": "離れて暮らす親の見守り方法｜安否確認・センサー・GPSの選び方",
     "metaDescription": "離れて暮らす親の見守り、何から始める？電話やメッセージによる安否確認、センサー・カメラ・GPSなどの特徴と、本人の負担を抑えた選び方を紹介します。",
     "category": "elderly-dementia",
     "primaryAudience": "personal",
@@ -12,12 +12,12 @@
     "status": "published",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-10-28",
-    "updatedAt": "2026-12-12",
-    "reviewedAt": "2026-12-12",
+    "updatedAt": "2026-12-25",
+    "reviewedAt": "2026-12-25",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 5,
-    "approvalRevision": 5,
+    "contentRevision": 6,
+    "approvalRevision": 6,
     "relatedArticleIds": [
       "lost-item-preparation"
     ],
@@ -26,12 +26,6 @@
       "href": "/use-cases/elderly/"
     },
     "sources": [
-      {
-        "id": "source-1",
-        "label": "高齢者の外出時の見守りに、つながるQR",
-        "href": "https://www.qring.jp/use-cases/elderly/",
-        "checkedAt": "2026-11-06"
-      },
       {
         "id": "review-2",
         "label": "厚生労働省｜認知症の人の日常生活・社会生活における意思決定支援ガイドライン",
@@ -80,47 +74,52 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "見守りは、確認したい場面によって向く方法が異なります。日常の安否確認、外出中の位置確認、見つかった後の連絡を分けると選びやすくなります。"
+            "text": "家族だけで様子を確認することが難しい場合は、見守りサービスを利用する方法もあります。日常の安否確認、外出中の位置確認、発見後の連絡はそれぞれ役割が異なります。"
           },
           {
             "type": "table",
-            "caption": "見守り方法と選ぶときの確認点",
+            "caption": "親の見守り方法と向いている場面",
             "headers": [
               "方法",
-              "できること",
-              "確認したい条件"
+              "特徴",
+              "向いている場面"
             ],
             "rows": [
               [
                 "電話・メッセージ",
-                "定期的に本人とやり取りする",
-                "返事がないときに誰が確認するか"
+                "本人と直接やり取りする",
+                "日常の安否確認"
               ],
               [
                 "訪問",
-                "会って体調や住まいの変化に気づく",
-                "訪問の頻度と本人の希望"
+                "会って生活や体調の変化を確認する",
+                "直接様子を知りたい場合"
               ],
               [
-                "センサー・カメラ",
-                "機器に応じて生活の動きなどを確認する",
-                "検知できる範囲、通信環境、撮影への同意"
+                "見守りセンサー",
+                "室内の動きなどを機器に応じて確認する",
+                "一人暮らしの生活確認"
+              ],
+              [
+                "見守りカメラ",
+                "映像で室内の様子を確認する",
+                "本人が同意し映像確認が必要な場合"
               ],
               [
                 "GPS端末",
-                "条件に応じて外出中の位置を確認する",
-                "携帯・充電・通信、位置情報を見る人"
+                "対応する端末で位置情報を確認する",
+                "外出先の居場所が気になる場合"
               ],
               [
                 "連絡用QRコード",
-                "発見者から家族など登録先へ連絡する",
-                "タグの携帯、発見者の操作、登録先が応答できること"
+                "発見者から登録先へ連絡する",
+                "外出先で困ったときの連絡手段"
               ]
             ]
           },
           {
             "type": "paragraph",
-            "text": "QRコードはGPSによる追跡や自動的な異変の検知を行うものではありません。機器の通知だけで対応が完了するわけでもないため、本人と家族の暮らしに合わせて組み合わせます。"
+            "text": "センサーやカメラは機器の検知範囲と通信環境を確認し、カメラやGPSでは本人の同意と情報を見る人を決めます。GPS端末は携帯や充電が、連絡用QRコードは発見者の操作と登録先の応答が必要です。QRコードは位置追跡や自動検知をするものではありません。"
           }
         ]
       },
@@ -221,12 +220,12 @@
     "generationRunId": null,
     "promptVersion": null,
     "introduction": [
-      "日常の安否確認は、電話やメッセージ、訪問など、本人と家族が続けやすい方法から始めましょう。必要に応じて、センサーやカメラで自宅での様子を確認する方法もあります。",
-      "外出時は、GPS端末で居場所を確認する備えと、連絡用QRコードなどで発見者から家族へ連絡してもらう備えがあります。本人が無理なく使える方法を、確認したい場面に合わせて選びましょう。"
+      "離れて暮らす高齢の親が元気に過ごしているか、気になることはありませんか。毎日会いに行けなくても、電話やメッセージ、訪問など、親の安否確認を続けやすい方法から始めることができます。",
+      "自宅での生活が心配なときはセンサーやカメラ、外出中の居場所が心配なときはGPS端末など、確認したい場面に合う方法を選びます。本人の希望や、連絡が取れないときに誰が対応するかも一緒に決めておきましょう。"
     ],
     "approvalRecord": {
-      "sourceFile": "src/content/columns/approved/elderly-monitoring-seo-reviewed.md",
-      "sha256": "8726902c1be4787a3bb5d0bef10ef1713cded09925886f2a4f497659538109d6",
+      "sourceFile": "src/content/columns/approved/elderly-monitoring-recovery-reviewed.md",
+      "sha256": "90d876bac5a246190850b728ed6dd9d49bac6ab7ca02cbf4c1946b97636599ba",
       "approvedOn": "2026-11-06",
       "revisionHistory": [
         {
@@ -239,6 +238,12 @@
           "change": "冒頭で日常の安否確認と外出時の備えを分けて説明。",
           "approvalEvidence": "対象3記事のSEO・冒頭・出典確認済みの説明に関する代表者承認。",
           "approvedOn": "2026-12-12"
+        },
+        {
+          "revision": 6,
+          "change": "親の安否確認方法、離れて暮らす親の見守りの順位低下。11/28でセンサーとカメラの差が統合された。12/12の冒頭・SEOタイトル変更だけでは回復せず。",
+          "approvalEvidence": "2026-12-25 代表取締役がVaultの新規SEO回復案の優先4記事を明示承認し、実装・テスト・PR・マージ・本番確認を指示。",
+          "approvedOn": "2026-12-25"
         }
       ]
     },
@@ -267,12 +272,12 @@
     "status": "published",
     "publicationOrigin": "editorial",
     "publishedAt": "2026-10-28",
-    "updatedAt": "2026-12-12",
-    "reviewedAt": "2026-12-12",
+    "updatedAt": "2026-12-25",
+    "reviewedAt": "2026-12-25",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 5,
-    "approvalRevision": 5,
+    "contentRevision": 6,
+    "approvalRevision": 6,
     "relatedArticleIds": [
       "elderly-monitoring"
     ],
@@ -281,12 +286,6 @@
       "href": "/use-cases/belongings/"
     },
     "sources": [
-      {
-        "id": "source-1",
-        "label": "落とし物・忘れ物対策に、つながるQR",
-        "href": "https://www.qring.jp/use-cases/belongings/",
-        "checkedAt": "2026-11-06"
-      },
       {
         "id": "review-2",
         "label": "警察庁｜落とし物・忘れ物への対応",
@@ -297,23 +296,31 @@
     "sections": [
       {
         "id": "section-1",
-        "title": "鍵や財布の置き場所を決める",
+        "title": "鍵・財布をなくさない方法：置き場所を決める",
         "blocks": [
           {
             "type": "paragraph",
             "text": "最も手軽に始められるのは、持ち物の定位置を決めることです。"
           },
           {
+            "type": "heading",
+            "text": "鍵をなくさない工夫"
+          },
+          {
             "type": "paragraph",
-            "text": "例えば、鍵は玄関のトレー、財布はバッグの内ポケットなど、帰宅したら必ず同じ場所に戻すようにします。"
+            "text": "鍵は玄関のトレーやフックなど、帰宅したときに必ず戻せる場所を一つ決めておきます。外出時にはバッグの決まったポケットに入れましょう。"
+          },
+          {
+            "type": "heading",
+            "text": "財布をなくさない工夫"
+          },
+          {
+            "type": "paragraph",
+            "text": "財布はバッグの内ポケットなど定位置に戻し、支払いが済んだらその場でしまいます。バッグを替えるときは、鍵・財布・スマートフォンを順番に移したか確認しましょう。"
           },
           {
             "type": "paragraph",
             "text": "毎回置く場所が変わると、探す範囲も広がってしまいます。"
-          },
-          {
-            "type": "paragraph",
-            "text": "特に鍵のような小さなものは、専用のフックやケースを用意するのもよいでしょう。"
           },
           {
             "type": "paragraph",
@@ -487,8 +494,8 @@
       "今回は、今日から取り入れられる身近な紛失対策と、万が一なくしてしまった場合の備えをご紹介します。"
     ],
     "approvalRecord": {
-      "sourceFile": "src/content/columns/approved/lost-item-preparation-seo-reviewed.md",
-      "sha256": "f274a1b3332c8808e1bd7b5aea170868ca3df36c87dde77b237a2606e544dc18",
+      "sourceFile": "src/content/columns/approved/lost-item-preparation-recovery-reviewed.md",
+      "sha256": "db1fb674db12df1c68a98fbc384f88bb9293731a6687f324f0975fe4f4afafdc",
       "approvedOn": "2026-11-06",
       "revisionHistory": [
         {
@@ -501,6 +508,12 @@
           "change": "冒頭で定位置と持ち物チェックを案内。",
           "approvalEvidence": "対象3記事のSEO・冒頭・出典確認済みの説明に関する代表者承認。",
           "approvedOn": "2026-12-12"
+        },
+        {
+          "revision": 6,
+          "change": "12/12の広いタイトルは物をなくさない方法で6.6→4.1位。鍵検索のみ落ちているためタイトルと表を維持し鍵・財布の具体例を見出し化。",
+          "approvalEvidence": "2026-12-25 代表取締役がVaultの新規SEO回復案の優先4記事を明示承認し、実装・テスト・PR・マージ・本番確認を指示。",
+          "approvedOn": "2026-12-25"
         }
       ]
     },
@@ -521,7 +534,7 @@
     "slug": "elderly-monitoring-contact-system",
     "title": "高齢者の見守りに、つながる安心を。",
     "summary": "高齢者が住み慣れた地域で安心して暮らし続けるために、各自治体では地域の実情に応じたさまざまな見守り施策が進められています。",
-    "seoTitle": "高齢者の見守りとQRコード｜発見後の連絡を支える仕組み",
+    "seoTitle": "自治体の高齢者見守りと連絡手段｜発見後に家族へつながるQRコード",
     "metaDescription": "高齢者の見守りには、日常の安否確認だけでなく、外出先で困ったときの連絡手段も大切です。地域の見守り活動を補完する、電話番号を知らせずに声でつながるQRコードの仕組みをご紹介します。",
     "category": "municipal-community",
     "primaryAudience": "municipal",
@@ -533,8 +546,8 @@
     "reviewedAt": "2026-12-25",
     "nextReviewAt": "2027-02-06",
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 4,
-    "approvalRevision": 4,
+    "contentRevision": 5,
+    "approvalRevision": 5,
     "relatedArticleIds": [
       "elderly-monitoring"
     ],
@@ -543,12 +556,6 @@
       "label": "自治体向けサービス案内"
     },
     "sources": [
-      {
-        "id": "source-1",
-        "label": "つながるQRのサービス紹介",
-        "href": "https://www.qring.jp/service/",
-        "checkedAt": "2026-11-06"
-      },
       {
         "id": "mhlw-community-watch",
         "label": "厚生労働省：認知症施策の取組事例（地域の見守り体制整備）",
@@ -563,7 +570,19 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "地域で困っている方を見つけても、名前や連絡先が分からず、その後の対応に時間がかかることがあります。見守り施策は「発見する仕組み」と「発見後に連絡をつなぐ仕組み」を分けて考えると、課題を整理しやすくなります。"
+            "text": "高齢者の見守りには、日常の声かけ、安否確認、外出時の支援など、さまざまな取り組みがあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一方、外出先で道に迷った方や、家族への連絡が難しい方を見かけた場合、発見者が連絡先を把握しているとは限りません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本人が携帯電話を持っていない場合や、操作が難しい場合も考えられます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "地域の見守り活動を補うためには、外出中の居場所を確認する仕組みと、発見した人が家族や支援者へ連絡できる仕組みを分けて考えると、地域で必要な対策を整理しやすくなります。"
           },
           {
             "type": "paragraph",
@@ -613,6 +632,11 @@
           {
             "type": "paragraph",
             "text": "QRコードによる連絡は、GPS追跡や自動検知ではありません。サービスによって接続方法は異なるため、QRコード一般の機能と、つながるQRの通話方式を区別して説明します。"
+          },
+          {
+            "type": "link",
+            "href": "/service/",
+            "label": "つながるQRのサービス紹介"
           }
         ]
       },
@@ -663,7 +687,7 @@
     "generationRunId": null,
     "promptVersion": null,
     "introduction": [
-      "地域住民による声かけや関係機関との連携、外出時の見守りなど、その取り組みは多岐にわたります。",
+      "自治体や地域の高齢者見守りでは、日常の安否確認だけでなく、外出先で困っている方を見つけたときに家族や支援者へ連絡する方法も大切です。",
       "こうした地域の見守り活動において、一つの課題となり得るのが、外出先で困っている高齢者を発見した際の連絡方法です。",
       "発見した方が家族や支援者の連絡先を知らない場合でも、円滑に連絡できる方法があれば、地域の見守りを支える新たな選択肢になります。"
     ],
@@ -683,7 +707,7 @@
     "manuscriptReferences": true,
     "approvalRecord": {
       "receivedOn": "2026-11-28",
-      "sourceFile": "src/content/columns/approved/elderly-monitoring-contact-system-reviewed.md",
+      "sourceFile": "src/content/columns/approved/elderly-monitoring-contact-system-recovery-reviewed.md",
       "revisionHistory": [
         {
           "revision": 3,
@@ -694,9 +718,15 @@
           "revision": 4,
           "change": "画像の16:9統一（1280×720）、画像内容に合わせた代替テキスト。本文・SEO・公開日は維持。",
           "approvalEvidence": "2026-12-25代表取締役が該当画像のトリミングと本番反映を指示。"
+        },
+        {
+          "revision": 5,
+          "change": "11/28直後42→24表示、7.3→10.0位。11/14–20 48表示・6.0位からも低下。地域の具体的な課題説明を圧縮してしまった点を回復し自治体・連絡手段意図を明示。12/25画像は保持。",
+          "approvalEvidence": "2026-12-25 代表取締役がVaultの新規SEO回復案の優先4記事を明示承認し、実装・テスト・PR・マージ・本番確認を指示。",
+          "approvedOn": "2026-12-25"
         }
       ],
-      "sha256": "3d445df11b24535ff7e066ba4ed18d67b3b6293ef4b1a1a8e0d28a3b973718b0"
+      "sha256": "13ac1869dc94702c63cff619c06a6d58c9409d19fd6afd055ab7d005767d9c73"
     },
     "contentFormat": "approved-manuscript"
   },
@@ -706,9 +736,9 @@
     "title": "もしも、大切な愛犬が迷子になったら。",
     "summary": "いつもそばにいる、大切な愛犬。",
     "introduction": [
+      "愛犬が迷子になったら、まず最後に姿を見た場所と時刻を確認し、自宅の周辺や普段の散歩コースなどを安全に探しましょう。捜索と並行して、警察や地域の動物愛護センター・保健所などにも連絡します。",
       "お散歩中にリードが外れたり、玄関のドアが開いた隙に飛び出してしまったり。ほんの一瞬の出来事で、愛犬が迷子になってしまうことがあります。",
-      "もしもそんなことが起きたら、どこを探し、誰に連絡すればよいのでしょうか。",
-      "今回は、愛犬が迷子になったときの対処法と、普段からできる備えをご紹介します。"
+      "今回は、愛犬が迷子になったときの探し方と、普段からできる備えをご紹介します。"
     ],
     "seoTitle": "犬が迷子になったら？探し方と事前にできる対策｜つながるQR",
     "metaDescription": "愛犬が迷子になったら、まず何をすればいい？探すときの行動や警察・保健所への連絡、迷子札・マイクロチップによる備え、電話番号を公開せずに連絡を受ける方法をご紹介します。",
@@ -721,22 +751,28 @@
     "editionDate": "2026-11-07",
     "publishedAt": "2026-11-07",
     "publicationPending": false,
-    "updatedAt": "2026-11-28",
-    "reviewedAt": "2026-11-28",
+    "updatedAt": "2026-12-25",
+    "reviewedAt": "2026-12-25",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 3,
-    "approvalRevision": 3,
+    "contentRevision": 4,
+    "approvalRevision": 4,
     "contentFormat": "approved-manuscript",
     "approvalRecord": {
-      "sourceFile": "src/content/columns/approved/lost-dog-preparation-reviewed.md",
-      "sha256": "58b0970bf8409ecd7486f335cfe006d9ee31d4a0c0bd59b2fa3b8336e85138f6",
+      "sourceFile": "src/content/columns/approved/lost-dog-preparation-recovery-reviewed.md",
+      "sha256": "e41328b2569a80ee38be4763205a19700f514271e099cc145b79ddac6efb5f0a",
       "receivedOn": "2026-11-06",
       "revisionHistory": [
         {
           "revision": 3,
           "change": "捜索を時系列の行動と連絡事項に整理。管轄差、発見後の更新、SNSの個人情報を具体化。",
           "approvalEvidence": "ユーザー提供「2026年11月公式コラム 全記事品質改善・SEO／AEO最適化指示書」による改訂作業の承認。Draft PRでの確認まで。本番公開・マージの承認を含まない。"
+        },
+        {
+          "revision": 4,
+          "change": "検索語『犬が迷子になったら』の順位変化は小さいがCTR低下、12/16–22は0クリック。11/28に自宅周辺、散歩コース、公園の具体例が削除。",
+          "approvalEvidence": "2026-12-25 代表取締役がVaultの新規SEO回復案の優先4記事を明示承認し、実装・テスト・PR・マージ・本番確認を指示。",
+          "approvedOn": "2026-12-25"
         }
       ]
     },
@@ -768,6 +804,10 @@
           {
             "type": "paragraph",
             "text": "愛犬が見当たらないときは、逃げた場所と時刻を確認し、安全に周囲を探すとともに、警察と自治体の動物愛護センター・保健所などへ連絡しましょう。受付窓口や管轄は地域で異なります。別の地域に移動している可能性も考え、近隣の窓口にも確認します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "自宅周辺やいつもの散歩コース、公園など、愛犬が慣れている場所も確認してみましょう。怖がっている犬を追い立てたり、道路に飛び出したりせず、周囲の安全を優先します。"
           },
           {
             "type": "list",
@@ -927,7 +967,7 @@
     "relatedLinks": [
       {
         "href": "/use-cases/pets/",
-        "label": "つながるQRで、ペットの迷子時の連絡に備える"
+        "label": "電話番号を公開しない犬・猫のQR迷子札について詳しく見る"
       }
     ]
   },
