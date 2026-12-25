@@ -84,7 +84,7 @@ export default function Home() {
               </ul>
               <div className={`${heroStyles.heroActions} mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 md:mt-5`}>
                 <Link href="/service/" className="btn-primary inline-flex min-h-12 !px-5 !py-3 !text-sm normal-case tracking-[0.06em]">{HERO_CTA_LABEL}<span aria-hidden="true">→</span></Link>
-                <Link href="/#for-business" className="hidden min-h-12 items-center text-sm text-deepmoss underline md:inline-flex decoration-moss/35 underline-offset-4">自治体・法人の方へ →</Link>
+                <Link href="/#for-business" className="inline-flex min-h-12 items-center text-sm text-deepmoss underline decoration-moss/35 underline-offset-4">法人・自治体の活用相談 →</Link>
               </div>
               <p data-mobile-consumer-notice className={`${heroStyles.heroNotice} mt-3 text-xs leading-6 text-ink/70 md:hidden`}>{CONSUMER_SERVICE.mobileHomeNotice}</p>
             </div>
