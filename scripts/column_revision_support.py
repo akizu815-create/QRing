@@ -108,7 +108,7 @@ def verify_revision(a):
             a, verify_revision, manuscript_text, amendments=EIGHT_COLUMN_RECOVERY_REVISIONS,
             allowed={'title', 'seoTitle', 'summary', 'metaDescription', 'sections', 'sources',
                      'contentRevision', 'approvalRevision', 'approvalRecord', 'updatedAt', 'reviewedAt'},
-            date='2026-12-25', manuscript_suffix='seo-recovery-20261225-reviewed',
+            date='2026-12-25', manuscript_suffix='eight-recovery-reviewed',
         )
     recovery = SEO_RECOVERY_REVISIONS.get(a['slug'])
     if recovery and a['contentRevision'] == recovery['baseRevision'] + 1:
