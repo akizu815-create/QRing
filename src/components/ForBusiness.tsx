@@ -96,11 +96,9 @@ export default function ForBusiness() {
         <div className="mx-auto mt-8 max-w-5xl border-t border-ink/15 pt-6 text-center">
 
           <h3 className="font-serif text-2xl font-light leading-relaxed md:text-3xl">まずは、お気軽にご相談ください。</h3>
-          <p className="body-jp mx-auto mt-4 max-w-xl text-sm text-ink/70">導入が決まっていなくても大丈夫です。サービスの詳細や活用方法など、お気軽にご相談ください。</p>
-          <div className="mt-6 grid gap-3 text-left md:grid-cols-3">
-            <ContactLink placement="home-consultation-materials" className="flex min-h-12 items-center justify-between gap-3 rounded-sm border border-ink/15 bg-white p-4 text-sm text-deepmoss hover:border-moss">サービス資料が欲しい <span aria-hidden="true">→</span></ContactLink>
-            <ContactLink placement="home-consultation-use" className="flex min-h-12 items-center justify-between gap-3 rounded-sm border border-ink/15 bg-white p-4 text-sm text-deepmoss hover:border-moss">活用方法・費用について相談したい <span aria-hidden="true">→</span></ContactLink>
-            <ContactLink placement="home-consultation-partnership" className="flex min-h-12 items-center justify-between gap-3 rounded-sm border border-ink/15 bg-white p-4 text-sm text-deepmoss hover:border-moss">協業・商品開発について相談したい <span aria-hidden="true">→</span></ContactLink>
+          <p className="body-jp mx-auto mt-4 max-w-xl text-sm text-ink/70">導入が決まっていなくても大丈夫です。資料請求や活用方法、商品開発など、幅広いご相談を承ります。</p>
+          <div className="mt-6">
+            <ContactLink placement="home-consultation" className="btn-primary inline-flex min-h-12 items-center justify-center gap-5 !px-7 !py-3 !text-sm normal-case">資料請求・ご相談 <span aria-hidden="true">→</span></ContactLink>
           </div>
         </div>
       </div>
