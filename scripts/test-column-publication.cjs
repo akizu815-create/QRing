@@ -89,7 +89,9 @@ fs.copyFileSync('src/lib/columns/releasePolicy.js', path.join(tmp, 'releasePolic
   assert.throws(() => selectPublishedArticles([{ ...editorial, approvalRevision: null }], now), /approval/);
   assert.throws(() => selectPublishedArticles([{ ...editorial, contentRevision: 2 }], now), /approval/);
   assert.throws(() => selectPublishedArticles([{ ...editorial, validationResults: [{ check: 'sources', passed: false }] }], now), /quality/);
-  assert.throws(() => selectPublishedArticles([{ ...editorial, claims: [{ text: 'unverified', sourceIds: ['source-1'], verified: false }] }], now), /quality/);
+  assert.throws(() => selectPublishedArticles([{ ...editorial, claims: [{ text: 'unverified', sourceIds: ['missing-source'], verified: false }] }], now), /claim sources/);
+  assert(editorial.sources.length > 0, 'Quality fixture must have a real reference');
+  assert.throws(() => selectPublishedArticles([{ ...editorial, claims: [{ text: 'unverified', sourceIds: [editorial.sources[0].id], verified: false }] }], now), /quality/);
   assert.throws(() => selectPublishedArticles([records[0], records[0]], now), /duplicate/);
   assert.throws(() => validateArticle({ ...clone(), category: 'bad' }), /category/);
   assert.throws(() => validateArticle({ ...clone(), slug: 'audience' }), /slug/);
