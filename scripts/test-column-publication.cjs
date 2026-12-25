@@ -45,7 +45,12 @@ fs.copyFileSync('src/lib/columns/releasePolicy.js', path.join(tmp, 'releasePolic
   const suppliedDogText = fs.readFileSync(suppliedDog.approvalRecord.sourceFile, 'utf8');
   assert(suppliedDogText.includes('# ' + suppliedDog.title));
   assert.equal(require('node:crypto').createHash('sha256').update(suppliedDogText).digest('hex'), suppliedDog.approvalRecord.sha256);
-  assert.equal(suppliedDog.reviewedAt, '2026-11-28');
+  const dogRecovery = JSON.parse(fs.readFileSync('src/content/columns/revisions/20261225-seo-recovery/manifest.json', 'utf8')).articles.find(a => a.slug === suppliedDog.slug);
+  assert.equal(dogRecovery.changes.reviewedAt.before, '2026-11-28', 'Retain the original editorial review date');
+  assert.equal(dogRecovery.changes.reviewedAt.after, '2026-12-25', 'Approved recovery review date');
+  assert.equal(suppliedDog.reviewedAt, dogRecovery.changes.reviewedAt.after);
+  assert.equal(suppliedDog.contentRevision, dogRecovery.baseRevision + 1);
+  assert.equal(suppliedDog.approvalRevision, suppliedDog.contentRevision);
   assert.equal(suppliedDog.approvalRecord.approvedOn, undefined, 'Only the receipt date is known');
   if (suppliedDog.publicationPending) assert.equal(suppliedDog.publishedTimestamp, undefined, 'The deployment timestamp is not known yet');
   assert.equal(suppliedDog.editionDate, '2026-11-07');
