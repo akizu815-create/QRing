@@ -415,7 +415,7 @@
             ]
           },
           "after": {
-            "sourceFile": "src/content/columns/approved/care-levels-seo-recovery-20261225-reviewed.md",
+            "sourceFile": "src/content/columns/approved/care-levels-eight-recovery-reviewed.md",
             "sha256": "b0a4a03b6ee6cc20dc4d5f7dad61a3dbd4678a2db6a3f20a7a484ad86bcabcdd",
             "receivedOn": "2026-11-07",
             "revisionHistory": [
@@ -718,7 +718,7 @@
             ]
           },
           "after": {
-            "sourceFile": "src/content/columns/approved/elderly-fall-prevention-seo-recovery-20261225-reviewed.md",
+            "sourceFile": "src/content/columns/approved/elderly-fall-prevention-eight-recovery-reviewed.md",
             "sha256": "d0afab980cbf72eaacd98f97460038d68622db32f2851c5c7ed1845615c4ddce",
             "receivedOn": "2026-11-16",
             "approvedOn": "2026-11-22",
@@ -1109,7 +1109,7 @@
             ]
           },
           "after": {
-            "sourceFile": "src/content/columns/approved/qr-code-scan-mechanism-seo-recovery-20261225-reviewed.md",
+            "sourceFile": "src/content/columns/approved/qr-code-scan-mechanism-eight-recovery-reviewed.md",
             "sha256": "94cc183aea7ff64f2eb157adb9fbaf7e95187d0cf737d51319a7457040a8ebc4",
             "receivedOn": "2026-11-16",
             "approvedOn": "2026-11-27",
