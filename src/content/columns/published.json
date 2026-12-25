@@ -1922,16 +1922,16 @@
     "editionDate": "2026-11-09",
     "publishedTimestamp": "2026-11-09T08:00:00+09:00",
     "publicationPending": false,
-    "updatedAt": "2026-12-02",
-    "reviewedAt": "2026-12-02",
+    "updatedAt": "2026-12-25",
+    "reviewedAt": "2026-12-25",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 4,
-    "approvalRevision": 4,
+    "contentRevision": 5,
+    "approvalRevision": 5,
     "contentFormat": "approved-manuscript",
     "approvalRecord": {
-      "sourceFile": "src/content/columns/approved/lost-wallet-improvement-reviewed.md",
-      "sha256": "807c8ef7608610085d958a689ee2bbf6b4411a4eac920803af5c08a15f3ff25d",
+      "sourceFile": "src/content/columns/approved/lost-wallet-intent-reviewed.md",
+      "sha256": "e21ef99d95c611c6e826887eb4e2bbce8d98ec14c9a7324ca557e605e7e37a88",
       "receivedOn": "2026-11-07",
       "receivedRevision": 1,
       "revisionHistory": [
@@ -1949,6 +1949,11 @@
           "revision": 4,
           "change": "節「財布を拾ったらどうする？」を追加し、警察庁の該当ページを出典に追加。",
           "approvalEvidence": "代表取締役が2026-12-02に短縮案・出典掲載・最終プレビューと変更差分を確認し、反映を承認。SEO・AI自動改善プロジェクトの最初の実運用検証。"
+        },
+        {
+          "revision": 5,
+          "change": "拾得者向け独立節を既存関連記事へのリンクに変更。専用出典を新版表示から除外。",
+          "approvalEvidence": "2026-12-25代表取締役が修正案を承認し、本番反映まで指示。"
         }
       ]
     },
@@ -1981,12 +1986,6 @@
         "label": "警察庁｜遺失物法等の解釈運用基準",
         "href": "https://www.npa.go.jp/laws/notification/kanbou/kaikei/20231222ishitsu-kaishakuunyoukijyun.pdf",
         "checkedAt": "2026-11-28"
-      },
-      {
-        "id": "review-3",
-        "label": "警察庁｜路上等（施設以外）で落とし物を拾った場合",
-        "href": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/pickedup-road.html",
-        "checkedAt": "2026-12-02"
       }
     ],
     "sections": [
@@ -2027,16 +2026,11 @@
           {
             "type": "paragraph",
             "text": "連絡先を検索するときは、広告や届いたSMSのリンクだけを頼らず、発行元の公式サイト・公式アプリなどで確かめます。"
-          }
-        ]
-      },
-      {
-        "id": "section-2",
-        "title": "財布を拾ったらどうする？",
-        "blocks": [
+          },
           {
-            "type": "paragraph",
-            "text": "駅や店舗などの施設内で財布を拾った場合は施設の管理者へ、路上などで拾った場合は警察署や交番へ速やかに届けましょう。"
+            "type": "link",
+            "href": "/column/lost-property-retention/",
+            "label": "財布を拾った場合の届け出先・手続きはこちら"
           }
         ]
       },
