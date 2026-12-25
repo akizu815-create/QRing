@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import ContactLink from "@/components/ContactLink";
 import Reveal from "@/components/Reveal";
 
 type BusinessCardData = {
@@ -94,7 +95,11 @@ export default function ForBusiness() {
         </div>
         <div className="mx-auto mt-8 max-w-5xl border-t border-ink/15 pt-6 text-center">
 
-          <a href="https://axb.qring.jp/contact" className="link-underline mt-2 inline-flex min-h-12 items-center text-sm text-moss">企業・施設の活用を相談する →</a>
+          <h3 className="font-serif text-2xl font-light leading-relaxed md:text-3xl">まずは、お気軽にご相談ください。</h3>
+          <p className="body-jp mx-auto mt-4 max-w-xl text-sm text-ink/70">導入が決まっていなくても大丈夫です。資料請求や活用方法、商品開発など、幅広いご相談を承ります。</p>
+          <div className="mt-6">
+            <ContactLink placement="home-consultation" className="btn-primary inline-flex min-h-12 items-center justify-center gap-5 !px-7 !py-3 !text-sm normal-case">資料請求・ご相談 <span aria-hidden="true">→</span></ContactLink>
+          </div>
         </div>
       </div>
     </section>
