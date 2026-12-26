@@ -1,3 +1,4 @@
+import ContactLink from "@/components/ContactLink";
 import { SERVICE_DEFINITION } from "@/content/serviceDefinition";
 import RelatedServiceColumns from "@/components/columns/RelatedServiceColumns";
 import NewmarketSupportPlacement from "@/components/NewmarketSupportPlacement";
@@ -136,14 +137,14 @@ export default function ServicePage() {
             >
               {CONSUMER_SERVICE.cta.label}
             </Link>
-            <a
-              href="https://axb.qring.jp/contact"
+            <ContactLink
+              placement="service-contact"
               target="_blank"
               rel="noopener noreferrer"
               className="link-underline text-sm tracking-[0.12em] text-ivory/65 transition-colors duration-300 hover:text-ivory"
             >
               法人・自治体の方はこちら →
-            </a>
+            </ContactLink>
           </div>
         </div>
       </section>

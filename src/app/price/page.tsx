@@ -1,3 +1,4 @@
+import ContactLink from "@/components/ContactLink";
 import RelatedServiceColumns from "@/components/columns/RelatedServiceColumns";
 import { pageMetadata } from "@/lib/seo";
 import PageStructuredData from "@/components/PageStructuredData";
@@ -237,7 +238,7 @@ export default function PricePage() {
               <li>QRタグ・シールなどの専用アイテム代金は、サービス利用料には含まれません。</li>
               <li>本サービスの通話機能は、日本国内でのみご利用いただけます。</li>
             </ul>
-            <p className="mt-5">利用料金やお支払いに関するご質問は、<a href="https://axb.qring.jp/contact" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 transition-colors hover:text-moss">お問い合わせ窓口</a>へご連絡ください。</p>
+            <p className="mt-5">利用料金やお支払いに関するご質問は、<ContactLink placement="price-contact" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 transition-colors hover:text-moss">お問い合わせ窓口</ContactLink>へご連絡ください。</p>
           </div>
         </div>
       </section>

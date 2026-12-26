@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import ColumnServiceLink from "./ColumnServiceLink";
 import ContactLink from "@/components/ContactLink";
 import { isTrackedServiceHref } from "@/lib/analytics/service-links";
@@ -35,6 +36,11 @@ function ContentBlock({ block, article }: { block: Block; article: Article }) {
 export default function ColumnArticle({ article: a, related }: { article: Article; related: Article[] }) {
   const sections = visibleArticleSections(a, getPublishedArticles());
   const additionalCta = additionalServiceCta(a);
+  // Surface the existing approved service guidance at the point of relevance.
+  // Keep the original href, label, tracking placement and manuscript untouched.
+  const inlineRelatedService = !a.publicationPending && a.slug === "phone-number-personal-information"
+    && a.contentFormat === "approved-manuscript" && Boolean(a.relatedService)
+    && sections.some(s => s.id === "section-4");
   const bodyLinks = new Set(sections.flatMap(s => s.blocks.flatMap(b => b.type === "link" ? [b.href.replace(/^https:\/\/www\.qring\.jp/, "")] : [])));
   const footerRelated = related.filter(r => !bodyLinks.has(articlePath(r.slug)));
   const footerLinks = a.relatedLinks?.filter(l => !bodyLinks.has(l.href) && !related.some(r => articlePath(r.slug) === l.href));
@@ -54,14 +60,21 @@ export default function ColumnArticle({ article: a, related }: { article: Articl
       </div></header>
       <div className="container-narrow py-8 md:py-12">
         <nav aria-labelledby="article-toc" className="pb-10 pt-3"><h2 id="article-toc" className="font-serif text-xl font-light">この記事の内容</h2><ol className="mt-5 space-y-3 text-sm leading-7 text-moss">{a.sections.map((s) => <li key={s.id}><a className="underline underline-offset-4" href={`#${s.id}`}>{s.title}</a></li>)}</ol></nav>
-        {sections.map((s) => <GuideSection id={s.id} title={s.title} key={s.id}>{s.blocks.map((block, i) => <ContentBlock key={i} block={block} article={a} />)}</GuideSection>)}
+        {sections.map((s) => <Fragment key={s.id}>
+          <GuideSection id={s.id} title={s.title}>{s.blocks.map((block, i) => <ContentBlock key={i} block={block} article={a} />)}</GuideSection>
+          {inlineRelatedService && s.id === "section-4" && a.relatedService && <section className="border-t border-ink/15 py-8" data-approved-related-service>
+            <p className="text-sm"><strong>関連サービス</strong></p>
+            <p className="mt-5 text-sm leading-7">{serviceLink(a.relatedService.href, a.relatedService.label, "related-service", "btn-primary normal-case inline-flex min-h-12 items-center")}</p>
+            {!a.manuscriptReferences && <p className="mt-3 break-all text-sm leading-7">{serviceLink(a.relatedService.href, SITE_URL + a.relatedService.href, "related-service-url", "underline underline-offset-4 text-moss")}</p>}
+          </section>}
+        </Fragment>)}
       </div>
       {a.contentFormat !== "approved-manuscript" && <section className="bg-cream py-14 md:py-20" aria-labelledby="article-sources"><div className="container-narrow">
         <h2 id="article-sources" className="font-serif text-2xl font-light">参考にした公式情報</h2>
         <ul className="mt-6 space-y-4 text-sm leading-7 text-moss">{a.sources.filter(s => s.kind !== "service-information").map((s) => <li key={s.id}><a href={s.href} className="underline underline-offset-4 hover:text-ink">{s.label}</a><span className="mt-1 block text-xs text-ink/65">確認日：<time dateTime={s.checkedAt}>{formatDate(s.checkedAt)}</time></span></li>)}</ul>
         <p className="mt-6 text-xs leading-7 text-ink/65">最新の条件は各サービスの公式案内をご確認ください。</p>
       </div></section>}
-      {a.contentFormat === "approved-manuscript" && a.relatedService && <section className="container-narrow border-t border-ink/15 py-10" data-approved-related-service>
+      {!inlineRelatedService && a.contentFormat === "approved-manuscript" && a.relatedService && <section className="container-narrow border-t border-ink/15 py-10" data-approved-related-service>
         <p className="text-sm"><strong>関連サービス</strong></p>
         <p className="mt-5 text-sm leading-7">{serviceLink(a.relatedService.href, a.relatedService.label, "related-service")}</p>
         {!a.manuscriptReferences && <p className="mt-3 break-all text-sm leading-7">{serviceLink(a.relatedService.href, SITE_URL + a.relatedService.href, "related-service-url", "underline underline-offset-4 text-moss")}</p>}

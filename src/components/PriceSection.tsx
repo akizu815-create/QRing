@@ -1,3 +1,4 @@
+import ContactLink from "@/components/ContactLink";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import { CONSUMER_SERVICE } from "@/config/consumerService";
@@ -31,7 +32,7 @@ export default function PriceSection() {
           <div className="mx-auto mt-10 max-w-2xl border-t border-ink/15 pt-7" aria-labelledby="home-personal-contact">
             <h3 id="home-personal-contact" className="font-serif text-xl font-light leading-relaxed">ご利用開始について</h3>
             <p className="body-jp mt-4 text-sm text-ink/75">{CONSUMER_SERVICE.notice} 開始のお知らせは<Link href="/news/" className="link-underline text-moss">NEWS</Link>でご案内します。</p>
-            <a href="https://axb.qring.jp/contact" className="link-underline mt-4 inline-flex min-h-12 items-center text-sm text-moss">利用について問い合わせる</a>
+            <ContactLink placement="home-price-contact" className="link-underline mt-4 inline-flex min-h-12 items-center text-sm text-moss">利用について問い合わせる</ContactLink>
           </div>
         </div>
       </Reveal>
