@@ -30,7 +30,7 @@ export default function PetsPage() {
 <details><summary>猫にもQRコード迷子札を使えますか？</summary><p>猫の迷子対策にも、発見後の連絡手段としてQRコードを活用できます。室内で暮らす猫も外へ出てしまった場合に備え、猫の体格に合う首輪や外れる仕組みのある首輪を選ぶなど、装着時の安全にも配慮してください。写真は商品化前のイメージです。</p></details>
 <details><summary>いつから利用できますか？</summary><p>一般向けのつながるQRは正式リリースに向けて準備中です。<br/><Link href="/news/">最新のお知らせ</Link> ／ <Link href="/price/">料金について</Link></p></details></div></section>
       <section aria-labelledby="pet-survey-heading" className="launch" data-pet-survey=""><div className="launch-grid"><figure><img alt="QRタグを付けた犬に寄り添う女性のイメージ" className="launch-img" loading="lazy" src="/images/pets/lp/dog-launch.webp" width="1536" height="864" /></figure><div className="launch-copy"><h2 id="pet-survey-heading">ペットとの暮らしに、<br />もっと安心を。</h2><p>ペット向け商品は正式リリースに向けて開発中です。形やデザイン、使いやすさについて、ご意見をお聞かせください。</p><PetSurveyLink placement="pets" className="btn">アンケートで発売案内を希望する →</PetSurveyLink><p className="small">約1〜2分。通知を「希望する」と選び、メールアドレスをご入力ください。予約・購入申込みではありません。ご回答は任意です。</p><p className="small">※写真はイメージです。写真内のQRコードは使用できません。</p><h3 id="closing-heading">ご利用開始について</h3><p className="small"><a className="launch-news" href="/news/">最新のお知らせを見る →</a></p></div></div></section>
-      <section aria-labelledby="pets-columns" className="section"><div className="narrow"><h2 id="pets-columns">関連するコラム</h2><div className="columns"><a href="/column/lost-dog-preparation/"><span>ペット・迷子対策</span>もしも、大切な愛犬が迷子になったら。 →</a><a href="/column/dog-microchip/"><span>ペット・迷子対策</span>犬のマイクロチップって何？ →</a></div></div></section>
+      <RelatedServiceColumns serviceHref="/use-cases/pets/" id="pets-columns" />
       <PetLpSticky />
     </div>
   </>;
