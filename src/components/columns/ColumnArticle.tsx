@@ -62,9 +62,9 @@ export default function ColumnArticle({ article: a, related }: { article: Articl
         <nav aria-labelledby="article-toc" className="pb-10 pt-3"><h2 id="article-toc" className="font-serif text-xl font-light">この記事の内容</h2><ol className="mt-5 space-y-3 text-sm leading-7 text-moss">{a.sections.map((s) => <li key={s.id}><a className="underline underline-offset-4" href={`#${s.id}`}>{s.title}</a></li>)}</ol></nav>
         {sections.map((s) => <Fragment key={s.id}>
           <GuideSection id={s.id} title={s.title}>{s.blocks.map((block, i) => <ContentBlock key={i} block={block} article={a} />)}</GuideSection>
-          {inlineRelatedService && s.id === "section-4" && a.relatedService && <section className="border-t border-ink/15 py-8" data-approved-related-service>
+          {inlineRelatedService && s.id === "section-4" && a.relatedService && <section className="border-t border-ink/15 py-6" data-approved-related-service>
             <p className="text-sm"><strong>関連サービス</strong></p>
-            <p className="mt-5 text-sm leading-7">{serviceLink(a.relatedService.href, a.relatedService.label, "related-service", "btn-primary normal-case inline-flex min-h-12 items-center")}</p>
+            <p className="mt-3 text-sm leading-7">{serviceLink(a.relatedService.href, a.relatedService.label, "related-service", "inline-flex min-h-12 max-w-full items-center gap-4 border border-ink/30 px-4 py-2 text-ink transition-colors hover:border-ink/60 hover:bg-ink/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-moss after:ml-auto after:shrink-0 after:content-['→']")}</p>
             {!a.manuscriptReferences && <p className="mt-3 break-all text-sm leading-7">{serviceLink(a.relatedService.href, SITE_URL + a.relatedService.href, "related-service-url", "underline underline-offset-4 text-moss")}</p>}
           </section>}
         </Fragment>)}
