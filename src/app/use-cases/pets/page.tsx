@@ -1,152 +1,36 @@
-import UseCaseFaq from "@/components/UseCaseFaq";
-import { petsSearchQuestions } from "@/content/useCaseFaqs";
-import RelatedServiceColumns from "@/components/columns/RelatedServiceColumns";
-import Image from "next/image";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import PageStructuredData from "@/components/PageStructuredData";
 import PetSurveyLink from "@/components/PetSurveyLink";
+import RelatedServiceColumns from "@/components/columns/RelatedServiceColumns";
+import { petsSearchQuestions } from "@/content/useCaseFaqs";
+import { getPublishedArticles } from "@/lib/columns";
+import { PetLpVideo, PetLpSticky } from "./PetLpInteractions";
+import "./pet-lp.css";
 
 export const metadata = {
   ...pageMetadata("pets"),
   title: { absolute: "犬・猫のQRコード迷子札｜電話番号を書かない迷子対策｜つながるQR" },
 };
 
-const linkClass = "link-underline inline-block text-sm leading-7 tracking-[0.08em] text-moss transition-colors duration-300 hover:text-ink";
-const headingClass = "font-serif text-[clamp(26px,3vw,40px)] font-light leading-[1.6]";
-const eyebrowClass = "eyebrow";
-const steps = [
-  { title: "QRコードをスキャン", image: "/images/how-it-works-step-02.png", alt: "QRタグをスマートフォンでスキャンする操作のイメージ" },
-  { title: "電話をかける", image: "/images/how-to-app-screen.webp", alt: "「電話をかける」ボタンがあるつながるQRの案内画面" },
-  { title: "飼い主へつながる", image: "/images/how-it-works-step-03.png", alt: "電話番号を相手に公開せず通話するイメージ" },
-];
-
 export default function PetsPage() {
-  return (
-    <>
-      <PageStructuredData page="pets" />
-      <section className="overflow-hidden bg-ivory pb-10 pt-32 md:pb-14 md:pt-40" aria-labelledby="pets-heading">
-        <div className="container-wide grid items-center gap-4 md:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] md:gap-5">
-          <div className="relative z-10">
-            <p className={eyebrowClass}>PET CARE</p>
-            <h1 id="pets-heading" className="mt-5 font-serif text-[clamp(30px,3.2vw,46px)] font-light leading-[1.6] tracking-tight">
-              大切な家族の迷子に、<br /><span className="text-moss">声でつながる</span>備えを。
-            </h1>
-            <div className="body-jp mt-6 max-w-xl space-y-3 text-sm text-ink/75 md:text-base">
-
-              <p>つながるQRは、お互いの電話番号を公開せず、声でつながる連絡手段です。</p>
-            </div>
-          </div>
-          <figure className="-mx-6 md:-mx-8">
-            <div className="relative aspect-[4/3] md:aspect-[6/5]" style={{ maskImage: "linear-gradient(to right, transparent, black 9%, black 90%, transparent), linear-gradient(to bottom, transparent, black 10%, black 88%, transparent)", WebkitMaskImage: "linear-gradient(to right, transparent, black 9%, black 90%, transparent), linear-gradient(to bottom, transparent, black 10%, black 88%, transparent)", maskComposite: "intersect", WebkitMaskComposite: "source-in" }}>
-              <Image src="/images/pets/hero.webp" alt="木漏れ日の中で、QRタグを付けた犬に寄り添う女性のイメージ" fill priority sizes="(min-width: 1280px) 660px, (min-width: 768px) 55vw, 100vw" className="object-cover object-[23%_50%]" />
-            </div>
-            <figcaption className="px-6 text-right text-[10px] leading-relaxed text-ink/55 md:px-8">※写真はイメージです。写真内のQRコードはご利用いただけません。</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section className="bg-cream/40 py-14 md:py-20" aria-labelledby="concerns-heading">
-        <div className="container-narrow">
-          <p className={eyebrowClass}>CONCERNS</p>
-          <h2 id="concerns-heading" className={`${headingClass} mt-4`}>迷子札に、<span className="inline-block">電話番号を書きたくない。</span></h2>
-          <div className="body-jp mt-6 max-w-3xl space-y-3 text-sm text-ink/75 md:text-base">
-            <p>首輪などにQRコードを付け、電話番号を記載せずに発見後の連絡に備えます。</p>
-
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-ivory py-14 md:py-20" aria-labelledby="pet-identification-heading">
-        <div className="container-narrow">
-          <h2 id="pet-identification-heading" className="font-serif text-[clamp(26px,3vw,40px)] font-light leading-[1.6]">迷子札が、飼い主につながる手がかりに。</h2>
-          <div className="mt-6 border-y border-sand py-5 md:py-7">
-            <h3 className="text-xl font-semibold leading-relaxed text-ink md:text-2xl"><span className="inline-block">飼い主不明の犬・猫</span><br />年間引取り数</h3>
-            <p className="mt-1 text-xs text-ink/75 md:text-sm">全国の自治体・令和6年度</p>
-            <p className="mt-3 text-4xl font-light tabular-nums text-moss md:text-5xl">28,872<span className="ml-1 text-base">頭</span></p>
-            <p className="mt-2 text-sm text-ink/75">犬 15,184頭 ／ 猫 13,688匹</p>
-            <p className="mt-3 text-xs leading-7 text-ink/75">対象期間：2024年4月1日〜2025年3月31日。野良猫等も含まれ、全国の迷子ペットの発生総数ではありません。</p>
-            <p className="mt-1 text-xs leading-7 text-ink/75">出典：<a href="https://www.env.go.jp/nature/dobutsu/aigo/2_data/statistics/dog-cat.html" className="underline underline-offset-4 text-moss">環境省「犬・猫の引取り及び処分の状況」</a></p>
-          </div>
-          <h3 className="mt-9 text-xl font-semibold leading-relaxed text-ink md:text-2xl">東日本大震災の保護犬の<span className="inline-block">飼い主判明率</span></h3>
-          <dl className="mt-4 grid grid-cols-2 gap-2 sm:gap-4">
-            <div className="min-w-0 border border-sand bg-cream/40 p-3 sm:p-5 md:p-6">
-              <dt className="flex min-h-[3.5rem] md:min-h-[4.5rem] flex-col justify-center text-[17px] font-semibold leading-snug text-moss sm:text-xl md:text-2xl"><span>迷子札など</span><span>あり</span></dt>
-              <dd className="mt-3 text-[clamp(32px,10vw,40px)] font-light leading-none tabular-nums text-moss sm:text-5xl md:text-6xl">100%</dd>
-              <dd className="mt-3 h-2 w-full bg-sand" aria-hidden="true"><span className="block h-full w-full bg-moss"></span></dd>
-              <dd className="mt-3 text-xs leading-5 text-ink/75">85頭中85頭判明</dd>
-            </div>
-            <div className="min-w-0 border border-sand p-3 sm:p-5 md:p-6">
-              <dt className="flex min-h-[3.5rem] md:min-h-[4.5rem] flex-col justify-center text-[17px] font-semibold leading-snug text-ink sm:text-xl md:text-2xl"><span>首輪のみ</span><span className="text-xs font-normal leading-snug text-ink/75 md:text-sm">（迷子札なし）</span></dt>
-              <dd className="mt-3 text-[clamp(32px,10vw,40px)] font-light leading-none tabular-nums text-ink sm:text-5xl md:text-6xl">14%</dd>
-              <dd className="mt-3 h-2 w-full bg-sand" aria-hidden="true"><span className="block h-full w-[14%] bg-ink/50"></span></dd>
-              <dd className="mt-3 text-xs leading-5 text-ink/75">604頭中85頭判明</dd>
-            </div>
-          </dl>
-          <p className="mt-4 text-xs leading-7 text-ink/75">調査対象：東日本大震災時、10県市の動物救護施設に飼い主不明で保護され、自治体が首輪・迷子札等の装着を把握していた犬689頭。</p>
-          <p className="mt-1 text-xs leading-7 text-ink/75">「迷子札などあり」は迷子札4頭と鑑札・狂犬病予防注射済票81頭の合計。迷子札単独は4頭の小規模な調査です。一般的な再会率やつながるQRの効果を示すものではありません。</p>
-          <p className="mt-1 text-xs leading-7 text-ink/75">出典：<a href="https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h2508c/01.pdf#page=26" className="underline underline-offset-4 text-moss">環境省「東日本大震災における被災動物対応記録集」26ページ・表39</a>（<a href="https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h2508c.html" className="underline underline-offset-4 text-moss">2022年7月12日訂正版</a>）</p>
-          <p className="body-jp mt-6 max-w-3xl text-sm text-ink/75 md:text-base">首輪に、飼い主へ連絡できる手段を備えておくことが大切です。つながるQRなら、発見した方がQRコードをスキャンし、プライバシー電話番号を通じて飼い主に電話をかけられます。</p>
-        </div>
-      </section>
-
-      <section className="py-16 md:py-24" aria-labelledby="solution-heading">
-        <div className="container-wide">
-          <p className={eyebrowClass}>SOLUTION</p>
-          <h2 id="solution-heading" className={`${headingClass} mt-4`}>QRコードから、<span className="inline-block">声でつながる。</span></h2>
-
-          <ol className="mt-10 grid gap-9 md:grid-cols-3 md:gap-10">
-            {steps.map((step, index) => (
-              <li key={step.title} className="relative min-w-0">
-                <div className="relative mx-auto h-44 w-full max-w-sm md:h-48">
-                  <Image src={step.image} alt={step.alt} fill sizes="(min-width: 1280px) 350px, (min-width: 768px) 28vw, 85vw" className="object-contain" />
-                </div>
-                {index < 2 && <span className="absolute -right-7 top-20 hidden text-2xl font-light text-moss/60 md:block" aria-hidden="true">›</span>}
-                <h3 className="mt-5 font-serif text-xl font-light leading-relaxed"><span className="mr-3 text-sm text-moss">0{index + 1}</span>{step.title}</h3>
-              </li>
-            ))}
-          </ol>
-          <p className="mt-7 text-[11px] leading-relaxed text-ink/65">※図解・画面は操作のイメージです。図解内のQRコードはご利用いただけません。</p>
-          <p className="body-jp mt-5 text-sm text-ink/75">専用アプリや、発見者による電話番号の手入力は不要です。</p>
-          <Link href="/service/" className={`${linkClass} mt-5`}>サービスの仕組みを見る →</Link>
-        </div>
-      </section>
-
-      <section className="bg-cream py-14 md:py-20" aria-labelledby="preparation-heading">
-        <div className="container-narrow">
-          <p className={eyebrowClass}>PREPARATION</p>
-          <h2 id="preparation-heading" className={`${headingClass} mt-4`}>マイクロチップとは、<span className="inline-block">役割が異なります。</span></h2>
-          <div className="body-jp mt-6 max-w-3xl space-y-3 text-sm text-ink/75 md:text-base">
-            <p>マイクロチップは個体識別、QR迷子札は発見後の連絡を支えます。役割に合わせて併用できます。</p>
-
-          </div>
-          <p className="body-jp mt-6 text-xs text-ink/65">つながるQRは、法令上必要な所有者明示やマイクロチップに関する手続き・義務を代替するものではありません。</p>
-          <p className="body-jp mt-3 text-xs text-ink/65">参考：<a href="https://www.env.go.jp/nature/dobutsu/aigo/shuyo/how.html" className="link-underline text-moss">環境省「迷子にさせないために」</a></p>
-        </div>
-      </section>
-
-      <section className="bg-moss/5 py-10 md:py-14" aria-labelledby="pet-survey-heading" data-pet-survey>
-        <div className="container-narrow">
-          <h2 id="pet-survey-heading" className="font-serif text-2xl font-light leading-relaxed md:text-3xl">ペットとの暮らしに、もっと安心を。</h2>
-          <p className="body-jp mt-5 max-w-3xl text-sm text-ink/75">ペット向け商品の形やデザイン、使いやすさについて、ご意見を募集しています。</p>
-          <PetSurveyLink placement="pets" className="mt-6 inline-flex min-h-11 items-center justify-center border border-moss/40 px-6 py-3 text-sm text-moss transition-colors hover:bg-moss/10">アンケートに回答する</PetSurveyLink>
-          <p className="mt-4 text-xs leading-7 text-ink/65">ご回答は商品づくりの参考にさせていただきます。</p>
-          <p className="mt-1 text-xs leading-7 text-ink/65">ご回答は任意です。</p>
-        </div>
-      </section>
-
-      <UseCaseFaq id="pets-search-questions" title="QR迷子札を選ぶ前に知りたいこと" questions={petsSearchQuestions} />
-
-      <section className="py-16 text-center md:py-24" aria-labelledby="closing-heading">
-        <div className="container-narrow">
-          <p className={eyebrowClass}>CLOSING</p>
-          <h2 id="closing-heading" className={`${headingClass} mt-4`}>ご利用開始について</h2>
-          <p className="body-jp mx-auto mt-6 max-w-xl text-sm text-ink/75 md:text-base">一般向けの『つながるQR』は、正式リリースに向けて準備中です。</p>
-          <Link href="/news/" className="mt-7 inline-flex items-center gap-4 bg-moss px-7 py-4 text-sm text-ivory transition-colors duration-300 hover:bg-deepmoss">最新のお知らせを見る<span aria-hidden="true">→</span></Link>
-          <p className="mt-5"><Link href="/price/" className={linkClass}>料金について →</Link></p>
-        </div>
-      </section>
+  const publishedPaths = new Set(getPublishedArticles().filter(a => !a.publicationPending).map(a => `/column/${a.slug}/`));
+  return <>
+    <PageStructuredData page="pets" />
+    <div className="pet-lp">
+      <section aria-labelledby="pets-heading" className="hero"><div className="wrap hero-grid"><div className="hero-copy"><p className="product-label">犬・猫のQRコード迷子札</p><h1 id="pets-heading">大切な家族の迷子に、<br /><span className="accent">声でつながる</span>備えを。</h1><p className="intro">犬・猫の迷子対策に、電話番号を書かないQRコード迷子札。見つけてくれた人と、お互いの電話番号を公開せずに直接通話できます。</p><a className="btn" href="#pet-survey-heading">発売のお知らせを受け取る →</a><p className="cta-note">ペット向け商品は開発中です。アンケートで通知希望を選べます。</p></div><figure className="hero-photo"><img alt="QRコード迷子札を首元につけたトイプードルのイメージ" src="/images/pets/lp/dog-hero.jpg" width="466" height="466" fetchPriority="high" /><figcaption className="photo-caption">※写真はイメージです。写真内のQRコードは使用できません。</figcaption></figure></div></section>
+      <section aria-labelledby="preparation-heading" className="section comparison"><div className="narrow"><h2 id="preparation-heading">普通の迷子札とは、<br />ここが違う。</h2><div className="tag-duo"><article><h3>電話番号刻印型</h3><svg aria-label="迷子札のイメージ" role="img" viewBox="0 0 160 130"><path d="M80 4v24" stroke="#8c8b83" strokeLinecap="round" strokeWidth="6" /><circle cx="80" cy="76" fill="#dce0df" r="49" stroke="#a49c85" strokeWidth="2" /><circle cx="80" cy="36" fill="white" r="5" /><text fill="#444" fontSize="16" fontWeight="bold" textAnchor="middle" x="80" y="72">POCHI</text><text fill="#444" fontSize="10" textAnchor="middle" x="80" y="89">090-XXXX-XXXX</text></svg><strong>電話番号が見える</strong><p>誰でも番号を確認できる</p></article><article className="tag-qr"><h3>つながるQR</h3><svg aria-label="迷子札のイメージ" role="img" viewBox="0 0 160 130"><path d="M80 4v24" stroke="#8c8b83" strokeLinecap="round" strokeWidth="6" /><circle cx="80" cy="76" fill="#f5ce76" r="49" stroke="#a49c85" strokeWidth="2" /><circle cx="80" cy="36" fill="white" r="5" /><rect fill="white" height="56" rx="3" width="56" x="52" y="51" /><rect fill="#173e32" height="4" width="4" x="58" y="57" /><rect fill="#173e32" height="4" width="4" x="62" y="57" /><rect fill="#173e32" height="4" width="4" x="66" y="57" /><rect fill="#173e32" height="4" width="4" x="70" y="57" /><rect fill="#173e32" height="4" width="4" x="78" y="57" /><rect fill="#173e32" height="4" width="4" x="90" y="57" /><rect fill="#173e32" height="4" width="4" x="94" y="57" /><rect fill="#173e32" height="4" width="4" x="98" y="57" /><rect fill="#173e32" height="4" width="4" x="58" y="61" /><rect fill="#173e32" height="4" width="4" x="62" y="61" /><rect fill="#173e32" height="4" width="4" x="66" y="61" /><rect fill="#173e32" height="4" width="4" x="74" y="61" /><rect fill="#173e32" height="4" width="4" x="82" y="61" /><rect fill="#173e32" height="4" width="4" x="90" y="61" /><rect fill="#173e32" height="4" width="4" x="94" y="61" /><rect fill="#173e32" height="4" width="4" x="98" y="61" /><rect fill="#173e32" height="4" width="4" x="58" y="65" /><rect fill="#173e32" height="4" width="4" x="62" y="65" /><rect fill="#173e32" height="4" width="4" x="66" y="65" /><rect fill="#173e32" height="4" width="4" x="78" y="65" /><rect fill="#173e32" height="4" width="4" x="82" y="65" /><rect fill="#173e32" height="4" width="4" x="90" y="65" /><rect fill="#173e32" height="4" width="4" x="94" y="65" /><rect fill="#173e32" height="4" width="4" x="98" y="65" /><rect fill="#173e32" height="4" width="4" x="70" y="73" /><rect fill="#173e32" height="4" width="4" x="74" y="73" /><rect fill="#173e32" height="4" width="4" x="90" y="73" /><rect fill="#173e32" height="4" width="4" x="94" y="73" /><rect fill="#173e32" height="4" width="4" x="58" y="77" /><rect fill="#173e32" height="4" width="4" x="70" y="77" /><rect fill="#173e32" height="4" width="4" x="78" y="77" /><rect fill="#173e32" height="4" width="4" x="90" y="77" /><rect fill="#173e32" height="4" width="4" x="98" y="77" /><rect fill="#173e32" height="4" width="4" x="62" y="81" /><rect fill="#173e32" height="4" width="4" x="74" y="81" /><rect fill="#173e32" height="4" width="4" x="82" y="81" /><rect fill="#173e32" height="4" width="4" x="94" y="81" /><rect fill="#173e32" height="4" width="4" x="58" y="85" /><rect fill="#173e32" height="4" width="4" x="62" y="85" /><rect fill="#173e32" height="4" width="4" x="78" y="85" /><rect fill="#173e32" height="4" width="4" x="82" y="85" /><rect fill="#173e32" height="4" width="4" x="98" y="85" /><rect fill="#173e32" height="4" width="4" x="58" y="89" /><rect fill="#173e32" height="4" width="4" x="62" y="89" /><rect fill="#173e32" height="4" width="4" x="66" y="89" /><rect fill="#173e32" height="4" width="4" x="58" y="93" /><rect fill="#173e32" height="4" width="4" x="62" y="93" /><rect fill="#173e32" height="4" width="4" x="66" y="93" /><rect fill="#173e32" height="4" width="4" x="70" y="93" /><rect fill="#173e32" height="4" width="4" x="74" y="93" /><rect fill="#173e32" height="4" width="4" x="90" y="93" /><rect fill="#173e32" height="4" width="4" x="94" y="93" /><rect fill="#173e32" height="4" width="4" x="58" y="97" /><rect fill="#173e32" height="4" width="4" x="62" y="97" /><rect fill="#173e32" height="4" width="4" x="66" y="97" /><rect fill="#173e32" height="4" width="4" x="70" y="97" /><rect fill="#173e32" height="4" width="4" x="78" y="97" /><rect fill="#173e32" height="4" width="4" x="90" y="97" /><rect fill="#173e32" height="4" width="4" x="98" y="97" /></svg><strong>電話番号は非公開</strong><p>スキャンして直接通話</p></article></div><div className="tag-message">番号を知られずに、<br />声でつながる。</div><p className="small muted">迷子札のイメージ図（QRは見本です）</p><p className="small">犬・猫のQR迷子札は、GPS・マイクロチップとは役割が異なります。マイクロチップは個体識別、QR迷子札は発見後の連絡に役立ち、併用できます。</p><p className="compare-note">各方式の一般的な特徴を比較したものです。直接通話には発信操作と相手の応答が必要です。つながるQRはGPSによる位置追跡や法令上必要な所有者明示・マイクロチップ関連の手続きや義務を代替するものではありません。</p><p className="small muted source-inline">参考：<a href="https://www.env.go.jp/nature/dobutsu/aigo/shuyo/how.html">環境省「迷子にさせないために」</a>／<a href="https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip_qa.html">マイクロチップQ&amp;A</a></p></div></section>
+      <section aria-labelledby="concerns-heading" className="section story"><div className="narrow feature-wrap"><div className="feature-top"><div className="feature-copy"><h2 id="concerns-heading">うちの子にも、<br />私にも、<em>安心を。</em></h2><p>もしも犬や猫が迷子になったら。番号を公開することなく、見つけてくれた人とあなたをつなぎます。首輪などに登録済みのQRコードを付け、発見後の連絡に備えます。</p></div><figure className="cat-photo"><img alt="QR迷子札付きの首輪をつけ、日なたのソファでくつろぐ猫のイメージ" loading="lazy" src="/images/pets/lp/cat-collar.webp" width="900" height="675" /><figcaption>※画像はイメージです。写真内のQRコードは使用できません。</figcaption></figure></div><div className="features"><article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5 40 11v13c0 9-7 15-16 19C15 39 8 33 8 24V11Z" /><path d="m16 24 6 6 11-12" /></svg><h3>番号非公開</h3><p>双方の電話番号を守る</p></article><article><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="4" width="22" height="40" rx="5" /><path d="M20 10h8M21 38h6" /></svg><h3>アプリ不要</h3><p>発見した人も手軽に</p></article><article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M11 7c-5 2-7 7-4 15 5 12 13 20 25 22 6 1 10-4 10-9l-10-5-5 5c-6-3-12-9-15-15l5-5Z" /><path d="M29 6c7 2 12 7 14 14M28 14c3 1 6 4 7 7" /></svg><h3>直接通話</h3><p>声で状況を確認</p></article></div><p className="feature-info">発見した人が登録済みQRコードをスキャン・発信し、あなたが応答することで、プライバシー電話番号を介してつながります。</p><p className="small muted">GPSによる位置追跡や再会を保証するサービスではありません。</p></div></section>
+      <section aria-labelledby="solution-heading" className="section"><div className="wrap"><h2 id="solution-heading">QRコード迷子札の使い方は、たった3ステップ。</h2><p className="lede">専用アプリや発見者による電話番号の手入力は不要です。</p><div className="steps"><article className="step"><img alt="QRタグをスマートフォンでスキャンする操作のイメージ" loading="lazy" src="/images/how-it-works-step-02.png" /><h3><span className="n">01</span>QRコードをスキャン</h3><p>見つけてくれた人が登録済みのQRコードをスマートフォンでスキャン。</p></article><article className="step"><img alt="電話をかけるボタンのあるつながるQRの案内画面" loading="lazy" src="/images/how-to-app-screen.webp" /><h3><span className="n">02</span>電話をかける</h3><p>画面の「電話をかける」をタップ。</p></article><article className="step"><img alt="電話番号を相手に公開せず通話するイメージ" loading="lazy" src="/images/how-it-works-step-03.png" /><h3><span className="n">03</span>あなたに電話がつながる</h3><p>お互いの電話番号を公開せずに直接通話できます。</p></article></div><p className="small muted" style={{"marginTop": "14px"}}>※図解・画面はイメージです。図解内のQRコードは使用できません。</p><a className="text-link" href="/service/" style={{"display": "inline-block", "marginTop": "14px"}}>サービスの仕組みを見る →</a></div><PetLpVideo /></section>
+      <section className="section pricing" aria-labelledby="pricing-heading"><div className="narrow"><h2 id="pricing-heading">使ったときだけ、<br />お支払い。</h2><p className="price-intro">ベーシックのサービス利用料</p><div className="price-cards"><article><p>登録料・月額基本料</p><strong>0<small>円</small></strong></article><article className="price-paid"><p>通話成立時</p><strong>880<small>円</small></strong><span>1セッション・税込</span></article></div><p className="price-focus">スキャンから1時間以内、同じ相手との再通話・折り返しは追加のサービス利用料なし。</p><ul className="price-terms"><li>スキャンのみ・通話不成立・通話時間が5秒未満の場合、サービス利用料はかかりません。</li><li>1回の通話は最大3分。通話成立時のサービス利用料は登録者負担で、発見した方は無料です。</li><li>電話をかけた方には通常の通話料が別途かかります。</li><li>迷子札本体の商品価格は未定です。商品代金は別途。通話機能は日本国内向けで、一般向けサービスは正式リリース準備中です。</li></ul><a className="price-link" href="/price/">料金の詳細を見る →</a></div></section>
+      <section aria-labelledby="pet-identification-heading" className="section stat"><div className="narrow"><h2 id="pet-identification-heading">迷子札が、飼い主につながる手がかりに。</h2><div className="stat-grid"><div className="total"><h3>飼い主不明の犬・猫<br />年間引取り数</h3><p className="small muted">全国の自治体・令和6年度</p><div className="big">28,872<span> 頭</span></div><p className="small">犬 15,184頭 ／ 猫 13,688匹</p></div><div><h3>東日本大震災の保護犬の飼い主判明率</h3><div className="stat-pair"><div className="stat-box"><h3>迷子札など<br />あり</h3><div className="big">100%</div><div className="bar"><i style={{"width": "100%"}}></i></div><p className="small">85頭中85頭判明</p></div><div className="stat-box"><h3>首輪のみ<br /><span className="small">（迷子札なし）</span></h3><div className="big">14%</div><div className="bar"><i style={{"width": "14%"}}></i></div><p className="small">604頭中85頭判明</p></div></div></div></div><p className="evidence-caution">※年間引取り数は野良猫等も含み、迷子の発生総数ではありません。100％・14％は東日本大震災時の特定の保護犬689頭の集計で、一般的な再会率やつながるQRの効果ではありません。「迷子札などあり」85頭には鑑札・注射済票81頭を含みます。</p><details className="evidence"><summary>調査条件・出典を確認する</summary><div className="sources"><p>対象期間：2024年4月1日〜2025年3月31日。野良猫等も含まれ、全国の迷子ペットの発生総数ではありません。出典：<a href="https://www.env.go.jp/nature/dobutsu/aigo/2_data/statistics/dog-cat.html">環境省「犬・猫の引取り及び処分の状況」</a></p><p>調査対象：東日本大震災時、10県市の動物救護施設に飼い主不明で保護され、自治体が首輪・迷子札等の装着を把握していた犬689頭。</p><p>「迷子札などあり」は迷子札4頭と鑑札・狂犬病予防注射済票81頭の合計。迷子札単独は4頭の小規模な調査です。一般的な再会率やつながるQRの効果を示すものではありません。</p><p>出典：<a href="https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h2508c/01.pdf#page=26">環境省「東日本大震災における被災動物対応記録集」26ページ・表39</a>（<a href="https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h2508c.html">2022年7月12日訂正版</a>）</p></div></details></div></section>
+      <section aria-labelledby="pets-search-questions" className="section faq"><div className="narrow"><h2 id="pets-search-questions" style={{marginBottom:25}}>QR迷子札を選ぶ前に知りたいこと</h2>
+{petsSearchQuestions.map(({question,answer,link}) => <details key={question}><summary>{question}</summary><p>{answer}{link && (!link.href.startsWith("/column/") || publishedPaths.has(link.href)) && <><br/><Link href={link.href}>{link.label} →</Link></>}</p></details>)}
+<details><summary>猫にもQRコード迷子札を使えますか？</summary><p>猫の迷子対策にも、発見後の連絡手段としてQRコードを活用できます。室内で暮らす猫も外へ出てしまった場合に備え、猫の体格に合う首輪や外れる仕組みのある首輪を選ぶなど、装着時の安全にも配慮してください。写真は商品化前のイメージです。</p></details>
+<details><summary>いつから利用できますか？</summary><p>一般向けのつながるQRは正式リリースに向けて準備中です。<br/><Link href="/news/">最新のお知らせ</Link> ／ <Link href="/price/">料金について</Link></p></details></div></section>
+      <section aria-labelledby="pet-survey-heading" className="launch" data-pet-survey=""><div className="launch-grid"><figure><img alt="QRタグを付けた犬に寄り添う女性のイメージ" className="launch-img" loading="lazy" src="/images/pets/lp/dog-launch.webp" width="1536" height="864" /></figure><div className="launch-copy"><h2 id="pet-survey-heading">ペットとの暮らしに、<br />もっと安心を。</h2><p>ペット向け商品は正式リリースに向けて開発中です。形やデザイン、使いやすさについて、ご意見をお聞かせください。</p><PetSurveyLink placement="pets" className="btn">アンケートで発売案内を希望する →</PetSurveyLink><p className="small">約1〜2分。通知を「希望する」と選び、メールアドレスをご入力ください。予約・購入申込みではありません。ご回答は任意です。</p><p className="small">※写真はイメージです。写真内のQRコードは使用できません。</p><h3 id="closing-heading">ご利用開始について</h3><p className="small"><a className="launch-news" href="/news/">最新のお知らせを見る →</a></p></div></div></section>
       <RelatedServiceColumns serviceHref="/use-cases/pets/" id="pets-columns" />
-    </>
-  );
+      <PetLpSticky />
+    </div>
+  </>;
 }
