@@ -1,3 +1,4 @@
+import ContactLink from "@/components/ContactLink";
 import RecentColumnLinks from "@/components/columns/RecentColumnLinks";
 import { getPublishedArticles } from "@/lib/columns";
 import { latestArticles } from "@/lib/columns/navigation";
@@ -7,7 +8,6 @@ import PageStructuredData from "@/components/PageStructuredData";
 import Image from "next/image";
 import Link from "next/link";
 
-const contactUrl = "https://axb.qring.jp/contact";
 const sectionClass = "scroll-mt-24 py-16 md:scroll-mt-28 md:py-24";
 const linkClass = "link-underline inline-block text-sm leading-7 text-moss transition-colors duration-300 hover:text-ink";
 
@@ -53,7 +53,7 @@ export default function MunicipalitiesPage() {
             <h1 id="municipalities-title" className="mt-8 font-serif text-[clamp(32px,4vw,56px)] font-light leading-[1.6] tracking-tight">地域の安心を、<br /><span className="text-moss">自治体</span>の新たな力に。</h1>
 
             <p className="body-jp mt-5 text-sm text-ink/70 md:text-base">つながるQRは、発見後にご家族などの登録先へ連絡する手段として、自治体の見守り施策を補完します。配布対象・費用負担・登録先の応答体制をあわせて検討します。</p>
-            <a href={contactUrl} target="_blank" rel="noopener noreferrer" className="btn-primary mt-9 normal-case">自治体での導入を相談する</a>
+            <ContactLink placement="municipalities-hero" target="_blank" rel="noopener noreferrer" className="btn-primary mt-9 normal-case">自治体での導入を相談する</ContactLink>
           </div>
           <div className="lg:col-span-6"><Image src="/images/municipalities-hero.webp" alt="屋外を一緒に歩く高齢女性と若い女性。高齢女性のバッグにQRコードのタグが付いている" width={1672} height={941} priority sizes="(min-width: 1024px) 48vw, 100vw" className="h-auto w-full" /></div>
         </div>
@@ -86,7 +86,7 @@ export default function MunicipalitiesPage() {
           <div className="divide-y divide-ink/10 border-y border-ink/10">{faq.map((item) => <details key={item.question} className="group py-1"><summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-6 py-4 text-left text-sm font-medium leading-relaxed marker:hidden md:text-base [&::-webkit-details-marker]:hidden"><span>{item.question}</span><span aria-hidden="true" className="shrink-0 text-xl font-light text-moss group-open:rotate-45">＋</span></summary><p className="body-jp pb-5 pr-8 text-sm text-ink/70">{item.answer}</p></details>)}</div>
           <div className="mt-10 border-t border-ink/15 pt-7"><h3 className="font-serif text-xl font-light">地域の見守りを考えるコラム</h3><Link href="/column/audience/municipal/" className={`${linkClass} mt-4`}>自治体・公共機関向けのコラムを見る →</Link><RecentColumnLinks articles={municipalArticles} /></div>
           <NewmarketSupportPlacement placement="municipalities-support" compact />
-          <div className="mt-12 text-center md:mt-16"><h3 className="font-serif text-[clamp(26px,3vw,38px)] font-light leading-relaxed">小規模な実証からご相談ください。</h3><p className="body-jp mx-auto mt-3 max-w-xl text-sm text-ink/65">対象人数・期間・費用負担・検証項目を一緒に整理します。</p><a href={contactUrl} target="_blank" rel="noopener noreferrer" className="btn-primary mt-8 normal-case">自治体での導入を相談する</a></div>
+          <div className="mt-12 text-center md:mt-16"><h3 className="font-serif text-[clamp(26px,3vw,38px)] font-light leading-relaxed">小規模な実証からご相談ください。</h3><p className="body-jp mx-auto mt-3 max-w-xl text-sm text-ink/65">対象人数・期間・費用負担・検証項目を一緒に整理します。</p><ContactLink placement="municipalities-bottom" target="_blank" rel="noopener noreferrer" className="btn-primary mt-8 normal-case">自治体での導入を相談する</ContactLink></div>
         </div>
       </section>
     </>

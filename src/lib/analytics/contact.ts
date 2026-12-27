@@ -25,7 +25,14 @@ export type ContactPlacement =
   | "news-oem-partner-bottom"
   | "column-municipal-cta"
   | "home-consultation"
-  | "contact-fallback";
+  | "contact-fallback"
+  | "municipalities-hero"
+  | "municipalities-bottom"
+  | "service-contact"
+  | "price-contact"
+  | "home-price-contact"
+  | "faq-contact"
+  | "news-mimaru-contact";
 
 export function trackContactClick(placement: ContactPlacement): void {
   sendGaEvent("contact_click", {

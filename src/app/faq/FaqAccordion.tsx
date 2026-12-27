@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import ContactLink from "@/components/ContactLink";
+import { CONTACT_URL } from "@/lib/analytics/contact";
 import { FAQ_CATEGORIES, type FaqItem } from "./faqData";
 
 function Answer({ item }: { item: FaqItem }) {
@@ -8,7 +10,10 @@ function Answer({ item }: { item: FaqItem }) {
   if (!link) return <p>{answer}</p>;
 
   const index = answer.indexOf(link.label);
-  const anchor = <a href={link.href} className="text-moss underline decoration-moss/40 underline-offset-4 hover:decoration-moss focus-visible:outline-moss">{link.label}</a>;
+  const className = "text-moss underline decoration-moss/40 underline-offset-4 hover:decoration-moss focus-visible:outline-moss";
+  const anchor = link.href === CONTACT_URL
+    ? <ContactLink placement="faq-contact" className={className}>{link.label}</ContactLink>
+    : <a href={link.href} className={className}>{link.label}</a>;
 
   if (index >= 0) {
     return <p>{answer.slice(0, index)}{anchor}{answer.slice(index + link.label.length)}</p>;

@@ -1,3 +1,4 @@
+import ContactLink from "@/components/ContactLink";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -171,7 +172,7 @@ export default function MimaruPressReleasePage() {
               <ul className="space-y-4 text-sm text-moss">
                 <li><Link href="/service/" className="link-underline">つながるQRのサービス紹介</Link></li>
                 <li><Link href="/collaboration/" className="link-underline">企業向けコラボ・カスタム商品開発</Link></li>
-                <li><Link href="/contact/" className="link-underline">お問い合わせ</Link></li>
+                <li><ContactLink placement="news-mimaru-contact" className="link-underline">お問い合わせ</ContactLink></li>
               </ul>
             </section>
           </div>
