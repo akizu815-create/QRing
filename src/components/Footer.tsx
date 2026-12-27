@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState, type ReactNode } from "react";
 import { OFFICIAL_NOTE } from "@/content/officialNote";
 import ContactLink from "@/components/ContactLink";
@@ -55,6 +56,22 @@ function FooterLink({ href, className, children }: { href: string; className: st
 
 export default function Footer() {
   const [openGroup, setOpenGroup] = useState<string | null>(null);
+  const pathname = usePathname();
+
+  if (pathname === "/use-cases/pets/" || pathname === "/use-cases/pets") {
+    const linkClass = "inline-flex min-h-11 items-center justify-center text-center text-sm font-medium text-white hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white";
+    return (
+      <footer data-pet-footer="true" className="bg-[#193f34] px-5 py-8 text-white md:px-8 md:py-10">
+        <nav aria-label="ペット向けフッター" className="mx-auto grid max-w-3xl grid-cols-2 gap-x-4 gap-y-1 md:flex md:flex-wrap md:justify-center md:gap-x-8">
+          <FooterLink href="/" className={linkClass}>公式ホームページ</FooterLink>
+          <FooterLink href={CONTACT_URL} className={linkClass}>お問い合わせ</FooterLink>
+          <FooterLink href="/terms/" className={linkClass}>利用規約</FooterLink>
+          <FooterLink href="/privacy/" className={linkClass}>プライバシーポリシー</FooterLink>
+        </nav>
+        <p className="mt-5 text-center text-xs text-white/85">© {new Date().getFullYear()} QRing Inc. All Rights Reserved.</p>
+      </footer>
+    );
+  }
 
   return (
     <footer className="relative mt-32 bg-cream pt-16 pb-8 md:pt-20 md:pb-10">

@@ -35,6 +35,9 @@ try {
     brandHeader:!!q('.pet-brand-header'),globalHeader:getComputedStyle(q('body > header')).display,stepImages:q('.steps').querySelectorAll('img').length,productPhotos:q('.tag-duo').querySelectorAll('img').length,priceDetails:!!q('.price-details'),prices:Math.abs(rect(p1).top-rect(p2).top)<2,heroCta:rect(q('.hero .btn')).width,
     survey:q('[data-pet-survey-link=pets]').href,video:q('video').getAttribute('src'),preload:q('video').preload,
     structured:JSON.parse(q('script[type="application/ld+json"]').textContent)['@graph'].some(x=>x['@type']==='WebPage'&&x.url==='https://www.qring.jp/use-cases/pets/'),
+    footer:!!q('body > footer[data-pet-footer=true]'),footerCount:document.querySelectorAll('body > footer').length,
+    footerLinks:[...q('body > footer').querySelectorAll('a')].map(a=>[a.textContent.trim(),a.getAttribute('href')]),
+    footerContact:!!q('footer [data-contact-link=footer]'),footerCopyright:q('body > footer').textContent.includes('QRing Inc. All Rights Reserved.'),
     sources:[...q('.pet-lp').querySelectorAll('a')].filter(a=>a.href.includes('env.go.jp')).length,
     clipped:[...q('.pet-lp').querySelectorAll('.tag-duo article,.price-cards article,.features article,.step')].filter(e=>e.scrollWidth>e.clientWidth+2).map(e=>e.className)
    };
@@ -46,6 +49,8 @@ try {
   assert.ok(metrics.brandHeader&&metrics.globalHeader==='none'&&metrics.stepImages===0&&metrics.productPhotos===2&&metrics.priceDetails);
   assert.ok(metrics.compare&&metrics.prices,'side-by-side compare and prices');
   assert.equal(metrics.clipped.length,0,'clipped cards');
+  assert.ok(metrics.footer&&metrics.footerCount===1&&metrics.footerContact&&metrics.footerCopyright,'pet-only compact footer');
+  assert.deepEqual(metrics.footerLinks,[['公式ホームページ','/'],['お問い合わせ','https://axb.qring.jp/contact'],['利用規約','/terms/'],['プライバシーポリシー','/privacy/']]);
   if(width<768){assert.equal(metrics.heroGrid,'grid');assert.ok(metrics.heroCta>=width-50);}
   assert.ok(metrics.hero>0);assert.ok(metrics.sources>=4);
   assert.ok(metrics.survey.includes('docs.google.com/forms/d/e/1FAIpQLSdvOXFd-VyGCZvC3b1kio4N3lzDuXI3qqTCFXtzEO2BJam5ZA/viewform'));
@@ -59,6 +64,9 @@ try {
   await ev("document.querySelector('.optional-cm summary').scrollIntoView(); true");
   const media=await ev("document.querySelector('video').canPlayType('video/mp4')");
   console.log('mobile/desktop layout and release anchor passed; native MP4 capability:',media);
+  await cmd('Page.navigate',{url:'http://127.0.0.1:8765/'});
+  await poll(()=>ev("document.readyState==='complete'&&location.pathname==='/'&&!!document.querySelector('footer nav[aria-label=フッターナビゲーション]')"),'normal homepage footer');
+  assert.ok(await ev("!document.querySelector('[data-pet-footer]')&&!!document.querySelector('footer nav[aria-label=法務情報]')"),'shared footer remains on homepage');
  }
 } finally {ws?.close();chrome.kill();server.kill();await delay(350);await rm(profile,{recursive:true,force:true}).catch(()=>{});}
 
