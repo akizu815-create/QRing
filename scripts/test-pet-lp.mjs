@@ -32,7 +32,7 @@ try {
    return {viewport:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,h1:document.querySelectorAll('h1').length,
     canonical:q('link[rel=canonical]').href,hero:rect(q('.hero-photo img')).width,
     heroGrid:getComputedStyle(q('.hero-grid')).display,compare:Math.abs(rect(left).top-rect(right).top)<2,
-    prices:Math.abs(rect(p1).top-rect(p2).top)<2,heroCta:rect(q('.hero .btn')).width,
+    brandHeader:!!q('.pet-brand-header'),globalHeader:getComputedStyle(q('body > header')).display,stepImages:q('.steps').querySelectorAll('img').length,productPhotos:q('.tag-duo').querySelectorAll('img').length,priceDetails:!!q('.price-details'),prices:Math.abs(rect(p1).top-rect(p2).top)<2,heroCta:rect(q('.hero .btn')).width,
     survey:q('[data-pet-survey-link=pets]').href,video:q('video').getAttribute('src'),preload:q('video').preload,
     structured:JSON.parse(q('script[type="application/ld+json"]').textContent)['@graph'].some(x=>x['@type']==='WebPage'&&x.url==='https://www.qring.jp/use-cases/pets/'),
     sources:[...q('.pet-lp').querySelectorAll('a')].filter(a=>a.href.includes('env.go.jp')).length,
@@ -43,12 +43,15 @@ try {
   assert.ok(metrics.viewport<=width&&metrics.viewport>=width-20,'viewport size');
   assert.ok(metrics.scroll<=metrics.viewport+1,'horizontal overflow');
   assert.equal(metrics.h1,1);assert.equal(metrics.canonical,'https://www.qring.jp/use-cases/pets/');assert.ok(metrics.structured);
+  assert.ok(metrics.brandHeader&&metrics.globalHeader==='none'&&metrics.stepImages===0&&metrics.productPhotos===2&&metrics.priceDetails);
   assert.ok(metrics.compare&&metrics.prices,'side-by-side compare and prices');
   assert.equal(metrics.clipped.length,0,'clipped cards');
-  if(width<768){assert.equal(metrics.heroGrid,'flex');assert.ok(metrics.heroCta>=width-50);}
+  if(width<768){assert.equal(metrics.heroGrid,'grid');assert.ok(metrics.heroCta>=width-50);}
   assert.ok(metrics.hero>0);assert.ok(metrics.sources>=4);
   assert.ok(metrics.survey.includes('docs.google.com/forms/d/e/1FAIpQLSdvOXFd-VyGCZvC3b1kio4N3lzDuXI3qqTCFXtzEO2BJam5ZA/viewform'));
   assert.equal(metrics.video,'/videos/pets/tsunagaru-qr-pet-web.mp4');assert.equal(metrics.preload,'none');
+  await ev("document.querySelector('.tag-product-photo').scrollIntoView(); true");
+  await poll(()=>ev("[...document.querySelectorAll('.tag-product-photo img')].every(i=>i.naturalWidth>0)"),'product photos');
   await ev("document.querySelector('.cat-photo img').scrollIntoView(); true");
   await poll(()=>ev("document.querySelector('.cat-photo img').naturalWidth>0"),'cat photo');
   await ev("document.querySelector('.hero .btn').click(); true");
@@ -58,3 +61,4 @@ try {
   console.log('mobile/desktop layout and release anchor passed; native MP4 capability:',media);
  }
 } finally {ws?.close();chrome.kill();server.kill();await delay(350);await rm(profile,{recursive:true,force:true}).catch(()=>{});}
+
