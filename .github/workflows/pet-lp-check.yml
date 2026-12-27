@@ -1,0 +1,29 @@
+name: Pet LP responsive checks
+on:
+  pull_request:
+    paths:
+      - 'src/app/use-cases/pets/**'
+      - 'public/images/pets/lp/**'
+      - 'public/videos/pets/**'
+      - 'scripts/test-pet-lp.mjs'
+      - '.github/workflows/pet-lp-check.yml'
+permissions:
+  contents: read
+jobs:
+  responsive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: |
+          releases=$(node scripts/column-release-commits.cjs)
+          echo "COLUMN_RELEASES=$releases" >> "$GITHUB_ENV"
+      - run: npm run build
+      - run: node scripts/test-pet-lp.mjs
