@@ -1,0 +1,80 @@
+{
+  "approvedOn": "2026-12-28",
+  "approvalEvidence": "木津：OKです。全て変更してください。記事の改善もとてもいいと思います。／正式反映・再承認不要の指示",
+  "baseCommit": "164ffa3a9344eeabe055bc1b26fb3da033dc6de2",
+  "baseRegistryBlob": "f9517ef8a1e8ba4450dacb6e0e08fa86fead1d9c",
+  "baseServiceCtaBlob": "377c7c434cca06e4a12753d5a6a7ae9631fd49d7",
+  "reviewArtifactSha256": "f6d77d0df5bd01fe24b9d5884b33a1e9d6373a3f0b1bee18385d17afa10cd313",
+  "ctaPatchArtifactSha256": "4e512cf7c1c6b40ce1c8914fd97565dc0b1f25b1def5167f8212de18d261bb6c",
+  "articles": [
+    {
+      "slug": "missing-indoor-cat-first-response",
+      "day": "2027-01-10",
+      "baseRevision": 4,
+      "newRevision": 5
+    },
+    {
+      "slug": "phone-lost-family-contact-backup",
+      "day": "2027-01-11",
+      "baseRevision": 4,
+      "newRevision": 5
+    },
+    {
+      "slug": "pet-evacuation-together",
+      "day": "2027-01-17",
+      "baseRevision": 3,
+      "newRevision": 4
+    },
+    {
+      "slug": "umbrella-mixup-prevention",
+      "day": "2027-01-25",
+      "baseRevision": 3,
+      "newRevision": 4
+    },
+    {
+      "slug": "pet-id-tag-personal-info",
+      "day": "2027-01-26",
+      "baseRevision": 4,
+      "newRevision": 5
+    },
+    {
+      "slug": "pet-found-call-owner-check",
+      "day": "2027-01-28",
+      "baseRevision": 3,
+      "newRevision": 4
+    },
+    {
+      "slug": "pet-monthly-id-prevention-routine",
+      "day": "2027-01-31",
+      "baseRevision": 3,
+      "newRevision": 4
+    },
+    {
+      "slug": "pet-id-tag-guide",
+      "day": "2027-01-03",
+      "baseRevision": 4,
+      "newRevision": 5
+    },
+    {
+      "slug": "lost-pet-photo-poster",
+      "day": "2027-01-09",
+      "baseRevision": 4,
+      "newRevision": 5
+    }
+  ],
+  "protectedFields": [
+    "id",
+    "slug",
+    "editionDate",
+    "publishedAt",
+    "publishedTimestamp",
+    "image",
+    "status",
+    "publicationPending",
+    "publicationOrigin",
+    "updatedAt"
+  ],
+  "januarySchedule": "00:00 JST each day, release evidence required; unchanged",
+  "januaryServiceLinks": 10,
+  "decemberServiceLinks": 10
+}

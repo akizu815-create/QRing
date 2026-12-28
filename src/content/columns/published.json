@@ -12532,10 +12532,10 @@
   {
     "id": "pet-id-tag-guide",
     "slug": "pet-id-tag-guide",
-    "title": "犬・猫の迷子札の選び方｜電話番号を書かない方法とQRコード・GPSの違い",
-    "summary": "犬や猫の迷子札を選ぶときは、発見者が飼い主へ連絡できるか、ペットが安全に身につけられるかを確認しましょう。電話番号を直接記載する方法もあれば、QRコードを使って連絡する方法もあります。",
-    "seoTitle": "犬・猫の迷子札の選び方｜電話番号を書かない方法とQRコード・GPSの違い",
-    "metaDescription": "犬や猫の迷子札の選び方を、装着の安全性、読みやすさ、連絡先の公開範囲から解説。GPS・マイクロチップとの役割の違いも整理します。",
+    "title": "迷子札はなぜ必要？震災時の保護犬の記録から考える、犬・猫の身元表示の選び方",
+    "summary": "迷子札と首輪は、同じように見えても役割が違います。東日本大震災時の保護犬の記録を手がかりに、電話番号を直接書く迷子札、QRコード、GPS、マイクロチップを目的別に選ぶ方法を考えます。",
+    "seoTitle": "迷子札はなぜ必要？震災時の保護犬の記録から考える、犬・猫の身元表示の選び方",
+    "metaDescription": "迷子札と首輪は、同じように見えても役割が違います。東日本大震災時の保護犬の記録を手がかりに、電話番号を直接書く迷子札、QRコード、GPS、マイクロチップを目的別に選ぶ方法を考えます。",
     "category": "pets",
     "primaryAudience": "personal",
     "audienceDescription": "迷子札の購入を検討する犬猫の飼い主",
@@ -12549,11 +12549,11 @@
     "publishedTimestamp": "2027-01-03T00:00:00.000+09:00",
     "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": "2026-12-25",
+    "reviewedAt": "2026-12-28",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 4,
-    "approvalRevision": 4,
+    "contentRevision": 5,
+    "approvalRevision": 5,
     "relatedArticleIds": [
       "dog-microchip",
       "lost-dog-preparation"
@@ -12608,9 +12608,33 @@
         "label": "環境省｜犬と猫のマイクロチップ情報登録に関するQ&A",
         "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip_qa.html",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "deep-dive-source",
+        "label": "環境省『東日本大震災における被災動物対応記録集』p.26 表39（2022年訂正版）",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h2508c/01.pdf#page=26",
+        "checkedAt": "2026-12-28"
       }
     ],
     "sections": [
+      {
+        "id": "deep-dive",
+        "title": "首輪を付けているだけでは飼い主が分からないことがある",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "東日本大震災の被災動物の記録では、10県市で飼い主が分からない状態で保護された犬のうち、自治体が装着状況を把握していた689頭について、鑑札・注射済票を付けていた81頭と迷子札を付けていた4頭は、それぞれ全頭で飼い主が判明しました。首輪だけの604頭では85頭（約14％）でした。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ここで注目したいのは、首輪を着けることと、飼い主を確認できる情報を携帯することは別だという点です。ただし震災時の特定の保護犬の集計で、迷子札だけの例は4頭です。一般の迷子犬の再会率や、QR迷子札の効果を示す数値ではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "迷子札を選ぶときは、見つけた人が何を手掛かりに、誰へ連絡できるかを考えましょう。位置を探す、個体を識別する、発見後に連絡するという三つの目的を区別して選ぶことが大切です。"
+          }
+        ]
+      },
       {
         "id": "section-1",
         "title": "迷子札・GPS・マイクロチップは同じもの？",
@@ -12761,6 +12785,13 @@
         "text": "つながるQRは法令上の手続き・義務を代替しない",
         "sourceIds": [
           "S8"
+        ],
+        "verified": true
+      },
+      {
+        "text": "環境省の東日本大震災時の10県市の集計（犬689頭）：鑑札・注射済票81/81、迷子札4/4、首輪のみ85/604で飼い主判明。一般の再会率やサービス効果ではない。",
+        "sourceIds": [
+          "deep-dive-source"
         ],
         "verified": true
       }
@@ -13688,10 +13719,10 @@
   {
     "id": "lost-pet-photo-poster",
     "slug": "lost-pet-photo-poster",
-    "title": "迷子の犬・猫を探す写真とチラシ｜何を載せると伝わりやすい？",
-    "summary": "迷子になった犬や猫を探す写真やチラシには、最近撮った全身写真、見分けるための特徴、いなくなった日時と場所、連絡方法を整理して載せると、見た人が状況を把握しやすくなります。公的窓口への届け出と併せて活用しましょう。",
-    "seoTitle": "迷子の犬・猫を探す写真とチラシ｜何を載せると伝わりやすい？",
-    "metaDescription": "犬や猫が迷子になったときに使う写真と捜索チラシ。全身・特徴・日時・場所の伝え方、連絡先や背景の個人情報への注意まで紹介します。",
+    "title": "迷子犬・猫のチラシ、何を書けば見つけた人が動ける？写真と連絡先の実例",
+    "summary": "かわいい写真だけでは、見かけた人が自信を持って連絡できないかもしれません。迷子ペットのチラシを架空の見本で比較し、載せる情報、載せない情報、更新方法を整理します。",
+    "seoTitle": "迷子犬・猫のチラシ、何を書けば見つけた人が動ける？写真と連絡先の実例",
+    "metaDescription": "かわいい写真だけでは、見かけた人が自信を持って連絡できないかもしれません。迷子ペットのチラシを架空の見本で比較し、載せる情報、載せない情報、更新方法を整理します。",
     "category": "pets",
     "primaryAudience": "personal",
     "audienceDescription": "捜索用の写真・チラシを準備する飼い主",
@@ -13705,11 +13736,11 @@
     "publishedTimestamp": "2027-01-09T00:00:00.000+09:00",
     "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": "2026-12-25",
+    "reviewedAt": "2026-12-28",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 4,
-    "approvalRevision": 4,
+    "contentRevision": 5,
+    "approvalRevision": 5,
     "relatedArticleIds": [
       "lost-dog-preparation",
       "photo-location-privacy"
@@ -13734,6 +13765,12 @@
         "label": "情報処理推進機構（IPA）｜情報セキュリティ10大脅威 知っておきたい用語や仕組み（2022年5月、p.9 写真の位置情報）",
         "href": "https://www.ipa.go.jp/security/10threats/ps6vr7000000auzz-att/yougoyashikumi_2022.pdf#page=9",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "deep-dive-source",
+        "label": "米国連邦取引委員会（FTC）迷子ペット捜索者を狙う認証コード詐欺の注意喚起（2021年）",
+        "href": "https://consumer.ftc.gov/consumer-alerts/2021/10/google-voice-scam-how-verification-code-scam-works-how-avoid-it",
+        "checkedAt": "2026-12-28"
       }
     ],
     "sections": [
@@ -13788,6 +13825,24 @@
           {
             "type": "paragraph",
             "text": "場所については、分かる事実と推測を混ぜず、最後に目撃された地点なのか、いなくなった地点なのかを区別します。チラシで見つけた方に捕獲を求めるのではなく、相談や情報提供をお願いする形にしましょう。"
+          }
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "title": "見つけた人の目で、チラシを見てみる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "例えば、以下は架空の見本です。「迷子の猫を探しています。白い猫です」だけでは、似た猫を見た人が同じ猫か判断しにくいかもしれません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "「白黒の猫。左前脚に黒い模様、赤い首輪。〇月〇日、〇〇公園付近で見失いました。見かけた時刻と場所を、指定の連絡窓口へお知らせください。無理に追わないでください。」とすれば、確認したい情報と協力の方法が伝わります。写真は顔と全身を用意し、更新日を添えます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "これは見本であり、実際の迷子情報ではありません。公開用の連絡方法は家族と相談し、自宅住所や本人確認書類などは掲載しない形を検討します。公開後の不審な連絡にも備え、認証コードを第三者と共有しないようにしましょう。"
           }
         ]
       },
@@ -13849,6 +13904,13 @@
           "S43"
         ],
         "verified": true
+      },
+      {
+        "text": "FTCは2021年に迷子ペット捜索者を狙う認証コード詐欺に注意喚起した。",
+        "sourceIds": [
+          "deep-dive-source"
+        ],
+        "verified": true
       }
     ],
     "validationResults": [
@@ -13881,10 +13943,10 @@
   {
     "id": "missing-indoor-cat-first-response",
     "slug": "missing-indoor-cat-first-response",
-    "title": "室内飼いの猫がいなくなったら？まず確認したい場所と連絡先",
-    "summary": "室内飼いの猫が見当たらないときは、まず家の中の安全な範囲と玄関・窓などの出入口を確認し、屋外へ出た可能性がある場合には、速やかに地域の動物愛護窓口や警察に相談しましょう。いつもの場所にいないことだけで、すぐに屋外へ出たと断定する必要はありません。",
-    "seoTitle": "室内飼いの猫がいなくなったら？まず確認したい場所と連絡先",
-    "metaDescription": "室内飼いの猫が見当たらない場合の確認手順。家の中と出入口、最近の写真、公的窓口への相談と、安全な情報共有について紹介します。",
+    "title": "室内飼いの猫が脱走したら、どこまで探す？発見距離の研究から考える初動",
+    "summary": "室内飼いの猫がいなくなったとき、どこから探せばよいのでしょうか。実際に見つかった猫の発見距離を調べた研究を参考に、家の中と周辺の確認、関係機関への連絡を並行して進める方法を紹介します。",
+    "seoTitle": "室内飼いの猫が脱走したら、どこまで探す？発見距離の研究から考える初動",
+    "metaDescription": "室内飼いの猫がいなくなったとき、どこから探せばよいのでしょうか。実際に見つかった猫の発見距離を調べた研究を参考に、家の中と周辺の確認、関係機関への連絡を並行して進める方法を紹介します。",
     "category": "pets",
     "primaryAudience": "personal",
     "audienceDescription": "猫が家で見当たらない飼い主",
@@ -13898,11 +13960,11 @@
     "publishedTimestamp": "2027-01-10T00:00:00.000+09:00",
     "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": "2026-12-25",
+    "reviewedAt": "2026-12-28",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 4,
-    "approvalRevision": 4,
+    "contentRevision": 5,
+    "approvalRevision": 5,
     "relatedArticleIds": [
       "lost-pet-photo-poster",
       "cats-small-hiding-spaces",
@@ -13940,6 +14002,12 @@
         "label": "環境省｜犬と猫のマイクロチップ情報登録に関するQ&A",
         "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip_qa.html",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "deep-dive-source",
+        "label": "Huang et al., Search Methods Used to Locate Missing Cats and Locations Where Missing Cats Are Found, Animals 2018, 8(1), 5, §3.5",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5789300/",
+        "checkedAt": "2026-12-28"
       }
     ],
     "sections": [
@@ -13954,6 +14022,24 @@
           {
             "type": "paragraph",
             "text": "家族にも最後に猫を見た時間と、来客や荷物の搬入、窓の開閉があったかを聞きます。屋内にいるのか、屋外へ出た可能性があるのか、分かる事実を整理しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "title": "室内飼いの猫は、どのくらい離れた場所で見つかったのか",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "2018年に学術誌Animalsに掲載された迷子猫の調査では、生きて発見された猫のうち、室内のみで生活していた164頭の発見距離の中央値は39mでした。自由に屋外へ出る生活をしていた150頭では300mでした。"
+          },
+          {
+            "type": "paragraph",
+            "text": "この結果は、行方不明になる前の屋外経験によって発見場所の傾向が異なることを示しています。飼い主からの回答に基づく調査で、発見された猫の一部の集計です。39m以内で見つかる保証ではなく、日本の住宅環境にそのまま適用できるわけでもありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "まず、自宅の中と出入口の周辺を安全に確認し、屋外へ出た可能性があれば近隣にも協力をお願いしましょう。許可なく敷地へ入らず、動物愛護窓口や警察への連絡も並行して進めます。目撃があれば時間と場所を記録し、捜索範囲を固定しないことが大切です。"
           }
         ]
       },
@@ -14031,6 +14117,13 @@
           "S7"
         ],
         "verified": true
+      },
+      {
+        "text": "Huang et al. 2018 §3.5、生きて発見された室内飼い164頭の発見距離中央値39m、自由に外出していた150頭は300m。",
+        "sourceIds": [
+          "deep-dive-source"
+        ],
+        "verified": true
       }
     ],
     "validationResults": [
@@ -14063,10 +14156,10 @@
   {
     "id": "phone-lost-family-contact-backup",
     "slug": "phone-lost-family-contact-backup",
-    "title": "スマートフォンをなくしたら家族に連絡できる？連絡先を別に備える方法",
-    "summary": "スマートフォンを紛失したときにも家族に連絡できるよう、必要な連絡先をスマートフォンとは別の場所に備えておきましょう。端末に番号や地図、予定などを集約していると、端末を開けないだけで必要な情報にアクセスできなくなることがあります。",
-    "seoTitle": "スマートフォンをなくしたら家族に連絡できる？連絡先を別に備える方法",
-    "metaDescription": "スマートフォンが手元にないときでも家族と連絡を取れるよう、必要な番号の控え方、共有場所、紛失時の相談先を事前に整理する方法を紹介します。",
+    "title": "スマホをなくしたら、家族の電話番号を言えますか？連絡手段と個人情報を守る備え",
+    "summary": "家族の電話番号や決済、認証が一台のスマートフォンに集まっていると、紛失したときに連絡も確認も難しくなります。端末を使えない状況を想定し、家族への連絡と端末の保護を分けて準備しましょう。",
+    "seoTitle": "スマホをなくしたら、家族の電話番号を言えますか？連絡手段と個人情報を守る備え",
+    "metaDescription": "家族の電話番号や決済、認証が一台のスマートフォンに集まっていると、紛失したときに連絡も確認も難しくなります。端末を使えない状況を想定し、家族への連絡と端末の保護を分けて準備しましょう。",
     "category": "privacy-life",
     "primaryAudience": "personal",
     "audienceDescription": "スマホに連絡先をまとめている生活者",
@@ -14080,11 +14173,11 @@
     "publishedTimestamp": "2027-01-11T00:00:00.000+09:00",
     "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": "2026-12-25",
+    "reviewedAt": "2026-12-28",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 4,
-    "approvalRevision": 4,
+    "contentRevision": 5,
+    "approvalRevision": 5,
     "relatedArticleIds": [
       "lost-item-preparation",
       "disaster-family-contact"
@@ -14097,9 +14190,33 @@
         "label": "警察庁｜落とし物の届出・検索",
         "href": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/ishitsu-todokedekensaku.html",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "deep-dive-source",
+        "label": "IPA『スマホを落とした！』",
+        "href": "https://www.ipa.go.jp/security/love_smartphone_life/mini_book/dropped.html",
+        "checkedAt": "2026-12-28"
       }
     ],
     "sections": [
+      {
+        "id": "deep-dive",
+        "title": "スマホを使わず、家族へ連絡できるか試してみる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "いまスマートフォンの電源が切れたと想像してみてください。家族の番号を思い出せるでしょうか。連絡先を知っていても、どこで電話を借りるかが分からなければ連絡できないことがあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "家でできる確認として、画面を見ずに緊急時の連絡先一つを言えるか、家族との待ち合わせ先を説明できるか、端末を失ったときに別の機器から公式サポートへアクセスできるかを確認してみましょう。実際に緊急通報を試す必要はありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "IPAは、スマートフォンに画面ロックをかけ、紛失した場合は速やかに購入先やサポートへ相談するよう案内しています。端末によっては遠隔の位置確認・消去も可能です。連絡先の控えとアカウント保護の手順を別に用意し、パスワードを一緒に持ち歩かないようにしましょう。"
+          }
+        ]
+      },
       {
         "id": "section-1",
         "title": "いざというとき、思い出せる電話番号は？",
@@ -14179,6 +14296,13 @@
         "text": "警察庁の遺失届・検索の案内を利用できる",
         "sourceIds": [
           "S16"
+        ],
+        "verified": true
+      },
+      {
+        "text": "IPAはスマホの画面ロックと紛失時の速やかな相談を案内し、機種により遠隔位置確認・消去が可能としている。",
+        "sourceIds": [
+          "deep-dive-source"
         ],
         "verified": true
       }
@@ -15076,10 +15200,10 @@
   {
     "id": "pet-evacuation-together",
     "slug": "pet-evacuation-together",
-    "title": "ペットとの同行避難とは？避難所で一緒に過ごせるとは限らない理由",
-    "summary": "ペットとの「同行避難」とは、飼い主がペットとともに安全な場所へ移動する避難行動を指します。避難先で必ず飼い主とペットが同じ居室で過ごせる、という意味ではありません。地域の受け入れルールを平常時に確認しておきましょう。",
-    "seoTitle": "ペットとの同行避難とは？避難所で一緒に過ごせるとは限らない理由",
-    "metaDescription": "ペットとの同行避難の意味と、避難所で同じ空間にいられるとは限らないことを解説。自治体の受け入れ条件や事前準備を確認しましょう。",
+    "title": "ペットと同行避難できるのに、同じ部屋に入れない？熊本地震の実例から考える備え",
+    "summary": "同行避難は、避難所で必ずペットと同室で生活できることを意味しません。2016年熊本地震の公的記録から、避難先で起きた混乱と、家族が事前に確認できることを考えます。",
+    "seoTitle": "ペットと同行避難できるのに、同じ部屋に入れない？熊本地震の実例から考える備え",
+    "metaDescription": "同行避難は、避難所で必ずペットと同室で生活できることを意味しません。2016年熊本地震の公的記録から、避難先で起きた混乱と、家族が事前に確認できることを考えます。",
     "category": "pets",
     "primaryAudience": "personal",
     "audienceDescription": "避難先を事前に確認したい飼い主",
@@ -15093,11 +15217,11 @@
     "publishedTimestamp": "2027-01-17T00:00:00.000+09:00",
     "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": "2026-12-25",
+    "reviewedAt": "2026-12-28",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 3,
-    "approvalRevision": 3,
+    "contentRevision": 4,
+    "approvalRevision": 4,
     "relatedArticleIds": [
       "pet-disaster-kit-checklist",
       "pets-earthquake-prediction",
@@ -15123,9 +15247,33 @@
         "label": "環境省｜ガイドラインの主な改訂ポイント（p.1）",
         "href": "https://www.env.go.jp/content/900511449.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "deep-dive-source",
+        "label": "環境省『人とペットの災害対策ガイドライン』資料編・熊本地震の被災概況 p.11",
+        "href": "https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h3003/01.pdf#page=11",
+        "checkedAt": "2026-12-28"
       }
     ],
     "sections": [
+      {
+        "id": "deep-dive",
+        "title": "熊本地震では、避難できてもその後の生活に困った人がいた",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "環境省の2016年熊本地震の記録によると、熊本市を除く16市町村の136カ所を巡回した調査で、調査時または以前にペット同行避難があったとされる避難所は85カ所でした。ペットの屋内受け入れ方針は施設によって異なり、ペットと車中で過ごした被災者もいました。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一部の避難所で同室の受け入れができないことを、同行避難自体ができないと解釈した情報がSNSで広まり、混乱したと記録されています。これは当時の調査に基づく事例で、現在の自治体の受け入れ条件を示すものではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "避難所を調べる際は、受け入れ可否に加えて、ペットの居場所、世話ができる時間、飼い主が用意する物、開設後の問い合わせ方法を確認しましょう。災害時は人の安全確保を優先し、最新の自治体案内に従うことが必要です。"
+          }
+        ]
+      },
       {
         "id": "section-1",
         "title": "同じ場所に避難することと、同じ部屋で過ごすこと",
@@ -15210,6 +15358,13 @@
           "S9",
           "S21",
           "S22"
+        ],
+        "verified": true
+      },
+      {
+        "text": "環境省の2016年熊本地震記録：熊本市を除く16市町村136か所中85か所で当時または以前に同行避難、施設ごとに受入方針が異なり車中避難や情報混乱の事例があった。",
+        "sourceIds": [
+          "deep-dive-source"
         ],
         "verified": true
       }
@@ -16509,10 +16664,10 @@
   {
     "id": "umbrella-mixup-prevention",
     "slug": "umbrella-mixup-prevention",
-    "title": "傘の取り違えを防ぐには？目印のつけ方と、もしなくしたときの備え",
-    "summary": "傘の取り違えを防ぐには、自分の傘だとひと目で分かる目印を付け、傘立てに置くときにどこへ置いたか確認する習慣を持つことが役立ちます。ほかの人にも区別できる工夫を考えると、誤って持っていかれる事態にも備えられます。",
-    "seoTitle": "傘の取り違えを防ぐには？目印のつけ方と、もしなくしたときの備え",
-    "metaDescription": "似た傘の取り違えを減らすため、見分けやすい目印や置き場所の覚え方を紹介。なくしたときの相談先と個人情報の扱いも考えます。",
+    "title": "傘の忘れ物は3か月保管されないことも？取り違えを防ぐ目印と連絡の備え",
+    "summary": "似た傘が並ぶと取り違えが起こり得ます。さらに、警察に届けられた傘には保管の例外があります。見つけた人が区別できる目印と、なくしたときの問い合わせ方法を知っておきましょう。",
+    "seoTitle": "傘の忘れ物は3か月保管されないことも？取り違えを防ぐ目印と連絡の備え",
+    "metaDescription": "似た傘が並ぶと取り違えが起こり得ます。さらに、警察に届けられた傘には保管の例外があります。見つけた人が区別できる目印と、なくしたときの問い合わせ方法を知っておきましょう。",
     "category": "lost-items",
     "primaryAudience": "personal",
     "audienceDescription": "傘の取り違えに備えたい人",
@@ -16526,23 +16681,41 @@
     "publishedTimestamp": "2027-01-25T00:00:00.000+09:00",
     "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": "2026-12-25",
+    "reviewedAt": "2026-12-28",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 3,
-    "approvalRevision": 3,
+    "contentRevision": 4,
+    "approvalRevision": 4,
     "relatedArticleIds": [
       "lost-item-preparation",
       "why-we-misplace-things"
     ],
     "relatedService": null,
-    "relatedLinks": [],
+    "relatedLinks": [
+      {
+        "href": "/use-cases/belongings/",
+        "label": "電話番号を書かずに持ち物の発見後の連絡に備える方法"
+      }
+    ],
     "sources": [
       {
         "id": "S16",
         "label": "警察庁｜落とし物の届出・検索",
         "href": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/ishitsu-todokedekensaku.html",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "deep-dive-source",
+        "label": "警察庁 遺失届情報サイト『路上等（施設以外）で落とし物を拾った場合』",
+        "href": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/pickedup-road.html",
+        "checkedAt": "2026-12-28"
+      },
+      {
+        "id": "deep-dive-service",
+        "label": "株式会社QRing｜落とし物への備え",
+        "href": "https://www.qring.jp/use-cases/belongings/",
+        "checkedAt": "2026-12-28",
+        "kind": "service-information"
       }
     ],
     "sections": [
@@ -16571,6 +16744,24 @@
           {
             "type": "paragraph",
             "text": "名前や電話番号などを記載すると、見つけた方から連絡を受けられる可能性があります。一方、公共の傘立てなどに置く際は、情報がほかの人から見えることも考慮してください。必要な情報だけを使うなど、公開したくない情報とのバランスを考えましょう。"
+          }
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "title": "傘は、すべて3か月保管されるとは限らない",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "警察庁の案内では、警察へ届けられた落とし物は原則として届けられた日から3か月保管されます。ただし、傘など一定の物は公告の日から2週間以内に落とし主が判明しなければ、売却や処分が行われる場合があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "これは警察での取扱いについての説明で、店や駅などの施設の保管期間が一律2週間という意味ではありません。傘が見当たらないと気づいたら、最後に置いた施設や警察へ早めに確認しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "自分だけが分かる目印より、他の人も違う傘だと分かる目印があると、取り違えを防ぐ工夫になります。連絡手段を備える場合も、電話番号を誰にでも公開する必要があるかを考えてみてください。"
           }
         ]
       },
@@ -16612,6 +16803,15 @@
             "label": "鍵や財布をなくさないための対策",
             "prefix": "傘の取り違えには、忘れないための工夫と、ほかの人が間違えないための工夫の両方が必要です。",
             "suffix": "にも、日常の持ち物を見直すヒントをまとめています。"
+          },
+          {
+            "type": "link",
+            "href": "/use-cases/belongings/",
+            "label": "電話番号を書かずに持ち物の発見後の連絡に備える方法"
+          },
+          {
+            "type": "paragraph",
+            "text": "つながるQRは位置追跡や返還を保証するものではなく、一般向けは正式リリース準備中です。"
           }
         ]
       }
@@ -16625,6 +16825,20 @@
         "text": "落とし物の届出・検索窓口が案内されている",
         "sourceIds": [
           "S16"
+        ],
+        "verified": true
+      },
+      {
+        "text": "警察庁の案内では警察に届けられた遺失物は原則3か月、傘等は公告後2週間以内に遺失者不明なら売却・処分される場合がある。",
+        "sourceIds": [
+          "deep-dive-source"
+        ],
+        "verified": true
+      },
+      {
+        "text": "つながるQRは位置追跡や返還を保証するものではなく、一般向けは正式リリース準備中。",
+        "sourceIds": [
+          "deep-dive-service"
         ],
         "verified": true
       }
@@ -16659,10 +16873,10 @@
   {
     "id": "pet-id-tag-personal-info",
     "slug": "pet-id-tag-personal-info",
-    "title": "迷子札には何を書く？ペットの名前・連絡先と個人情報の考え方",
-    "summary": "迷子札に載せる情報を考えるときは、発見者が身元表示だと気づき、飼い主へ連絡できることを重視しましょう。ペットの名前だけで連絡先が分からない場合もあれば、公開する個人情報を増やしすぎると不安が生じる場合もあります。",
-    "seoTitle": "迷子札には何を書く？ペットの名前・連絡先と個人情報の考え方",
-    "metaDescription": "迷子札に載せる情報を、ペットの判別、発見者への案内、飼い主への連絡に分けて整理。住所や電話番号の公開範囲も考えます。",
+    "title": "迷子札に電話番号を書いて大丈夫？知っておきたい個人情報の公開リスクと対策",
+    "summary": "ペットの迷子札に電話番号を書けば、見つけた人が連絡できます。ただし、散歩中に番号を見た人も連絡できることになります。番号の公開と認証情報の違いを整理し、身元表示を減らさず連絡先を守る方法を考えます。",
+    "seoTitle": "迷子札に電話番号を書いて大丈夫？知っておきたい個人情報の公開リスクと対策",
+    "metaDescription": "ペットの迷子札に電話番号を書けば、見つけた人が連絡できます。ただし、散歩中に番号を見た人も連絡できることになります。番号の公開と認証情報の違いを整理し、身元表示を減らさず連絡先を守る方法を考えます。",
     "category": "pets",
     "primaryAudience": "personal",
     "audienceDescription": "迷子札の記載内容に悩む飼い主",
@@ -16676,11 +16890,11 @@
     "publishedTimestamp": "2027-01-26T00:00:00.000+09:00",
     "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": "2026-12-25",
+    "reviewedAt": "2026-12-28",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 4,
-    "approvalRevision": 4,
+    "contentRevision": 5,
+    "approvalRevision": 5,
     "relatedArticleIds": [
       "pet-id-tag-guide",
       "pet-qr-id-tag-test",
@@ -16730,6 +16944,12 @@
         "label": "環境省｜犬と猫のマイクロチップ情報登録について",
         "href": "https://www.env.go.jp/nature/dobutsu/aigo/pickup/chip.html",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "deep-dive-source",
+        "label": "警察庁『フィッシング対策』",
+        "href": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+        "checkedAt": "2026-12-28"
       }
     ],
     "sections": [
@@ -16744,6 +16964,24 @@
           {
             "type": "paragraph",
             "text": "また、電話番号を表面に書く方法には、発見者がその番号を見て連絡できる利点があります。一方、散歩や外出時にも情報が見える可能性があることを理解しておく必要があります。"
+          }
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "title": "電話番号を知らせることと、認証情報を渡すことは違う",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "迷子札の番号を見ただけで、誰かが直ちに銀行口座へ入ったり自宅の場所を把握したりできるわけではありません。一方、電話番号は連絡先であると同時に、サービスによっては認証や本人確認にも使われます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "警察庁は、実在する企業などを装ったSMS等によるフィッシング被害を注意喚起しています。偽の案内を受け取って認証情報を入力すると、不正利用につながるおそれがあります。番号を知られたことだけで起きる被害と、追加情報を渡すことで起こる被害を分けて考えましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "迷子札の目的は、ペットを発見した人が飼い主へ連絡することです。番号の公開自体が必要かどうか、スキャン後に何が表示されるか、発見者がどう連絡するかを確かめると、身元表示とプライバシーの双方を考えた選び方ができます。"
           }
         ]
       },
@@ -16856,6 +17094,13 @@
         "sourceIds": [
           "S24",
           "S4"
+        ],
+        "verified": true
+      },
+      {
+        "text": "警察庁は実在企業等を装うSMS等のフィッシングと認証情報入力による不正利用リスクを注意喚起。",
+        "sourceIds": [
+          "deep-dive-source"
         ],
         "verified": true
       }
@@ -17039,10 +17284,10 @@
   {
     "id": "pet-found-call-owner-check",
     "slug": "pet-found-call-owner-check",
-    "title": "迷子の犬・猫が見つかったと連絡が来たら？確認したい情報と注意点",
-    "summary": "迷子の犬や猫について「見つかった」という連絡を受けたら、まず目撃情報なのか、実際に保護されているのかを確認しましょう。場所、時刻、動物の特徴、関係機関への連絡状況などを整理し、安全に引取りへ進める方法を相談します。",
-    "seoTitle": "迷子の犬・猫が見つかったと連絡が来たら？確認したい情報と注意点",
-    "metaDescription": "迷子のペットに関する連絡を受けた際、目撃と保護の違い、場所や特徴、相談先を確認し、安全な引取りにつなげるための考え方を紹介します。",
+    "title": "「迷子のペットを見つけました」は本当？飼い主を狙う詐欺と確認するべきこと",
+    "summary": "犬や猫を探しているときに「見つけた」という連絡が来れば、一刻も早く会いたいと思うかもしれません。実際に米国の公的機関が注意喚起した詐欺を参考に、発見の連絡を受けたときの確認ポイントを整理します。",
+    "seoTitle": "「迷子のペットを見つけました」は本当？飼い主を狙う詐欺と確認するべきこと",
+    "metaDescription": "犬や猫を探しているときに「見つけた」という連絡が来れば、一刻も早く会いたいと思うかもしれません。実際に米国の公的機関が注意喚起した詐欺を参考に、発見の連絡を受けたときの確認ポイントを整理します。",
     "category": "pets",
     "primaryAudience": "personal",
     "audienceDescription": "目撃・保護の連絡を受けた飼い主",
@@ -17056,11 +17301,11 @@
     "publishedTimestamp": "2027-01-28T00:00:00.000+09:00",
     "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": "2026-12-25",
+    "reviewedAt": "2026-12-28",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 3,
-    "approvalRevision": 3,
+    "contentRevision": 4,
+    "approvalRevision": 4,
     "relatedArticleIds": [
       "found-lost-dog",
       "missing-pet-shelter-search",
@@ -17092,9 +17337,33 @@
         "label": "警視庁｜QRコードを利用する時の注意点",
         "href": "https://www.keishicho.metro.tokyo.lg.jp/kurashi/cyber/notes/qrcord.html",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "id": "deep-dive-source",
+        "label": "米国連邦取引委員会（FTC）認証コード詐欺の注意喚起（2021年10月）",
+        "href": "https://consumer.ftc.gov/consumer-alerts/2021/10/google-voice-scam-how-verification-code-scam-works-how-avoid-it",
+        "checkedAt": "2026-12-28"
       }
     ],
     "sections": [
+      {
+        "id": "deep-dive",
+        "title": "迷子ペットを探す人を狙った詐欺が注意喚起されている",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "米国連邦取引委員会（FTC）は2021年、迷子ペットの捜索を呼びかけた人を狙い、発見したと装って認証コードを要求する詐欺に注意を呼びかけました。これは米国の注意喚起で、日本での発生件数を示すものではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "連絡を受けたら、相手の話をすべて疑うのではなく、まず目撃なのか保護なのかを区別し、確認できた日時や場所、特徴を尋ねてください。認証コードや暗証番号は第三者に渡さず、支払いや個人情報の要求に不審な点があれば一度連絡を切り、関係機関の公式窓口を自分で確認しましょう。"
+          },
+          {
+            "type": "paragraph",
+            "text": "迷子の知らせは、飼い主にとって大きな希望になります。だからこそ、日頃から写真や特徴を整理しておき、いざというときに落ち着いて確認できるようにしておくことが大切です。"
+          }
+        ]
+      },
       {
         "id": "section-1",
         "title": "「見かけた」と「保護した」は違う",
@@ -17189,6 +17458,13 @@
         "sourceIds": [
           "S13",
           "S10"
+        ],
+        "verified": true
+      },
+      {
+        "text": "米FTCは2021年、迷子ペット発見を装い認証コードを要求する詐欺を注意喚起。日本の発生件数ではない。",
+        "sourceIds": [
+          "deep-dive-source"
         ],
         "verified": true
       }
@@ -17580,10 +17856,10 @@
   {
     "id": "pet-monthly-id-prevention-routine",
     "slug": "pet-monthly-id-prevention-routine",
-    "title": "犬・猫の迷子対策を月に一度見直す｜身元表示と連絡先の点検習慣",
-    "summary": "犬や猫の迷子対策は、迷子札を一度付けたり、マイクロチップを一度登録したりして終わるものではありません。月に一度など、家庭で続けやすい時期を決めて、装具や連絡先、写真、家族の対応方法を見直してみましょう。",
-    "seoTitle": "犬・猫の迷子対策を月に一度見直す｜身元表示と連絡先の点検習慣",
-    "metaDescription": "迷子対策を続けるため、月ごとの首輪・迷子札、写真、登録情報、家族の連絡先の確認習慣を提案。防災と日々の脱走予防にもつなげます。",
+    "title": "その迷子札、本当に連絡できますか？犬・猫の迷子対策を月1回点検する方法",
+    "summary": "首輪に迷子札が付いていても、番号が古い、QRコードが読み取れない、家族が連絡方法を知らないなど、備えが機能しない場合があります。月に一度、発見者の立場で確認する家庭向けの点検方法を紹介します。",
+    "seoTitle": "その迷子札、本当に連絡できますか？犬・猫の迷子対策を月1回点検する方法",
+    "metaDescription": "首輪に迷子札が付いていても、番号が古い、QRコードが読み取れない、家族が連絡方法を知らないなど、備えが機能しない場合があります。月に一度、発見者の立場で確認する家庭向けの点検方法を紹介します。",
     "category": "pets",
     "primaryAudience": "personal",
     "audienceDescription": "迷子対策を定期的に見直す飼い主",
@@ -17597,11 +17873,11 @@
     "publishedTimestamp": "2027-01-31T00:00:00.000+09:00",
     "publicationPending": false,
     "updatedAt": null,
-    "reviewedAt": "2026-12-25",
+    "reviewedAt": "2026-12-28",
     "nextReviewAt": null,
     "serviceSpecificationVersion": "2026-10-27",
-    "contentRevision": 3,
-    "approvalRevision": 3,
+    "contentRevision": 4,
+    "approvalRevision": 4,
     "relatedArticleIds": [
       "pet-id-tag-guide",
       "pet-qr-id-tag-test",
@@ -17665,6 +17941,24 @@
           {
             "type": "paragraph",
             "text": "月に一度の点検は、法令上定められた頻度ではなく、家庭で確認を忘れにくくするための一つの提案です。装具に異常を見つけた場合などは、予定日を待たず対応しましょう。"
+          }
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "title": "持っているかではなく、使える状態かを確かめる",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "たとえば家族で「初めてこの札を見た人なら、どうやって連絡するか」と考えてみてください。札を見て目的が分かるか、印刷が傷んでいないか、記載先が現行のものか。確認できない項目があれば、その日のうちに見直す課題として記録します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "点検メモの例：点検日／装具に破損はないか／身元表示の内容は現行か／登録情報の変更が必要か／家族の連絡担当は明確か／対応期限。QR型はスキャンした画面まで確認し、課金がある通常電話での試験は利用条件を確かめてから判断します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "月1回は家庭で続けやすくするための提案で、法定の頻度ではありません。破損や登録事項の変更があれば次の点検日まで待たずに対応しましょう。"
           }
         ]
       },
