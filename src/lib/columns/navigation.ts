@@ -7,11 +7,11 @@ export function latestArticles(articles: Article[], options: { audience?: Audien
     .sort(compareArticleDates)
     .slice(0, options.limit ?? 3);
 }
-/** Explicit outgoing links plus reverse links make authored related-article edges reciprocal. */
+/** Return every published authored edge in both directions. Presentation may collapse overflow, but never drops reciprocal links. */
 export function relatedArticles(article: Article, published: Article[]) {
   const explicit = published.filter((a) => a.id !== article.id && article.relatedArticleIds.includes(a.id));
   const incoming = published.filter((a) => a.id !== article.id && !article.relatedArticleIds.includes(a.id) && a.relatedArticleIds.includes(article.id));
-  return [...explicit, ...incoming].slice(0, 3);
+  return [...explicit, ...incoming];
 }
 
 /** A future related article must not become a body link before its own release. */

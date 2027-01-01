@@ -43,11 +43,11 @@ for a in articles:
     p=parsed(path(a));assert 'https://www.qring.jp'+path(a) in sitemap
     explicit=[r for r in articles if r['id']!=a['id'] and r['id'] in a['relatedArticleIds']]
     incoming=[r for r in articles if r['id']!=a['id'] and r['id'] not in a['relatedArticleIds'] and a['id'] in r['relatedArticleIds']]
-    related=(explicit+incoming)[:3]
-    assert all(path(r) in p.links for r in related),'Related article link missing'
+    related=explicit+incoming
+    assert all(path(r) in p.links for r in related),f'Related article link missing: {a["slug"]}'
     if a['relatedService']:assert a['relatedService']['href'] in p.links,'Missing service return link'
     if a['primaryAudience']=='municipal':assert 'data-municipal-article-return' in html(path(a))
-    for r in related:assert path(a) in parsed(path(r)).links,'Nonreciprocal authored related link'
+    for r in related:assert path(a) in parsed(path(r)).links,f'Nonreciprocal authored related link: {a["slug"]} → {r["slug"]}'
 for page in pages|pages_m:
     for href in parsed(page).links:
         u=urlsplit(href)
