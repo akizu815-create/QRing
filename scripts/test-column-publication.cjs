@@ -71,6 +71,36 @@ fs.copyFileSync('src/lib/columns/releasePolicy.js', path.join(tmp, 'releasePolic
   }
   assert.deepEqual(latestArticles(november7Published, { audience: 'municipal' }).map(a => a.slug), ['elderly-monitoring-contact-system']);
   assert.equal(relatedArticles(records[0], records)[0].id, records[1].id);
+  // Test every planned release boundary using the real registry and existing release policy.
+  // Evidence here is test-only and never changes the registry or production release state.
+  const {selectReleased} = require(path.join(tmp, 'releasePolicy.js'));
+  const {compareArticleDates} = require(path.join(tmp, 'types.js'));
+  const jan = records.filter(a => a.publishedAt.startsWith('2027-01-'));
+  assert.equal(jan.length, 31);
+  const pretendEvidence = Object.fromEntries(records.filter(a => a.status === 'scheduled').map(a => [a.id, a.publishedTimestamp]));
+  for (const scheduled of jan) {
+    const at = Date.parse(scheduled.publishedAt+'T00:00:00+09:00');
+    assert.equal(Date.parse(scheduled.publishedTimestamp), at, 'January releases retain the approved midnight schedule');
+    for (const delta of [-1, 0, 1]) {
+      const visible = selectReleased(records, at+delta, false, pretendEvidence).sort(compareArticleDates);
+      const visibleIds = new Set(visible.map(a => a.id));
+      assert.equal(visibleIds.has(scheduled.id), delta >= 0);
+      assert.equal(visible.length, 61 + Number(scheduled.publishedAt.slice(-2)) - Number(delta < 0));
+      for (const a of visible) {
+        const related = relatedArticles(a, visible);
+        const expected = visible.filter(r => r.id !== a.id && (a.relatedArticleIds.includes(r.id) || r.relatedArticleIds.includes(a.id)));
+        assert.deepEqual(new Set(related.map(r=>r.id)), new Set(expected.map(r=>r.id)), 'All released authored links remain available: '+a.slug);
+        assert.equal(related.length, new Set(related.map(r=>r.id)).size);
+        for (const r of related) {
+          assert(visibleIds.has(r.id), 'No unreleased links');
+          assert(relatedArticles(r, visible).some(back=>back.id===a.id), 'Missing reciprocal link: '+a.slug+' -> '+r.slug);
+        }
+      }
+    }
+    const withoutRelease = {...pretendEvidence}; delete withoutRelease[scheduled.id];
+    assert(!selectReleased(records, at+1, false, withoutRelease).some(a=>a.id===scheduled.id), 'Time alone cannot publish');
+  }
+  console.log('January: all 31 × 3 release boundaries, link reciprocity and release evidence checked.');
   const now = Date.parse('2026-11-05T12:00:00+09:00');
   assert(selectPublishedArticles(records, Date.parse('2026-11-06T12:00:00+09:00')).some(a => a.slug === 'elderly-monitoring-contact-system'));
   const clone = () => structuredClone(records[0]);
